@@ -1,0 +1,54 @@
+Simple Simultaneous Equations
+We construct the table below by finding values of y
+115
+for different values of x
+x
+-2
+9
+-1
+8
+0
+7
+Table - 1
+1
+6
+2
+5
+3
+4
+4
+3
+Again, from equation (ii) we get,
+y x l................(iv)
+We construct the table below by finding values of y
+-2
+for different values of x .
+x
+0
+3
+1
+2
+4
+-1
+Table - 2
+Let XOX' and YOY' are x-axis
+and y-axis respectively and O
+is the origin. Let the length of a
+side of the smallest square of both
+axes be considered a unit. We
+put the points of table-I (-2, 9),
+4) and (4, 3) on the graph
+paper. Joining the points and
+extending the line in both
+directions, we get the graph of
+the straight line represented by
+the equation (i).
+3
+x
+Graph
+Again, we put the points of table-2 (—2,—3), (—1 (0,—1), (l, 0), (2, l), (3, 2) and
+(4, 3), on the graph paper. Joining the points, we get the graph of the straight line
+which represents the equation (ii). This straight line intersects the previous one
+at the point A. A is the common point of both the straight lines. So, both equations
+are satisfied by co-ordinates of A. From the graph, we see that the abscissa of A is 4
+and the ordinate is 3.

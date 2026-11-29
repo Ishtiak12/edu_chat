@@ -1,0 +1,48 @@
+Mathematics
+Obtained
+number
+90
+80
+75
+70
+Number of
+students
+1
+2
+4
+3
+Obtained
+number
+50
+45
+40
+35
+159
+Number of
+Students
+2
+3
+3
+2
+Table of students getting more than 60 marks Table of students getting less than 60 marks
+From these comparative tables, by analysing the reasons of getting lower
+marks necessary measures can be adopted. Hence, the students should
+have a clear idea how to collect and use the number based information.
+The numbers, highest and lowest which have been placed in the
+table, are the number based information.
+Each of the number based information placed in the table above
+is a statistics i.e. the marks 90, 80, 75, 70 obtained by the students are
+statistics.
+Similarly, the obtained marks 50, 45, 40, 35 also form another statistics.
+Data: In statistics, the numerical information such as the obtained higher
+marks is considered as data of statistics. These are the data of statistics.
+Similarly, the information of the lowest marks is also data of statistics. The
+numbers used in expressing and presenting the information of statistics are
+data of statistics. But only one number expressing the data is not statistics.
+For example, age of Roni is 45 years is not statistics.
+82 Organized and unorganized data
+Let us suppose that the weights of 20 students of some school in kgs
+are as follows : 50, 40, 45, 47, 50, 42, 44, 40, 50, 55, 44, 55, 50, 45,
+40, 45, 47, 52, 55, 56. Here, the numbers presented are unorganized.
+These data are called unorganized data. It is very difficult to draw a
+need based conclusion from such unorganized data. But if the data

@@ -1,0 +1,42 @@
+8
+Information and Communication Technology
+communication among the people world wide , has started creating a new world
+called virtual world where everyone is reachable through the click of a mouse.
+You may already know that, despite being in different geographical locations, it
+is possible to conduct meetings or conferences, organize seminars, and create
+virtual classrooms in the virtual world or over the internet. In the business sector,
+web conferencing technology is widely used for holding meetings among
+employees of an organization, arranging telemedicine sessions involving
+doctors, patients, and hospitals, and organizing virtual get-togethers within a
+community for social interaction. Web conferencing refers to various types of
+online conferencing services, including webinars, webcasts, and web meetings,
+using different media (audio, video, or both) over the internet.
+Video conferencing software allows participants, even when located in different
+geographical regions, to experience a face-to-face meeting environment. On the
+other hand, audio conferencing software offers the ability to make calls or
+teleconference at a lower cost compared to traditional telephone services.
+With internet connectivity, a built-in webcam, microphone, and speakers
+available on modern smartphones, tablets, and laptops, web conferencing
+software can be easily used. However, on a desktop computer, to use this
+software, you will need an internet connection, a webcam, and a headset (or a
+microphone and audio speakers).
+Features of Web Conferencing Software
+Video Conferencing: Video conferencing software, using appropriate
+hardware, provides a virtual face-to-face experience for individuals located
+in different geographical areas during a meeting. This software sets up a
+virtual meeting room where two to several thousand participants can gather
+from anywhere. In such meetings, a moderator or presenter typically
+manages the session.
+Audio Conferencing: Web conferencing software includes an easy and
+comparatively affordable IP telephony system for making phone calls and
+conference calls from any location. Audio conferencing software is often
+integrated with video conferencing software that allows users to join the
+meeting without activating their camera.
+Video Streaming: The moderator or presenter can display or share video or
+other media files from their computer with all participants.
+Slideshow Presentation: When the presenter discusses or explains a slide
+presentation, all participants can view the slideshow.
+File, Screen, and Application Sharing: Files, screens, and applications shared
+by the meeting moderator can be accessed by participants. During their
+presentation, the presenter can also see what they are displaying and what
+actions they are taking.

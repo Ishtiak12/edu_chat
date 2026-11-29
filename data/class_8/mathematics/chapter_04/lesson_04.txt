@@ -1,0 +1,382 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 4: Algebraic Formulae and Applications
+Lesson 4: Factors of the expression in the form of ax2 +bx+c :  (book: Section 4.6)
+Source PDF pages: 72-81
+------------------------------------------------------------
+
+Let, + -k c = (rx -k + q)
+= rsx2 + (rq + sp)x + pq
+Then, a = rs, b = rq + sp and c = pq
+Hence, ac = rspq = rq x sp and b = rq + sp
+Now, to find the factors of ax2 + bx+c , the product of the coefficient a
+of x and the constant c is to be expressed in two such factors that their
+algebraic sum is equal to b, the coefficient of x and the product is equal toa& c.
+To factorize 2x +11x+15, = 30 is to be expressed into two such
+factors whose sum is II and their product is 30.
+The pairs of factors of 30 are l, 30; 2, 15; 3, 10 and 5, 6. Of them, the
+sum of the pair 6, 5 is 5 + 6 = II and their product is 5 x 6 = 30.
+2x2 = 2x2 6x+15
+= X(2X + 5) + 3(2X + 5) = (2X + + 3)
+Remark : To factorize ax + bx+c, the rules which are followed for
+different values of p, q having positive and negative signs of x2 + px + q are
+also followed for different values of a, b,c having positive and negative signs.
+Here b for p and (ax c) for q are to be considered.
+Example 7. Factorize : 2x2 +9x+ 10
+Solution : Here, 2 x 10 = 20 [product of coefficient of x2 and constant term]
+Now, and 4+5=9
+2x2 + 9x + 10 = 2x2 + 4x+ 5x+10
+= 2x(x + 2) + + 2) = (x + + 5)
+Example 8. Factorize : 3x2 + x—10.
+Solution : Here, (—10) —
+-30
+Now, and +6=1
+3x2+x-10=3x2+6x-5x-10
+= 3x(x + 2) - + 2)
+Example 9. Factorize : 4x2 — 23x + 33 .
+Solution : Here, = 132
+Now, and = -23
+4x2 -23x+33=4x2 -Ilx-12x+33
+= x(4x —l l) — 3(4x —11)
+Example 10. Factorize : 9x2 —9x—4.
+Solution : Here, 9 x =
+-36
+Now, and 3+(-12)
+9x2 —9x—4 = 9x2 +3x — 12x —4
+= 3x(3x + l) — 4(3x + I)
+68
+- 6a -20
+Math
+= (3x + 1)(3x
+Activity : Factorize :
+I. 8x2
+2. 27x2
+3.
+2a
+Algebraic Formulae and Applications
+37. 2x2 -9x-35
+39. x3
+Factorize :
+I. C13 8
+4. 8x3 +1
+27a3b3 + 64b3c3
+Exercise 4.3
+2. 8x3 +343
+64a3 —125b3
+5.
+8. 56x3 -189/
+10. 4x2 —y
+2
+69
+3. 8a4 +27ab3
+6. 729a3 -64b3c6
+11. 3ay2 —48a
+12.
+15.
+18.
+21.
+24.
+27.
+30.
+32.
+35.
+38.
+41.
+9. 3x-75x
+X
+3
+2
+2a3 + 16b3
+— 2x2 I
+3
+13.
+16.
+19.
+22.
+25.
+16y2 — a2 — 6a — 9
+x + y —2xy—1
+2
+36
+64x3 — 8y
+3
+x2 -Six +650
+14.
+17.
+20.
+23.
+26.
+3
++7x-120
+p2 + 2pq — 80q
+2
+28. x 2 —3xy — 40y
+29. (x2
+a -2ab+2b-1
+6
++ + 40
++ + 12172
+— x) 2 + 3(x2 — x) — 40
+(a2
+-18(a2 +b2)-88 31. (a2 +7a)2 -8(a2 +7a)-180
+x2 -F (3a + -F (2a2 + + 3b 2)
+3x2 +11 x —4
+2x2 — 5xy + 2 y
+2
+44. a3 — 3a2b + 3ab2 —2b3
+33. 6x2 —x —15 34. x
+36. 3x2 —16x—12
+40. 10p2
+42. + (a2 + a 43. 15 x2
+2
+—Ilxy—12y2
+4-7 H.C.F. and L.C.M. 0fAlgebraic Expressions :
+The method of finding H.C.F. and L.C.M. of not more than three
+algebraic expressions including numerical coefficients has already been
+discussed in class VII. A brief discussion is made here again.
+Math
+Common factor : The expression which is a factor of each of two or
+more expressions, is called common factor. For example x is the common
+factor of the expressions x y, xy, xy , 5x .
+Again, (a + b) is the common factor of the expressions (a2 -b2), (a+b)2, (c/ + b3).
+4.7.1 Highest Common Factor (H.C.F.)
+The product of common factors of two or more expressions is called the
+Highest Common Factor or in brief H.C.F. of those two or more expressions.
+322
+For example, the H.C.F. of three expressions a3b2c3, a5b3c4 and a4b3c2 isa b c .
+Again, the H.C.F. of three expressions (x + y)2, (x + and (x 2 — y2) is (x + y) .
+Rules of finding H.C.F.
+The H.C.F. of the numerical coefficients of given algebraic expressions
+should be determined first by applying the rules of Arithmetic. Then the
+prime factors of those algebraic expressions have to be found. After that,
+the successive product of the H.C.F. of numerical coefficients and the
+highest number of algebraic common factors of given expressions is the
+required H.C.F.
+Example 1. Find the H.C.F. of 9a3b2c2, 12a2bc, 15ab3c3 .
+Solution: H.C.F. of 9, 12, 15
+H.C.F. of a3,a
+H.C.F. of
+H.C.F. of
+the required H.C.F. is 3abc.
+Example 2. Find the H.C.F. of x3 -2x2,x2 -4,xy-2y .
+Solution : Here, the first expression = x —2x
+The second expression = x2 —4 = (x + — 2)
+The third expression = xy — 2y = y(x — 2)
+Here the common factor of the expressions is (x — 2).
+H.C.F. = (x-2)
+Algebraic Formulae and Applications
+Example 3. Find the H.C.F. of x2y(x
+(x3y2 + x2y3 + xy4).
+Solution : Here, the first expression
+The second expression
+third expression = x3y2 + x y + xy
+71
+— y3), x2y2(x4 + x2y2 + y 4) and
+x2y(x3 — Y3)
+= x2y(x — y)(x2 + xy + y2)
+= x2y2(x4 + x2y2 + y )
+= + 2x2y2 + (y2)2 — x2y2}
+= + y2)2 — (xy)2}
+= x2y2 {(x2 + y 2 + + y
+— xy)}
+= x2y2(x2 + xy+ —xy+ y2)
+= xy2(x2 + xy+ y 2)
+Here, the common factor of the first, the second and the third expression
+xy(x2 + xy + y2)
+H.C.F. xy(x2 +xy+Y2)
+Activity : Find the H.C.F. of:
+1. 15a3b2c4, 25a2b4c3 and 20a4b3c2
+2. (X + 2) 2 , (X 2 + 2X) and (X 2 + 5X + 6)
+3. 6a2 +3ab, 2a3 +5a2—12a and a 4 —8a
+Common Multiple :
+If any expression is completely divisible by two or more expressions, the
+dividend is called the common multiple of those two or more divisors. For
+example, the expression a2b2c is divisible by each expression of a, b, c, ab, bc,
+ac, a2b, ab2, a2c, b2c, a2b2. Hence, the expression a2b2c is the common multiple
+of expressions a, b, c, ab, bc, ac, a b, ab2, a c, b c, a2b2. Again, the expression
+(a + —b) is the common multiple of three expressions (a + b), (a + and
+(a2 —1)2)•
+4.7.2 Least Common Multiple (L.C.M.)
+Among different multiples of two or more expressions the common multiple
+which consists of lowest number of factors is called Least Common Multiple or
+L.C.M. in short.
+Math
+For example, the expression x y z is the L.C.M. of three expressions,
+x2yz, xy2and xyz.Again, the expression (x + is the L.C.M. of
+three expressions (x + y), (x + y) 2 and (x2 — y2) .
+Rules of finding L.C.M.
+At first, the L.C.M. of the numerical coefficients of the given expressions have
+to be determined. Then, we have to find the highest power of common prime
+factors. After that, the product of both is the L.C.M. of the given expressions.
+Example 4. Find the L.C.M. of 4a2bc, 8ab2c, 6a2b2c .
+Solution : Here, the L.C.M. of 4,8 and 6 = 24
+The factors with highest common power among the given expressions
+are a , 172, c respectively.
+L.C.M. 24a2b2c.
+3
+Example 5. Find the L.C.M. of x3 + x2y, x2y + xy2, x3 + y3 and (x + y)
+Solution : Here, the first expression = x + x y = x (x + y)
+The second expression x y + xy2 = xy(x + y)
+The third expression = x3 + y3 = (x + —xy+Y )
+The fourth expression = (x + = (x + y)(x + + y)
+L.C.M. = x2y(x + —xy+ y2) = x2y(x + + y3)
+Example 6. Find the L.C.M. of 4(x2 + ax)2, 6(x3 —a2x) and 14x3 (x 3 — a3)
+Solution : Here, thefirst expression = 4(x + ax)2 = 2 x 2 x x2(x + a)
+2
+The second expression = 6(xY— a2x) = x(xx— d) = + — a)
+The third expression = 14x3(x3 —a3) = 2 x 7 x x3 (x — + ax + a2)
+L.C.M. +ax+a2)
+= 84x3(x + — a3)
+Activity : Find the L.C.M. of :
+l. 5x3y, 10x2y, 20x4y2
+2. x 2 —y2, + y), 2x2y + 2xy
+2
+3. a3 —l, a3 +1, a4 -I-a2 -Fl
+Algebraic Formulae and Applications
+Exercise 4.4
+l. Which one of the following will be correct if we express (3x-5)(5+3x) in
+the form of the difference between two squares ?
+A. 3x2-25
+B. 9x2-5
+c. (3x)2-52
+D. 9x2-25
+Answer the questions no. 2-4 in accordance with the information given
+below:
+If X X-FI = O
+2.
+3.
+4.
+5.
+6.
+Which one of the following is the value of x +1?
+Which one of the following is the value of x2 + -Z?
+Which one of the following is the value of x3+ 2ä?
+D. vfi
+D. 11
+A. 12
+B. 6Vä
+c. 3 Vä+3
+Which one of the following expressions is the factors of x —x—30 ?
+A. (x—5) (x+6) B. (x+5) (x—6) C. (x—5) (x—6) D. (x+5) (x+6)
+In algebraic formulae
+(i) x 3 —y 3 = (x — +xy+ y 2)
+2
+(ii) ab =
+2
+2
+a—b
+2
+(iii) x 3 + y 3 = (x + y) 3 +3xy(x + y)
+Which one of the following is correct according to the above information?
+(b) i and iii
+(d) i, ii and iii
+(a) i and ii
+(c) ii and iii
+7.
+1
+If x+-
+= 2, then
+x
+2
+1
+(1) What is the value of x——
+x
+(2)
+(3)
+Math
+Find the H.C.F.
+8.
+9.
+IO.
+11.
+12.
+13.
+2245
+36a bc d,
+32 3 4
+20x y a b
+x —3x, x
+What is the value of x3 -F—s ?
+x
+1
+What is the value of x4 +
+4
+x
+of the following (8—13) :
+54a5c2d4 and 90a4b3c2
+2432
+15x yab and 35x y ab
+—9 and x 2 —4x+3
+and 32(x2 —y2)
+a2b(a3 —D), a2b2(a4 -ka2b2 +174) and a3b2 +a2b3 + ab4
+a3 —3a2 —10a, a3 +6a2 +8a and a
+Find the L.C.M. of the following (14
+-5a3 -14a
+2
+- 19) :
+16.
+18.
+19.
+14. a5b2c, ab3c2 and a7b4c3
+15. 5a2b3c2, 10ab2c3 and 15ab3c
+3x3y2, 4xy3z, 5x4y2z2 and 12xy4z2
+x2 —4, x-2 and x3 —8
+6x2 —x —1, 3x2 +7 x +2 and 2x2 +3x—2
+a3 +1)3, (a and (a2 —ab+b2)2
+Algebraic Formulae and Applications
+20. 3x — 5y + 3z and 3x+ 5y —z are two algebraic expressions.
+A. Find out the square of the first expression.
+75
+B. Express the product of the two expressions in the form of difference of
+two squares.
+C. Ifthe second expressionis '0' (zero), prove that 27x3+125y +45xy = z
+3
+Sample Questions
+Multiple Choice Questions:
+l.
+2.
+3.
+4.
+5.
+Which one of the following is the square of (—5-y)?
+A. y2+10y+25 B. y2-10y+25
+C. 25-10y+y
+What is the H.C.F of x —2x—3 and x2+2x-3?
+D. y2-10y-25
+For the algebraic expressions x2— IOX + 21 and (x— 7)(x — 2)
+i) GCD (Greatest Common Divisor) = x — 7
+ii) LCM (Least Common Multiple) = ( x — 7)(x — 3)
+iii) Product = (x— (x— 3) (x — 2)
+Which of the following is correct?
+(a) i and ii (b) i and iii
+(c) ii and iii
+(d) i, ii and iii
+If x + y = 5 and x —y = 3 , then answer to the questions 4 & 5
+What is the value of xy ?
+(a) 10
+What is the value of x2
+(a) 13
+(b) 14
+(c) 15
+(d) 16
+Math
+Creative Questions:
+= 3x2 -5x +2, Q = 3x2 - 16x- 12
+6. Given three algebraic expressions P
+and R = 3x2 -x -2
+a) Factorize P.
+4
+b) If P = 0 and x 0, find the value of 9x2 + 7.
+c) Find the LCM 0fQ and R
+7) If
+a) Find the value of (a +
+1
+b) Prove that a4 = 119
+c) Find the value of a5 — -4.
+Short Answer Questions:
+8. (a) If a + b = 10 and a — b = 6 , find the value of a2 + b2.
+b) Express x2 + 6x + 8 as a difference of two squares
+1
+c) If a + — = 3 , find the value of a3 + 7.
+d) Factorize 2x2 — 9x — 35.
+e) Find the GCD of x 2 — 3x and x2 — 9.

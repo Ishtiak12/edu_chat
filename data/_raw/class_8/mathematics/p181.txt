@@ -1,0 +1,51 @@
+176
+Math
+Example 3. How many of 450 death due to accident are women
+is shown through pie-chart. How many of them are women ? The angle subtended
+for women is 800.
+Solution : We know, The angle at the centre of a circle is 3600.
+Hence 3600 represents 450 persons
+10
+800
+450
+360
+450
+x 80
+360
+women
+800
+100
+Required number of women is 100.
+Activity :
+l. Form groups of 6 students in your class. Measure the heights of
+the members of the groups and show the data through a pie-chart.
+2. Draw a pie-chart with the ages of all members of your family.
+Exchange your notebook with the next student to find the ages of
+individuals from the fixed angle of the individual.
+11•4 Central Tendency
+Let the time (in second) taken by 25 girl students to solve a problem be as
+follows:
+22, 40,43
+The numbers arranged in ascending order are :
+16, 20, 22, 25, 30, 35, 36, 37, 50, 50, 55, 60, 60, 62,
+64. The stated data are centred round the middle value of 43 or 44. This tendency
+is also seen in frequency distribution table. The frequency distribution table of
+the data is
+Interval
+Fre uenc
+16-25
+26-35
+36-45 46-55
+56-65
+4
+2
+10
+5
+4
+From this frequency distribution table, it is to be noted that the maximum of the
+frequency occurs in the class 36—45. Hence, it is clear from the above discussion
+that the data cluster round the value at centre or middle. The tendency of
+clustering of the data to the value at middle or centre is called central tendency.
+The central value of the data is a representative number which measures the
+central tendency. Generally, measurement of central tendency are (1) Arithmetic
+Mean, (2) Median, (3) Mode.

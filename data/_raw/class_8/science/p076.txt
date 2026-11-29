@@ -1,0 +1,40 @@
+The Earth and Gravitation
+Here, G is the constant of proportionality. It is
+called the universal gravitational constant. This
+means that if two spherical bodies each have a
+mass of one kilogram and the distance between
+them is one meter, the attractive force between
+them equals G. If the bodies are spherical the
+distance is measured from the centres of the
+spheres.
+71
+m
+Fig. 7.1 : Gravitational force
+From the formula of gravitation, we see that if the distance between the two
+objects is fixed and the product of their masses is doubled, the gravitational force
+also doubles. When the product of the masses is tripled, the corresponding force
+will be three times greater. If the distance between the objects is doubled, while
+keeping the product of the masses constant, the force becomes one-fourth. If the
+distance is tripled, the force becomes one-ninth of the original force. The earth
+moves around the sun due to the gravitational force, just as a ball tied to a string
+can be made to revolve because of the tension in the string. Now answer: why do
+the planets revolve around the sun?
+Lesson 2-3 : Gravity and the Acceleration due to Gravity
+Gravity: We know that every material or particle in the universe attracts each
+other. When this mutual attraction involves any two objects in the universe, we
+call it gravitation. If one of the objects is the earth and the attraction on the object
+is due to the earth, we call it gravity. When a cricket ball is thrown upward, it
+falls back to the earth, because the earth attracts it.
+Just as the earth attracts the cricket ball towards it with a downward force, the
+cricket ball attracts the earth with the same upward force. But since the earth is
+very heavy compared to the cricket ball, it moves very little towards the cricket
+ball. On the other hand, the cricket ball, having little mass compared to the earth,
+accelerates toward the earth. The accelerating force due to the earth on any object
+near to it is called gravity. Thus the attractive force between sun and the moon is
+called gravitation. But the attractive force that acts between you and the earth or
+between your science book and the earth will be called gravity.
+Acceleration due to gravity: We know that when a force is applied on an object
+its velocity increases. The rate at which velocity increases with time is called
+acceleration. Gravity also causes acceleration. This is called acceleration due to
+gravity. The acceleration due to gravity is indicated by 'g'. Since 'g' is a form of
+acceleration, its unit is that of acceleration, that is meter/second2.

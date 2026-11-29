@@ -1,0 +1,70 @@
+80
+Science
+To write the formula of compound, we need to know the valency of the element.
+According to the number of valency of the element, elements form compounds
+by chemical bondage. We can compare the valency of elements with our hand.
+The elements having valency one, means it has one hand. Hydrogen and chlorine
+both are one handed elements. So, their valency is one. Therefore, the formula
+of hydrogen chloride is HCl . The valency of oxygen is two. It means, the one
+atom of oxygen has two hands. Through these two hands, oxygen can be
+attached with two atoms of one handed hydrogen. For this reason, the formula of
+water is H20.
+The valency of nitrogen and carbon are 3 and 4 respectively. So, the formula of
+ammonia is NH3 and methane is CH4. The formula of hydrogen chloride, water,
+ammonia and methane can be shown in the following :
+Hydrogen chloride
+Water
+Ammonia
+-H
+Methane
+It may be mentioned here that some elements have more valencies : the valency
+of sulphur is 2 and 4, Iron is 2 and 3 etc.
+Therefore, the valency of the element means the number of hydrogen atom
+attached to that element. At the time of formation of a compound, it is to be
+considered that all the hands or valency of an element are satisfied.
+Table : The valency of some elements and radicals
+Element
+Valency-I
+Non-metal Hydeogen (H)
+(Element) Fluorine (F)
+Chlorine (Cl)
+Bromine (Br)
+Iodine (I)
+Metal
+Sodium (Na)
+(Element) Potassium (K)
+Valency-2
+Oxygen (O)
+Sulphur (S)
+Carbon (C)
+Calcium (Ca)
+Magnesium (Mg)
+Zinc (Zn)
+Iron (Fe) (ous)
+Copper (Cu) (ic)
+Tin (Sn) (ous)
+Lead (Pb) (ous)
+Carbonate (C032- )
+Sulphate (S042- )
+Sulphite (S032 )
+Valency-3
+Nitrogen (N)
+Phosphorus (P)
+Aluminium (Al)
+Iron (Fe) (ic)
+Gold (Au) (ic)
+Phosphate (P043- )
+Valency-4
+Carbon (C)
+Sulphur (S)
+Tin (Sn) (ic)
+Lead (Pb) (ic)
+Radicals
+Copper (Cu) (ous)
+Silver (Ag)
+Gold (Au) (ous)
+Ammonium (NH4+ )
+Hydroxyl (OH )
+Nitrite (NC)2- )
+Nitrate (N03- )
+Bicarbonate (HC03- )

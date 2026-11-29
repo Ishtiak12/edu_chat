@@ -1,0 +1,33 @@
+90
+Mathematics
+x multiplied by 3 is written as, x x 3 or , x.3 or 3x; but it is not
+written as x3 .
+Usually, in case of a multiplication the numerical symbols are written
+first and then alphabetical symbols are written. Such as, 3x, Sy, I Oa
+etc.
+In Algebra a multiplication sign 'x' is to be considered between two
+symbols written next to each other. For example, a x b = ab, a.b = ab.
+Example 1. What is meant by the following algebraic expressions ?
+ax + by
+(i) 8x
+(iii) 3x -2
+(iv)
+4
+Solution :(i) 8x means 8 x x or, xx 8, that is the product of x and 8.
+(ii) a + 5b means 5 times of b is added with a.
+(iii) 3x — 2 means 2 is subtracted from the product of 3 and x .
+ax + by
+means sum of the product of a and x ; and
+(iv)
+4
+the product of b and y is divided by 4
+Example 2. Write down the following by using the symbols +,
+(i) Subtract three times of y from five times of x .
+(ii) Add two times of c with the product of a and b .
+(iii) Divide the sum of x and y by the difference of y from x.
+(iv) Subtract four times of a number from five times of another number.
+Solution : (i) 5 times of x is 5x and 3 times of y is 3y .
+=5x-3y.
+Required difference
+(ii) The product of a and b is ab and two times of c is 2c .
+Required addition = ab + 2c .

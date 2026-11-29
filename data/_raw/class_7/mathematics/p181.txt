@@ -1,0 +1,38 @@
+176
+Congruence and Similarity
+(b)
+c
+Given that
+AB=AC=BC of the equilateral trianlge: It is required to prove that LA =
+ZB = ZC
+ZABD = ZACD
+Construction
+Proof
+That is ZC
+Shown that,
+(c)
+Particular Enunciation: Given that AD, BD and CF of the equilateral triangle
+ABC are the three medians. It is required to prove that AD=BC=CF.
+• Draw there medians AD, BE and CF.
+: In ABD and AACD
+AB=AC
+CD [ median AD]
+AD common side
+AABD AACD
+ZA- ZB
+Proof:
+ABC is an equilateral triangle
+1
+— AB = —AC
+2
+F and E are respectively the midpoints of AB and AC.
+CE
+In ABEC and ABFC
+BF=CE
+BC= BC common side
+And included ZBCE= included ZCBF
+ABEC ABFC
+CF
+So shown that,
+BE
+(proved)

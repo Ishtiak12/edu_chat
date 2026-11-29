@@ -1,0 +1,39 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 9: Electric Circuits and Current Electricity
+Lesson 6: Fuses  (book: Lesson 11)
+Source PDF pages: 103-104
+------------------------------------------------------------
+
+Fig: 9.8: Voltmeter
+If the current in an instrument that we use in our day to day life exceeds a certain
+limit, the instrument will be damaged.ln case, the current in the electric circuit of
+our house flows too high, it can cause even fire. To avoid such accidents some
+special arrangements are made in the circuit. The special arrangement is the use of
+fuse. A fuse is usually made of a thin wire of an alloy of tin and lead. It is fixed over a
+ceramic structure. The wire is thin and its melting point is low. If the current flows
+Electric Circuits and Current Electricity
+through it beyond a certain limit, it gets very hot and melts.
+As a result, the circuit goes off. This is how, by stopping the
+current, the fuse protects our instruments. The fuse is
+connected in series in the circuit.
+The fuses can be with different current carrying limits.
+Usually, fuses of 5 ampere, 15 ampere 30 ampere and 60
+99
+ampere are used depending on the necessity. A ten ampere Fig. 9.9: Fuse
+fuse means, no current above 10 ampere can pass through it
+because it will then melt and make the circuit off. For
+different types of instruments different fuses are used. For electric lamps, fans,
+televisions etc. a 5 ampere fuse is used. For electric kettle or calendar a 15
+ampere fuse is used. The main fuse of the house may be 30 or 60 ampere.
+Try to understand the matter a little more. Television may be damaged if currents
+above 5 ampere flows. Can you imagine what will happen if you use a 30
+ampere fuse for television? It will not serve the purpose. What will happen if a
+fuse of 5 ampere is used for electric kettle where more than 5 ampere is needed?
+When you put the current on, the fuse will burn. The Standard of fuse must be
+according to the necessity. The use of fuse greater than the needed will not serve
+the purpose of avoiding accidents. If we use a fuse of value lesser than the
+needed, it will burn too often. Some people use a number of fuse wires when the
+fuse wire bums. This should not be done. Because the value of the fuse then
+increases. For example, the use of two fuses of 10 amperes will make the fuse
+work as a 20 ampere fuse.

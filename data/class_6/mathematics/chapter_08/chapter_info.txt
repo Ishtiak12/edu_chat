@@ -1,0 +1,5 @@
+Class: 6
+Book: Mathematics (NCTB 2026, English version)
+Chapter 8: The world we live in is full of information and data. Therefore, the present time
+Lessons: 1
+------------------------------------------------------------

@@ -1,0 +1,18 @@
+Class: 6
+Book: Science (NCTB 2026, English version)
+Chapter 10: Motion
+Lesson 5: Transla-Ratatoray Motion or Complex Motion  (book: Lesson 6)
+Source PDF pages: 105-106
+------------------------------------------------------------
+
+You must have noticed the motion of your by-cycle's wheel. The wheel of the cycle
+proceeds or traverses a path by continuous rotation. This type of motion has both rotational
+and translational motion. This motion is called transla-rotatory or complex motion.
+The motion of the rolling ball and the drill machine are the examples of
+transla-rotatory motion.
+Motion
+What are the two wheels doing. The wheels are rotating. What are the wheels
+rotating round? Is any distance traversed by the wheels? The two wheels are
+rotating round their centre points and every time they are traversing some
+distances. Here, both rotational and translational motions are working together.
+This is an example of transla-rotatory motion.

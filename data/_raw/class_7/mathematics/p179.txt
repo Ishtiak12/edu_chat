@@ -1,0 +1,29 @@
+174
+Condition 3. Angle, Angle (AA)
+Congruence and Similarity
+If two angles of a triangle are respectively equal to two angles of another
+triangle, the two triangles are similar.
+4. Condition Hypotenuse, Side (HS)
+If the hypotenuse and a side of a right angled triangle are proportional
+to the hypotenuse and a side of another right angled triangle,
+the two
+triangles are similar.
+6
+5
+15
+2
+10•6 Similar quadrilaterals
+We can set some conditions for the similarity of quadrilaterals. The conditions
+are:
+Activity:
+1. Work in groups of 3 or 4 to complete this the following activities.
+(a) Draw the quadrilateral KLMN with sides ZK = 450,. KL= 3 cm,
+2 cm, 3 cm, NIC= 2.5 cm.
+[ Hints: First draw the angle ZK and locate two points on its sides at
+distances equal to KL and KN respectively. Then draw the other two sides
+(b) Draw the quadrilateral WXYZ with sides WX= 6 cm, 4 cm, 6
+cm, ZW= 5 cm, ZW= 450. Is the quadrilateral unique?
+(c) Are the ratios of the matching sides of KLMN and WXYZ equal?
+(d) Measure the matching angles of the quadrilaterals KLMN and WXYZ.
+Are they equal?
+(e) Are the quadrilaterals KLMN and WXYZ similar?

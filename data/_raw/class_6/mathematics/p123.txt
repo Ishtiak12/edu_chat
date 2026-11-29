@@ -1,0 +1,36 @@
+118
+b.
+Mathematics
+= 30
+6x = 30
+6x 30
+[dividing both sides by 6
+or,
+6
+6
+or, x = 5
+each pen costs 5 taka.
+c. The cost for 3 exercise books = (3 x y) taka =3y taka.
+Again, the cost of 6 pens (6 x 5) taka 30 taka
+By the question, 3y = 30
+3y 30
+[dividing both sides by 3]
+or,
+3
+3
+or, y = IO
+each khata costs 10 taka.
+Activity :
+Make a problem similar to the example IO and solve it.
+Example 11 If 5 is subtracted from the four times of a number, the
+obtained subtraction will be 19 more than twice the number.
+a. If the number is x, make an equation in the light of the information.
+b. Determine the number.
+c. If the number is the sum of three consecutive natural numbers,
+determine the smallest number.
+Solution :
+a. Suppose the number is x
+If 5 is subtracted from the four times of the number, the subtraction
+will be 4x-5 and
+if 19 is added to twice the number, the sum will be 2x+19
+according to the question, 4x-5 = 2x+19

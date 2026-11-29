@@ -1,0 +1,33 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 9: Electric Circuits and Current Electricity
+Lesson 1: Electric Potential and Electric Current
+Source PDF pages: 98-99
+------------------------------------------------------------
+
+According to modern electron theory, every metal contains some free electrons
+that can move freely within the material. When two dissimilar metals are
+connected by wires, the flow of negatively charged electrons from one metal to
+the other depends on a property of the metals known as potential. For this flow
+of electrons to occur, there must be a difference in potential between the two
+metal objects. This flow of electrons continues as long as there is a potential
+difference between the two metals. We refer to the flow of charge as electric
+current. Current flows in metals due to the movement of negatively charged
+electrons.
+Electric Current
+The amount of charge that flows through any
+cross-section of a conductor in a given time is
+called electric current.
+The direction of conventional electric current is
+opposite to the flow of electrons. Unit of
+electric current: The unit of electric current is
+the ampere, usually denoted by the symbol A.
+Fig. 9.1 : Electric circuit
+Electric Potential: The amount of work required to move a single positive
+charge from an infinite distance to a point next to a charged object is called
+electric potential.
+Electric Potential Difference
+Electric potential difference is the amount of work required to move each unit
+of positive charge from one point in an electric field to another. If there is no
+potential difference between two points, no current will flow, and no work will
+be done.

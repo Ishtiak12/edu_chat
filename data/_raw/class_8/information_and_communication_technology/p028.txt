@@ -1,0 +1,40 @@
+Computer Network
+Lesson 9: Topology
+23
+You have already learnt that numerous computers are connected to a network so
+that one can communicate with others. Based on the location of the computers
+within the network, computer network can be divided in the following ways:
+PAN (Personal Area Network)
+LAN (Local Area Network)
+MAN (Metropolitan Area Network)
+WAN (Wide Area Network)
+PAN is a personal network, where Bluetooth is used. At schools, colleges or
+universities the LAN is generally used. Again, a MAN is a network that connects
+a whole city. But WAN is used to connect the whole country or the world. The
+computers under this Network are connected by different systems .These
+different systems are called topology. Let us discuss some types of topology here.
+Bus Topology: All the computers are connected to
+a main backbone or a main line in this topology. If
+a computer wants to contact another computer in
+bus topology system, the information is shared with
+all the computers connected to it, but only the
+desired computer receives the information, and the
+other computers ignore it. Remember that if the bus
+or backbone gets damaged, the whole network collapses.
+Bus Topology
+Ring Topology: Ring topology is circular in
+shape. From the image, you can understand
+that every computer is connected to two more
+computers. In this topology, information or
+data moves from one computer to another
+following a particular direction; but keep in
+mind that in ring topology, the computers
+need not to be connected in a circular way.
+They can stay scattered, but connection must
+Ring Topology
+always remain circular in ring topology.
+Remember that if any computer gets damaged,
+the whole network becomes inactive.
+Star Topology: If all the computers of a network are connected to a central
+hub/switch, it is called star topology. It is comparatively an easy topology. If
+anybody wants to create a network fast, he needs to use the star topology.

@@ -1,0 +1,123 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 10: Circle
+Lesson 6: Cylinder  (book: Section 10.7)
+Source PDF pages: 173-175
+------------------------------------------------------------
+
+If a rectangular region (fig-I) or a square
+region is revolved once completely by keeping
+its one side fixed, than a solid will be
+produced (fig-2). Such a solid is called a right
+h
+circular cylinder. The fixed line is called the
+axis of the cylinder and its opposite side is
+called its generator which the height of the
+Fig-I
+cylinder. The length of the other side is the
+radius of the cylinder.
+Math
+Fig-2
+Determination of the area of the faces of a right circular cylinder
+Let r be the radius of a right circular cylinder and h be its height.
+If the cylinder (as a hollow can of tin) is cut
+perpendicularly to the end circular surfaces and is made
+a plane surface, it will be a rectangular region whose
+length will be 21tr (circumference of a circle) and the
+Circumference = 21tr
+other side will be the height h of the cylinder.
+So, the area of the whole surface of the right circular cylinder
+area of the two end surfaces (which are circular regions)
++ area of the curved surface (which is a rectangular region)
+2 x Itr2 + 21tr x h
+21tr2 + 21trh
+21tr (r + h) sq. unit
+Example 5 : The radius of a right circular cylinder is 4.5 cm and its height
+is 6 cm. Find the area of the curved surface of the cylinder (It = 3.14)
+Solution : The radius of the given right circular cylinder is r = 4.5 cm
+and its height h = 6 cm.
+The area of the curved surface of the cylinder
+21trh = 2 x 3.14 x 4.5 x 6 sq. cm
+6.28 x 27 sq. cm = 169.56 sq. cm
+Circle
+Exercise 10•3
+l.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+What will be the area of a circle with unit radius?
+A. I sq. unit
+B. 2 sq. unit C. TC sq. unit D. TC sq. unit
+What will be the area in between the space of the two uni centered circles
+with radii 3 cm and 2 cm?
+A. sq.cm
+B. 311 sq.cm C. 47t sq.cm D. 57t sq.cm
+The diametre of a wheel of a vehicle is 38 cm. What will be the distance
+covered by two complete rounds?
+A. 59.69 cm
+B. 76 cm
+C. 119.38 cm D. 238.76 cm
+Find the circumference of the circles with the following radius:
+(a) 10 cm
+(b) 14 cm
+(c) 21 cm
+If the circumference of a circular sheet is 154 cm, find its radius. Also,
+find the area of the sheet.
+A gardener wants to fence a circular garden of diameter 21m. making 2 rounds.
+Find the cost of the rope if it costs Tk. 18 per metre.
+Find the perimeter of the given shape.
+14
+From a circular board sheet ofradius 14 cm, two circular parts of
+radius 1.5 cm and a rectangle of length 3 cm and breadth lcm are
+removed. Find the area of the remaining board.
+The height of a right circular cylinder of radius 5.5 cm is 8 cm. Find
+the area of the whole surface of the cylinder (It = 3.14).
+Sample Questions
+Multiple Choice Questions:
+l. For a circle with radius 3 cm, What will be the length of the chord 6 cm
+from the centre in cm?
+2.
+3.
+4.
+In a circle with radius 2r-
+i. Circumference is 47t r unit.
+ii. Diameter is 4r unit.
+iii. Area is 27t r sq. unit.
+Which one of the following is correct?
+A. i & ii
+B. i & iii
+C. ii & iii
+D. i, ii & iii
+Math
+c
+Answer questions 3 & 4 on the basis of the following figure: A
+In the figure, 0 is the centre of the circle? BE 4 cm.
+If OE OF, what will be the lengths of CD in cm?
+A. 3 cm
+AB = CD, OE
+B. 4 cm
+C. 6 cm
+D. 8 cm
+Creative Question:
+5.
+= 3 cm. What will be the radius of the circle in cm?
+2
+3
+O is the center of two concentric circles: ABC and PQR.
+(a) Find the circumference of circle ABC.
+(b) Prove that AM = BM.
+(c) If the shaded area is to be grassed at Tk 75 per square meter, calculate
+the total cost.
+Short Answer Questions:
+(a) If the circumference of a circle is 44 cm, find its radius.
+6.
+(b) If the diameter of a circle is 12 cm, find its area.
+(c) A cylinder has a circular base with radius 4.5 cm and height 5 cm. Find
+the curved surface area.
+(d) If the area of a circular field is 817t square cm, find the radius of the
+field.

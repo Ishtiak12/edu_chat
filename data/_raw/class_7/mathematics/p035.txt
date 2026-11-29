@@ -1,0 +1,38 @@
+30
+The required profit is 20%.
+Proportion, Profit and Loss
+Similarly the banana seller buying bananas at Tk. 20 sells at Tk. 18, then his loss
+is Tk. 2. That is,
+for Tk. 20 there is loss of Tk. 2
+Tk. 1
+Tk. 100
+2
+Tk.
+20
+5
+Tk.
+Tk. 10
+20
+1
+The required loss is 10%.
+Example 9. An orange seller bought 100 oranges at Tk. 1000 and sold them
+at Tk. 1200. What is his profit ?
+Solution : The cost price of 100 oranges is Tk. 1000
+The selling price of 100 oranges is Tk. 1200
+Since the selling price being more than the cost price, it is profitable.
+That is, Profit = selling price — cost price
+= Tk. 1200 - Tk. 1000
+= Tk. 200.
+The required profit is Tk. 200.
+Example 10. A shopkeeper bought one sack of 50 kg of rice at Tk. 1600.
+Due to reduction of the price of rice, he sold it at Tk. 1500. What is his loss ?
+Solution : Here,
+The cost price of one sack of rice is
+and the selling price of one sack of rice is
+Tk. 1600
+Tk. 1500.
+The selling price being less than the cost price, the shopkeeper bears a loss.
+Loss = cost price — selling price
+= Tk. 1600 - Tk. 1500
+Tk. 100
+The required loss is Tk. 100

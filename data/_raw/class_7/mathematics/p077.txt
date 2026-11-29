@@ -1,0 +1,28 @@
+72
+Multiplication and Division of Algebraic Expressions
+Here, first, ( ) second { } and third [ ] brackets have been used. The rule for
+placing the brackets is [ Besides that, +,—,x and + sign have been used
+in the expression. In the simplification of such expression, the rule of
+'BODMAS' is followed. BODMAS stands, (B for Bracket, O for order, D for Division,
+M for Multiplication, A for Addition, S for Subtraction ) Again, in case of brackets,
+the operations of first, second and third are done successively.
+Elimination of brackets :
+Observe : b > c
+a+ b-c)
+In figure, a + (b — c) = a + b—c
+a+(b-c)
+If (+) sign precedes a bracket, signs of the terms inside the bracket will
+not be chan ed when the bracket is removed.
+Again, observe : b > c, a > b —c
+a
+a—b+c
+a
+a
+b
+In figure it is seen, a — (b — c) — a —b + c
+Observe : a — (b — c)
+[ The additive inverse of -(b-c) is (b-c)]
+Again a-b+c + (b-c) a
+Therefore a-(b-c)= a-b+c
+If (—) sign precedes a bracket, signs of the terms inside the bracket will
+be changed to their opposite signs when the bracket is removed.

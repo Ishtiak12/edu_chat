@@ -1,0 +1,32 @@
+152
+Triangles
+14. Prove that to the angle opposite to the greatest side of a triangle is also the
+greatest angle of that triangle.
+15. In the figure,
+If, ZQPM= ZRPMand ZQPR =900, PQ
+a) Find the value of ZQPM.
+b) What are the values of ZPQM and ZPRM ?
+c) Find the value of PR .
+Construction of Triangles
+= 6 cm.
+A triangle has six parts: three sides and three angles. Two triangles are
+congruent if some combination of these six parts is equal to corresponding
+parts of the other. So, if these combinations are given, the triangle is uniquely
+defined and the triangle can be constructed. A unique triangle can be
+constructed easily if the following combinations are known.
+(1) Three sides
+(2) Two sides and their included angle
+(3) One side and its two attached angles
+(4) Two angles and a side opposite to one of the two angles
+(5) Two sides and an angle opposite to one of the two sides
+(6) The hypotenuse and a side of a right angled triangle.
+Construction 1
+A triangle is to be constructed when its three sides are known.
+Let a, b, c be the given three sides of a
+triangle. We are to construct the triangle.
+Steps of construction
+(l) We cut off BC equal to a from any ray
+BD.
+a
+b
+a

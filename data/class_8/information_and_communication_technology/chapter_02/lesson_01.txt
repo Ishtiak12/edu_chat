@@ -1,0 +1,74 @@
+Class: 8
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 2: Computer Network
+Lesson 1: The Idea of Network  (book: Lesson 8)
+Source PDF pages: 26-28
+------------------------------------------------------------
+
+If two or more computers can exchange data among themselves after being
+connected through any medium, it is called computer network. Perhaps you have
+guessed that connecting merely two or three computers is not considered a real
+network; a network involves a large number of computers. Nowadays, it seems
+as though a computer is not truly used until or unless it is connected to the
+network.A user of computer can then use many features of a network. He can
+use the resource that he does not have from the network.
+Printer
+Internet
+Router
+Server
+A Network
+client
+x
+Switch
+client
+client
+In order to get a better idea of what networking involves, we should learn about
+some devices related to it.
+Server: As the name indicates, its function is to serve-that is, a server is a
+powerful computer that provides services to other computers connected to the
+network. A computer network can have several server.
+Client: Ordinarily if anybody receives service from any person, he is called the
+client. The meaning of client is almost similar in computer networks. The com-
+puters that receive information from the server are called clients. Suppose you
+want to send an email from your computer by using the network; your computer
+will be the client. The computer of the network that provides you with the service
+of sending email for you is called the server-that is, email server.
+Media: The thing used to connect
+the computers is called media.
+Electric cable, coaxial cable optical
+fibre, etc. are examples of media.
+Computers can also be connected
+to network without any cable or
+any media, as in the case of WiFi.
+Network Interface card: A computer
+cannot be directly connected to the
+network. A network interface card
+(NIC) needs to be attached with the
+computer to do so. The card can
+and transfer these to computers for
+use, and alternately receive data
+the network.
+Resource: The
+advantages
+offered to the clients for use are
+called resources. If a printer and
+a fax machine are connected to a
+computer,they become resources.
+A Server
+If anybody uses a piece of software kept on the server, it is called a resource. A
+computer user who uses network not only receives resources but also offers the
+same when a piece of important information or amusing images preserved in
+his computer are used by others, and thus his computer will turn into a resource.
+User: The client who uses resources from a server is called the user.
+Protocol: It is mandatory to follow some rules and regulations to exchange
+information from one computer to another after connecting them together. The
+people who create network determine these rules including in which language
+and by following which rules and regulations they will ensure the
+inter-communication of the computers. These are called protocols. For example,
+the protocol for browsing web pages on the Internet is the hypertext transfer
+protocol (http).
+Group Activity
+What are the resources necessary for getting the computers of your school on
+to network? Make a list.
+Vocabulary: Server, Client, Media, Network Interface card, Resource, User, Protocol, http.
+Computer Network

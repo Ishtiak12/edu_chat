@@ -1,0 +1,28 @@
+The Structure of Atoms
+Gama ray
+63
+Decaying of Bacteria
+Fig. 6.4: Use of rays from radioactive materials for bacteria free food.
+Use of Isotopes in geological research: You have often heard the news that
+fossils have been discovered which are millions of years old. How do scientists
+find out the age of these fossils? This can be determined from the decay of
+isotopes. By studying the ratio of stable to unstable isotopes, scientists can find
+out how old a fossil is.
+Lesson 9-11 : The Way the Electrons are Distributed in an Atom
+You known that electrons revolve around the nucleus. The electron hasdefinite
+orbits. Now the question is: how many electrons can stay in an orbit? Look at the
+diagram 6.2, which shows a hydrogen atom. In the hydrogen atom there is one
+electron in its orbit. In helium atom (Fig. 6.1) two electrons revolve around the
+nucleus in a single orbit. The rule for finding the maximum number of electrons
+in each orbit is 2n2 (where n 1, 2, 3, .. are the orbit numbers). This is the rule
+for the allowed orbits. Some of these orbits can be filled and the rest can be
+empty. According to this, a lithium atom has three electrons: two in the first orbit
+and one in the second orbit. Similarly, a carbon atom has six electrons: two in the
+first orbit and the remaining four in the second orbit. According to the rule, the
+first orbit can hold a maximum of two electrons, the second orbit can hold eight,
+and the third orbit can hold eighteen. These orbits are called energy levels
+because each orbit corresponds to a definite energy for the electron in it.
+Although an orbit is a path, an energy level describes the energy state of the
+electron.
+6.5: Lithium atom
+Fig. 6.6: Carbon atom

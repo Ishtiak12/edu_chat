@@ -1,0 +1,36 @@
+Information and Communication Technology
+you press "backspace" writings before the cursor will be deleted.
+61
+(You may do many other things with the Control, Alt or Function keys of the
+keyboard; but it is better not to press those keys at this moment)
+It is possible for you to write everything by using the word processor if you
+know the five rules mentioned above. You can go to the second phase for using
+the word processor when you have learnt to write something (either meaningful
+or meaningless). The second phase is to save what you have written.
+The system of saving your writings is almost the same in all word processors. If
+you look at the top of the word processor, you will find a ribon. If you click the
+menu of the left corner of the ribon, a menu will open.
+File
+mouse on
+Many things may be written there. Find the word 'save' and click; word processor
+will start to save what you have written. When you save what you have written,
+it becomes a file; each file is saved after giving if a particular name. When you
+save something for the first time, it is not named; so the word processor will ask
+you to give it a name. Then you will have to type a name (it is better to give your
+own name to your file if the computers of your school lab are used by many
+students). When the file is saved, it will be written in the hard drive of the
+computer.
+Now close your word processor. There are many ways of doing that; for the time
+being, select the Exit option by clicking on menu. Take the cursor of
+the mouse there and click; the word processor will be closed.
+Congratulations to you; you have opened a file for the first time by using
+the word processor of the computer.
+Now, we can go to the third phase. Let's, open the file that you saved in your
+name and do some work here. You can do it in many ways. Let's use the method
+which is familiar to us.
+Let's double click on the icon of the word processor just as we did earlier. The
+word processor will open a file as before, but we will not write anything there.
+We will again click on the menu. If you click 'Open' , the names of
+all files that have been prepared will appear. You now look for the file in your
+name and click the file twice; thus you can open your file. The works that you
+have done will be there; nothing will be lost or deleted.

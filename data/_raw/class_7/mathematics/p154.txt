@@ -1,0 +1,28 @@
+Mathematics
+149
+Measure the lengths of the sides of the triangles by a ruler and complete the
+following table:
+Triangle
+AABC
+APQR
+AXYZ
+Length of
+three sides
+CA-
+QR
+YZ-
+Is it true?
+BC- CA < AB
+CA -AB < BC
+XY-YZ<ZX
+YZ-ZX<XY
+ZX-XY< YZ
+Yes/N0
+Observe that the sum of the measures of any two sides of a triangle
+is greater than the third side. Further, note that the difference between the
+measure of any two sides is less than the third side.
+Activity : In which of the following cases it is possible to draw a triangle-explain.
+l. lcm, 2cm and 3cm 2. lcm, 2cm and 4cm 3. 4cm, 3cm and 4cm
+Theorem 4
+The sum of the lengths of any two sides of a triangle is greater than the
+length of the third side.

@@ -1,0 +1,36 @@
+Algebraic Formulae and Applications
+Example 3. Find the H.C.F. of x2y(x
+(x3y2 + x2y3 + xy4).
+Solution : Here, the first expression
+The second expression
+third expression = x3y2 + x y + xy
+71
+— y3), x2y2(x4 + x2y2 + y 4) and
+x2y(x3 — Y3)
+= x2y(x — y)(x2 + xy + y2)
+= x2y2(x4 + x2y2 + y )
+= + 2x2y2 + (y2)2 — x2y2}
+= + y2)2 — (xy)2}
+= x2y2 {(x2 + y 2 + + y
+— xy)}
+= x2y2(x2 + xy+ —xy+ y2)
+= xy2(x2 + xy+ y 2)
+Here, the common factor of the first, the second and the third expression
+xy(x2 + xy + y2)
+H.C.F. xy(x2 +xy+Y2)
+Activity : Find the H.C.F. of:
+1. 15a3b2c4, 25a2b4c3 and 20a4b3c2
+2. (X + 2) 2 , (X 2 + 2X) and (X 2 + 5X + 6)
+3. 6a2 +3ab, 2a3 +5a2—12a and a 4 —8a
+Common Multiple :
+If any expression is completely divisible by two or more expressions, the
+dividend is called the common multiple of those two or more divisors. For
+example, the expression a2b2c is divisible by each expression of a, b, c, ab, bc,
+ac, a2b, ab2, a2c, b2c, a2b2. Hence, the expression a2b2c is the common multiple
+of expressions a, b, c, ab, bc, ac, a b, ab2, a c, b c, a2b2. Again, the expression
+(a + —b) is the common multiple of three expressions (a + b), (a + and
+(a2 —1)2)•
+4.7.2 Least Common Multiple (L.C.M.)
+Among different multiples of two or more expressions the common multiple
+which consists of lowest number of factors is called Least Common Multiple or
+L.C.M. in short.

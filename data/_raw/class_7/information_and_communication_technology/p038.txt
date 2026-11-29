@@ -1,0 +1,31 @@
+Computer Oriented Devices
+Lesson 16 & 17: Output Device
+33
+Monitor: A monitor is basically an output device. Now there are monitors that
+can also act as input devices. You must have understood that we are talking
+about touchscreen monitors here. Nowadays, smartphones, tablet computers,
+laptops or regular monitors with touchscreens are available everywhere. Many
+of you may have already used these. There is not much difference between a
+monitor and our home television.
+CRT Monitor
+LCD Monitor
+LED Monitor
+Monitors are available in various shapes. The length of the diagonal of the
+monitor is considered as the size of the monitor. Earlier, CRT or Cathode Ray
+Tube monitors were used by everyone. Now, thin LCD (Liquid Crystal Display) or
+LED (Light Emitting Diode) screen monitors are used. These are light and thin.
+They look attractive and consume much less electricity than CRT monitors.
+After the monitor, the output
+Printer:
+device that we need the most is the
+printer. After processing on the
+computer, we have to use the printer to
+print its output on paper. We also print
+the pictures taken with the digital camera
+on the printer. Generally, there are three
+types of printers.
+types of printers available. A. Dot matrix printer. This is the earliest version of
+printer. This printer is still very popular because the printing cost is very low.
+However, it cannot do perfect printing. Moreover, its printing speed is very
+slow.
+Forma-5, ICT-7

@@ -1,0 +1,39 @@
+122
+Science
+New words: Refraction of light, total internal reflection, critical angle
+What we have learnt at the end of this chapter-
+In a certain transparent medium, light travels in a straight line. However,
+when it enters a second medium with a different optical density, it bends by
+an amount that depends on the optical density of that second medium.
+When light falls perpendicularly and transparently on the surface separating
+the two media, its direction does not change.
+When light enters from a rarer medium into a denser medium, it bends towards
+the normal drawn at the point of incidence on the surface separating the
+media. When light enters from the denser medium into a rarer medium it
+bends away from the normal.
+For total internal reflection, the angle of the incidence in the denser medium
+must be greater than the critical angle that corresponds to the two media.
+There are many similarities between the working procedures of a human eye
+and those of a photography camera.
+Sample Questions
+Multiple Choice Questions
+l.
+2.
+What is the term used for the sclera in front of the eye?
+a. Lens
+c. Cornea
+Optical fiber is used for -
+i. fuel
+ii. examining stomach
+iii. telecommunication
+b. Retina
+d. Iris
+Which one of the following is correct?
+a. i & ii
+c. ii & iii
+b. i & iii
+d. i, ii & iii
+Answer questions no. 3 and 4 from the following figure
+s
+3.
+In which figures light is propagating from denser medium into rare medium?

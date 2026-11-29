@@ -1,0 +1,37 @@
+90
+Algebraic Formulae and Applications
+2
+Given expression = 25x —36y
+= (5x)2
+— (6y)2
+= (5x + 6y)(5x — 6y)
+= {5(a + 2b) + 6(2a - 5b)} {5(a + 2b) - 6(2a - 5b)} [substituting the
+values of x and y]
+= (Sa +10b +12a +10b -12a +30b)
+= (17a - - 7a)
+Example 29. Find the factors : X + 5x + 6
+Solution: x +5x+6
+Example 3(). Find the factors : 4x
+2
+Solution : 4x —4xy+y —z
+= (2x)2 —2 x 2xxy+ (y) 2
+= (2x — — (z)2
+= (2x y + z)(2x y —z)
+Example 31. Find the factors : 2bd
+• : (x + a)(x + b)
+Here, a = 2 and b = 3
+2
+—4xy+y —z
+2
+—a —c +172 -kd2 +2ac.
+Solution : a —c -k + +
+= 172 + 2bd + d 2 —a2 + 2ac —c
+2
+[arranging]
+Activity : Find the factors : :
+l. a2 —81b2
+4. x +7x+1()
+2. 25x4 -36y4
+m + m —30
+5.
+3.

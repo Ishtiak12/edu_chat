@@ -1,0 +1,38 @@
+Computer Oriented Devices
+Lesson 15: Input and Output Device
+31
+Sound Card: A must-have device in today's ICT devices is the sound card. It acts
+as both an input and output device. It is usually controlled by software.
+Most sound cards convert
+digital data
+into analog
+sound. The output signals
+are connected to an
+amplifier and the sound is
+heard through headphones
+or speakers. Almost all
+sound cards have input
+connectors and output
+connectors. When input is
+given from an external
+microphone or other input
+device, the sound card
+—u.vi
+Sound Card
+sends it to the processor, and the processor processes that input and sends
+it back the sound card, from where we hear the sound through the output
+section on the headphones or speakers. Nowadays, most sound cards are
+built-in to the motherboard. There is no need to install a separate sound card.
+Multimedia is completed through the sound card. Apart from listening to music
+and enjoying movies, we also enjoy games with sound because of the sound
+card. However, the sound card used for professional work usually has to be
+installed separately on the motherboard.
+Graphics Card:
+When you use a computer or smartphone, you give various
+instructions by looking at the image on the screen. Now the question is how
+this image is displayed on the screen? Actually, the graphics card does the job.
+It is often called a video card, display card or graphics adapter.
+There is a separate slot or socket on the motherboard to install this card.
+Currently, most motherboards have this card connected. And in modern
+processors, this video or display chip is connected, or in other words, the
+processors can display our images without any card.

@@ -1,0 +1,37 @@
+Chapter Four
+Multiplication and Division of Algebraic
+Expressions
+The four fundamental operations in mathematics are addition, subtraction,
+multiplication and division. Subtraction is the inverse operation of Addition
+and Division is the inverse operation of Multiplication. Only the numbers with
+positive sign are used in Arithmetic. But in Algebra, the numbers with both
+positive and negative signs and numerical symbols are used. In class VI, we
+have learnt to add or subtract expressions with signs and have developed our
+concept regarding addition and subtraction of Algebraic expressions. In this
+chapter, multiplication and division of the expressions with signs and of
+Algebraic expressions have been discussed.
+At the end of this chapter, students will be able to —
+Multiply and divide the algebraic expressions
+Solve the problems of our daily life involving addition, subtraction,
+multiplication and division of algebraic expressions through proper
+use of brackets.
+4.1 Multiplication of Algebraic Expressions
+Commutative law of Multiplication:
+We know, 2 x 3 = 6 . Again, 3 x 2 = 6
+2 x 3 = 3 x 2, which is the commutative law of multiplication.
+In the same way, if a, b are any two algebraic expressions, then ax b = a
+that is, product is not changed when multiplicand and multiplier are
+interchan ed.
+Associative law of Multiplication
+(2 x 3) x 4 = x 4 = 24 . Again, 2 x x = x = 24
+(2 x 3) x 4 = 2 x (3 x 4), which is the associative law of multiplication.
+In the same way, for any three algebraic expressions a, b, c ,
+(a x b) xc = ax (b x c) which is the associative law of multiplication.
+Exponential laws of Multiplication:
+We know, axa=a , axaxa=a
+. a xa =(axa)x(axaxaxa)
+4
+axaxaxa=a
+axaxaxaxaxa
+a
+a

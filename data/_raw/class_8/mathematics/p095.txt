@@ -1,0 +1,64 @@
+90
+a
+For example, — and
+are two fractions.
+b
+The product of this two fractions is
+x a x xa
+xa
+Yb
+Math
+Here, xa is the numerator of the fraction which is the product of the numerators
+of two fractions and Yb is the denominator of the fraction which is the product of
+the denominators of two fractions.
+x ya
+Again, the product of three fractions
+and — is
+by' z
+x
+x ya z xyza
+by zer xyzb
+a
+[By reducing]
+b
+Here the numerator and the denominator were changed by reducing
+the product of the fractions.
+Example 8 : Multiply :
+a2b2
+ab
+by
+(a)
+cd
+(b)
+by 3
+2
+xy
+ay
+10x5b4z3
+15y5b2z2
+by
+(c)
+3x2b2z
+2y2a2x
+2
+2
+x — xy+Y
+(d)
+by
+3
+3
+3
+x 2 —5x+6
+by
+Solution :
+a2b2
+ab
+(a)
+x
+c2d2
+cd
+a2b2 x ab
+cd x c d
+a3b3
+Required product
+c3d3

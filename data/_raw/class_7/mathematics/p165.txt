@@ -1,0 +1,48 @@
+160
+Triangles
+Sample Questions
+Multiple Choice Questions:
+l.
+2.
+How much degree is each of the angles of equilateral triangles?
+(a) 300
+(b) 450
+(c) 600
+(d) 900
+A triangle can be constructed if
+i. The lengths of its three sides are given
+ii. Its three angles are given
+iii. Two sides and the included angle are given
+Which of the following is correct?
+(a) i & ii
+(b) i & iii
+Based on the adjacent figure,
+answer questions 3 and 4.
+(c) ii & iii
+(d) i, ii & iii
+D
+c
+3. To draw a line parallel to BA at the point C, equal to which angle is to be constructed?
+(a) ZABC
+(b) ZACB
+(c) ZBAC
+(b) ZCAD
+4. Which one of the following is equal to Z CAD?
+(a) ZBAC+ZACB
+(c) ZABC + ZACB +ZBAC
+Creative Question:
+(b) ZABC+ ZACB
+(d) ZABC+ZBAC
+5. The lengths ofthe three sides ofa triangle are: a = 4 cm, b = 5 cm, and c = 6 cm
+(a) Draw an equilateral triangle taking b as one of its sides.
+(b) With appropriate markings and descriptions, draw a triangle taking a, b and
+c as the three sides.
+(c) Taking a and b as the two sides adjacent to the right angle, draw a
+right-angled triangle with proper markings and description.
+Short Answer Questions:
+6. (a) In an equilateral triangle AABC, if side BC is extended to a point D, find
+the measure of ZABD.
+(b) In triangle AABC, if AB > BC > AC, arrange the angles in ascending order
+of their measures.
+(c) Using a ruler and compass, draw a triangle with side lengths 3 cm, 4 cm,
+and 5 cm.

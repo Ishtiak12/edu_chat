@@ -1,0 +1,29 @@
+Mathematics
+105
+Example 18 : p,q,r are three algebraic expressions, in which,
+p = 7a+5b+6c, q = 3a-b+9c and r
+¯ -3c+6b+4a
+a. Ifa = 1, b = 2 and c = 3, find the value of q.
+b. determine 2p-3q-5r
+c. Prove that the sum of the given expressions is equal to twice
+the first expression.
+Solution :
+a. q = 3a-b+9c
+= 3.1-2+9.3 (putting the value)
+= 3-2+27
+= 30-2
+= 28
+b. 2p— 3q + 5r
+= 2(7a+5b+6c) — 3(3a-b+9c)+5(-3c+6b+4a) [putting value]
+= 14a+1 Ob+12c - 9a+3b-27c-15c+30b+20a
+= 14a+20a-9a+lOb+3b+12c-27c-15c
+= 25a+43b-30c
+c. Arranging the similar terms one below the other,
+we get,
+7a+5b+6c
+3 a-b+9c
+(+) 4a+6b-3c
+1411+1 Ob+12c
+The sum of the expression = 14a+10b+12c
+= 2 (7a+5b+6c) = 2>< the first expression
+Forma-14, Mathematics, Class-6

@@ -1,0 +1,159 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 8: Quadrilateral
+Lesson 3: Theorems related to Quadrilaterals  (book: Section 8.3)
+Source PDF pages: 140-143
+------------------------------------------------------------
+
+Different types of quadrilaterals have some common properties.
+These properties are proved as theorems.
+Theorem 1
+The sum of four angles of a quadrilateral equals to four right
+angles.
+Proposition: Let ABCD be a quadrilateral.
+It is to be proved that LA + ZB+ ZC + ZD
+= 4 right angles.
+Construction: Join A and C. The diagonal AC divides the
+quadrilateral into two triangles AABC and AADC.
+Proof:
+Steps
+(1) In AABC
+ZBAC + ZACB + ZB 2 right angles.
+(2) Similarly, in ADAC
+ZDAC + ZACD + ZD 2 right angles.
+(3) Therefore, ZDAC + ZACD + ZD +
+ZBAC + LACB + ZB =(2+2) right angles.
+(4) ZDAC+ZBAC = ZA and ZACD+ZACB =ZC
+Therefore, ZA + ZB+ ZC + LD = 4 right angles.
+(Proved)
+Justification
+[The sum of three angles ofa
+triangle is 2 right angles]
+[The sum of three angles of a
+triangle is 2 right angles]
+[ From (1) and (2) ]
+[The sum of adjacent angles]
+[The sum of adjacent angles]
+[ from (3) ]
+Theorem 2
+Math
+The opposite sides and angles of a parallelogram are equal.
+Proposition: Let ABCD be a
+parallelogram and AC and BD be its two
+diagonals. It is required to prove that
+(a) AB = CD and AD = BC
+(b) ZBAD = ZBCD , ZABC = ZADC.
+Proof:
+Steps
+(l) AB II DC and AC is their transversal,
+therefore, ZBAC = Z ACD .
+(2) Again, BC II AD and AC is their transversal,
+therefore, Z ACB = ZDAC .
+(3) Now in AABC and AADC, ZBAC= ZACD,
+ZACB = ZDAC and AC is common.
+AABC AADC.
+Therefore, AB = CD, BC = AD and Z ABC = ZADC.
+Similarly it can be proved that AABD ABDC
+Therefore, ZBAD = ZBCD [Proved].
+Activity
+D
+Justification
+[alternate angles are equal ]
+[alternate angles are equal
+[ ASA theorem ]
+l. Prove that if a pair of opposite sides of a quadrilateral is parallel and equal, it is a
+parallelogram.
+2. Given that in the quadrilateral ABCD, AB = CD and ZABD = ZBDC. Prove that
+ABCD is a parallelogram.
+D
+Theorem 3
+The diagonals of a parallelogram bisect each other.
+Proposition: Let the diagonals AC and BD of
+the parallelogram ABCD intersect at O. It is
+required to prove that AO = CO, BO = DO.
+c
+Quadrilateral
+Proof:
+Ste s
+(l) The lines AB and DC are parallel and AC is
+their transversal.
+Therefore, ZBAC = alternate ZACD.
+(2) The lines AB and DC are parallel and BD is
+their transversal
+Therefore, ZBDC alternate ZABD.
+(3) Now, between AAOB and ACOD
+ZOAB = ZOCD , ZOBA = ZODC and
+AB = DC .
+so, AAOB ACOD.
+137
+Justification
+[Alternate angles are equal]
+[Alternate angles are equal]
+• ZBAC = Z ACD
+and ZBDC = Z ABD
+[ ASA theorem]
+Therefore, AO = CO and BO = DO. (Proved)
+Activity
+1. Prove that, if the diagonals of a quadrilateral bisect each other, it is a
+parallelogram.
+Theorem 4
+Two diagonals of a rectangle are equal and bisect each other.
+Proposition: : Let the diagonals AC and
+BD of the rectangle ABCD intersect at O.
+D
+It is required to prove that,
+(i) AC = BD
+(ii) AO =CO, BO = DO.
+Proof:
+Steps
+(l) A rectangle is also a parallelogram.
+Therefore, AO = CO, BO = DO .
+(2) Now between AABD and AACD,
+AB = DC
+and AD = AD.
+ZDAB = ZADC
+Therefore, AABD AACD.
+Therefore, AC = BD (Proved)
+Justification
+[Diagonals of a parallelogram
+bisect each other]
+[ Opposite sides of a
+parallelogram are equal ]
+[ each angle is a right angle]
+[ ASA theorem]
+Activity : 1. Prove that every angle of a rectangle is the right angle.
+Theorem 5
+Math
+Two diagonals of a rhombus bisect each other at right angles.
+Proposition: Let the diagonals AC and BD of the rhombus
+ABCD intersect at O. It is required to prove that,
+I right angle
+(i) ZAOB = ZBOC = ZCOD = ZDOA -
+(ii) AO = CO, BC) = DO.
+Proof:
+Steps
+(l) A rhombus is a parallelogram. Therefore,
+AO =CO, DO.
+(2) Now, in A AOB and ABOC,
+AB = BC
+AO = CO
+and 0B = 0B .
+so AAOB ABOC .
+Therefore, ZAOB = ZBOC .
+Z AOB + ZBOC = 1 straight angle = 2 right angles.
+Z AOB = ZBOC =l right angle.
+Justification
+[Diagonals of a
+parallelogram bisect
+each other]
+[ sides of a rhombus
+are equal ]
+[ from (1) ]
+[ common side ]
+[ SSS theorem ]
+Similarly, it can be proved that, ZCOD = ZDOA = 1 right
+angle. (Proved)
+Activity
+l. Prove that the diagonals of a square are equal and bisect each other.
+2. A worker has made a rectangular concrete slab. In how many different
+ways can he be sure that the slab is really rectangular?

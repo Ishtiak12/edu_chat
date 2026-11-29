@@ -1,0 +1,45 @@
+Triangles
+2. Draw a triangle and make two copies if it. Arrange the three copies as sho
+in the figure. What do you observe about three angles seen together? D
+they make a straight angle?
+2
+3
+2
+3
+2
+2
+3
+c
+3
+2
+3. Draw any three triangles in your notebook according to your choice. Use
+your protractor and measure each of the angles of these triangles. Tabulate
+your results one is done for you.
+Triangle
+In AABC
+650
+600
+Measures of Angles
+ZA - ZB = 650
+zc 550
+Sum of the three
+angles
+550
+c
+Do you find that the sum of the three angles always gives around 1800.
+Theorem 1
+The sum of the three angles of a triangle is equal to two right angles.
+1
+2
+2
+3
+c
+1
+2
+3
+c
+Particular Enunciation: Let ABC be a triangle. It is required
+ZBAC + ZABC + ZACB = 2 right angles.
+Construction: Extend BC to D and draw CE parallel to BA.
+to prove
+that

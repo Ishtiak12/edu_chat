@@ -1,0 +1,30 @@
+34
+Information and Communication Technology
+heard instantly, it is received after an interval.
+Optical Fibre
+Optical fiber is a kind of thin plastic glass. Light signal is
+sent through the optical fiber just as electrical signal is sent
+through electric wire. A question might arise as to how light
+signal is sent through optical fiber. By this time you have
+already learnt about infrared light. Through this infrared
+light, light signal is sent through optical fiber.
+First, electric signal is transformed into light signal. Then,
+Optical Fibre
+the light signal is transmitted through optical fibre. On the other end, light signal
+is converted to electric signal. In this way signal can be sent through optical fibre.
+It is possible to send a large number of signals through optical fibres. You will
+be surprised to know that thousands of telephone calls can be sent just through
+a single optical fibre.
+Bangladesh is now connected to the outside world with submarine cables called
+SEA ME-WE4 and SEA ME-WES.
+Nowadays communication through optical fibre has become so developed that
+all the countries of the world are connected to each other through the network of
+optical fibre. Most of the time, the fibre is laid out between one continent and
+another through under an water route. This is called a submarine cable.
+The satellite signal can move as fast as the speed of light. When it
+moves through the optical fibre, the velocity decreases by one-third. In spite of that,
+the signal can be sent from one part to the farthest corner of the world very
+quickly through optical fibre. Because the signal need not return from the
+satellite floating 36 thousand kilometers above the earth.
+Group Activity : Debate on which is more effective the satellite or the optical fiber?
+Vocabulary: Geo stationary, Infrared.

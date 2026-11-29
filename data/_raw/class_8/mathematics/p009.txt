@@ -1,0 +1,46 @@
+4
+The technique is :
+write down the given numbers in reverse order and add •
+Math
+s
+s
+S
+That is,
+Sum
+10+9+8 +7+6+5 +4+3+2+1
+(1+10) + (2+9) + .
+. + (9+2) + (10+1)
+(1+10) x 10
+(1+10) x 10
+2
+= 55
+2
+(first number + last number ) x number of terms
+2
+Activity : Finding the sum of natural numbers from I to 15, establish the formula.
+Determining the sum of the first ten odd numbers
+What is the sum of the first ten odd numbers? Using our calculator, we get the
+sum that is 100.
+100
+In this way, it is not easy to find out the sum of the first fifty odd numbers. Rather
+to determine the sum of this type of numbers let us derive a useful mathematical
+formula. Ifthe odd numbers from I to 19 are noted, we find 1 + 19 = 20, 3 + 17
+= 20, 5 + 15 = 20. There are five pairs of such numbers whose sum of each pair
+is 20. Therefore, the sum of the numbers is 20 x 5 =100.
+We note,
+1+3 4,
+1+3+5=9,
+16,
+a perfect square
+a perfect square
+a perfect square etc.
+Each time the sum is a perfect square number. This can be explained as a
+geometric pattern. Let us observe the pattern of the sum by the help of small
+squares.
+1
+3
+4
+5
+9
+7
+16

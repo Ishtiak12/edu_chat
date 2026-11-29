@@ -1,0 +1,36 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 9: Electric Circuits and Current Electricity
+Lesson 2: Different Types of Current Flow  (book: Lesson 2-3)
+Source PDF pages: 99-100
+------------------------------------------------------------
+
+There are two types of current flow. (a) Unidirectional current and (b) Alternating
+current.
+(a) Non periodic or unidirectional current (DC): If
+there is no change in the direction of the flow of
+current over time, it is called unidirectional or direct
+current. We get unidirectional current from an electric
+cell or battery.
+Also we can get unidirectional current from a DC
+generator.
+time
+Fig. 9.2: Unidirectional current
+Electric Circuits and Current Electricity
+(b) Alternating Current (AC)
+If the direction of current flow changes repeatedly
+over time, it is called alternating current (AC).
+When the time interval between changes of
+direction is constant, it is referred to as periodic
+alternating flow or simply periodic flow. AC is the
+95
+i
+time
+Fig. 9.3: Alternating current
+standard current flow in most countries worldwide because it is relatively easy
+and affordable to generate and distribute. The source of alternating current is
+typically a generator or dynamo, and it is produced in power-generating stations
+across the country. The rate of directional change in periodic flow, known as
+frequency, varies by country. For example, in Bangladesh, the frequency is fifty
+times per second (50 Hz), while in the United States, it is sixty times per second
+(60 Hz).

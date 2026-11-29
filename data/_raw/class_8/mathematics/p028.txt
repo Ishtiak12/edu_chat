@@ -1,0 +1,42 @@
+Profits
+23
+Example 1. Find the compound principal of Tk. 62,500 in 3 years at the profit of
+Tk. 8 percent per annum.
+Solution : We know, compound principal. C = P (l+r)n.
+Given, initial principal P = Tk. 62,500
+percentage of profit r = 8%
+and time n = 3 years
+= 62,500 x Tk. 1+
+25
+-Tk. 62,500 x (1.08)3
+= Tk. 78,732
+3
+3
+27
+= TIC. 62,500 x
+25
+. Compound principal is Tk. 78,732
+Example 2. Find the compound profit of TK. 5000 at the profit of 10.50% per
+annum in 2 years.
+Solution : To find out the compound profit, at first we find the compound principal.
+We know,
+compound principal C = +r)n, where principal P = Tk. 5,000
+21
+percentage of profit r = 10.50% —
+200
+and time n = 2 years.
+2
+21
+Tk. 5,000 x 1 +
+200
+2
+221
+= Tk. 5, OOO x
+200
+1
+2S 221
+= T k. 5000-x
+1
+221
+200
+8

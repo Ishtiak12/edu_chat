@@ -1,0 +1,118 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 9: Electric Circuits and Current Electricity
+Lesson 7: The Effective Use of Electricity and to Stop Its Wastage  (book: Lesson 12)
+Source PDF pages: 104-107
+------------------------------------------------------------
+
+In our country, the demand for electricity is going on increasing. Although plans
+are being made based on the demand, we are failing to meet it. In addition to this
+there is additional threat of climate change. This has created additional pressure
+on the demand of electricity. There is an increase in the number of offices, houses,
+and shopping centers. In big buildings there is demand for air-conditioners and
+elevators. There is also demand for electricity in construction works. To meet the
+challenge there is need for efforts on the part of the government as well as on the
+individual level. Everybody should come forward to ensure the effective use of
+electricity and to stop its wastage.
+To make proper use of electricity and to stop wastage of energy we can take the
+following steps:
+• Be aware of turning off the lights, fans, and air-conditioners in houses and
+offices unless their use becomes essential.
+• To use fluorescence or energy saving bulbs to save electricity.
+To avoid the use of electricity for cooking and use pressure cooker which
+saves 25% energy.
+Avoid using the air conditioner unnecessarily.
+When buying refrigerators, one should avoid larger ones than necessary.
+Large factories can generate their own electricity with generators, reducing
+energy transmission expenses.
+Take initiative to use solar energy, which is renewable.
+New words : Electric potential, electric current, resistance, Ohm's Law,
+Alternating flow, electric circuit, ammeter, unidirectional flow, voltmeter, fuse
+What we have learned at the end of this chapter-
+When two conductors with a potential difference are connected the electrical
+state that determines the direction of the flow of charge is what we call
+electrical potential.
+- As long as there is a difference of potential between two points on a conductor,
+the current will flow.
+- If we can maintain the potential difference between the points in the conductor,
+the current will continue to flow.
+- The property ofa conductor that opposes the flow of current through it when
+a voltage is applied is called its resistance.
+- At a constant temperature, the current flowing through a conductor is
+proportional to the potential difference between its two ends.
+- When the current flows in a single direction all the time, it is called direct
+current.
+When the current changes its direction periodically, it is called alternating
+current.
+There are two ways of connecting electrical equipment in a circuit.. These are
+called series connections and parallel connection.
+With the help of an ammeter the current in a circuit can be measured directly
+in the units of ampere.
+The instrument used to measure the potential difference between two points
+in a circuit in units of volts is called a voltmeter.
+- Fuse is a special device in the circuit designed to prevent accidents.
+- Everyone must be aware of the proper use of electricity and work to stop
+wasting it.
+Electric Circuits and Current Electricity
+Sample Questions
+Multiple Choice Questions
+101
+l.
+2.
+What is the unit of electric current?
+a. Coulomb
+c. Volt
+b. Ampere
+d. Ohm
+What is the source of alternating current?
+a. Battery
+c. Generator
+b. DC Generator
+d. Electric Cell
+After reading the following paragraph answer questions no. 3 and 4
+There are two bulbs and a fan which are connected in the study room of Mina.
+On the other hand in their dining room two tube lights, a fan and an electric
+kettle are connected to the circuit.
+3.
+4.
+Fuse of which ampere value is to use in the study room of Mina?
+c. 15
+b. 10
+d. 30
+Ifa fuse of 5 ampere is used in dining room of Mina's family -
+i. there will be saving of electricity.
+ii. there will accidents occurring quite often.
+iii. the fuse will melt, the moment the switch will be made on.
+Which of the following is correct?
+a. i & ii
+c. ii & iii
+b. i & iii
+d. i, ii & iii
+Creative Questions
+1. Mr. Haque connected two 880 ohm bulbs in series at a potential difference of
+220 volts in his office. However, he connected one fan and one television in
+parallel.
+a. What is electric current?
+b. What does a 5-ampere fuse mean? Explain.
+c. Calculate the amount of current flowing through the bulbs.
+d. Between the two types of circuit connections mentioned, which one is more
+advantageous? Provide a comparative discussion and give your opinion.
+2. Recently, there have been frequent minor issues in Mr. Kafi's home electrical
+circuit, such as getting shocked when switching on devices and bulbs blowing
+out. When an electrician was called, he used two instruments to test the current
+and voltage and found some faults. He advised the family members to use
+electricity more responsibly.
+a. What is resistance?
+b. What does IO kiloohms mean? Explain.
+c. With the help of a diagram, explain the connection process of the two
+instruments used by the electrician to detect electrical faults.
+d. Analyze the importance of the last sentence in the stimulus in our personal
+and national life.
+Short Answer Questions
+l. What type of electric current is used in households? Explain.
+2. Why does the V-1 graph pass through the origin and form a straight line?
+Explain.
+3. Why does the current decrease when a conductor's resistance increases?
+Explain.
+4. What does it mean if a conductor has I ohm of resistance? Explain.
+5. Why is a parallel circuit used in household wiring? Explain.

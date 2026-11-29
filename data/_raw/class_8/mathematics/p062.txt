@@ -1,0 +1,28 @@
+Algebraic Formulae and Applications
+Corollary 8. a3 — b3 = (a — + 3ab(a — b)
+Example 16. Find the cube of 3x + 2y
+Solution : (3x + 2y)3 = (3x)3 + 3 x (3x)2 x (2y) + 3 x (3x) x (2y)2 + (2y)3
+= 27x3+ 3 x 2y + 3 x 3x x 4y2+ 8y3
+= 27X3 54X2Y+
+Example 17. Find the cube of 2a + 5b.
+Solution : (2a + 5b)3
+= (2a)3+ 3 x x (5b) +3 x (2a) x (5b)2+ (5b)3
+= 8a3+3 x 5b +3 x 2a x 25b2+ 125b3
+= + 60612b + 150ab2-k 1251)3
+Example 18. Find the cube of m — 2n
+Solution : (m — 2n)3 = (m)3— 3 x (m)2 x (2n) + 3 x m x (2n)2— (2n)3
+— n/ — 3m2 x 2n + 3m x 4n2— 8n
+3
+— m3 — 6m2n + 12mn2— 8113
+Example 19. Find the cube of4x — Sy.
+Solution : (4x — 5y)3 = (4x)3— 3 x (4x)2 x (Sy) + 3 x (4x) x (5y)2— (5y)3
+= 64x3-3 x 5y+3 x 25y2- 125/
+= 64x3 — 240x2y + 300xy2— 125y3
+Example 20. Find the cube of x + y —z .
+Solution : (x + y — { (x + y) —
+= (x + — 3(x + x z + 3(x + y) x z2— z3
+= (x3 + 3x2y + 3xy2 + y3)— 3(x2 + 2xy + y2) x z + 3(x + y) x z2— z3
+= x3 + 3x2y + 3xy2 + y3 — 3x2z — 6xyz — 3y2z + 3xz2 + 3yz2 — z3
+= x3 + — z3 + 3x2y + 3xy2 — 3x2z — 3y2z + 3xz2 + 3yz2— 6xyz
+Forma-8- Mathematics, Class-8
+57

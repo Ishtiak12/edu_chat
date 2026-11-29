@@ -1,0 +1,34 @@
+92
+Algebraic Formulae and Applications
+5.4 Highest Common Factor (H.C.F.)
+From arithmetic we know,
+The factors of 12 are
+The factors of 18 are
+The factors of 24 are
+9, 18
+4,0, 8, 12, 24
+The common factors of 12, 18 and 24 are 2, 3, and 6. Among these, the
+highest factor is 6.
+The H.C.F. of 12, 18 and 24 is 6.
+In Algebra,
+The factors of XYZ are O, y, z
+The factors of 5X are
+The factors of 3xp are
+The common factor of the expressions xyz, 5x, 3xp is x .
+The H.C.F. of the expressions is X .
+The number which is the factor of each of two or more numbers, then that
+number is a factor of each of them and that number is called the common factor
+of the given numbers..
+The product of the highest number of factors which are common to two or
+more numebrs is called the Highest Common Factor (H.C.F.) of those numbers
+by which the given expressions are divided without reminder.
+Rules of finding H.C.F.
+To find H.C.F. of the numerical coefficients by applying the rules
+of Arithmetic.
+To find the factors of the algebraic quantities.
+Product of the H.C.F. of the numerical coefficients and the
+successive multiplication of prime common factors of the Algebraic
+expressions will be the required H.C.F.
+Example 32. Determine the H.C.F. of 8x yz and 10x3y2z3
+Solution : 8x yz2 = 2 x2x2xxxxxyx z xz
+10x3y2z3 =2x5xxxxxxxyxyxzxzxz

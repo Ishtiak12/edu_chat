@@ -1,0 +1,43 @@
+Mathematics
+51
+Example 5. The area of a triangular field is 216 sq. meter and its base is 18
+meters. What is the height of the triangle?
+Solution: We know that
+1
+x base x height = Area of the triangle
+2
+1
+x 18 metres x height 216 sq. metres
+or,
+2
+or, 9 metres x height = 216 sq. metres
+216
+or, height —
+metres or 24
+9
+The required height is 24 metres.
+Example 6. A pond with banks is 80 metres long and 50 metres wide. If the
+width of the bank on all sides is 4 metres, what is the area of the banks?
+Solution:
+The length of the pond excluding banks
+{80 — (4 x 2)} metres = 72 metres
+50
+The width of the pond excluding banks
+— {50 — (4 x 2)} metres 42 metres
+The area of the pond including banks = (80 x 50) sq.
+metres = 4000 sq. metres
+The area of the pond excluding banks = (72 x 42) sq.
+metres = 3024 sq. metres
+:. The area of the banks (4000 — 3024) sq. metres
+976 sq. metres
+The area ofthe banks is 976 sq. metres.
+80 m
+4m
+Example 7. The perimetre of a rectangular house is equal to the perimeter of a
+square house. The length of the rectangular house is 3 times its breadth. The cost
+to cover the floor with a carpet is Tk. 11025 at the rate of Tk. 75 per sqmetre.
+(a) It the breadth is 'A', find the area of the rectangular house is terms of 'A'.
+(b) Determine the length and breadth of the rectangular house.
+(c) How many tiles each having an area of
+needed to cover the floor of the square house?
+40 sq. cm will be

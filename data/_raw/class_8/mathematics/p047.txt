@@ -1,0 +1,36 @@
+42
+Math
+= (60 + 42.75) sq. metres
+102.75 sq. metres
+Total area of the two roads is 102.75 sq. metres.
+Example 13. An amount of Tk. 7,500 is spent to carpet a room of length 20
+metres. If the breadth of that room is reduced by 4 metres, an amount of Tk.
+6,000 would be spent. What is the breadth of that room?
+Solution : Length of the room is 20 metres. For a decrease of 4 metres in length,
+the area decreases by (20 metre x 4 metres)= 80 sq. metres
+So, for a decrease of 80 sq. metres, the cost reduces by Tk. (7,500 - 6,000) Tk.
+1,500
+Tk. 1,500 is spent for 80 sq. metres
+1
+7, 500
+80
+1,500
+80 x 7,500
+or, 400 sq. metres
+1, 500
+Therefore, the area of the room is 400 sq. metres.
+Area
+Breadth of the room
+Length
+400
+metres
+20
+— 20 metres
+The breadth of the room is 20 metres.
+Example 14. The length of the floor of a house is 4 metres and the breadth is 3.5
+metres. The height of the house is 3 metres and the thickness of the walls is 15
+cm. What is the volume of the four walls?
+Solution : Thickness of the walls is15 cm = 0.15 metres
+According to the figure, the volume of the two walls along the length
+= (4 +2 x 0.15) x 3 x 0.15 x 2 cubic metres = 3.87 cubic metres
+4 metres

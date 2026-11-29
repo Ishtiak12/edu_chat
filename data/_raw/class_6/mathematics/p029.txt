@@ -1,0 +1,65 @@
+24
+Mathematics
+The sum of the fractions having the same denominator is a
+fraction whose denominator is the denominator of the given
+fractions and the numerator is the sum of the numerators of
+the given fractions.
+2
+Again, subtracting
+from we get,
+13
+13
+7 2 7-2 5
+13 - 13
+13
+13
+The difference of the fractions having the same denominator
+is a fraction whose denominator is the denominator of the given
+fractions and the numerator is the difference of the numerators
+of the given fractions.
+1
+3
+7
+Example 3.
+8 16 24
+Solution : The L.C.M. of the denominators 8, 16 and 24 of the
+fractions is 48
+1
+Now,
+3
+16
+7
+and ,
+24
+1
+3
+8 x 6 ¯ 48
+9
+16><3 ¯ 48
+14
+24 X 2 ¯ 48
+7
+6
+9 14
+S 16 24 - 48 48 48
+29
+Required sum
+48
+The sum of fraction by short method :
+6+9+ 14
+48
+29
+48
+The L.C.M. of the denominators 8, 16, 24 of the fractions
+1
+3
+6+9+14 29
+7
+= 48
+S 16 24
+48
+29
+48
+48
+Required sum
+48

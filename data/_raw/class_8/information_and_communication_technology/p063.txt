@@ -1,0 +1,28 @@
+58
+Information and Communication Technology
+Let us enter data on the spreadsheet software.
+In the figure the position of Cell EIO is shown.
+Take the cursor to any of the cells and type in letters or numbers with the
+keyboard. You have started to use the spreadsheet. We can take the cursor to
+any cell of the worksheet by moving the arrow key. The cursor can be taken to
+any cell by clicking the mouse too.
+2
+3
+5
+Name
+Wakim
+Bina
+Mahir
+c
+11
+7
+7
+Work
+Khokon scored 70 in Bangla first
+paper, 40 in the second paper, 70 in
+English first paper, 30 in second
+paper and 45 in Information and
+Communication Technology. Type
+this
+information by using
+spreadsheet software.

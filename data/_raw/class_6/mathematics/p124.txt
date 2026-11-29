@@ -1,0 +1,47 @@
+Mathematics
+119
+b.
+c.
+'a' we get, 4x-5 = 2x+19
+From
+Or, 4x-5+5 = 2x+19+5 [adding 5 to both the sides]
+Or, 4x-2x = 2x+24-2x [Subtracting 2x from both the sides]
+2X = 24
+Or, 2x —24 [dividing both sides by 2]
+or, x 12
+So, the number is 12.
+From 'b' we get the number is 12
+Suppose, The 1st consecutive number is y
+The 2nd consecutive number will be Y+l
+The 3rd consecutive number will be Y+2
+According to the condition,
+or, = 12
+or, 3y+3 = 12
+or, 3y+3-3 = 12-3 [Subtracting 3 from both the sides]
+or, 3y = 9
+3y _ Y (dividing both sides by 3]
+or,
+or, y = 3
+So, the smallest number is 3.
+Exercise 5
+Solve the following equations (1-12)
+1.
+4.
+7.
+10.
+y-5=11
+7x-2
+= x + 16
+2.
+5.
+8.
+x +5=9
+z+3=15
+3 — x = 14
+3.
+6.
+9.
+12.
+3x=12
+3x-5=17
+2x+9=3

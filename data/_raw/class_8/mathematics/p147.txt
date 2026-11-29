@@ -1,0 +1,44 @@
+142
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+Math
+The median BO of AABC is produced up
+to D so that BO = OD. Prove that, ABCD
+is a parallelogram.
+Prove that a diagonal of a parallelogram divides it into two congruent
+triangles.
+Prove that, if the opposite sides of a quadrilateral are equal and parallel, it
+is a parallelogram.
+Prove that, if two diagonals of a parallelogram are equal, it is a rectangle.
+Prove that, if two diagonals of a quadrilateral are equal and bisect each other
+at right angles, it is a square.
+Prove that, the quadrilateral formed by joining the mid-points of adjacent
+sides of a rectangle is a rhombus.
+Prove that, the bisectors of any two opposite angles of a parallelogram are
+parallel to each other.
+Prove that, the bisectors of any two adjacent angles of a parallelogram are
+perpendicular to each other.
+In the figure, ABC is an equilateral triangle.
+D,E and F are the mid-points ofAB, BC and
+AC respectively. a) Prove that,
+ZBDF + ZDFE + ZEEB + ZEBD = 4 right angles.
+(b) Prove that, DF II B C and DF = -BC.
+In the parallelogram ABCD, AM and CN are
+both perpendiculars to DB. Prove that
+ANCM is also a parallelogram.
+In the figure, AB=CD and AB II CD.
+(a) Name the two triangles on base AB•
+(b) Prove that, AD and BC are equal and
+parallel to each other.
+(c) Show that, OA =OC and OB=OD.
+D
+D

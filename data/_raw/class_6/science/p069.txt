@@ -1,0 +1,44 @@
+64
+Task: Observation of electrical conductivity of metal
+Required Accessories: One electric cell (battery),
+one electrical bulb, 2 electrical wires, steel spoon,
+piece of aluminium, rubber, wood, plastic spoon.
+Procedure : Take the electric cell and see that there
+is a positive (+) sign at one end a and negative (-) sign
+at the other end. Connect one copper wire at one end of
+the cell and another copper wire at the other end of
+the cell (as in the fig.).One of you take the electrical
+Science
+bulb. You will see two raised metallic points or
+Fig.7.3 Electrical conductivity
+thick wire like points at one end of the bulb which
+end is supposed to go into the socket. Now, connect
+the open end of one wire with one of the connecting points of the bulb and
+connect the other wire with another connecting point.
+What do you see? The bulb is illuminating. As copper is an electric conductor,
+it transmits electricity taking from the cell and send it to the bulb. For this
+reason, the bulb lights up. If the copper wire was not an electric conductor, it
+could not conduct electricity, and the bulb would not illuminate.
+Now, disconnect the copper wire and give connection between them with an iron or
+aluminium wire. See what happens? Next, connect the two wires by a piece of wood,
+plastic, rubber, etc.
+Is the electric bulb on now? No it is off. Since rubber, plastic and piece of
+wood-all these are electric non-conductors, they cannot conduct electricity
+from the cell. That's why the bulb has not illuminated .
+Lesson 9-10: Melting Point and Boiling Point
+Task: To know about the melting point of a solid
+Required Accessories: 1 beaker, wax, thermometer, test tube, spirit lamp etc.
+Procedure: Take some small pieces of wax in the
+test tube. Taking water in the beaker and keep it on
+the sprit lamp, immerse the test tube and the thermometer
+in the water of the beaker so that none of them touches
+the bottom or wall of the beaker with the help of
+a stand (as shown in the figure). Apply heat to the
+bottom of the beaker with the help of the spirit lamp.
+Notice the thermometer reading and the wax in the
+test tube. Is the temperature of the thermometer increasing?
+Is there any change of the state of the wax? Observe carefully
+the condition of the wax when the temperature of the
+Fig.7.4
+thermometer reaches nearly 57 degree Celsius.
+Detemination of melting point

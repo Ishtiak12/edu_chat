@@ -1,0 +1,51 @@
+Class: 8
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 2: Computer Network
+Lesson 6: Some More Network Related Devices  (book: Lesson 13)
+Source PDF pages: 36-38
+------------------------------------------------------------
+
+Modem
+31
+The most important device needed for getting connected to the internet
+especially through telephone line, is modem. The word 'Modem' originated by
+combinines 'Mo' from modulator with 'Dem' of demodulator. This can be used
+either through cable or by wireless technology.
+Some signal is required for sending data or
+information through the Internet. [Modem
+is such a network device that transforms the
+digital signals received from the computer
+to analig signals and sends it to the
+network. Similarly, it transforms the
+analog signals received from the network to
+digital signals and sends it to the computer.]
+Ealier, low speed dial-up
+modem was used. Now
+instead a high speed cable or
+DSL (Digital Subscriber's
+Line) modem is used. Moreover,
+Wi-Fi (Wireless Fidelity)
+modems are also being used in
+great numbers.
+LAN Card with cable
+Modem
+LAN Card
+The device that is essential for
+connecting two or more computers
+is LAN card - that is, if we
+want to create any network,
+LAN Card is a must. It is
+necessary for exchanging data
+to another. The role of the LAN
+card is that of an interpreter.
+Now in almost all the computers and laptops of all brands and in nodes, LAN
+card is in-built. However, in some divices, LAN cards need to be connected
+externally. Due to technological advancement, wireless LAN card is a very
+popular device now.
+Group Work
+wireless LAN Card
+Discuss the problems of cable connecting LAN card and the advantages
+of wireless LAN card in groups and do a presentation.
+Vocabulary: Modem, Modulator, Demodulator, DSL modem, Wi-Fi modem,
+LAN card, Interpreter.
+Computer Network

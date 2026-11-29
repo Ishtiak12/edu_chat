@@ -1,0 +1,87 @@
+Class: 7
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 2: Computer Oriented Devices
+Lesson 7: Input and Output Device  (book: Lesson 15)
+Source PDF pages: 36-38
+------------------------------------------------------------
+
+Sound Card: A must-have device in today's ICT devices is the sound card. It acts
+as both an input and output device. It is usually controlled by software.
+Most sound cards convert
+digital data
+into analog
+sound. The output signals
+are connected to an
+amplifier and the sound is
+heard through headphones
+or speakers. Almost all
+sound cards have input
+connectors and output
+connectors. When input is
+given from an external
+microphone or other input
+device, the sound card
+—u.vi
+Sound Card
+sends it to the processor, and the processor processes that input and sends
+it back the sound card, from where we hear the sound through the output
+section on the headphones or speakers. Nowadays, most sound cards are
+built-in to the motherboard. There is no need to install a separate sound card.
+Multimedia is completed through the sound card. Apart from listening to music
+and enjoying movies, we also enjoy games with sound because of the sound
+card. However, the sound card used for professional work usually has to be
+installed separately on the motherboard.
+Graphics Card:
+When you use a computer or smartphone, you give various
+instructions by looking at the image on the screen. Now the question is how
+this image is displayed on the screen? Actually, the graphics card does the job.
+It is often called a video card, display card or graphics adapter.
+There is a separate slot or socket on the motherboard to install this card.
+Currently, most motherboards have this card connected. And in modern
+processors, this video or display chip is connected, or in other words, the
+processors can display our images without any card.
+Graphics Card
+Touch screen:
+You must see using
+smartphones or touch phone. In this type of
+phones, various instructions are given by
+touching the finger and the results are also
+seen on the screen. A touchscreen is a type
+of display that can detect touch or finger
+touch input from the user and can also
+display the results on the screen like a
+monitor. It consists of both an input device
+(touch or touch panel) and an output device
+(visual display). T hats means it is an input as
+well output device. Touchscreens are
+commonly found in smartphones, tablets,
+laptops and other electronic devices.
+Touch screens are used in automation
+work in various industries.
+Group Activity
+All graphics cards can show us
+two-dimensional (2D) images.
+However, now graphics cards
+are also available that can
+show three-dimensional
+images. Of course, to see
+three-dimensional images, we
+will need a monitor that can
+show three-dimensional images.
+As a result of this improvement
+in graphics cards, today we can
+see absolutely vivid and realistic
+Like sound cards,
+images.
+graphics cards also have input
+and output connectors. Graphics
+cards also have separate ports
+for playing games. This makes it
+easy to connect joysticks or
+other devices for playing games.
+Touch Screen
+Apart from sound cards and graphics cards, what other types of output
+cards would be useful for you? Discuss and present them in your group.
+New Learning:
+Analog, Amplifier, Adapter, Two-dimensional, Three-dimensional
+Computer Oriented Devices

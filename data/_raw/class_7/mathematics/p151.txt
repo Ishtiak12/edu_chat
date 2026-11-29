@@ -1,0 +1,33 @@
+Triangles
+3. Prove that the sum of the angles of a quadrilateral is equal to 4 right angles.
+4. The two line segments PQ and RS intersect at O and L, M, E, F are four points
+on them such that LM L RS, EF L PQ. Prove that Z MLO ZFEO.
+5. In the triangle AABC, ACL BC; E is a point on AC produced. EDLAB is
+drawn to meet BC at O. Prove that ZCEO = ZDBO.
+Angle and side relations of a triangle
+In the figure beside, ABC is a triangle. Three sides
+of the triangle are AB, BC, CA : and three angles
+of the triangle areZABC (ZB in brief), ZBCA (ZC
+c
+in brief) and ZCAB (ZA in brief). Generally,
+the sides opposite to LA, ZB and ZC are expressed
+as a, b and c respectively.
+BC a, CA b and = C
+a
+b
+c
+There is a relation between the angles and sides of a triangle. Do the following
+acctivity to understand the matter.
+Activity:
+l. Draw an angle. Take two points on both the sides at equal distance from
+the vertex. Join the two points and obtain an isosceles triangle. Now
+measure the base angles with a protractor. Are the two angles equal?
+If two sides of a triangle are equal, their opposite angles are
+also equal. This remarkable property will be proved
+logically in the next chapter.
+Thus, ifAB=BC in the triangle ABC, then ZABC=ZACB.
+This property of isosceles triangle is applied in proof of
+many theorems.
+x
+x
+c

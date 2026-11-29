@@ -1,0 +1,69 @@
+Class: 7
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 2: Computer Oriented Devices
+Lesson 1: Input Devices  (book: Lesson 8)
+Source PDF pages: 24-26
+------------------------------------------------------------
+
+In grade 6, you learned about various ICT devices. In this lesson, you will learn
+more about ICT devices.
+With the passage of time, these devices are becoming more and more upgraded. The
+situation is now such that today's most modern device will become obsolete tomorrow.
+Moreover, there are new inventions. Take the case of the television remote
+control device, now there are televisions that operate through voice dictation.
+It is possible to give such input by speaking.
+Technology is changing very rapidly. Still, we need to know about the devices
+that are currently in use. Because even though the devices have changed, the
+concept of input, storage, processing, and output has not changed.
+Keyboard: The main (mostly used) input device in a computer is the keyboard.
+Most of the information and communication technology devices usually
+provide input through the keyboard. To perform any task using these devices,
+the devices need to be given some instructions. When we give these
+instructions to the devices by pressing the buttons on the keyboard, the devices
+do the task.
+Today's modern computer keyboard concept originated from a machine called
+a typewriter. Typically, a computer keyboard has some keys arranged in an
+orderly manner, such numbers or special characters. Computer keyboards, like
+typewriters, also have some additional keys for special functions. Keyboards are
+usually available in English and other languages. Recently, the Bangladesh
+government has issued a directive to include a
+mobile phones.
+Computer keyboard
+Bengali keyboard layout on all
+Mouse: You must have used a device called mouse. It
+is a popular input device. Many people also call it a
+pointing device. Those who first invented it thought it
+looked like a rat, so it was named mouse.
+A mouse usually has two buttons and a scroll wheel.
+These buttons are used in various ways to provide
+input to the computer. There are many types of
+mouses in use in the world today. Common users use
+the standard mouse.
+Mouse
+The position of the mouse on the computer monitor screen is shown by a
+pointer like an arrowhead. When the mouse is moved, the pointer changes
+position. By clicking the mouse button, various commands are given to the
+computer. The mouse is widely used in image-based operating systems. Usually,
+a programme is selected by clicking the left button and clicking it twice in quick
+succession opens it. The touchpad of a laptop computer can be used to perform
+mouse functions.
+Microphone
+Microphone:
+This is also an input device. Our
+speech, music or any kind of sound
+can be entered the computer
+through it. Its popularity can be
+seen especially in the case of talking
+in internet-based communication.
+This device was invented quite a
+while ago as it was used in
+telephones. However, now it is
+regularly used as input to computers. In addition to speaking, microphones are
+also used for voice recognition.
+Group Activity
+1. List and present the names of several devices that have keyboards
+that are not mentioned here.
+2. Create a common list from each group's presentation.
+New Learning:
+Scroll Wheel, Icons, Voice Recognition, Microphone.
+Computer Oriented Devices

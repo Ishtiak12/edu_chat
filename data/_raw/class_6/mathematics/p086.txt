@@ -1,0 +1,28 @@
+Mathematics
+81
+(a) Subtraction of 2 from 6 using number line i.e. to find 6 — (+2).
+For subtracting 2 from 6, we would move 2 steps towards left from 6 on a
+number line and arrive at 4.
+Therefore, we get 6
+-8-7 -6 -5
+- (+2) = 6 - 2 = 4 (figure 14)
+figure-14
+5
+678
+(b) To subtract 2 from 6 i.e. to find 6 — (— 2).
+What would we do for 6 — (—2) ? Would we move towards the left
+on the number line or towards the right ?
+If we move 2 steps to the left, we reach 4. Then we have to say 6 —
+(—2) 4. This is not true because we know 6 — 2 = 4. Hence, 6 — 2
+So, we have to move 2 steps towards the right as we can move only
+to the left or right on a number line.
+Hence we get 6 — (—2) = 8. (figure 15)
+Observe that,
+- 8-7 -6 -5
+-4 -3 -2-1 0 1 2 3 4 5 67 8
+figure- 15
+We can consider this problem in another way. We know that
+additive inverse of (—2) is 2. Thus, it appears that adding the additive
+inverse of (—2) to 6 is the same as subtracting (—2) from 6.
+Hence, we can write that 6 — (—2) = 6 + (additive inverse of —2).
+Forma-l l, Mathematics, Class-6

@@ -1,0 +1,50 @@
+92
+Mathematics
+Activity: How many terms are there in the following expression
+and what are they ?
+3a + b + 8y -2x x 3c + 5z.
+Coefficient : When a number is attached with a variable in a single
+term expression as a multiplier, that multiplier is called the numerical
+coefficient or coefficient of the expression. For example, 3x, 5 y,
+8xy, 9a etc. are single term expressions and 9, 8, 5, 3 are the
+coefficient of x, y, xy and a respectively.
+The numberl is considered as coefficient of the expression, if there
+is no other number attached to a single term expression as a
+multiplier. As for example, a, b, x, y etc. are one term expressions
+and the coefficient of each of them is 1. Because, a = la or 1 x a;
+x = lx or lxx.
+When a letter-symbol is attached with variable as a multiplier, that
+multiplier is called the letter coefficient of the expression. For
+example, in the expressions ax, by, mz etc. where ax = a x x, by
+b x y, mz m x z; a, b and m respectively are called the letter
+coefficients of x, y and z. Again, in expression 3x + by, the
+coefficients of x is 3 and the coefficient of y is b.
+Example 3. Find the coefficient of :
+(i) 8x
+Solution :
+(ii) 7 xy (iii) — ab
+(iv) axy
+(v)
+— xyz
+(i)
+(ii)
+(iii)
+(iv)
+8x
+7xy
+3
+ab
+2
+axy
+—8 xx
+= 7 x xy
+3
+x ab
+2
+= I x axy
+the coefficient of x is 8 .
+the coefficient of xy is 7.
+3
+the coefficient of ab is —
+2
+the coefficient of axy is I .

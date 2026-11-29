@@ -1,0 +1,58 @@
+Class: 6
+Book: Science (NCTB 2026, English version)
+Chapter 1: Scientific Proccess and Measurment
+Lesson 3: Fundamental and Derived Units  (book: Lesson 6)
+Source PDF pages: 10-12
+------------------------------------------------------------
+
+What we measure is generally called a quantity. For example, the length of a
+table is a quantity, and the height is a quantity. There are different units for
+measuring these quantities. Any unit can be used to directly measure something.
+For example, the length of an object can be directly measured with units. The
+units of length, mass, time, temperature, electric current, luminous intensity, and
+the amount of substance are currently considered fundamental units. Other
+quantities cannot be measured with just a single fundamental unit. For example,
+measuring the area of a classroom depends on the product of two units of length.
+In the case of volume, the product of three units is needed. These combined units
+are called derived units. For example, the unit of area is the product of the units
+of length and width. Similarly, the unit of volume is the product of the units of
+length, width, and height of an object. The unit of velocity is the ratio of the unit
+of length to the unit of time.
+International System of Unit
+There exist various systems of unit for measurement. For example, the question,
+'What is your height?" can be answered in a number of ways. Usually, we may
+answer this question by saying the length such as, "5 ft. 4 inch." Again, while
+filling in the form for the passport or national identity card, we have to mention
+our height and we write our height as "l meter 67 centimeters". What does it
+mean? There are various systems of unit for measurement. These are
+conventionally named as MKS (Meter, Kilogram, Second), FPS (Foot, Pound,
+Second) and CGS (Centimeter, Gram, Second) systems and these different
+systerms of units are followed in different countries of the world. It means
+different countries would use different units to measure the same quantity.
+Considering the problems caused by these differences in unit for measurement,
+one common system of unit was introduced for all the countries of the world in
+1960. This is known as SI or International System of Units. In this system, one
+particular unit is fixed for a quantity of all physical quantities. For example, as
+per the SI, the unit of length is meter, the unit of mass iskilogram, the unit of time
+is second, the unit of temperabire is Kelvin, the unit of electric charge is culomb,
+the unit of luminous intensity is candela and the unit of amount of substance is
+mole. These are known as fundarnental units in SI system.
+Unit of Length
+At present, the International System of Unit is used for the measurement of
+length. In this system, the unit of length is meter. In 1875, the scientists of
+different countries sat ogether and fixed the length of one meter. They marked
+both the end of a rod made by mixed metal of platinum- iridium. They fixed the
+distance between those two points at zero degree celsins as one meter.
+The multiples and sub-multiples of length unit
+When we measure the length ofa cloth, a table or a room, we use meter as a unit.
+But to measure the length of a pencil, we use centimeter (cm). Again, when we
+measure the thickness of a coin, we use a smaller unit than the previous ones and
+that unit is called millimeter (mm).
+On the other hand, while measuring a long distance (for example, the distance
+between Dhaka and Sylhet), we use the unit kilometer (km). The uses of
+kilometer, meter, centimeters and millimeters are frequently found in our
+everyday situation. The relationship among these units are shown below:
+1 kilometer (km) = 1,000 metets (m)
+1 meter (m) = 100 centimeters (cm)
+1 centimeter (cm) = 10 millimeters (mm)
+Scientific Process and Measurement

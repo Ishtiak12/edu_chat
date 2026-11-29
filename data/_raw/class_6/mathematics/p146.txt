@@ -1,0 +1,22 @@
+Mathematics
+141
+IO. On assumption, draw a parallelogram with two adjacent sides of length
+4 cm and 3 cm. Measure the length of their opposite sides. Also, measure
+the pair of opposite angles. Draw the two diagonals of the parallelogram
+and find the length of the four segments at the point of intersection of
+the diagonals.
+Sample Question
+Multiple Choice Question
+l. In the figure which pair of angles represent the correct pair of alternate
+angles?
+a.
+b.
+ZAMP, ZCNP
+ZBMP, ZBMQ
+c.
+d.
+ZCNP, ZBMQ
+ZBMP, ZDNQ
+c
+In the figure, of A ABC, Z BAC = 1200 and AD L BC
+Answer question 2-3 in the light of the figure.

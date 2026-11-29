@@ -1,0 +1,29 @@
+22
+Math
+Formula : Compound principal C = P (1+
+Compound profit = C— P = P (1+ r)ll — P
+Now, we apply the formula for compound principal in case where the initial
+principal of Tk. 1,000 and profit of 12% were taken at the beginning of the
+discussion about compound principal :
+At the end of 1st year, compound principal = P (1+ r)
+12
+= Tk. 1,000 x 1+
+100
+= Tk. 1,000 x (1 +0.12)
+= Tk. 1,000 x 1.12
+= Tk. 1,120
+At the end of 2nd year, compound principal = P (1+
+12 2
+= Tk. 1,000 x 1+ 100
+= Tk. 1,000 x (1 + 0.12)2
+= Tk. 1,000 x (1.12)2
+= Tk. 1,000 x 1.2544
+= Tk. 1,254.40
+At the end of 3rd year, compound principal = P (1+
+12 3
+= Tk. 1,000 x 1+
+100
+= Tk. 1,000 (1 +0.12)3
+= Tk. 1,000 x (1.12)3
+Tk. 1, OOO x 1.404928
+= Tk. 1,404.93 (approx.)

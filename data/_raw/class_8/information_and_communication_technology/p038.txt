@@ -1,0 +1,30 @@
+Computer Network
+Lesson 14: Satellite and Optical Fibre
+33
+You know that network is not restricted to an organization nor is it limited to a city
+or a country. It has spread out to the whole world which means that, a signal reaches
+any place of the world from another. Ifthe distance is near, it can be sent through the
+electric wires, but when it is necessary to send the signal from one place to the
+farthest comer of the world, satellite or optical fiber is the most effective means.
+The floating Communication Satellite in space
+Satellite
+Satellite orbits round the earth while floating in space. As it moves with the help of
+earths gravity, no fuel or energy is spent to keep it moving in space. The earth makes
+a complete spin on its own axis every 24 hours. Ifthe satellite can be made to orbit
+once every 24 hours, around the earth, from the earth it will appear motionless in the sky.
+This satellite is called geo-stationary satellite. It cannot be placed at just any height.
+It should be placed in a certain orbit at least about 36 thousand kilometers above the
+ground. Once a geo-stationary satellite is sent to space, signals from one coner of
+the world are sent there and the satellite resends it to the other corner. Thus, signals
+can be sent through the radio, telephone, mobile phone and the Internet. When a geo
+stationary satellite was set up in space in 1964, a new era began in the field of
+communication.
+Bangladesh has also sent a satelli e named Bangladesh Satellite 1 on 12 May
+2018 in the space. Bangladesh is fifty seventh among the satellite launching countries
+ofthe world. A new era has dawned with the launching of this satellite.
+There are two kinds of problems in sending information through satellite. As
+the satellite stays far above the earth, high antennas are needed to send signals
+there. The second problem is an unusual one. The signal sent from the earth is a
+wireless signal, and though it moves very fast , it takes some time to cross
+the long distance. That is why, in telephone conversation, the speech is not
+Forma -5, ICT-8

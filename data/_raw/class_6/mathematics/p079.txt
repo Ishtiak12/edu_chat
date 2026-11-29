@@ -1,0 +1,32 @@
+74
+Mathematics
+Since the water level has gone below the initial level, they decided to
+mark them with numbers with minus sign. Accordingly, they marked
+the three steps below zero as
+1, —2, — 3, respectively. After a few
+days, the water level went down by I step and they marked it with
+— 4. Now you can see that, —4 < —3. Similarly, we can say that
+—5<—4.
+Let us again observe the integers which are represented on the number
+line.
+figure-6
+We know that, 7 > 4 and from the number line shown above, we observe
+that 7 is to the right of 4 (fig. 6). Similarly, 4 > 0 means 4 is to the
+right of 0. Now, since 0 is to the right of— 3, 0 > —3. Again, —3 is to
+the right of —8, so —3 > — 8.
+Thus, the number increases as we move to the right and decreases as
+we move to the left.
+, ... and so on.
+Therefore .
+5, 4, 3,-2, -1, o, 1, 2, 3, 4, 5
+Hence, integers can be written as
+successively.
+Activity :
+l. Write -5, 7, 8,
+— 3, — l, 2, 1, 9 according to the order.
+Exercise
+1. Write the opposite of the following in meaning:
+(a) Increase in weight (b) 30 km north
+(c) The market is 8 km to the east of the home
+(d) Loss of Tk. 700
+(e) 100 m above sea level

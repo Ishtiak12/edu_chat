@@ -1,0 +1,23 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 10: Circle
+Lessons: 6
+------------------------------------------------------------
+
+In our day to day life we observe and use some objects which are circular in
+shape. For example, wheel of a car, bangle, clock, button, plate, coin etc. We
+notice that the second's hand of watch goes in a round path. The path traced by
+the tip of second's hand is a circle. We use circular bodies in a variety of ways.
+O
+Wheel
+Clock
+Bangle Button
+At the end of the chapter, the students will be able to—
+develop the concept of circle;
+ex plain the concept of Pi (n) ;
+find the circumference and the area of a circular region and solve
+related problems;
+use theorems related to circle to solve problems and to measure the
+circumference and the area of a circular region with measuring tape;
+measure the area of the outer surface of a cylinder with the help of the
+area of a quadrilateral and a circle.

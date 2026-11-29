@@ -1,0 +1,41 @@
+Computer Oriented Devices
+Lesson 11: Storage Devices
+Hard Disc: Those of you who have used
+computers must have heard of the hard
+disc. It is actually the main device for
+storing information. IBM Company first
+used hard discs to store data in
+mainframes and minicomputers in 1956.
+One of the features of ICT devices is their
+ability to store information. Today's
+computers usually have hard discs with a
+data capacity of 500 GB to 4 terabytes.
+Even the data
+capacity of our
+25
+Hard disc drive
+smartphones is determined in gigabytes. But you will be surprised to hear that
+in 1980, a hard disc with a data capacity of 1 GB was the size of a large
+refrigerator or freezer. And its price was also very high. USD 15,000 or Tk
+had to be spent for each megabyte. It seems like a myth. But this was
+the reality. Today's hard discs can almost fit in the palm of your hand. Usually, a
+hard disc contains several discs called plotters. Plotters are made of aluminum
+alloy or glass or ceramic on which a electromagnetic coating is given. Data is
+stored on this magnetic material. When the hard disk is turned on, these
+plotters start spinning. When the hard disc runs, the plotters spin, and two
+heads, one on each side of the disc, read or write with the spinning. Hard discs
+are very popular due to their data storage capacity. They come in two types.
+One is permanently connected to the computer. The other is separate. This is
+called an external hard disc. It can be connected to any computer or laptop
+through a USB port. As a result, to transfer large amounts of data from one
+place to another, you no longer have to take the entire computer with you, but
+only the external hard disc.
+Solid State Drive (SSD): Those of you who have recently bought a computer or
+have used a computer in the past will know about the Solid-State Drive or SSD.
+SSD is a type of storage device used in computers and laptops. It is different
+from the traditional hard disc drive (HDD), it has no moving parts, making it
+faster and more durable. It uses flash memory to store data, which allows for
+faster access to files and applications. Flash memory is an electronic
+non-volatile storage that can be electrically erased and reprogrammed or
+stored.
+Forma-4, ICT-7

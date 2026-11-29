@@ -1,0 +1,111 @@
+Class: 8
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 1: The Importance of Information & Communication
+Lesson 5: The Application of Information and Communication Technology in Government Activities
+Source PDF pages: 17-20
+------------------------------------------------------------
+
+Government is one of the most important parts ofa state. The government of every
+country tries to create for its citizen employment opportunities that are creative
+and takes measures for poverty
+alleviation. One of the general
+function of the government is to
+enact laws and regulatlöns, and
+implement those properly
+through the different ministries,
+directorates and departments
+and finally representing the
+country properly in the international arena. The government, by imposing taxes
+and custom duties internally and collecting loans and donations from foreign
+countries, implements the agenda. Non-government organisations or professionals
+can be appointed for this purpose, if necessary. The important application of
+information and communication technology is observed almost in all the activities
+of government. Some are mentioned below:
+(a) Publishing Government Circulars: All the notices, tenders, quotations,
+circulars and different types of orders of the government were either hung
+on the notice board of the concerned department or published in the
+newspapers before the innovation of the Internet. So, the general populace
+could not know the rules and regulations and the directives of the
+government. Now people get all the information through websites or
+news/job portals. The official portal of the government of Bangladesh is
+www.bangladesh.gov.bd
+The Importance of Information & Communication Technology
+(b) Enacting laws and regulations or amendments: One of the regular activities
+of the government is to enact new laws and regulations and amend the old
+ones. The concerned department can collect public opinion through the
+Internet. Besides, the segment of the population that is not accustomed to the
+Internet can send opinion through the call centres.
+(c) Communicating Important Events and Informing about Memorable Days: The
+government can send messages regarding any event directly to the people through
+mobile phones. At least about 12 crore people use mobile phones. in bangladesh.
+Any important government announcement can directly be sent to the
+mobile phone users through short message service (SMS).
+(d) Government Service on the Doorstep: The most innovative and tactical
+application of ICT in government activities is to bring the service to the
+doorsteps of the citizens. The essential services to the citizens can be
+imparted through mobile phone, radio, television and the Internet. In the
+developed countries, people get passports, deposit the income taxes, get
+admission into universities, and pay to the government treasury instantly
+from home. In our country, we also get some service very easily.
+Those are as follows:
+e-settlement Records: Previously, people were harassed while collecting
+settlement records of land, but now they can easily collect the records from
+e-service centres established in 64 districts of the country. A person can
+apply online to have the duplicates or settlement records or attested
+copies very easily. Again, while providing the services, the records become
+digitized, so getting information in future becomes easier.
+e-book: An e-book platform has been opened to allow download of all the
+textbooks easily from the website(www.nctb.gov.bd).Ttextbooks of
+different classess and various supplementary books are kept on this website.
+e-permit: The approval of sugar-mill authority to supply sugar cane has
+been digitized, and the farmers get their permit for supply through
+mobile phone. As a result, It has eliminated harassment and ensured
+the supply as well.
+Results of Public Examinations: Now the results of all the public
+examinations are being published online and through mobile phones.
+e-healthcare: Telemedicine service centres have been set up in many
+places of the country to provide healthcare to the people. Besides,
+complaints against the management of government hospitals can be
+lodged with the concerned authority. As a result a positive change is taking
+place in heathcare service.
+Online Income tax Return Submission: The income tax payers can
+assess their income tax and submit the return remotely from home.
+Money Transfer: Money can be transferred instantly from one place to
+another through postal cash card, mobile banking, electronic money
+transfer system, etc. Besides, easy and instant cash transfer is possible
+through the Internet and online banking system.
+Utility Bill Payment: People would face difficulties while paying the
+bills of electricity, water and gas previously, but now they can pay these
+utility bills through mobile phones or online.
+Transport: Now we can easily book train, bus, or air tickets online
+or through mobile phones.
+Online Registration: The automation of the Registrar of Joint Stock
+Company is an example of the standardi zation of government service
+by the application of ICT as is shown below.
+When a firm or company is formed, it should be registered with a government
+entity. The Registrar of Joint Stock Companies and Firms is an office of
+this kind. Once, a disorderly queue, unruly crowds of people, obnoxious treatment
+of the middlemen, etc. were usual, everyday features of the office premises, but
+the total scenario has changed with the application of ICT. Now, requisite
+works are done from the website of the Registrar of Joint Stock Company and
+Firms (www.roc.gov.bd). A comparative study of some function/activities
+in the past and present is presented below:
+Name of Function/Activity Duration (Past)
+Transfer Certificate
+Registration
+Payment of Fees
+Physical presence
+Group Activity:
+Minimum 7 days
+Minimum 30 days
+Queueing up since dawn
+Minimum 6 times
+Duration (Present)
+30 mins
+4 days
+Through Bank Deposit
+None
+Make a list, with your group members, of the government activities in your
+locality which are performed through the application of ICT.
+Vocabulary: SMS, e-settlement record, e-permit, Joint Stock Company.
+The Importance of Information & Communication Technology

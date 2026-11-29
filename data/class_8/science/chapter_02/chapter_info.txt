@@ -1,0 +1,18 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 2: Growth and Heredity of Living Organism
+Lessons: 6
+------------------------------------------------------------
+
+The body of all organisms consists of cells and all cells arise from the division of
+existing cells. Unicellular organisms multiply by cell division. In this way one
+cell divides into two, and two transforms into four. They divide further in the
+same manner and this is how growth of living organisms takes place.
+The cells found in most multicellular organisms originate from the divisions of
+a single cell. The life of a multicellular organism originates from the zygote-the
+union or the fertilization of an egg and a sperm. Cell division is the basis for growth
+and it is needed for both sexual and asexual reproduction.
+At the end of this chapter, we will be able to —
+• explain the types of cell divisions;
+• explain the growth and development of living organism through cell division;
+• explain what role cell division plays to restore genetic trait.

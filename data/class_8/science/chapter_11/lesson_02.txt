@@ -1,0 +1,51 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 11: Light
+Lesson 2: Laws of Refraction of Light  (book: Lesson 2-3)
+Source PDF pages: 120-121
+------------------------------------------------------------
+
+Light rays follow the laws of refraction. First, conduct the follwing experiment.
+Activity: Refraction of light of a glass slab.
+Necessary components: Pins, glass slab, drawing board A
+Methodology: Fix a sheet of white paper on the drawing
+board. Place the glass slab at the center of the white paper and
+draw its boundary line. Now remove the glass slab and draw and
+incident ray AB. Fix two pins P and Q approximately 5 cm
+apart on the line AB. Put back the glass slab in the previous
+position and try to look at the pins P and Q from the opposite
+side of the slab. (Teachers help may be needed). Now, put two
+pins R and S on the opposite side in such a way that if you
+N'
+c
+s
+Fig. 11.2 : Refraction of light
+look from this side all the pins PQRS appear to be in a
+with respect to glass slab.
+strai ht line throu h the slab. Remove the slab and draw the
+line CD through the points marked by the pins R and S. Draw the refracted ray BC, the
+normals MM/ and NN/ as in the figure. Using a protractor draw the incident angle ABN, the
+refracting angle CBN/ , and the emergent angle DCM'
+What observations can you make from the above
+experiment? Here light is entering from rarer
+medium air to the denser medium of glass. From
+the measurement of angles, it is observed that the
+angle of incidence 'i' is greater than the angle of
+refraction 'r' and is equal to the emerging angle 'e'.
+Then you can decide.
+Fig. 11.3: Refraction of light from
+dense medium to rarer medium.
+When a ray of light enters from a rarer medium to a denser medium then it
+bends towards the normal. In this case, the angle of incidence is greater than
+the angle of refraction.
+o When light rays are reflected from one medium (like air) into another
+medium (like glass) and finally emerge out of the original medium, the angle
+of incidence is equal to the angle of emergence.
+The incident ray, the refracted ray and the normal drawn at the incident point
+on the surface separating the two media, all lie in the same plane.
+In addition to this, it is observed from the above experiment that light rays when
+passing from a denser medium to a rarer medium, bend away from the normal.
+In this case, the angle of incidence is smaller than the angle of refraction.
+o When the ray of light is incident along the normal, then the angle of
+incidence, the angle of refraction and the angle of emergence are all zero. In
+this case there is no change in direction of the incident ray.

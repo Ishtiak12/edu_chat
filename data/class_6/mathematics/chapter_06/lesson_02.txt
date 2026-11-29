@@ -1,0 +1,60 @@
+Class: 6
+Book: Mathematics (NCTB 2026, English version)
+Chapter 6: Basic Concepts of Geometry
+Lesson 2: Line, line segment and ray  (book: Section 6.2)
+Source PDF pages: 129-131
+------------------------------------------------------------
+
+Consider two points A and B on a paper. Place the side of a ruler on
+the points and join these two points by a pencil. Then AB represents
+the part ofa straight line or AB is a line segment. If we extend the line
+segment endlessly in both directions, we get the representation of a
+straight line. A straight line has no end points and it has no definite
+length. But a line segment has both definite end points and definite
+length.
+AB is a straight line. A straight line has no width.
+In the diagram, the endless part of the line from A to B is a ray. AB is a ray.
+A ray has no definite length; it has only one end point.
+Line
+A straight line
+end points.
+A straight line
+definite length
+l.
+has
+has
+no
+no
+Straight line AB
+Line segment
+Line segment has definite
+length
+Line segment has two end
+points
+Line segment AB
+125
+Ray
+A ray has no definite
+length
+A ray has only one
+end point
+Ray AB
+Important postulates involving points, lines and planes
+(l) One and only one straight line can be drawn through two points.
+(2) The points lying on the same straight line are called collinear.
+(3) The length of the line segment is the distance between its two
+end points.
+(4) Any point except the end points of a line segment is called
+an interior point of the line segment. If Q is an interior point of
+the line segment PR, PQ + QR = PR.
+(5) In a plane two straight lines can intersect each other at one
+and only one point.
+(6) If two points lie in the same plane, the line joining them lies
+wholly in the plane.
+Activity:
+How many rays are there in the figure?
+2.
+What are the differences among a line, a line segment and a ray?
+Draw and identify a line, a line segment and a ray in a figure.
+3. Draw a box and indicate its planes, line segments and points.
+4. Draw two points in your notebook and join them to make a straight line.

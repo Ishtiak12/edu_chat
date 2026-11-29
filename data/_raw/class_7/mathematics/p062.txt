@@ -1,0 +1,31 @@
+Mathematics
+In general,
+am X an = anl+n
+57
+where m, n are any natural numbers.
+This process is called the exponential law of multiplication.
+(a3)2 xa3 = a
+Again,
+In general,
+(amy = amn
+Distributive law of Multiplication
+We know, + b) = (a + b) + (a b)
+6
+D
+2
+Again we get from the figure,
+Area of the rectangle ABEF
+length x breadth = BE x AB = ax 2
+Again, area of the rectangle ECDF
+Area of the rectangle ABCD
+2
+= 2 x a = 2a
+= length x breadth
+a
+Area of the rectangle ABEF + Area of the rectangle ECDF
+Again, area of the rectangle ABCD
+length x breadth
+= AB x (BE + EC)
+) = ma + mb + mc +
+This rule is called the Distributive law of Multiplication.
+Class-7, Mathematics, Forma-8

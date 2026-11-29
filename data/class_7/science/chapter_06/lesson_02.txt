@@ -1,0 +1,30 @@
+Class: 7
+Book: Science (NCTB 2026, English version)
+Chapter 6: Structure of Matter
+Lesson 2: Smallest Particle Theory  (book: Lesson 3)
+Source PDF pages: 68-68
+------------------------------------------------------------
+
+In the previous lesson, we have seen that, if we continue breaking elements
+and compound, it will turn into small particles. Over the time scientists and
+philosophers proposed different theories on these small particles. During 400
+BC the first theory on small particles of matter was given by a Greek philosopher
+Democritus. According to him, every matter is made of some small indivisible
+particles (which cannot be broken anymore). He called such small particles Atom.
+The word atom came from the Greek word Atomos which means indivisible or
+things that cannot be broken. During that time, two contemporary philosophers
+of Democritus named Plato and Aristotle stood against this theory. According to
+Aristotle, matters are continuous and they have no limit of division. That means,
+if breaking continues, the particles will become smaller and smaller.
+In 1803, John Dalton, an English scientist, gave a theory based on
+the experimented information on small particles of matter. This theory is called
+Dalton's Atomic Theory. According to Dalton-
+l. Elements are made of extremely small particles called atoms.
+2. All the atoms of an element are same. The atoms of an element are
+identical in size, mass and chemical properties.
+3. Atoms of one element are different from other elements. It means,
+atoms of different elements differ in size, mass and other properties.
+4. Compounds are made of more than one element. Atoms of different
+elements combining in simple whole-number ratios form compounds.
+5. In chemical reactions, atoms cannot be created or destroyed. Only
+they are joined with and separated from each other.

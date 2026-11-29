@@ -1,0 +1,60 @@
+10
+Rational and Irrational Numbers
+• For each pair of zeros in the decimal of a number, one zero is to be put
+after decimal point in the square root.
+Example 1. Determine the square root Example 2. Determine the square
+of 26•5225.
+Solution :
+275225
+25
+5•15
+root of 0•002916
+Solution :
+104
+0-002916 0•054
+25
+101
+1025
+1 52
+101
+51 25
+51 25
+0
+The required square root
+416
+416
+0
+0•054
+The required square root = 5 • 15
+Determination of square root in approximate value
+To find the square root correct upto three decimal places, at least 6 digits
+after the decimal are to be taken. If needed, after the last digit, zero is to be
+added to the right as required. It does not change the value of the number.
+Example 3. Determine the square root of Example 4. Determine the square
+9-253 upto three decimal places.
+(approximate)
+3ToToö 3•0418
+Solution :
+9
+604 25 30
+24 16
+6081
+1 14 oo
+60 81
+60828 53 19 00
+48 66 24
+4 52 76
+root of 123 upto three decimal
+places. (approximate)
+Solution: 123. OO OO OO 11.090
+1
+21
+23
+21
+22 09 200 00
+1 98 81
+1 1900
+The required square root 3 •042 (approx.) The required square root = I I •090 (approx.)
+N.B. : In the above square root, the fourth digit after decimal being 8, 1 is
+added with third digit and the required value of square root (upto 3
+decimal places) becomes 3•042.

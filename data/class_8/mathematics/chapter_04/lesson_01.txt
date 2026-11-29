@@ -1,0 +1,313 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 4: Algebraic Formulae and Applications
+Lesson 1: Algebraic Formulae :  (book: Section 4.1)
+Source PDF pages: 53-61
+------------------------------------------------------------
+
+The first four formulae and the corollaries related to them have been elaborately
+discussed in class VII. Here, those are repeated.
+The geometric explanation of (a+ is as follows:
+The area of the whole square = (a + b) x (a + b) = (a +
+= a2 + + + 172
+= a2 -F 2ab +
+Again, the sum of the areas of the parts of the
+= a2 -k ab + ab -k 172
+a
+square
+b
+a
+2
+a
+ab
+a
+b
+ab
+172
+b
+a
+b
+Algebraic Formulae and Applications
+Observe that, the area of the whole square = the sum of the areas of the parts of
+—a2 + 2ab + b
+the square.. (a +
+In class VII, Formulae and corollary, which we have known, are as follows:
+Formula 1. (a+b)2
+= a2 +2ab+b
+In words, the square of the sum of two quantities the square of first quantity +
+2 x first quantity x second quantity + the square of second quantity.
+— a2 —2ab + b
+Formula 2. (a—b)
+In words, the square of the difference of two quantities the square of first
+quantity —2 x first quantity x second quantity + the square of second quantity.
+Formula 3. a2— = (a +b) (a —b)
+In words, the difference of squares of two quantities the sum of two quantities x
+the difference of two quantities.
+Formula 4. (x+a)(x+b) x2 +(a +b) x+ab
+In words, if the first terms of two binomial expressions are the same, their
+product will be equal to the sum of square of the first term, product of the first
+term with the sum of their second terms with their usual signs and product of the
+second two terms with their usual signs. That is, (x + a) (x + b) = x2 + (algebraic
+sum ofa and b) x + (product of a and b ).
+Corollary 1.
+Corollary 2.
+Corollary 3.
+Corollary 4.
+Corollary 5.
+Corollary 6.
+= (a + — 2ab
+= (a — + 2ab
+= (a — + 4ab
+= (a + — 4ab
+2(a2 -k b2) = (a -F -F (a
+4ab = (a + — (a —
+2
+2
+or, ab
+2
+2
+Example 1. Find the square of3x + 5y.
+Solution : (3x + 5y)2 = (3x)2+ 2 x 3x x 5y + (5y)2
+= 9x2+ 30xy + 25y2
+Example 2. Find the square of 25 by applying the formula of square.
+Solution : (25)2
+= (20 + = (20)2+2 x 20 x 5 + (5)2
+= 400+ 200 + 25
+= 625
+Example 3. Find the square of4x — 7y.
+Solution : (4x — 7y)2 = (4x)2 — 2 x 4x x 7y + (7y)2
+= 16x2— 56xy + 49y2
+Example 4. If a + b = 8 and ab = 15 , find the value of a2 + 172 .
+Solution : a2 + (a + — 2ab
+= 15
+= 64 — 30
+= 34
+Example 5. Ifa — b = 7 and ab = 60, find the value of a2 + 172.
+Solution : a2 + (a — + 2ab
+= (7)2+2 x 60
+= 49 + 120
+= 169
+Example 6. If x —y = 3 and xy = 10, find the value of (x +
+Math
+Solution : (x + (x — + 4xy
+= (3)2+4 x IO
+= 9 + 40
+= 49
+Example 7. If a + b = 7 and ab = 10, find the value of (a — b)
+Solution : (a — (a + — 4ab
+= 49 — 40
+Algebraic Formulae and Applications
+Example 8. If x —— = 5 , find the value of
+x
+2
+1
+Solution: x +
+x
+Activity:
+51
+2
+1
+x
+1
+x
+2
+1
+x
+x
+= (5)2 +4
+= 25 +4
+= 29
+l. Find the square of 2a + 5b.
+2. Find the square of4x — 7
+3. Ifa + b = 7 and ab = 9 , find the value of a2 + 172 .
+4. If x —y = 5 and xy = 6, find the value of (x +
+Example 9. Multiply 3p + 4 by 3p — 4 by an appropriate formula.
+Solution : (3p + 4)(3p — 4) = (3p)2— (4)2 [ (a+b)(a—b) = a2—b2]
+= 9p2 — 16
+Example 10. Multiply 5m + 8 by 5m + 9 by an appropriate formula.
+Solution : We know, (x + a)(x + b) = x2 + (a + b)x + ab
+(5m + + 9)
+= (5m)2+ (8 + 9) x 5m +8 x 9
+= 25m2+ 17 x 5m + 72
+= 251712 + 85m + 72
+Example 11. Simplify : (5a — 7b)2 + 2(5a
+Solution : Let, (5a — 7b) = x and 9b — 4a
+— 4a)2
+:. Given expression = x2+ 2xy +
+= (5a - 7b + 9b - 4a)2
+= a2 + + 4172
+Math
+[Substituting the value of x and y ]
+Example 12. Express (x + 6) (x + 4) as the difference of two squares.
+2
+2
+a—b
+Solution : We know, ab —
+2
+2
+2
+x+6—x—4
+2
+2
+2
+2
+u +10
+2
+-12
+2
+2
+2
+Example 13. If x = 4, y = — 8 and z = 5 , what is the value of
+Y) 2 — 20(x z) + 40" z) 2 ?
+Solution : Let, x + y = a and y+ z = b
+Given expression = 25a2— 20ab + 4b2
+= (5a)2-2 x 5a x 2b + (2b)2
+= (5a— 2b)2
+= {5(x+y) —2
+= (5x+ Sy — 2y— 2z)2
+= (5x+ 3y - 2z)2
+[Putting the value of a and b ]
+= (5 x 4 + 3 x (— 8) — 2 x [Putting the value of x, y and z]
+= (20 - 24 - 10)2
+= 196
+Algebraic Formulae and Applications
+Activity : l. Find the product of (5x+ 7y) and (5x- 7y) by an appropriate formula.
+2. Find the product of (x+ IO) and (x- 14) by an appropriate formula.
+3. Express (4x- 3y) (6x+ 5y) as the difference of two squares.
+Geometric explanation of (a + b +
+The area of the whole square
+a
+c
+= a2 + ab + ac + ab + b2+ bc + ca + bc + c
+2
+= a2 + 2011) + 2CIC + 21)C + C2
+(a + b -F = a2 -F -k c2 + 2ab -F 2bC -F 2ca
+Again, the sum of the area of the parts of the square
+= a2 + ab + ac + ab + b2+ bc + ac + bc + c
+2
+= a2 + 2011) + + 21)c + c2
+= a2 + 172 -k C2 -k 2ab + 2bC -k 2ca
+2
+a
+ab
+ac
+a
+b
+ab
+1.2
+bc
+b
+ac a
+bc b
+2
+c
+Observe that, the area of the whole square = the sum of the areas of the
+parts of a square.
+(a + b -F = a2 + b2 -F c2 -k 211b -k 2bC + 2ca
+Example 14. Find the square of2x + 3y + 5z .
+Solution : Let, 2x = a, 3y = b and 5z = c
+Given square of expression = (a + b +
+= a2 -k 172 + C2 -F 2ab + 2bC -F 2ac
+[putting the
+= (2x)2+ (3y)2+ (5z)2+ 2 x 2x x 3y+2x3yx5z + 2 x 2x x 5z
+value of a, b and c]
+= 4x2+ 9y2+ 25? + 12xy + 30yz + 20xz
+3)" 5z)2 = 4x2 + 25z2 12XY' + 30YZ + 20xz
+Example 15. Find the square of 5a — 6b — 7c .
+Solution : (5a — 6b — 7c)
+= {5a- (6b +
+= (5a)2
+-2 x 5a x (6b + 7c)+ (6b + 7c)2
+2 — I OCI (6b + 7 C) + (6b) 2 + 2 X 6b X 7 C + (7 C) 2
+= 25a
+2— 60ab — 70ac + 36b2 + 84bc + 49c2
+= 25a
+= 25a2+ 36B + 498- 60ab + 84bc - 70ac
+Alternative Solution :
+We know, (x + y + = x2 + + z2 + 2xy+ 2yz + 2xz
+Math
+Here, let, 5a = x, — 6b = y and — 7c = z
+(5a - 6b - 7c)2
++ 2 x (Sa) x (-6b) + 2 x (-6b) x (-7c)+2 x 5a x (-7c)
+= 25a2 + 36b2 + 49c2— 60ab + 84bc — 70ac
+Activity : Find the square by appropriate formula :
+1. ax+by+c
+2. 4x+ 5y-7z
+Exercise 4.1
+l. Find the square of the following expressions with the help of formulae :
+(d) ax— by
+(g) 6x2y— 5xy2
+(j) a2x3 — b2y4
+(m) 597
+(p) xy + yz — zx
+(s) 7a2 + 8b2 - 5c2
+(b) 6x+ 3
+(e) x3 + xy
+(k) 108
+(q) 3p + 2q — 5r
+(c) 7p — 2q
+(f) Ila - 12b
+(i) — xyz — abc
+(l) 606
+Algebraic Formulae and Applications
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+Simplify •
+(a) (x + y)2+ 2(x+Y)(x—y) + (x—y)2
+(b) (2a+ 3b)2- 2(2a+ a) + (3b-
+(c) (3x2 + 7y2)2 + 2(3x2 + 7y2) + (3x2
+(d) (8x+y)2— (16x + 2y)(5x+y) + (5x+
+(e) (5x2 — 3x —2)2 + (2 + 5x2— 3x)2 —2(5x2 — 3x — 2)(2 + 5x2 — 3x)
+Find the product by applying formulae:
+(a) (x + 7)(x— 7)
+(c) (xy + yz)(xy yz)
+(g) (6x+ 17)(6x— 13)
+(i) (ax— by + cz)(ax+ by — cz)
+(k)
+(5a+ 2b - 2b + 3c)
+(b) (5x+ 13)(5x— 13)
+(d) (ax + b) (ax— b)
+(f) (ax+ 3) (ax+ 4)
+(h) (a2 + — 1)4)
+(l) (ax+ by + 5) (ax + by + 3)
+If x
+1
+x
+1
+= 6 and c = 3, find the value of 4a2b2— 16ab2c + 16b2c2.
+1
+=3, find the value ofx2 +
+1
+= 4, what is the value of a4+ —4 ?
+a
+a
+If m = 6, n = 7, find the value of
+16(m2 + n2)2+ 56 (m2 + n2) (3m2 — 2n2) + 49 (3m2 — 2n2)2.
+1
+1
+If a——
+= m, show that a +
+a
+a
+1
+1
+Ifx- — -
+x
+1
+If m +
+m
+— 4, prove that
+= 2, prove that
+= 18
+14. The two numbers are a and b. Here a>b.The Sum of two numbers is
+12 and the product is 32.
+A. Multiply with the help of formulae : (2x+3) (2x—7)
+B. Find out the value of 2a2+2b2
+C. Prove that, (a+2b)2-5b2 = 176

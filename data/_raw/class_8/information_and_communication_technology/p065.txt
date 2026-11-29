@@ -1,0 +1,29 @@
+60
+Drawing Bar Diagram
+1
+Information and Communication Technology
+32
+Information presented with bar diagram
+The following process should be followed to draw bar diagram:
+l. Enter data in worksheet;
+2. Select the data to be presented in chart.
+3. Click 'insert' on ribbon, then 'column' in chart option;
+You will learn more details in the Next grade.
+* Variations in the title and menu bar may be observed due to software version.
+l.
+2.
+Sample Questions:
+Which one is the first spreadsheet software invented?
+a. Microsoft Excel
+c. Open Office Calc
+The workbook cannot be used -
+b. VisiCalc
+d. KSpread
+a.
+b.
+c.
+d.
+to prepare the result sheet of school exam;
+to keep the accounts of business;
+to make medical diagnosis;
+to keep scores of a cricket match;

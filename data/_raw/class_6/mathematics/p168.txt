@@ -1,0 +1,33 @@
+Mathematics
+8-4 Median
+163
+Sometimes, decisions made based on the mathematical average (mean) of
+collected data do not match reality. For example, the marks secured by 5
+students are 40, 40, 50, 90, 100. The mean of these marks is 64. But these
+marks do not truly reflect the actual performance of most students. In such
+cases, median is used. Median is the value of the middle of the collected
+data. The median of the given data is 50. If the given data is arranged in
+order (in ascending or descending), the value which divides the data in two
+equal parts is called Median.
+Such as, what is the median of the numbers 10, 9, 12, 6, 15, 7, 8, 14, 13?
+If the number is arranged in order' we
+It is observed that there are in total 9 numbers here and their median
+is IO which is the 5th term in the ascending order.
+9+1
+Hence, median
+th or 5th term.
+2
+number of numbers + I
+Median —
+if the number of data is odd.
+2
+Hence, the term of the middle of arranged order will be median if
+the data is of an odd number.
+Now, what will be the median if the number of data is even? Let us
+observe the following example :
+The numbers 6,4,7,8,5,12,10,11,14,15, if arranged in order to find
+the median, will be 4 5 6 7 8 If the numbers are
+divided in two equal parts, we get,
+In this case, there are 5 numbers in each part. So, what is median ?
+We divide the numbers into two parts for finding the median in the
+following way :

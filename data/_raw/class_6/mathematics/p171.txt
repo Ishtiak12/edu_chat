@@ -1,0 +1,39 @@
+166
+Height
+165
+160
+155
+150
+145
+140
+Mathematics
+x
+0
+2
+4
+6
+8
+10
+12 Student
+Graph
+Example 6. Tandra Chakma has been hospitalised. The following
+line diagram has shown the temperature of one day at an interval
+of 3 hours. What do we understand from the line diagram ?
+1040
+103
+102
+101
+100
+99 0
+98
+x
+ooo 12.00 3.00
+6.00
+9.00
+12.00 Time
+Graph
+Solution : In the graph paper, x-axis represents the time interval
+and y-axis represents the temperature. Five units of graph paper
+along x-axis have been taken to represent the time at an interval
+of 3 hours from 12 at noon to 12 at night and each unit of graph
+paper along y-axis has been taken to represent the temperature.

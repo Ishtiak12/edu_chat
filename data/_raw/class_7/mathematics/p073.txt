@@ -1,0 +1,34 @@
+68
+Activity :
+Multiplication and Division of Algebraic Expressions
+l. Divide 9x4y5 + 12x8y5 + 21x9y6 by 3x3y2
+2. Divide 28a5b6 — 16a6b8 — 20a7b5 by 4a4b3
+4.10 Division of a Polynomial by a Polynomial
+In the case of division of a polynomial by another polynomial, at first both the
+dividend and the divisor are arranged in descending order of the powers of their
+common algebraic symbol. Such as: x2+2x+48x is a polynomial. anchor Writing
+the polynomial in deserding orders of the power of x, we get 2x2+x2-48x+110.
+Now, follow these steps for the division:
+Step to follow:
+• Divide the first term of the dividend by the first term of the divisor.
+This gives the first term of the quotient.
+Multiply the entire divisor by this quotient term.
+Write the result under the dividend, aligning like terms.
+• Subtract this from the dividend.
+The result (difference) becomes the new dividend.
+Repeat the process using the new dividend.
+• Continue this process until all terms have been divided or a remainder is
+left that cannot be divided.
+Example 16. Divide 6x2 + x —2 by 2x —l .
+Solution : Here, both the dividend and the divisor are arranged in descending
+order of the powers of X .
+2x l) 6x2 +x—2(3x+2
+6x2 —3x
+The required quotient is 3X + 2
+Here, 6x2+2x 3x
+The divisor 2x-l multiplying by this
+3x, the product is writen below the
+like terms of the dividend and them
+is subtracted.
+In the case of new dividend 4x-2,
+the same rule is followed.

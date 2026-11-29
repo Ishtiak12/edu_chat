@@ -1,0 +1,33 @@
+24
+Tk.
+or Tk. 6,105.13 (approx.)
+8
+. Compound profit = C —P = P (l +r)2 —P
+= Tk. (6,105.13 - 5,000)
+= Tk. 1,105.13 (approx.)
+Math
+Example 3. A flat owners welfare association deposited the surplus money of
+Tk. 2,00,000 from its service charges in a bank in the fixed deposit scheme on the
+basis of compound profit for six months' interval. If the percentage of profit is
+Tk. 12, how much profit will be credited to the account of the association ? What
+will be the compound principal after one year ?
+Solution : Given, principal P = Tk. 2,00,000
+1
+rate of profit r = 12%, time n = 6 months =
+year
+2
+profit = Tk. I = Prn
+2,000 26 1
+= Tk. 2300;-000 x
+x
+-1-00
+= Tk. 12,000
+profit after 6 months will be Tk. 12,000
+After 6 months compound principal=Tk. (2, 00, 000+12,000) = Tk. 2, 12,000
+12
+1
+Again, profit-principal after 6 months = Tk. 2, 12,000 (1+ — x
+100 2
+= Tk.
+= Tk.
+• • Compound principal after I year will be Tk. 2,24,720.

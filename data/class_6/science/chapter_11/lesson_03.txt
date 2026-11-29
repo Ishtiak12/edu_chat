@@ -1,0 +1,114 @@
+Class: 6
+Book: Science (NCTB 2026, English version)
+Chapter 11: Force and Simple Machines
+Lesson 3: Hammer  (book: Lesson 7)
+Source PDF pages: 119-122
+------------------------------------------------------------
+
+There are generally two ends of a hammer. By one end
+drive a nail into wood and by another end it plucks
+nail out of wood. When nails are plucked by hammar
+force is applied by holding the hammar's handle by
+the hand. Agains a nail is plucked by pressing the
+hammar against the area sorrounding the nail, which
+functions as fulcrum. In this ease the resistance
+against pulling out of the nail functions as weight
+Here as the fulcrum works in the middle, it functions
+as a class I lever.
+Forceps
+Forceps also act as a lever. The end where the hand
+holds the forceps is the force end and the end where
+the substance is grasped acts as the weight or load.
+Here, the pivot remains at the middle; so forceps is
+included in class-I lever. In it the length of the load-
+arm is unchangeable, so the mechanical advantage is
+availed only by changing the length of the force-arm.
+Lessons 8-9: Inclined Plane and Pulley
+Inclined Plane
+Fig. 11.8 : Pincers
+Fig. 11.9 : Hammer
+Fig. 11.10 : Forceps
+Inclined plane is a simple machine, we can lift a heavy body by sliding it rather
+than raising the body vertically. The work can be done quite easily by using an
+inclined plane, incase of ascending a high bridge, the road is made slanting and
+to reach the top floor of a building, the staircases are made inclined instead of
+making them vertical. To raise a body by sliding over an inclined plane, although
+the distance traversed by the body is more but it requires a small amount of force.
+To understand this, we have to know mechanical efficiency. The mechanical
+efficiency of an inclined plane is:
+Force and Simple Machines
+length of the inclined plane
+load (weight)
+mechanical efficiency
+force
+height of the inclined plane
+From this equation, it can be understood that to raise a body over the same height
+the more the length of the inclined plane increases, the more mechanical
+efficiency is availed.
+Have any one of you seen how a can wheel is being changed? At first, one end
+of the car is raised off the ground with the help of a simple machine or
+jack-screw. Then it is done to remove and replace the wheel easily.
+Jack-screw follows the principle of lever and inclined
+plane at the same time. The height of the portion of the
+twisted screw is the height of the inclined plane and the
+distance travelled through the twisted path is the length of
+the inclined plane. Mechanical advantage can be availed
+by increasing the length of the inclined plane. On the other
+hand, the direction in which the force is applied on the
+handle, the load acts in the opposite direction. So by
+increasing the force, as well as changing the direction of
+Fig. 11.11: Jack-screw
+force jack-screw makes a task easier.
+Pulley
+Pulley is one kind of simple machine. There is grooved
+small wheel (dish) from which a rope is hanged from
+two sides. The pulley rotates round an axis-rod which
+is connected to a fixed block . Pulley is generally
+used to lift heavy bodies or to collect water from the
+well.
+Pulley may be static or dynamic. In a static pulley, the
+block remains at rest and only the disc rotates. On the
+other hand in adynamic pulley the block is not at rest,
+it rotates with the rotation of the pulley.
+block
+axis
+Fig. 11.12: Pulley
+Usually for hoisting flags,we use static pulley. In this case,
+only the pulley rotates as soon as the rope is pulled. In this
+case, the flag will be hoisted as high as much the rope is
+pulled down. As a result, although mechanical efficiency is
+not available but the direction of force is changed.
+Fig. 11.13: Pulley to hoist flag
+Lessons 10-11: Wheel-rod Axis
+Wheel-rod axis is one type of simple
+machine. It is originally different
+form of lever. Here, the wheel acts as
+the force-arm and rod-axis act as the
+load-arm. The load is fastened by one
+end ofa rope and the rope is rolled-up
+by rotating the rod-axis.
+Its
+mechanical advantage depends on the
+Force
+ratio of the radius of the wheel to the
+radius of the rod axis. That means, if
+the radius of
+weight
+Fig. 11.14: Wheel and axle
+the wheel is 6 times greater than the radius of the rod-axis, 6 kilogram-weight
+load can be lifted by applying I kilogram-weight force. So, one thing is clear that
+to increase the mechanical efficiency of wheel rod-axis, the radius of its wheels
+needs to be greater. The wheel of motor car, screw driver, etc. work like wheel
+rod-axis.
+Task: To determine the mechanical efficiency of screw driver
+Required instruments: Two screw drivers of
+different size, two screws of the same length, soft
+wood.
+Procedure: At first one of the student drive a screw
+with a narow-handle screw driver. In this case he will
+Fig 11.15 : Screw driver
+rotate the handle for five complete cycles. Similarly
+the relatively big. handled screw driver for five cycles. Have you noticed any
+differences? These differences will tell you what type of screw driver you
+should use to avail the mechanical efficiency of a screw driver.
+Force and Simple Machines

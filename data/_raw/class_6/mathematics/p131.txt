@@ -1,0 +1,37 @@
+126
+Mathematics
+3. Draw a box and indicate its planes, line segments and points.
+4. Draw two points in your notebook and join them to make a straight line.
+6.3 Angles
+In a plane, when two rays meet at a point, an
+angle is formed. The rays are known as the
+sides of the angle and their common point as
+vertex. In the adjoining diagram the rays OP
+and OQ have formed the angle ZPOQ at
+O
+the vertex O.
+Straight angle
+In the adjoining figure, AB is a ray.
+A ray AC is drawn at A opposite to the ray AB.
+The ray AC is called the opposite ray of
+the ray AB. The rays AB and AC have
+formed an angle ZBAC at their common
+end point A. The BAC is called a straight C
+angle. The measure of a straight angle is
+1800.
+The angle formed at the common end point
+of two opposite rays is called a straight
+angle.
+Adjacent angles
+In the adjoining figure two angles Z BAC and
+ZCAD are produced at A. This point A is the
+vertex of both angles. The side AC is common
+to both the angles. The two angles are on
+opposite sides of AC. These angles Z BAC and
+ZCAD are adjacent angles.
+If two angles in a plane have the same vertex
+and lie on opposite sides of their common ray,
+then those two angles are called adjacent
+angles.
+Q
+D

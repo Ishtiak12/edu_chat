@@ -1,0 +1,21 @@
+class 6 Anondo Path: not English text (OCR word score 0.03) - needs Bangla OCR
+class 6 Bangla Grammar and Composition: not English text (OCR word score 0.02) - needs Bangla OCR
+class 6 Charupath: not English text (OCR word score 0.02) - needs Bangla OCR
+class 6 Music: not English text (OCR word score 0.02) - needs Bangla OCR
+class 6 Pali: not English text (OCR word score 0.01) - needs Bangla OCR
+class 6 Sachitra Arabic Path: not English text (OCR word score 0.04) - needs Bangla OCR
+class 6 Sanskrit: not English text (OCR word score 0.02) - needs Bangla OCR
+class 7 Anondo Path: not English text (OCR word score 0.02) - needs Bangla OCR
+class 7 Bangla Grammar and Composition: not English text (OCR word score 0.07) - needs Bangla OCR
+class 7 Music: not English text (OCR word score 0.02) - needs Bangla OCR
+class 7 Pali: not English text (OCR word score 0.03) - needs Bangla OCR
+class 7 Sahaj Arabic Path: not English text (OCR word score 0.07) - needs Bangla OCR
+class 7 Sanskrit: not English text (OCR word score 0.05) - needs Bangla OCR
+class 7 Saptabarna: not English text (OCR word score 0.02) - needs Bangla OCR
+class 8 Anondo Path: not English text (OCR word score 0.02) - needs Bangla OCR
+class 8 Bangla Grammar and Composition: not English text (OCR word score 0.03) - needs Bangla OCR
+class 8 Music: not English text (OCR word score 0.03) - needs Bangla OCR
+class 8 Pali: not English text (OCR word score 0.03) - needs Bangla OCR
+class 8 Sahaj Arabic Path: not English text (OCR word score 0.03) - needs Bangla OCR
+class 8 Sahitya Kanika: not English text (OCR word score 0.01) - needs Bangla OCR
+class 8 Sanskrit: not English text (OCR word score 0.04) - needs Bangla OCR

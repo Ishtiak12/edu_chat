@@ -1,0 +1,30 @@
+Mathematics
+165
+Here, the frequency of repetitions of the numbers 60 is three times, 75
+three times, 78 two times, 80 three times, 85 two times, 90 five
+times, and appearance of the rest is one time. 90 repeats the maximum
+number of times. Hence, the mode of the number is 90.
+Activity :
+Measure the heights in centimetre of all the students of your class
+and arrange them in order and then find the mode.
+Line Diagram
+The importance and use of information and data in day to day
+life has been already discussed. To put the data in tabular form
+has also been discussed. Now, the line diagram of the data will be
+focused for discussion. Line diagrams are widely used to represent data. If
+the data are presented by graph, they become attractive and easy
+to understand. Such as, the runs secured in every over of a cricket
+game are presented in bar diagram for easy observation. Thus, the
+data are presented through different kinds of graphs. Here, only the
+line diagram will be placed for discussion.
+Example 5. The heights (in centimetres) of 6 students reading in class
+VI ofa school are 140, 145, 150, 160, 150, 165. Draw a line diagram
+of these data.
+Solution : Two mutually perpendicular lines are drawn in a graph
+paper. We know that the horizontal line is x-axis and the line
+perpendicular to x-axis is y-axis. They intersect at the point 0. The
+line diagram has been drawn where two units of graph paper along
+x-axis represent student and one unit of graph paper along y-axis
+represents the heights of the students. The heights along y-axis
+have started from 140. The broken line along y-axis represents the
+omitted heights from 0 to 140.

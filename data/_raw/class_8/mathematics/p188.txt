@@ -1,0 +1,27 @@
+Information and Data
+1.
+183
+Example 8. The marks obtained in English by 30 students in annual
+examination are as follows. Find the mode of the data.
+75,65.
+Solution: The data are arranged in ascending order: 35, 40, 40, 60, 65, 65, 65,
+70, 72, 75, 75, 75, 75, 75, 93, 95.
+In presentation of the data, 40 repeats 2 times, 65 repeats 4 times, 75 repeats 5
+times, 80 repeats 8 times and the rest appears once. Hence the mode is 80.
+. Required mode is 80.
+Example 9. Find the mode of the following :
+4, 6, 9, 20, 10, 8, 18, 19, 21, 24, 23, 30.
+Solution : If the data are arranged in ascending order, they are : 4, 6, 8, 9, 10,
+18, 19, 20, 21, 23, 24, 30.
+It is to be noted that no number appears more than once. So, the data don't have
+any mode.
+Exercise 11
+The marks obtained by 25 students in the annual examination are given
+below:
+72,85, 78,84, 78, 74, 77, 79,69, 74, 75,69, 63,
+75, 86, 66, 71.
+(a) Find the arithmetic mean of the marks obtained directly.
+(b) Make the frequency distribution table with 5 as class interval and find
+the arithmetic mean from the table.
+(c) Show the difference between the arithmetic means found in two
+different ways.

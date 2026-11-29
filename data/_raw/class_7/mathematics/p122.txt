@@ -1,0 +1,40 @@
+Mathematics
+117
+In the (b) in the given equation, common factor can directly be cancelled from
+both sides
+Common factors can be cancelled directly from both sides of any equation.
+This is called cancellation law of multiplication.
+Example 2. Solve and verify the correctness : 4y — 5 = 2y — l.
+Solution :
+or,
+or,
+or,
+or,
+4)' — 2 y —l + 5 [by transposing]
+2y = 4
+y = 2 [ cancelling the common factor 2 from both sides]
+Solution : y = 2
+Verification of correctness :
+Putting the value 2 of y in the given equation,
+R.H.S.=
+L.H.S. = R.H.S.
+The solution of the equation is correct.
+(3) Law of cross-multiplication
+x
+Equation
+2
+(a)
+5
+3
+Next step
+5
+x
+_ X 6 [both sides have been
+multiplied by the
+2
+3
+L.C.M. 6 of 2
+denominators and 3]
+In case of (b) in åe equün, we can write,
+Numerator of L.H.S. x Denominator of R.H.S. = Denominator of L.H.S. x Numerator of
+R.H.S. This is called the law of cross-multiplication.

@@ -1,0 +1,46 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 9: Electric Circuits and Current Electricity
+Lesson 3: Resistance  (book: Lesson 4-5)
+Source PDF pages: 100-101
+------------------------------------------------------------
+
+The electric current is produced by the flow of electrons. When there is a differ-
+ence in the potential between two points of a conductor the free electrons are
+subjected to an electric force and electrons move from the low potential to high
+potential. However, during this journey the electrons come into collision with the
+ions in the metallic conductor. As a result, the movement of electrons is hampered
+and consequently the flow of current is also hampered. The property of creating
+obstacle by conductor is resistance. The property of creating obstacle to the flow
+of current is called resistance.
+Ohm's law: The flow of current through a conductor is determined by the
+difference in the voltage between its two ends. The magnitude of the current also
+depends on the dimensions and composition of the conductor and also its
+temperature. At a specific temperature the current flowing through a conductor
+depends only on the potential difference between its two ends. The resistance of
+a conductor is determined by the ratio of the current flowing through it to the
+potential difference between its two ends at a specific temperature. Additionally,
+in the case of some conductors a relationship exists maintains between the
+current flowing through a fixed size conductor and the potential difference
+between its two ends at a definite temperature. The relation between voltage and
+current for a conductor of definite composition was established by George
+Simon Ohm (1789-1854). This is known as Ohm's law. Conductors that follow
+Ohm's formula are called Ohmic Conductors.
+Ohm's law: At a fixed temperature the current flowing through a particular wire
+or conductor is proportional to the voltage difference between the
+two ends of the conductor.
+From Ohm's law, we can see that if the voltage between the two ends of a
+conductor is high, the current flowing through the conductor will be large and if
+the voltage is low, the current will be low (Fig. 9.4).
+x
+volt (V)
+Fig. 9.4: Graphical representation of Ohm's law.
+We can write Ohm's law as I oc V and I ¯
+where I is the current, V is the
+voltage and R is the resistance of the conductor.
+Thus in a particular conductor the current flowing through it is inversely
+proportional to the resistance of the conductor.
+The Unit of Resistance
+The unit of resistance in SI unit is the ohm. Ifthe voltage difference between the
+two ends of a conductor is one volt and the current flowing through it is I ampere,
+the resistance of the conductor will be I ohm.

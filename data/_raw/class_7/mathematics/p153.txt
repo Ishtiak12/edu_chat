@@ -1,0 +1,39 @@
+Triangles
+Theorem 3
+If one angle of any triangle is greater than another, then the side opposite
+the greater angle is greater than the side opposite the smaller angle.
+Particular Enunciation : Let AABC be a
+triangle in which ZABC > ZACB. It is
+required to prove that A C>AB.
+Proof:
+Steps
+(i) If AC is not greater than AB, it must be
+either equal or less than AB i.e.
+AC=AB or (ii) AC < AB.
+(ii) Now if AC = AB then ZABC =ZACB.
+But by hypothesis, LABC > LACB , So this
+is not true.
+(iii) Again, ifAC<AB, then Z ABC <ZACB.
+But, by hypothesis this is also not true.
+.. AC and ACCZAB
+AC > AB
+[Proved]
+Sum of two sides of a triangle
+c
+Justification
+[Base angles of an isosceles
+triangle are equal]
+[The angle opposite to smaller
+side is smaller]
+There is a relation between the sum of the lengths of any two sides with the
+length of the third side. To understand the relationship,do the following group
+activity.
+Activity :
+1. Collect 15 sticks of different lengths. Try to construct a triangle with any
+three of them. Are you successful in all of your attempts? If not, explain.
+2. Draw any three triangles AABC , APQR and AXYZ .
+Q
+x
+(ii)
+z
+(iii)

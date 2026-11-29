@@ -1,0 +1,22 @@
+Class: 7
+Book: Mathematics (NCTB 2026, English version)
+Chapter 5: Algebraic Formulae and Applications
+Lessons: 1
+------------------------------------------------------------
+
+Any general rule or axiom expressed by algebraic symbols is called Algebraic
+formula or simply formula. We use formula in different cases. The first four
+formulae and the method to find the corollaries with the help of four formulae
+have been discussed in this chapter. Besides, finding of the values of algebraic
+expression and factorization by the application of Algebraic formulae and
+corollaries have been presented here. Moreover, concepts regarding dividend,
+divisor, factor, multiplier with the help of algebraic expressions and finding
+H.C.F. and L.C.M. of not more than three algebraic expressions have been
+discussed.
+At the end of this chapter, the students will be able to —
+State and apply algebraic formulae in determining square;
+Determine the values of expressions by applying algebraic formulae and corollaries ;
+Resolve into factors by applying algebraic formulae;
+Explain factors and multipliers;
+Find H.C.F. and L. C. M. of not more than three algebraic expressions
+having numerical coefficients.

@@ -1,0 +1,16 @@
+170
+7.
+8.
+9.
+Congruence and Similarity
+Prove that, the perpendiculars from the end points of the base of an isosceles
+triangle to the opposite sides are equal.
+Prove that, if the perpendiculars from the end points of the base of a triangle
+to the opposite sides are equal, then the triangle is an isosceles triangle.
+In the quadrilateral ABCD, AB = AD and ZB = ZD = I right angle. Prove
+that AABC =AADC.
+10•3 Similarity
+Following are the different sizes of same figure. The shapes of different parts
+are same, but the distance between two similar points are not the same. The
+figures are said to be similar.
+II

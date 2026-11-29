@@ -1,0 +1,59 @@
+48
+Base Form
+shut
+sing
+sit
+sleep
+speak
+spend
+stand
+swim
+ta ke
+teach
+tear
+tell
+think
+throw
+wake
+wear
+win
+write
+Past Simple
+shut
+sang
+sat
+slept
+spoke
+spent
+stood
+swam
+took
+taught
+tore
+told
+thought
+threw
+woke
+wore
+won
+wrote
+English Grammar and Composition
+Past Participle
+shut
+sung
+sat
+slept
+spoken
+spent
+stood
+swum
+taken
+taught
+torn
+told
+thought
+thrown
+woken
+worn
+won
+written

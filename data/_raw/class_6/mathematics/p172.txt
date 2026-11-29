@@ -1,0 +1,43 @@
+The temperature as per time interval has been indicated in the
+graph paper by a dot. The data have been joined by line
+segments, to complete the line diagram. The normal temperature of
+human body is considered to be about 980 F. That is why the
+temperature below 980 along y-axis has been kept omitted.
+It is understood from the line diagram of the temperature that
+the temperature is maximum 1020 F at 3 pm. The temperatures
+remain the same at 9 pm and 12 at night which is 1000F.
+Example 7 : The data of runs of Bangladesh Cricket team in a match
+for each over are given in the following table:
+Over
+1st 2nd 3rd 4th 5th 6th 7th 8th 9th 10th
+Run 8
+10 6
+o
+8
+6
+4
+12
+5
+7
+a. Determine the difference between the highest and the lowest
+runs for each over.
+b. Determine the mean runs by arranging them per over in order
+of their values.
+c. Draw a line diagram of the given data.
+Solution :
+a. The highest run: 12
+and the lowest run: 0
+The difference between the highest and lowest run (12-0)
+b. Arranging the runs per over in ascending order,we get
+o, 4, 5, 6, 6, 7, 8, 8, 10, 12
+The sum of the runs 0+4+5+6+6+7+8+8+10+12
+Mathematics
+= 12
+167
+Mean run per over
+= 66 runs
+Total run
+Total over
+= 6.6
+66
+10

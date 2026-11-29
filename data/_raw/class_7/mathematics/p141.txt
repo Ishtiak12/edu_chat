@@ -1,0 +1,28 @@
+136
+Parallel Straight Lines
+8.4 Angles made by bisect of parallel lines with a transversal
+D
+78 Q
+In the figure above, the straight line EF intersects the lines AB and CD at P
+and Q respectively. The line EF is a transversal of the lines AB and CD. The
+transversal has made a total of eight angles ZI, Z 2, Z 3, Z4, Z 5, Z6 ,
+Z 7 , Z8 with the lines AB and CD. Among the angles
+(a) ZI and Z5 , Z 2 and Z6 , Z 3 and Z 7 , Z4 andZ8 are mutually corresponding
+angles.
+(b) Z 3 and Z6 , Z4 and Z 5 are mutually alternate angles.
+(c) Z 3 , Z4 , Z5 , Z6 are internal angles.
+These alternate angles related to each other; so are the corresponding angles.
+Do the following group activity to find out the relations.
+Activity :
+l. On a ruled sheet of paper draw two parallel lines and a transversal as
+like as the figure below. Identify two pairs of corresponding angles.
+Verify whether each pair of corresponding angles are equal. Are the
+really equal?
+2. Identify two pairs of alternate angles. Verify whether each pair of
+corresponding angles are equal. Are they really equal?
+3. Measure the pair of interior angles on the same side of the transversal.
+Find the sum of the two angles. Compare the sum with the sum done
+by your peers. Is your sum around 1800?
+m
+2
+m

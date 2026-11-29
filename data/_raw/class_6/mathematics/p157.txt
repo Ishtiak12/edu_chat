@@ -1,0 +1,28 @@
+152
+Step 4 Join PQ. Thus, the ray PQ is
+perpendicular to AB.
+7.3 Drawing of Angles
+Construction 6
+Mathematics
+x
+Constructing an angle of a given measure using a protractor
+Suppose, we want an angle of 400. Here are the steps for
+constructing an angle of 400.
+Step 1 Draw AB of any length.
+Step 2 Place the centre of the
+protractor at A and the zero edge
+along AB.
+Step 3 Start with zero near B. Mark
+point C at 400.
+Step 4 Join AC. Then ZBAC is the
+required angle.
+Construction 7
+Constructing a copy of a given angle
+40
+Let an angle ZA is given. We want to make a copy of it. The steps are:
+Step 1 Draw a ray PQ and choose the
+point P on it.
+Step 2 Place the compass at A
+and draw an arc of any radius to cut
+the rays of ZA at B and C.
+Q

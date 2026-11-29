@@ -1,0 +1,46 @@
+80
+Here, the denominator of 1st fraction = x y — xy
+= xy(x2 — y2)
+The denominator of 2nd fraction = xy(a2 —172)
+The denominator of 3rd fraction = m n— mn
+= mn(m2 — n2)
+L.C.M of the denominators = xy(x2 — n2)mn
+x(a2 — — n2)mn
+Therefore,
+x3y — xy3 xy(x2 — — — n2)mn
+a(x2 — n2)mn
+xy(a2 — 172) xy(x2 — — n2)mn
+xym(x2 — —b2)
+and
+xy(x2 — —n2)mn
+m n — mn
+Required fractions are
+x(a2 — n2)mn
+a(x2 —n2)mn
+Math
+and
+xy(x2 —n2)mn ' xy(x2 — — n2)mn
+xym(x2 —b2)
+xy(x2 — — n2)mn
+Activity : Express the fractions with a common denominator :
+x — xy
+and
+xy
+and
+54 Addition of Fractions
+If we want to add two or more fractions, at first, we have to express all fractions
+with a common denominator. By adding all the numerators, we get a new
+fraction of which the numerator is the sum of the numerators of the given
+fractions and the denominator is the L.C.M of the denominators of the given
+fractions.
+For example,
+b
+z
+ayz
+xyz
+bxz
+xyz
+bxy
+xyz
+ayz + bxz + bxy
+xyz

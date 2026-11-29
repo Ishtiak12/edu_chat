@@ -1,0 +1,37 @@
+The Earth and Gravitation
+Lesson 4: Mass and Weight
+73
+In our daily language, we often do not make a clear distinction between mass
+and weight. But in physics the two words mean different entities. For example,
+when we say that the weight of a bag of rice is 50 kg, we actually refer to its
+masses. In this respect the use of the word weight of an object is scientifically
+wrong. But what is the difference between mass and weight?
+Mass: All objects are made of materials. Mass of an object refer to the amount
+of material it contains. This property of the material does not depend on location,
+shape or state of motion, according to Newtonian physics. The mass of the
+objects depends on the number and kind of atoms and the bonds by which the
+object is formed. The international unit of mass is kg. A heavy mass is expressed
+in units of tones. One ton is 1000 kg. Small masses are expressed in units of
+gram. Thus the mass of your pencil is 5 gram. One thousand grams make one
+kilogram (kg). More appropriate meaning of mass comes from Newton's law
+Thus, the mass of an object is the ratio of F and acceleration. Ifthe mass is greater
+it resists the increase of velocity more for the same applied force. Mass is thus
+related to inertia of motion.
+Weight: We know that if a body is thrown upward, it comes back to the earth.
+This is due to the weight of the body, which pulls the object towards the earth. We
+can say the force of gravity causes this downwards pull.
+The force with which the earth attracts an object is called its weight. If only
+gravity acts on an object, and the gravitational acceleration is 'g' at some
+point on earth, then if the mass is 'm', the weight W at that point is W mg.
+The unit of weight is newton. The weight of an object with mass IO kilogram is,
+W= IO x 9.8 newton 98 newton.
+Generally, we can determine the weight of an object by using a spring balance.
+Lesson 5 : The Relation between Mass and Weight
+We know that the amount of material in an object is its mass. It is a constant
+value, which does not change due to change of its location to any height
+above the earth. If an astronaut has a mass 75 kg, it will remain unchanged
+when he is on the surface of the earth or on the surface of the moon or in an
+orbit of the moon or earth. The amount of material that makes up the
+astronaut does not change with position, so his mass stays the same. Since
+the mass of an object is constant, its weight changes due to change in the
+Forma-l()- Science, Class-8

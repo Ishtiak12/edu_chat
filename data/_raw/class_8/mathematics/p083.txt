@@ -1,0 +1,57 @@
+78
+1.
+2.
+3.
+Math
+The L.C.M of the denominators has to be determined.
+The L.C.M has to be divided by the denominator of the fractions.
+The numerator and the denominator of the respective fraction
+has to be multiplied by the obtained quotient.
+For example,
+are three fractions, we have to convert them into the
+fractions with common denominator.
+Here, the denominators of the fractions are y, b and n respectively.
+L.C.M of them is ybn.
+x
+y is the denominator of the first fraction
+If we divide the L.C.M ybn by
+y , the quotient will be bn. Now, we have to multiply both the numerator
+and the denominator of the fraction — by bn .
+x x x bn xbn
+Y Y bn ybn
+a
+Similarly, b is the denominator of the second fraction
+. If we divide
+b
+the L.C.M ybn by b, the quotient will be yn. Now, we have to multiply
+both numerator and denominator of the fraction — by yn.
+a a x yn _ ayn
+b b xyn ybn
+n is the denominator of the third fraction
+If we divide the L.C.M .ybn
+n
+by n , the quotient will be Yb . Now we have to multiply both the numerator
+and the denominator of the fraction — by Yb .
+n
+m m x Yb myb
+n x Yb ybn
+n
+xbn ayn
+myb
+Therefore,
+are respectively the fractions with common
+and
+ybn ' ybn
+Ybn
+denominator of the fractions
+and
+n
+Example 1. Express the following two fractions in the lowest form :
+16a2b3c4y
+(a)
+8a3b2c5x
+a(a2 + 2ab + —b3)
+(b)
+Solution : (a) Given fraction =
+16a2b3c4y
+8a3b2c5x

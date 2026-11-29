@@ -1,0 +1,16 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 3: Measurement
+Lesson 1: Concept of Measurement and Units  (book: Section 3.1)
+Source PDF pages: 34-34
+------------------------------------------------------------
+
+A unit is required in any counting or measurement. The unit for counting, I is the
+first natural number. For measuring length a definite length is chosen to be I
+unit. Similarly, a definite weight is chosen to be a unit which is known as
+the unit of weight. Again, the unit for measuring the volume of liquid is also
+determined in such a way. A square with a side of 1 unit length is taken to be the
+unit of area and is termed as 1 square unit. Similarly, the volume of a cube with
+sides of I unit length is called I cube unit. In all cases, the concept of whole
+measurement is obtained through units. But there are different units in different
+countries for measurement.

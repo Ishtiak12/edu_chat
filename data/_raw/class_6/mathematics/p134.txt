@@ -1,0 +1,32 @@
+Mathematics
+129
+Vertically opposite angles rae formed when two lines
+intersect and they are opposite to each other.
+Two pairs of vertically opposite angles are produced at the point
+of intersection of two straight lines.
+The sides of a pair of vertically opposite angles are two intersecting
+straight lines with the vertex as the point of intersection.
+Observe: Any angle is equal to its vertically opposite angle.
+Activity:
+l. Measure and classify the identified angles
+in the adjacent figure.
+c
+Theorem 1
+D
+a
+o
+c
+b
+The sum of two adjacent angles produced by a ray, when it meets a
+straight line, is equal to two right angles.
+The ray OC meets the straight line AB at O.
+As a result, two adjacent angles LAOC
+and ZCOB are formed. We want to
+prove that ZAOC + ZCOB = 2
+right angles.
+Draw a perpendicular DO on AB.
+Now, ZAOC+ ZCOB= ZAOD+ ZDOC+ZCOB
+=ZAOD + ZDOB
+[Since ZDOC+ ZCOB = ZDOB]
+= 1 straight angle + 1 straight angle = 2 right angles. [Proved]
+Forma-17, Mathematics, Class-6

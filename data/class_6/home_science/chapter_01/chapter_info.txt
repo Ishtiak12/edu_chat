@@ -1,0 +1,7 @@
+Class: 6
+Book: Home Science (NCTB 2026, English version)
+Chapter 1: Preliminary Concepts of Home and Home
+Lessons: 4
+------------------------------------------------------------
+
+Environment

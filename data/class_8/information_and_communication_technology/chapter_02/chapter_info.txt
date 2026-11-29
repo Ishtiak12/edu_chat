@@ -1,0 +1,10 @@
+Class: 8
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 2: Computer Network
+Lessons: 7
+------------------------------------------------------------
+
+At the end of this chapter, we will be able to —
+I. explain the idea of computer network;
+2. explain different network related devices.
+Computer Network

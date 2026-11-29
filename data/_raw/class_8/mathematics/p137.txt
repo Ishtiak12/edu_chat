@@ -1,0 +1,23 @@
+132
+Creative Questions:
+Math
+6.
+7.
+In a hostel, 65% of the students like fish, 55% of the students like
+meat and 40% of the students like both dishes.
+(a) Write the subsets of A = { x: x is an even natural number and x 2 16 }.
+(b) Find out the percentage of students who dislike both dishes.
+(c) Find out the intersection set of the sets of factors of those
+students, who like only one dish.
+The universal set is U = {1,2,3,4,5,6,7). Consider three subsets:,
+B = {x: x is an odd number and 1 x 5 }
+C = {x: x is a prime number and 2 x 6 }
+a) Express P = {3,5,7,11 ) in set-builder notation.
+b) Write all the subsets of set A
+c) Find the complement of (B U C) c
+Short Answer Questions:
+a) If A = {x e N: x is even, 1 x 6}, write all proper subsets of A.
+8.
+b) If U = {1,2,3,4,5,6} and B = {2,4,6), find the complement of BC
+c) Express B = {x e N: x is a prime factor of 24 ) in tabuiar form.
+d) If P = {x: x , a multiple of 6 ) and Q = {x: x , a multiple of 8), find

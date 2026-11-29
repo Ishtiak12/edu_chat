@@ -1,0 +1,46 @@
+Mathematics
+40
+7 A-k-200
+or, the price of 7 notebooks
+1
+25
+= Tk. 280.
+Example 6. 12 persons can complete a task in 9 days. Ifthe work is done at
+the same rate in how many days can 18 persons complete to complete the same
+task?
+Solution : It is to be noted that, if the number of persons is increased, then
+the period of time will be reduced. Again, if the period of time is to be
+reduced, the number of persons will have to be increased.
+Here, the simple ratio of the number of persons is equal to the inverse ratio of
+time
+12:18
+2
+or,
+18
+The required time : 9 days
+Required time
+9 days
+3
+2 xy days 6 days
+or, The required time —
+1
+Proportional division
+Suppose Tk. 500 is to be distributed in the ratio of 3 : 2.
+Here, the sum of antecedent and subsequent of the ratio 3 : 2 —
+The first portion
+and the second portion
+3
+parts of Tk. 500 Tk. 300
+5
+2
+parts of Tk. 500 Tk. 200
+5
+propotional number of that part
+So, quantity of one part = given quantity x
+sum of the antecedent and subsequent quantities
+In the this way a quantity may be divided into various parts.
+To divide a given quantity into various parts of fixed ratio is called
+proportional division.
+Example 7. 20 metres of cloth is to be divided in the ratio 5 : 3 : 2 among
+three siblings Amit, Sumit and Chaitee. What is the quantity of cloth for each ?
+Class-7, Mathematics, Forma-4

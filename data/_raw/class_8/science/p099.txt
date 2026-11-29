@@ -1,0 +1,35 @@
+94
+Science
+metal objects. This flow of electrons continues as long as there is a potential
+difference between the two metals. We refer to the flow of charge as electric
+current. Current flows in metals due to the movement of negatively charged
+electrons.
+Electric Current
+The amount of charge that flows through any
+cross-section of a conductor in a given time is
+called electric current.
+The direction of conventional electric current is
+opposite to the flow of electrons. Unit of
+electric current: The unit of electric current is
+the ampere, usually denoted by the symbol A.
+Fig. 9.1 : Electric circuit
+Electric Potential: The amount of work required to move a single positive
+charge from an infinite distance to a point next to a charged object is called
+electric potential.
+Electric Potential Difference
+Electric potential difference is the amount of work required to move each unit
+of positive charge from one point in an electric field to another. If there is no
+potential difference between two points, no current will flow, and no work will
+be done.
+Lesson 2-3 : Different Types of Current Flow
+There are two types of current flow. (a) Unidirectional current and (b) Alternating
+current.
+(a) Non periodic or unidirectional current (DC): If
+there is no change in the direction of the flow of
+current over time, it is called unidirectional or direct
+current. We get unidirectional current from an electric
+cell or battery.
+Also we can get unidirectional current from a DC
+generator.
+time
+Fig. 9.2: Unidirectional current

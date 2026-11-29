@@ -1,0 +1,41 @@
+Circle
+104 Theorems Related to Circle
+Activity :
+161
+1. In a tracing paper, draw a circle of any radius with the centre at 0. Also
+draw a chord AB other than the diameter. Fold the paper through the point O
+in such a way that the end points of the chord AB coincide. Now, draw the line
+segment OM along the crease which meets the chord at M. Then M is the
+midpoint of the chord. Measure the angles ZOMA and LOMB. Is each of
+them equal to one right angle?
+Theorem 1
+The line segment joining the centre ofa circle to the midpoint of a
+chord other than diameter, is perpendicular to the chord..
+Proposition: Let AB be a chord other than
+diameter of a circle with centre O and O is joined
+to the midpoint M of AB . It is to be proved that
+OM is perpendicular to AB.
+Construction: Join O,A and O,B.
+Proof:
+Ste s
+(1) In AOAM and AOBM,
+and OM OM
+Therefore, AOAM AOBM
+ZOMA=ZOMB
+Justification
+[M is the midpoint of A B]
+[radius of same circle]
+[common side]
+[SSS theorem]
+(2) Since the two angles are equal and make a
+straight angle
+ZOMA = ZOMB = 1 right angle.
+Therefore, OM L AB . Proved
+Activity :
+l. Prove that the perpendicular from the centre of a circle to a chord other tha
+the diameter bisects the chord.
+[Hint : Make the use of congruence of right-angled triangles]
+Corollary 1: The perpendicular bisector of any chord passes through the
+centre of the circle.
+Corollary 2: A straight line cannot intersect a circle in more than two points.
+Forma-21- Mathematics, Class-8

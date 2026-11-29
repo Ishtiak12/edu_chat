@@ -1,0 +1,21 @@
+132
+I. Answer the following questions:
+Mathematics
+Exercise 6.1
+B
+(a) How many line segments can be drawn by the three points? Write
+down their names.
+(b) How many lines can be drawn by the three points? Write down
+their names.
+(c) How many rays can be drawn by the three points? Write down
+their names.
+(d) State a relation among the line segments AB, BC and AC
+2. In the adjoining figure a = ?
+a
+3. Prove that the bisectors of the vertically opposite angles lie on the same
+straight line.
+4. Prove from the adjoining
+figure that
+= 900 .
+x
+x

@@ -1,0 +1,159 @@
+Class: 7
+Book: Science (NCTB 2026, English version)
+Chapter 9: Heat and Temperature
+Lesson 3: Measurement of Temperature  (book: Lesson 3-5)
+Source PDF pages: 106-108
+------------------------------------------------------------
+
+You have seen before that the hot water glass gets hotter gradually if you touch the
+glass after every two minutes. One morning we feel less hot but we feel hotter at noon.
+We can understand by means of the touch anything or with our skin whether the hotness
+is more or less. We understand a bit how much the heat has increased. But temperature
+of an object cannot be determined accurately by means of touch. For correct
+measurement an instrument is used. The name of the instrument used to
+measure temperature is thermometer. Temperature of a human body is
+measured by means of thermometer. Meteorologists use thermometer to
+measure the temperature of air. Constant temperature is kept in industries.
+That's why in industries they also use thermometer to measure the
+temperature.
+You will learn very clearly in the next lessons that when temperature chang-
+es, the volume of liquid increases or decreases. Temperature can be mea-
+sured by the variation of the volume of liquid. Temperature is measured by
+using different liquids such as: mercury, alcohol etc. A description of a
+mercury thermometer is given below:
+Mercury Thermometer
+The type of thermometer that uses mercury as an indicator of temperature is
+called the mercury thermometer. You have certainly seen the thermometer
+which is used to measure fever. It is mercury thermometer. It consists of a
+thick-walled glass tube with a narrow and uniform bore. At one end there is
+a thin walled bulb. The other end is kept open at first. The bulb is filled with
+pure and dry mercury through the open end. The rest of the tube does not
+contain anything except a small amount of mercury vapour. The tube is then Fig: 9.1
+graduated according to a fixed scale for measuring temperature. The bore in
+the tube of the thermometer is extremely narrow. So mercury goes upward to
+a great extent if the temperature of the bulb slightly increases. How much
+temperature increases can be understood by observing the mercury level on
+the scale.
+Do yourself: Determination of fever by using thermometer.
+The normal temperature of human being is 98.40 Fahrenheit. It is called fever when
+temperature goes beyond that. Measure the temperature of five learners of your class
+using clinical thermometer and write down them. Decide from these whether anyone
+feels feverish.
+Measuring Scale of Temperature
+In order to measure anything, the first step is to fix a unit of the thing as a standard for
+measurement. In measuring temperature, two fixed temperatures are considered as
+standard. These are known as the fixed points. One is the freezing point and the other
+is the boiling point.
+The Freezing Point: The temperature at which pure ice melts under normal
+atmospheric pressure is called the freezing point. It is used as the lower constant
+of the thermometer.
+The Boiling Point: The temperature at which pure water boils to vapour under
+normal atmospheric pressure is called boiling point. It is used as the upper
+boiling point in the thermometer.
+The interval between the boiling point and the freezing point is divided into a suitable
+number of equal divisions. The interval which is divided into a suitable number of
+equal divisions gives us different scales based on it. Presently two scales of temperature
+are followed. Two scales are explained below:
+Celsius Scale: The freezing point in this scale is marked 00 and the boiling point is
+marked 1000. The interval between two points is divided into 100 equal divisions. Each
+division is called one degree Celsius (1 0 C). Scientist Celsius invented this scale. It
+was then named Celsius scale after his name. This scale is used for scientific works in
+different countries of the world including Bangladesh. Such as: you listen to weather
+forecast that the maximum temperature of the day was 30
+degree Celsius. As the interval between the two points is
+divided into 100 divisions, it is also called centigrade (
+centi means one hundred and grade means divisions) scale.
+Fahrenheit Scale: In this scale the freezing point is
+marked 32 degree (320) and the boiling point is marked
+212 degree (2120 ). The interval between the two points is
+divided into 180 equal divisions. Each division is called
+one degree Fahrenheit (1 0 F).
+Scientist Fahrenheit invented this scale. It is called
+Fahrenheit Scale after his name. Such as: when you have
+fever, anyone can say that your fever is 101 degree. In
+reality the temperature of your body is 101 degree
+Fahrenheit.
+Relation between Celsius and Fahrenheit
+Scales:
+If you know the temperature in Celsius Scale, it can
+easily be converted into Fahrenheit Scale and vice
+Celsius and Fahrenheit Scale versa. For this, you have
+to know an equation.
+•c
+BOILING POINT •F
+220
+-z 100 —IOOOC-2120F
+210 :
+OF WATER 200
+-i 90
+-E 80
+-E 70
+-é 60
+-é 50
+40
+-é 30
+20
+FREEZING POINT
+-E 10
+— 00-320F
+OF WATER
+-E 10
+-i 20
+30
+190 -
+Iao -
+160
+150 :
+140
+130
+120 ;
+110 ;
+100
+70
+ec
+30
+20
+10
+20
+Fig- 9.2 : Celsius and Fahrenheit Scale
+Heat and temperature
+c
+The equation is
+103
+F-32
+9
+Where, C = the temperature in Celsius Scale,
+F = the temperature in Fahrenheit Scale
+Now let us look at an example.
+Example: A player of the Bangladesh Cricket Team fell sick while playing in Australia.
+An Australian doctor measured his temperature and found it 380C. What was the body
+temperature of that player in Fahrenheit scale?
+Solution :
+We know, C
+5
+Here, C-38
+38
+Therefore,
+5
+or,
+F _ 32
+9
+F-32
+9
+or, F-32= 342/5
+or, F = 68.4+32
+F =100.4
+The body temperature of that player in Fahrenheit scale is 100.40F.
+Work: Take a Celsius Scale and aFahrenheit Scale which are used to measure fever.
+Measure the temperature of your five friends in your class using the Fahrenheit
+Scale. Using the formula transform the measured temperature into Celsius Scale
+and fill up the table given below.
+Name of
+learners
+1.
+2.
+Temperature in
+Fahrenheit Scale
+Temperature in
+Celsius Scale
+Remarks

@@ -1,0 +1,23 @@
+Mathematics
+131
+By perpendicular distance between two parallel lines we mean the
+perpendicular distance from a point on one of the lines to the other.
+Note that only one straight line can be drawn parallel to a given straight
+line through a point not on the line.
+Parallel lines and transversals
+In the figure, two straight lines AB and CD are dissected by a straight line EF
+at points P and Q. The straight line EF is called a transversal of AB and CD.
+The transversal has made eight angles ZI , Z 2 , Z 3 , Z4 , Z5 , Z6 , Z 7 , Z8
+with the lines AB and CD. Among the angles
+(a) ZI and Z5 ,Z2 andZ6 , Z 3 and Z 7 ,Z4 andZ8 are corresponding
+angles,
+(b) Z 3 and Z6 , Z4 andZ5 are alternate angles,
+(c) Z4 , Z6 are interior angles on the right
+(d) Z 3 , Z 5 are interior angles on the left.
+By measuring the corresponding angles with a protractor, we find that they
+are equal. Further measurement show that the alternate interior angles are
+also equal. These are special properties of parallel lines.
+Activity:
+1. Two straight lines AB and CD are parallel. Find the measure
+of the angles a, b, c, d
+b

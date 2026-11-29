@@ -1,0 +1,30 @@
+102
+Creative Questions
+Science
+1. Mr. Haque connected two 880 ohm bulbs in series at a potential difference of
+220 volts in his office. However, he connected one fan and one television in
+parallel.
+a. What is electric current?
+b. What does a 5-ampere fuse mean? Explain.
+c. Calculate the amount of current flowing through the bulbs.
+d. Between the two types of circuit connections mentioned, which one is more
+advantageous? Provide a comparative discussion and give your opinion.
+2. Recently, there have been frequent minor issues in Mr. Kafi's home electrical
+circuit, such as getting shocked when switching on devices and bulbs blowing
+out. When an electrician was called, he used two instruments to test the current
+and voltage and found some faults. He advised the family members to use
+electricity more responsibly.
+a. What is resistance?
+b. What does IO kiloohms mean? Explain.
+c. With the help of a diagram, explain the connection process of the two
+instruments used by the electrician to detect electrical faults.
+d. Analyze the importance of the last sentence in the stimulus in our personal
+and national life.
+Short Answer Questions
+l. What type of electric current is used in households? Explain.
+2. Why does the V-1 graph pass through the origin and form a straight line?
+Explain.
+3. Why does the current decrease when a conductor's resistance increases?
+Explain.
+4. What does it mean if a conductor has I ohm of resistance? Explain.
+5. Why is a parallel circuit used in household wiring? Explain.

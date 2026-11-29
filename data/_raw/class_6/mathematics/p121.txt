@@ -1,0 +1,44 @@
+116
+By the question, 2x + 5 = 17
+..2x+5=17
+Mathematics
+or, 2x + 5 — 5 = 17 —5 [subtracting 5 from both sides]
+or, 2x = 12
+2x 12
+[dividing both sides by 2]
+or,
+2
+2
+or, x = 6
+the number is 6
+Example 7. The sum of two consecutive odd natural numbers is 16. Find
+the numbers.
+Solution : Let the first odd natural number be x . Then the second natural
+number will be x + 2 .
+According to the question,
+x + x + = 16
+or, 2x + 2 = 16
+or, 2x + 2 — 2 = 16 —2 [subtracting 2 from both sides]
+or, 2x = 14
+2 x 14
+[dividing both sides by 2]
+or,
+2
+2
+or,
+The first odd number is 7 and the second odd number is x + 2
+the numbers are 7, 9
+Activity :
+Make a problem similar to example 7 and solve it.
+= 7+2=9.
+Example 8. What number is to be added to the antecedent of the ratio
+2 : 3, so that the ratio will be 5 : I ?
+Solution : Let, x is to be added to the antecedent of the ratio 2 : 3. Then
+the ratio will be (2 + x) : 3 .
+According to the question,
+3
+5
+or,
+3
+x 3 [Multiplying both sides by 3]
+1

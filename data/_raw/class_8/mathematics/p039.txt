@@ -1,0 +1,32 @@
+34
+Math
+The unit of measuring volume of liquid : litre
+Remarks : The weight of I cubic centimetre of pure water at 40 Celsius is I
+gram. Cubic centimetre is abbreviated as cc in English.
+Weight of I litre of pure water is I kilogram
+In metric units, if the unit of any measurement is known, the others can easily be
+derived. If the units of measurement of length are known, the measurement of
+weight and volume of liquid are found by only putting gram or litre in place of
+metre.
+Activity :
+1. Measure the capacity of your water container in c.c and express it in
+cubic inches.
+2. Assume the volume of a pot of an unknown volume given by your
+teacher. Then find the exact volume and estimate the error.
+Example 3. The length of a tank is 3 metres, the breadth is 2 metres and the
+height is 4 metres. How many litres and kilograms of pure water will it contain?
+Solution : The length of the tank = 3 metres, breadth = 2 metres and height = 4 metres
+The volume of the tank (3 x 2 x 4) cubic metres 24 cubic metres
+24000000 cubic cm
+= 24000 litres
+[1000 cubic cm I litre]
+The weight of 1 litre pure water is 1 kilogram
+. The weight of 24000 litres of pure water is 24000 kilogram.
+Therefore, the tank contains 24000 litres of water and its weight is 24000 kilograms.
+3.7 Measurement of Area
+Measurement of area of a rectangle = length x breadth
+Measurement of area of a square = (side)2
+1
+Measurement of area of a triangle =
+x base x height
+2

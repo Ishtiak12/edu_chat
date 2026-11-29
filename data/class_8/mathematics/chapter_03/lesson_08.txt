@@ -1,0 +1,416 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 3: Measurement
+Lesson 8: Volume  (book: Section 3.8)
+Source PDF pages: 42-52
+------------------------------------------------------------
+
+Volume is the cubic measurement of solid
+Volume of rectangular solid = length x breadth x height
+Volume of a solid is determined by expressing length, breadth and height of the
+solid in the same units. The volume of a solid body of I cm length, I cm breadth
+and I cm height is I cubic centimetre.
+Metric Units of Measuring Volume
+1000 cubic centimetres (c.cm)
+1000 cubic deci metres
+I cubic metre
+IO stayor
+I cubic cm. (cc) = I millilitre
+1 cubic decimetre (c.dm.)
+I cubic metre (c.m)
+1 stayor
+I deca stayor
+I litre
+I cubic inch = 16.39 millilitres(app.)
+Relation between Metric and British Systems of Volume
+Math
+I Stayor
+I decastayor
+I cubic feet
+Activity :
+35.3 cubic feet (app.)
+13.08 cubic yards (app.)
+28.67 litres (app.)
+l. Measure the length, the breadth and the height of your most voluminous
+book and find its volume.
+2. Guess the volume of an unknown box specified by your class teacher.
+Then find its exact volume and determine the error.
+Example 7. The length of a box is 2 metres, the breadth is I metre 50 cm and the
+height is I metre. What is the volume of the box?
+length
+Solution :
+breadth
+and height
+Volume of the box
+2 metres 200 cm
+1 metre 50 cm = 150 cm
+I metre = 100 cm
+length x breadth x height
+(200 x 150 x 100) cubic centimetres
+3000000 cubic cm
+3 cubic metres
+Alternative method : length = 2 metres, breadth = 1 metre 50 cm = I — metres
+and height I metre
+Volume of the box length x breadth x height
+3
+cubic metres
+2
+3 cubic metres
+Required volume is 3 cubic metres.
+Measurement
+Example 8. The capacity ofcontaining water of a tank is 8000 litres. The length
+of the tank is 2.56 metres and breadth is 1.25 metres. What is the depth of the tank ?
+Solution : The area of the bottom
+= 2.56 x 1.25 metres
+256 cm x 125 cm
+32000 sq. cm
+The capacity of containing water is 8000 litres or 8000 x 1000 cc [1 litre=1000 cc]
+Therefore, the volume is 8000000 cubic cm
+The depth of the tank = 8000000
+cm = 250 cm
+32000
+— 2.5 metres
+Alternative method
+The area of the bottom of the tank = 2.56 metres x 1.25 metres
+3.2 sq. metres
+The capacity of the tank is 8000 litres or 8000 x 1000 cubic cm
+Volume of the tank = 8000 x 1000 cubic cm = 8 cubic metres [1000000 cc = I cubic m]
+1000000
+Depth of the tank = 8
+metres
+3.2
+— 2.5 metres
+Example 9. The length ofa house is 3 times the breadth. To cover the floor of
+the room by carpet an amount of Tk. 1102.50 is spent at the rate of Tk. 7.50 per
+sq. metre of carpet. Find the length and the breadth of the house.
+Solution : Tk. 7.50 is spent for 1 sq. metre
+Tk. 1
+Tk. 1102.50
+1
+sq. metres
+7.50
+1 x 1102.50
+sq. metres
+7.50
+= 147 sq metres.
+i.e., the area of the room is 147 sq. metres.
+Let, the breadth = x metres
+the length = 3x metres
+Area = (length x breadth) sq. units
+= (3x x x) sq. units = 3x sq. units
+According to the condition
+3x2= 147
+147
+2
+or, x
+3
+or, x2 49
+X = 49 = 7
+Therefore, breadth = 7 metres
+and length = (3 x 7) metres or 21 metres.
+Math
+Example 10. Air is 0.00129 times heavier than water. How many kilograms of
+air are there in the house whose length, breadth and height are 16 metres, 12
+metres and 4 metres respectively?
+Solution : Volume of the house = length x breadth x height
+= 16 metres x 12 metres x 4 metres
+768 cubic metres
+= 768 x 1000000 cubic cm
+768000000 cubic cm
+Air is 0.00129 times heavier than water.
+The weight of 1 cubic cm of air = 0.00129 grams
+So, the quantity of air = 76800000 x 0.00129 gm
+Measurement
+= 990720 gm
+— 990.72 kg
+There is 990.72 kg of air in the house.
+41
+Example 11. There is a 2-metre wide road around the outer side of a garden
+which has the length of 21 metre and the breadth of 15 metres. How much
+money will be spent for planting grass at Tk. 2.75 per sq. metre?
+Solution :
+The length of the garden along with the road 21 m + (2+2) m 25 metres
+The breadth of the garden including the road = 15 m + (2 + 2) m = 19 m
+The area of the garden including the road
+The area of the garden excluding the road
+Area of the road
+The total cost to planting grass
+= (25 x 19) sq. m
+= 475 sq. m
+= (21 x 15) sq. m
+— 315 sq. metres
+(475 — 315) sq. metres
+160 sq. metres
+= Tk. (160 x 2.75)
+= Tk. 440.00
+25 m
+21 m
+Therefore, the total cost for planting grass is Tk. 440.
+Example 12. There are two crosswise roads of breadth 1.5 metres just in the
+middle of a field of length 40 metres and breadth 30 metres. What is the area of
+the two roads?
+Solution : The area of the road along the length = 40 x 1.5 sq. metres
+= 60 sq. metres
+The area of the road along the breadth
+= (30— 1.5) x 1.5 sq. metres
+— 28.5 x 1.5 sq. metres
+40 metres
+1.5 m
+— 42.75 sq. metres
+Therefore, the area of the two roads
+Math
+= (60 + 42.75) sq. metres
+102.75 sq. metres
+Total area of the two roads is 102.75 sq. metres.
+Example 13. An amount of Tk. 7,500 is spent to carpet a room of length 20
+metres. If the breadth of that room is reduced by 4 metres, an amount of Tk.
+6,000 would be spent. What is the breadth of that room?
+Solution : Length of the room is 20 metres. For a decrease of 4 metres in length,
+the area decreases by (20 metre x 4 metres)= 80 sq. metres
+So, for a decrease of 80 sq. metres, the cost reduces by Tk. (7,500 - 6,000) Tk.
+1,500
+Tk. 1,500 is spent for 80 sq. metres
+1
+7, 500
+80
+1,500
+80 x 7,500
+or, 400 sq. metres
+1, 500
+Therefore, the area of the room is 400 sq. metres.
+Area
+Breadth of the room
+Length
+400
+metres
+20
+— 20 metres
+The breadth of the room is 20 metres.
+Example 14. The length of the floor of a house is 4 metres and the breadth is 3.5
+metres. The height of the house is 3 metres and the thickness of the walls is 15
+cm. What is the volume of the four walls?
+Solution : Thickness of the walls is15 cm = 0.15 metres
+According to the figure, the volume of the two walls along the length
+= (4 +2 x 0.15) x 3 x 0.15 x 2 cubic metres = 3.87 cubic metres
+4 metres
+Measurement
+And the volume ofthe two walls along the breadth = 3.5 x 3 x 0.15 x 2 cubic metres
+Total volume of walls
+= 3.15 cubic metres
+= (3.87 + 3.15) cubic metres
+= 7.02 cubic metres
+Required volume is 7.02 cubic metres.
+Example 15. There are 3 doors and 6 windows in a house. Each of the doors is
+2 metres long and 1.25 metres wide and each of the windows is 1.25 metre long
+and I metres wide. How many planks of 5 metres long and 0.60 metres wide
+are required to make the doors and windows?
+Solution : Areas of 3 doors
+= (2 x 1.25) x 3 sq. metres
+= 7.5 sq. metres
+Areas of 6 windows
+(1.25 x 1) x 6 sq. metres = 7.5 sq. metres
+Area of a plank
+= 0.6) sq. metres = 3 sq. metres
+Required numbers of planks = Total area of doors and windows + area of a plank
+= (7.5 + 7.5) +3
+= 15+3
+Example 16.
+A rectangular iron bar is 8.8 cm long, 6 cm wide and 2.5 cm high. The iron
+bar is kept in a pot measuring 15 cm, 6.5 cm, 4cm and the pot is filled with
+water. Iron is 7.5 times heavier than water.
+A. Find out the volume of the water pot.
+B. Find out the weight of the iron bar.
+C. The iron bar is taken out of the fully filled water pot. What will be
+the height of the water in the pot?
+Solution .
+A. Length of the water pot, I
+Width of the water pot, w
+Height of the water pot, h
+Volume of the water pot
+— 15 cm
+= 6.5 cm
+4 cm
+4 ) cubic cm [V
+— 390 cubic cm
+lxwxh]
+B. Length of the iron bar
+Width of the iron bar
+and height
+Volume of the iron bar
+Math
+8.8 cm
+— 6 cm
+— 2.5 cm
+= (8.8x6x2.5) cubic cm
+= 132 cubic cm
+Now, we know that the weight of I cubic c.m.water = I gm
+And given that iron is 7.5 times heavier than water.
+Weight of 1 cubic cm iron rod
+gm
+Weight of 132 cubic cm iron rod = gm
+990 gm
+The weight of the iron bar is 990 gm
+C. Volume of the water pot
+390 cubic cm
+Volume of the iron bar
+= 132 cubic cm
+Hence, the iron rod is taken out of the fully filled pot.
+The volume of the remaining water in the pot
+= (390-132) cubic cm
+258 cubic cm
+Let the height of the remaining water in the pot be x cm
+258
+258
+Or, x
+258
+97.5
+= 2.65 (approx)
+Height of the water remaining in the pot is 2.65 cm (approx).
+1.
+2.
+3.
+Exercise 3
+What is the area of a cube having the sides of 4 cm each?
+A. 16 sq.cm B. 24 sq.cm
+C. 64 sq.cm D. 96 sq.cm
+The circumference of the wheel of a cart is 5m.How many times will the
+wheel move to go a distance of Ikm 500m?
+A. 200
+B.250
+c.300
+D.350
+The length of a pond is 60 metres and the breadth is 40 metres. Ifthe breadth
+of its bank is 3 metres, find the area of the bank.
+Measurement
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+The area ofa rectangle is IO acres and its length is 4 times the breadth. What
+is the length of the rectangle in metres?
+The length of a rectangular house is one and a half time its breadth. If the
+area of the house is 216 sq. metres, what is its perimeter?
+The base of a triangular region is 24 metres and the height is 15 metres
+50 cm. Find its area.
+The length of a rectangle is 48 metres and its breadth is 32 metres 80 cm.
+there is a 3 metres wide road around outside. What is the area of the
+road?
+The length of one side ofa square is 300 metres and around its outside, there
+is a 4 metres roadwide. Find the area of the road.
+The area of a triangular land is 264 sq. metres. Find the height if the base is
+22 metres.
+A reservoir contains 19200 litres of water. Its depth is 2.56 metres and
+its breadth is 2.5 metres. What is its length ?
+Gold is 19.3 times heavier than water. The length of a rectangular gold bar
+is 7.8 cm, the breadth is 6.4 cm and the height is 2.5 cm. What is the weight
+of the gold bar?
+The length of a small box is 15 cm 2.4 mm, the breadth is 7 cm 6.2 mm
+and the height is 5 cm 8 mm. What is the volume of the box in cubic centimetres.
+The length of a rectangular reservoir is 5.5 metres, the breadth is 4 metres
+and the height is 2 metres. If the reservoir is full of water, what is the volume
+of water in litres and its weight in kg?
+The length of a rectangular field is 1.5 times its breadth. An amount of Tk.
+10260 is spent to plant grass at Tk. 1.90 per sq. metres. How much money
+will be spent at Tk. 2.50 per metre to erect a fence around that field?
+An amount of Tk. 7,200 is spent to cover the floor of a room by carpet. An
+amount of Tk. 576 would be saved if the breadth were 3 metres less. What
+is the breadth of the room?
+Around inside a rectangular garden of length 80 metres and breadth 60
+metres, there is a road of breadth 4 metres. How much money will be
+spent to construct that road at Tk. 7.25 per square metre?
+17.
+18.
+Math
+A square open reservoir of depth 2.5 metres contains 28,900 litres of water
+inside. How much money will be spent to put a lead sheet in the innerside
+at Tk. 12 50 per sq. metres?
+The length of the floor of a house is 26 metres and breadth is 20 metres.
+How many mats of length 4 metres and breadth 2.5 metres will be required
+to cover the floor completely? How much money will be spent if the price
+of each mat is Tk. 27.50?
+19. The length ofa book is 25 cm and the breadth is 18 cm. The number of pages
+of the book is 200 and the thickness of each page is 0.1 mm. Find the volume
+of the book.
+20. The length ofa pond is 32 metres, breadth is 20 metres and the depth of water
+of the pond is 3 metres. The pond is being made empty by a water pump
+which can remove 0.1 cubic metres of water per second. How much time
+will be required to make the pond empty?
+21. A solid cube of sides 50 cm is kept in an empty reservoir of length 3 metres,
+breadth 2 metres and height 1 metre. The cube is taken out after filling the
+reservoir with water. What is the depth of water now?
+2
+22. The breadth of a room is — times of its length. The length and height of
+the room are 15 m and 4 m respectively. The floor of the rooms is set with
+stone of the size 50 sq.cm leaving 1m margin in all sides. Air is 0.00129
+times heavier than water.
+A.
+B.
+C.
+Find out the perimeter of the room.
+How many pieces of stone will be needed to cover that floor?
+How much air is their in the room?
+Sample Questions
+Multiple Choice Questions:
+1.
+2.
+In Greek Deca means-
+A. 10 times
+B. 100 times
+C. Tenth
+D. Hundredth
+The area of a rectangular field is IO hectors. What is its value in 'are'-
+A. 2.47
+B. 4.049
+c. 100
+D. 1000
+Measurement
+3. A water tank is filled with water. Its length is 3m, breadth is 2m and height
+is 1m.
+i. The volume of the water tank is 6 cubic meters.
+ii. The weight of the water in the tank is 6 kg.
+iii. The volume of the tank full of water is 6000 litre.
+Which one of the following is correct?
+A. i and ii
+B. i and iii
+C. ii and iii
+D. i, ii and iii
+Answer to the questions 4 & 5 in accordance with the following statement:
+Area of a rectangular garden is 400 sq.m and its breadth is 16 m.
+6. What is the perimeter of the rectangle in metre?
+A. 16
+B. 25
+c. 41
+7. What is the diagonal of the garden in metre?
+D. 82
+D. 41
+A. 29.68
+Creative Question:
+B. 29.86
+c. 32.68
+6. The length of a rectangular plot of land is 80 m. Its breadth is 60 m. In the
+middle of the land a tank with 3 m depth is dug-keeping 4 m wide bank.
+0.1 cubic meter water is emptied by a machine.
+A. Express the depth of the tank in inches.
+B. Find out the area of the bank of the tank.
+C. How much time is required to empty the tank?
+7. The area ofa rectangular school campus is 10 acres. Is length is four times the
+breadth. The size of the inner side of auditorium is 40m x 35m x 10m and the
+thickness of the wall is 15 cm.
+A. What is the area of the campus in hectre?
+B. Find out the length of the boundary wall in metre.
+C. Find out the volume of the 4 walls of the auditorium.
+Short Answer Questions:
+8. (a) Ifthe side of a square is 600 cm, calculate its area in square meters.
+(b) A rectangular room is 4 meters longer than its width and has a perimeter
+of 32 meters. Find the length of the room.
+(c) The water tank at Kabita's house holds 8000 liters of water. Calculate the
+volume of the tank in cubic

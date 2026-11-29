@@ -1,0 +1,36 @@
+Chapter Seven
+Simple Equations
+In class six, we came to know equation and simple equations. We also learnt how
+to form equations from real life problems and to solve it. In this chapter of class
+seven, we shall learn about some laws for the solution of equations and its
+applications. We shall also learn about the formation of equations from real life
+problems and their solution. Besides, elementary concepts about graphs have
+been discussed and the solutions of equations have been shown in graphs in this
+chapter.
+At the end of this chapter, the students will be able to —
+(1)
+(2)
+Explain the laws of transposition, cancellation, cross-multiplication
+and symmetry ;
+Solve equations by applying the laws ;
+Form simple equations and solve them ;
+Explain what a graph ,
+Plot the points by taking the axes of graphs and using suitable units ;
+Solve the equations through graphs.
+Revision of previous lessons
+Commutative law of addition and multiplication
+For any value of a, b; a + b = b + a and ab = ba.
+Distributive law for multiplication :
+For any value of a, b, c
+a(b + c) = ab + ac, (b + c)a = ba + ca.
+Let us observe the equation : x +3 = 7.
+(a) What is the unknown quantity or variable of the equation ?
+(b) What is the operational sign of the equation ?
+(c) Whether the equation is a simple equation or not ?
+(d) What is the root of the equation ?
+We know, the mathematical statement associated with variable, operational sign
+and equality sign is called an equation. Moreover, equations having degree one
+of the variables are called simple equations. Simple equation may have one
+or more variables. Such as, X +3 = 7, 2y — = y +3, 3z — 5 = O,
+4x+3 = x — l, x + 4y —l = 0, 2x — y +1 = x + y etc ; these are simple
+equations.

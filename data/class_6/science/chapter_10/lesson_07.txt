@@ -1,0 +1,34 @@
+Class: 6
+Book: Science (NCTB 2026, English version)
+Chapter 10: Motion
+Lesson 7: Oscillatory or Vibratory Motion  (book: Lesson 8)
+Source PDF pages: 107-107
+------------------------------------------------------------
+
+Task: keep a long plastic scale on one side of a table in such a
+way that some (about half) portion of the scale remains hanging
+outside the table. Now hold the portion of the scale lying on the
+table tightly by one of your hands, so that it can not move but
+remain at rest in a fixed place. Pull the outside portion of the
+scale slightly downward and release it.
+Fig. 10.9 : Vibratory
+motion
+What do you see? The outside portion of the scale is moving up and down
+(figure 10.9). This to and fro periodic motion is called oscillatory or vibratory
+motion.
+Task: Tie a stone at one end of a thread and hang it
+from one side of a table as shown in the figure. Pull
+the stone to a short distance from any side and
+release it gently. The stone will first go back to the
+initial position, from there, it will move to the
+opposite direction. After going to a short distance, it
+will again return to the initial position and will go to
+the direction in which it was pulled. In this way, the Fig. 10.10 : Oscillatory
+motion
+stone will move in both the directions from its initial
+position. This vibration is the to and fro periodic motion of the initial
+position (Fig. IO. IO) This motion of the stone is called oscillatory or vibratory
+motion.
+Hence, vibratory or oscillatory motion is the motion, when an object moves
+equally to and fro from its mean position. The motlön of wall-clock's pendulum
+is oscillatory motion.

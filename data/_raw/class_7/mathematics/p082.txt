@@ -1,0 +1,35 @@
+Mathematics
+Sample Questions
+Multiple Choice Questions:
+77
+1.
+2.
+If x = —l, which one of the following is the value of x + 2x
+For the expression 4x4 — 6x3 + 3x + 14,
+i. Variable: x
+ii. Number of terms: 4
+iii. Coefficient ofx3 is 6
+Which of the following is correct?
+(b) i & iii
+(a) i & ii
+(c) ii & iii
+(d) i, ii & iii
+Answer to the question no. 3 & 4 based on the following information:
+Two Algebraic expressions are x + y and x — {x — (x — y)}
+3. Which of the following is the value of the second expression?
+(b)
+4. Which of the following is the product of the two expressions?
+Creative Question:
+5. A = x2 — XY + Y' , B = x2 + XY Y' and C = x 4 + x 2 Y 2 Y' .
+4
+(a) Determine the quotient when (x 4 — l) is divided by (x2 — l).
+(b) Determine product of A and B
+(c) Determine BC +B2—A
+Short Answer Questions:
+(a) Slinpllfy {— 7x— ( — 3x — 6) + 4}.
+(b) If (x2y — xy2) is divided by xy, then what is the quotient?
+4x3y x (— 5x2y7)
+(c) Simplify :
+(d) For the expression 5x — 2y —z— I enclose the 3rd and 4th terms in the
+first bracket preceded by (—), and then enclose the 2nd term and the
+first bracketed expression in a second bracket preceded by (+).

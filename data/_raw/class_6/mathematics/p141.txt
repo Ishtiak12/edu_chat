@@ -1,0 +1,28 @@
+136
+6.6 Quadrilateral
+Mathematics
+A quadrilateral is a figure enclosed by four line segments. The line segments
+are the sides of the quadrilateral.
+In the adjoining figure, ABCDis a quadrilateral. AB
+BC , CD and DA are four sides of the quadrilateral.
+The four vertices of the quadrilateral are A,B,C and
+D . The angles ZABC, ZBCD, ZCDA and ZDAB
+are four angles. The line segments AC and BD are two
+diagonals of the quadrilateral. We often denote the
+quadrilateral ABCD by O ABCD
+Activity:
+l. On assumption, draw a quadrilateral.
+(a) Measure and note down the lengths of its four sides.
+(b) Measure and note down its four angles. Find the sum of the
+four angles.
+Quadrilaterals are classified by different characteristics.
+Parallelogram
+A parallelogram is a quadrilateral with
+opposite sides being parallel. In the figure, ABCD
+is a parallelogram. Measure and notice that D
+lengths of any two opposite sides are equal:
+AB = CD and BC = AD . Also measure the
+four angles with a protractor to see that
+ZDAB = ZBCD and UBC = ZCDA .
+But the pairs ZDAB , ZBCD and ZABC ,
+ZCDA are vertically opposite angles. So

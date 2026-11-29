@@ -1,0 +1,41 @@
+Safe and Ethical Use of Information and Communication Technology
+41
+Lesson 17: Computer Virus
+Computer virus is a kind of
+Malicious software or malware that
+can be multiplied and transmitted
+from one computer to another. It
+is a common misconception that
+virus includes all kinds of malware
+though spyware and adware do
+not have any power of replication.
+Computer virus damages the system
+in various ways. Reducing of
+speed, hanging or freezing and
+w.JtjC
+VIRUS
+ALERT!
+rebooting are come visible damages. Most of the viruses damage the system
+without the users becoming aware. Some viruses do not damage the system; they
+just draw the attention of the users. A virus called CIH used to become active on
+26 April every year and formatted the hard disk. Now it is inactive
+The History of Virus
+Before writing computer virus programme, in 1949 scientist John Von Newman
+shed light on it. The idea of virus programme came from his concept of
+self-replicating programme. Then it was not called virus. American computer
+scientist Fredrick B Cohen first named this type of programme 'Virus' for its
+replicating nature. A virus programme can make its own copy. In the 70s, at
+ARPANET, the elementary stage of the Internet, a virus called creeper virus was
+detected. Then a software named 'Reaper' was created to kill the creeper virus.
+At that time, viruses were stationary and unable to more from place to place.
+In 1982, a virus called Elk Cloner started spreading from one computer to
+another through floppy dlSk dilve globally. But the devastating
+nature of virus was first exposed by a virus named Brain in 1986. Two
+Pakistani brothers manufactured the programme in Lahore. Since then,
+every year many viruses are created all over the world. Of the harmful viruses
+and malicious software, the following are the most dangerous:
+Brain, Vienna, Jerusalem, Pingpong, Michael Angelo, Dark Avenger, CIH
+Anna Kurnikova, Code Red Worm, Nimda, Daprosy Worm, etc.
+Types of Virus
+Every programme should be able to execute the code and write on memory for
+Forma -6, ICT-8

@@ -1,0 +1,40 @@
+158
+Answer questions 3 & 4 in light with the following figure :
+6cm
+In the figure <A 900
+13cm
+c
+3.
+4.
+5.
+What will be the length of PQ in cm?
+B. 6.5
+What will be the area of A ABC in sq.cm?
+A. 39
+B. 32.5
+c. 30
+a. What type of quadrilateral is PQST? Justify
+your answer.
+b
+b. Show that APRT is a right angled triangle.
+c. Prove that PR2 = PQ2 + QR2 .
+D. 9.5
+D. 15
+R
+Math
+a
+s
+b
+Creative Questions:
+6. In triangle PQR, LP 900, and M and N are the midpoints of PQ and PR
+respectively.
+(a) In a right-angled triangle, if one acute angle is four times the other,
+find the smaller angle.
+b) Prove that PR2 + PQ2 = QR2
+c) Prove that 5RQ2 = 4(RM2 + QN2)
+Short Answer Questions:
+(a) In triangle AABC, AB 15 cm, BC 12 cm, and AC 9 cm. Find LBAC.
+(b) In triangle A ABC, LC = 900, AB = 5 cm, and AC = 4 cm. Find the
+length of BC.
+(c) In a right-angled triangle, if the height is 6 cm and the hypotenuse is
+IO cm, find the length of the base.

@@ -1,0 +1,33 @@
+118
+Math
+7. Of two numbers the sum of thrice of the first and double of the second is 59.
+Again, the difference of the second number from double of the first is 9.
+Find the two numbers.
+8. 5 years ago the ratio of the ages of father and son was 3 : I and after 15 years
+that will be 2 : 1. Find the present age of father and son.
+9. If 5 is added to the numerator of a fraction, it will be 2. Again, if I is
+subtracted from the denominator, it will be l. Find the fraction.
+IO. If the sum and the difference of the numerator and the denominator of a
+proper fraction are 14 and 8 respectively, find the fraction.
+II. If the sum and the difference of two digits ofa two digit number are 10
+and 4 respectively, find the number.
+12. The length ofa rectangle is 25 metre more than the breadth. If the perimeter
+of the rectangle is 150 metre, find the length and the breadth of the rectangle.
+13. A boy bought 15 notebooks and IO pencils at Tk. 300. Again, another boy
+bought same type of 10 note-books and 15 pencils at Tk. 250. Find the
+price of each notebook and each pencil.
+14. A person has Tk. 5,000. He divides that amount between two persons in such
+a way that the first person's share is 4 times than the second one. Find
+the amount of each person.
+15. Solve with the help of graphs :
+a.
+c.
+e.
+b.
+d.
+3x+2y
+2x — 3 y = I
+x + 2 y = —15
+x-y=7
+4 x 4-3 y =
+3x-4y=2

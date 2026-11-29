@@ -1,0 +1,39 @@
+Mathematics
+Activity : Multiply the first expression by the second expression:
+(a) 5a2 + 8102, 4ab
+(b) 3p2q + 6pq3 +10p3q5, 8p3q2
+(c) —2c2d + 3d3c 5cd2, — 7c3d5.
+Polynomial Multiplied by Polynomial
+61
+If a polynomial is to be multiplied by another polynomial, each term
+of the multiplicand is to be multiplied by each term of the multiplier
+separately. The similar terms are written one below another.
+Expressions with sign are added by the rule of addition.
+If there are dissimilar terms, they are written separately and are placed
+in the product.
+Example 8. Multiply 3x + 2 y by x + y .
+Solution : 3x + 2 y
+3x2 + 2xy
+Multiplier
+Multiplying by x
+3xy + 2 y Multiplying by y
+2
+Adding, 3X -F 5XY -F 2 y
+Product
+Explanation :
+2 2xy
+x 3x
+Y 3xy 2 y
+2
+(3x + 2 y) x (x + y)
+=3x2 +5xy+2y .
+2
+2
+The required product is 3x + 5xy + 2 y
+Rules of Multiplication
+At first, we multiply each item of the multiplicand by the first term
+of the multiplier.
+Then multiply each term of the multiplicand by the second term
+of the multiplier. This product should be so written so that the like terms
+of both the product appear one below the other.
+The algebraic sum of the obtained two products is the required product.

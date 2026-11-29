@@ -1,0 +1,65 @@
+Mathematics
+64 Fractions with common denominators
+103
+Fractions with common denominator is also known as the fractions with
+equal denominator. Here, the denominators of the given fractions are to be
+made equal.
+a
+m
+We consider the fractions
+and
+L.C.M. of the denominators 2b and
+2b
+3n
+3n is 6bn.
+Therefore, we are to make the denominators of the two fractions each equal to 6bn
+a
+Here,
+2b
+m
+and
+ax 3n
+6bn + 2b
+2b x 3n
+3an
+6bn
+m x 2b
+6bn + 3n
+31 x 2b
+2bm
+6bn
+= 311]
+= 2b]
+3an
+2bm
+The fractions with common denominator are
+and
+6bn
+6bn
+Rules for expressing the fractions with common denominator
+• Find the L.C.M. of the denominators of the fractions.
+• Divide the L.C.M. by the denominators of each fraction to find the quotient.
+• Multiply the numerator and denominator of the respective fraction by the
+quotient thus obtained.
+Example 4. Express the fractions with common denominator :
+4x' 2x
+2
+2
+Solution : L.C.M. of the denominators 4x and 2x is 4x
+a
+4x
+And
+b
+2
+2x
+ax x
+4xx x
+2x2 x 2
+2
+2b
+• : 4x2 + 2X2 = 2
+2
+4x
+ax 2b
+The fractions with common denominator are
+4x2

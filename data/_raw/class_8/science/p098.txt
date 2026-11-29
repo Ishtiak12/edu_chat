@@ -1,0 +1,29 @@
+Chapter Nine
+Electric Circuits and Current Electricity
+As we know, the electrons are arranged outside the nucleus of the outermost
+atom. The outermost electrons of the atoms in some substances are weakly
+bound to the nucleus. In these materials, electrons can move easily, so they
+are called conductors. Electric current is the flow of electrons. An electric circuit
+is a closed path made of conductive material through which electrons can flow.
+In this circuit, electrical devices and equipment can be connected in two main
+ways: series and parallel connections.
+For current to flow through the components of a circuit, an electric potential
+difference must be created between its two ends.
+E.
+At the end of this chapter, we will be able to—
+explain the concepts of electric potential and potential defference;
+explain the idea of AC and DC flow ;
+explain the use of resistance, fuse and key in an electric circuit ;
+explain the difference between current flow and voltage difference graphically;
+show the difference between current and voltage in series and parallel
+circuits •
+make proper use of ammeter and voltmeter in the measurements of
+current and voltage ;
+be aware and raise awareness in others about the effective use of electricity
+and protection against its wastage.
+Lesson 1: Electric Potential and Electric Current
+According to modern electron theory, every metal contains some free electrons
+that can move freely within the material. When two dissimilar metals are
+connected by wires, the flow of negatively charged electrons from one metal to
+the other depends on a property of the metals known as potential. For this flow
+of electrons to occur, there must be a difference in potential between the two

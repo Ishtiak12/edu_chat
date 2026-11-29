@@ -1,0 +1,65 @@
+Mathematics
+107
+Addition, Subtraction and Simplification of Algebraic Fractions
+Let us observe :
+Arithmetic
+Ifthe whole square region is taken as l,
+then its black coloured part
+Al ebra
+If the whole square region is taken
+as X , then its black coloured part
+2
+2x
+2
+2
+of I —
+4
+4
+Line drawn part —
+of x
+4
+4
+1
+1
+of I
+Line-drawn part
+4
+4
+4
+4
+4
+1
+4
+1
+x
+of x
+4
+4
+2x x
+. Total coloured part
+(Black and line drawn) —
+3
+White part = I —
+4
+4
+:. Total coloured part
+2x + x
+3
+4
+3
+4
+(Black and line drawn) =
+3x
+4
+:. White part = X —
+4
+4x — 3x x
+4
+x
+4
+x
+4
+4
+4
+We observe, the fractions written into above boxes have been made into common
+denominators while addition and subtraction.

@@ -1,0 +1,39 @@
+Measurement
+= 990720 gm
+— 990.72 kg
+There is 990.72 kg of air in the house.
+41
+Example 11. There is a 2-metre wide road around the outer side of a garden
+which has the length of 21 metre and the breadth of 15 metres. How much
+money will be spent for planting grass at Tk. 2.75 per sq. metre?
+Solution :
+The length of the garden along with the road 21 m + (2+2) m 25 metres
+The breadth of the garden including the road = 15 m + (2 + 2) m = 19 m
+The area of the garden including the road
+The area of the garden excluding the road
+Area of the road
+The total cost to planting grass
+= (25 x 19) sq. m
+= 475 sq. m
+= (21 x 15) sq. m
+— 315 sq. metres
+(475 — 315) sq. metres
+160 sq. metres
+= Tk. (160 x 2.75)
+= Tk. 440.00
+25 m
+21 m
+Therefore, the total cost for planting grass is Tk. 440.
+Example 12. There are two crosswise roads of breadth 1.5 metres just in the
+middle of a field of length 40 metres and breadth 30 metres. What is the area of
+the two roads?
+Solution : The area of the road along the length = 40 x 1.5 sq. metres
+= 60 sq. metres
+The area of the road along the breadth
+= (30— 1.5) x 1.5 sq. metres
+— 28.5 x 1.5 sq. metres
+40 metres
+1.5 m
+— 42.75 sq. metres
+Therefore, the area of the two roads
+Forma-6- Mathematics, Class-8

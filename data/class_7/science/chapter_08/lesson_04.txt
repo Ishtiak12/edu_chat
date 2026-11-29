@@ -1,0 +1,16 @@
+Class: 7
+Book: Science (NCTB 2026, English version)
+Chapter 8: About Sound
+Lesson 4: Transmission of Sound Through Liquid and Velocity of Sound.  (book: Lesson 5)
+Source PDF pages: 96-96
+------------------------------------------------------------
+
+We have told before that transmission of sound needs a medium. Sound
+cannot be circulated without medium. Sound Transmits fast through solid, then
+liquid and then gaseous. We will prove it through work:
+Activity: Transmission of sound through liquid.
+Required equipment: A balloon and some water.
+Process: Fill the balloon with water. Give your ear to one side
+of a balloon and scratch the other side of the balloon softly. Are you
+hearing the scratching sound?
+You can hear the scratching sound loudly and clearly. Fig-8.5: Sound through liquid

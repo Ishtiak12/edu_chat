@@ -1,0 +1,41 @@
+150
+7. The length ofa side ofa square is 4 c.m. Construct the square.
+Math
+8. The length ofa side of a rhombus is 3.5 c.m. andoneangle is 750. Construct the rhombus.
+9. The lengths of the adjacent two sides ofa rectangle are 3 c.m. and 4 c.m. respectively.
+Construct the rectangle.
+IO. Two diagonals AC and BD of a quadrilateral ABCD intersect each other at the
+point O in such a way that OA = 4.2 c.m., 0B = 5.8 c.m., OC = 3.7 c.m.,
+OD = 4.5 c.m. and ZAOB = 1000. Construct the quadrilateral ABCD.
+11.
+12.
+13.
+14.
+15.
+The lengths of two adjacent sides of a rectangle are given. Construct the rectangle.
+The length of a diagonal and a side are given. Consfruct the rectangle.
+The length of one side and two diagonals are given. Construct the parallelogram.
+The length of one side and a diagonal are given. Construct the rhombus.
+The lengths of two diagonals are given. Construct the rhombus.
+Sample Questions
+Multiple Choice Questions:
+l.
+2.
+How many independent and unique data are necessary to draw a quadrilateral?
+The length of the adjacent sides of a rectangle are 4 c.m. and 3 c.m.
+i. Half of the perimeter is 7 c.m.
+ii. The length of the diagonal is 5 c.m.
+iii. The area is 12 sq.c.m.
+Which one of the following is correct?
+A. i and ii
+B. i and iii
+C. ii and iii
+D. i, ii and iii
+Answer the questions 3 & 4 in the light of the figure below:
+8 cm
+c
+x
+6 cm
+x
+Figure
+B

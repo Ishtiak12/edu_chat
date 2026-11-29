@@ -1,0 +1,38 @@
+104
+Algebraic Fractions
+Example 5. Reduce the fractions to its common denominator:
+2
+5
+a2 —4' a2 +3a—10
+Solution : Denominator of the first fraction a —4 = (a + 2)(a
+Denominator of the second fraction
+-a +3a-10 = a -2a+5a-10
+a(a — 2) + 5(a — 2)
+= (a — 2)(a + 5)
+L.C.M. of the two fractions
+Now let us express the fractions with common denominators
+-2)
+2
+2
+[Multiplying numerator
+a2 — 4 (a + 2)(a — 2) (a + 2)(a — 2) x (a + 5) and denominator by
+5
+And
+5
+(a2 — + 5)
+[Multiplymg the
+numerator and
+denominator by
+The required fractions are
+(a2 — 4)(a + 5) (a2 — 4)(a + 5)
+Example 6. Reduce the fractions to its common denominator:
+1
+2
+3
+x 2 +3x x2 + 5x+6 x2 —x —12
+Solution: Denominator of the first fraction is = x + 3x = x(x + 3)
+Denominator of the second fraction is x + 5x + 6 = x + 2x + 3x + 6
+Denominator of the third fraction is
+L.C.M. of the three denominators is
+— x 2 —x —12 = x 2 +3x—4x—12
+= x(x + 3) — 4(x + 3) = (x + 3)(x — 4)

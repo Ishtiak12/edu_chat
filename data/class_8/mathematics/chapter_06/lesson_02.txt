@@ -1,0 +1,474 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 6: Simple Simultaneous Equations
+Lesson 2: Method of solution to simple simultaneous equations in two  (book: Section 6.2)
+Source PDF pages: 107-119
+------------------------------------------------------------
+
+variables.
+Here, the following two methods of the solutions to simple simultaneous equations
+in two variables have been discussed.
+(l) Method of substitution
+(2) Method of elimination
+Method of substitution
+Applying this method, we can solve the equations by following the steps below:
+(a) From any equation express one variable in terms of the other variable.
+(b) Substitute the value of the obtained variable in the other equation
+and solve the equation in one variable.
+(c) Put the obtained value in any of the given equations to find the
+value of other variable.
+Example 1. Solve the equations
+Solution : Given equations
+..(1)
+In equation (2) expressing x in terms ify we get
+...(3)
+From (3) putting the value of x in (l) we get , y +3 + y
+or, 2y=7-3
+or, 2y = 4
+or, y=7-3
+Simple Simultaneous Equations
+Here, putting y = 2 in equation (3) we get ,
+x=2+3
+Required solution is (x, y) = (5, 2).
+103
+[Verification : If we put x = 5 and y = 2 in both the equations, L.H.S of
+(l ) is 5+2=7 = R.H.S and L.H.S of(2) 5-2=3 = R.H.S.]
+Example 2. Solve the equations
+2x-y=3
+Solution : Given equations
+..(1)
+From (2) we get y —
+- 2x - 3.........(3)
+Putting the value of y in equation (1) we get, x + 2(2x
+or, x +4 x —6=9
+or, 5 x = 6+9
+or, 5 x = 15
+15
+or, x =
+5
+Now putting the value of x in equation (3 ) we get,
+Required solution : (x, y)
+Example 3 . Solve the equations
+2y+5z
+y-2z --1
+Given equations
+Solution :
+(1)
+2y+5z=16....... ..
+Y—2z =
+-1...
+...(2)
+From equation (2 ) we get, y = 2z —I (3)
+Putting the value of y in equation (1) we get, 2 (2 z
+= 16
+or,
+or, 9 z =
+16 2
+or, 9 z = 18
+18
+or z =
+9
+Here, putting the value of z in (3) we get
+Required solution is (y, z)
+Example 4. Solve the equations
+211 + v 1................................. (3)
+Math
+2
+1
+x
+4
+9
+x
+-1
+Solution : Given equations
+2
+1
+x
+4
+x
+1
+Putting
+x
+9
+--1.
+— u and
+1
+— v, we get
+from (l) and (2)
+411 — 9v
+from (3), we get
+Simple Simultaneous Equations
+Now, we get from (4) and (5)
+— 9 (1—2u) —
+-1
+or, 4u—9+ 18u
+-1
+or, 22u = 9— 1
+8
+4
+22
+11
+c:
+105
+1
+or,
+x
+4
+11
+11
+1
+4
+x
+Putting the value ofu in (5), we get
+4
+v=1-2.
+11
+11-8
+11
+3
+11
+1
+3
+or, —
+11
+11
+3
+1
+11
+Required solution is (x, y) = (
+4
+(2) Method of Elimination
+11
+3
+Applying this method, we can solve the equations by following the steps
+below :
+(a) Multiply both the equations by two such numbers separately so that
+the coefficients of one variable become equal.
+(b) Ifthe coefficients of a variable are of the same or opposite sign, subtract
+or add the equations. The equation after subtraction (or addition) will
+be reduced to an equation of one variable.
+(c) Find the value ofa variable by the methodofsolution to simple equation.
+(d) Put the obtained value of the variable in any one of the given equations
+and find the value of the other variable.
+Putting the value of x in equation (2), we get
+or, 2 y = 4—2
+or Y
+2
+Required solution is (x, y) = (2, l) .
+Example 6. Solve the equations
+X = 14
+7x-3y=5
+Solution : Given equations
+106
+Example 5. Solve the equations
+5x — 4y = 6
+Solution : Given equations
+5x—4y = 6...
+...(2)
+7x-3y ...(2)
+Math
+Here, multiplying equation (1) by I and equation (2) by 2 , we get
+5x—4y = 6...........
+...(3)
+Adding (3) and (4) we get,
+7x=14
+14
+or, x=—-...............
+7
+(4)
+Simple Simultaneous Equations
+Now, multiplying equation (l) by 3 and equation (1) by 4,
+3x -k 12 Y = 42.................(3)
+28x -12y =
+3 lx = 62 (Adding)
+62
+or, x = —
+31
+Now, putting the value of x in equation (l), we get
+2+4 y = 14
+or, = 14 — 2
+or, 4 y = 12
+12
+or, Y ¯
+4
+Required solution is (x, y) = (2, 3)
+Example 7. Solve the following equations :
+5x —3y = 9
+3x—5y = —1
+Solution : Given equations
+5x — 3y = 9.................(1)
+3x — 5y = —l ...............(2)
+107
+we get
+Multiplying equation (l) by 5 and equation (2) by 3 we get
+25x — 15y = 45.................(3)
+9x-15y = (4)
+16x=48
+[by subtracting]
+48
+or, x =
+16
+.x=3
+Putting the value of x in equation (l) we get
+Math
+or,
+or,
+or,
+15
+-3 y = 9-15
+Required solution is (x, y) = (3, 2).
+Example 8. Solve the equations
+Solution :
+Given equations
+(1)
+Multiplying equation (l) by 2 and then adding with equation (2), we get
+2x
+(4)
+2x
+or,
+4x + 5x
+or,
+10
+or,
+Simple Simultaneous Equations
+Putting the value of x
+in equation (l), we get
+9
+1 80
+3
+16
+3
+11. _
+109
+or,
+or,
+or,
+9
+3
+3
+3
+y
+1
+16
+9
+27- 16
+9
+11
+9
+11
+27
+27
+11
+80
+Required solution is (x, y) = (
+9
+27
+Exercise 6.1
+(a) Solve the following by using the method of substitution (1-12) :
+1.
+4.
+a
+a
+y
+b
+y
+b
+1
+1
+1
+1
+5
+6
+1
+6
+2.
+5.
+8.
+7. ax + by = ab
+bx + ay = ab
+1
+3x-2y=O
+17x-7y=13
+ax — by
+bx — ay = ab
+= ab
+2
+a
+2
+b
+3. 3x+2y=10
+x-y=o
+6. x—y=2a
+ax—by = a + b
+9. ax —by = a b
+ax + by —
+12. — +
+1
+1
+1
+b
+1
+a
+(b) Solve the following by using the method of elimination (13-26):
+13. x —y = 4
+16. 3x-2y=5
+2x+3y=12
+19. — —
+22.
+25. —+
+14. 2x+3y=7
+6x-7y=5
+17. 4x-3y=-1
+3x —2y=0
+20. x ¯
+ax — by
+15. + y ¯ 15
+18. 3x-5y
+5x-3y=1
+Math
+—9
+21. — +
+3
+24. — + —
+23. — + —
+26.
+2
+1
+b
+a
+2
+1
+b
+a
+= a—b
+ax—by = a2 + 172
+Formation and solution to simultaneous equations of
+real life problems
+From the conception of simple simultaneous equations, we can solve many
+problems of real life. We use more than one variable in many problems. We can form
+the equations using a separate symbol for each variable. In this case, the number
+of symbols used to form the equations is equal to the number of variables. Then,
+by solving the equations simultaneously, we can determine the values of
+variables.
+If the sum and difference of two numbers are 60 and
+Example 1.
+20 respectively, find both the numbers.
+Simple Simultaneous Equations
+Solution : Let the two numbers be x and y. Where X>Y.
+According to the 1st condition, x + y = 60.....
+...0)
+According to the 2nd condition , x — y = 20...........(2)
+Adding equations (l) and (2), we get
+2x = 80
+80
+= 40
+or x =
+2
+Again, subtracting equation (2) from equation (1) , we get
+2 y = 40
+40
+= 20
+2
+Required two numbers are 40 and 20.
+= - 20)
+111
+Example 2. Faiaj and Ayaj had some jujubes (apple kul). If Faiaj gives IO
+jujubes to Ayaj, the number of jujubes of Ayaj would be thrice the number of
+those of Faiaj. And if Ayaj gives 20 jujubes to Faiaj, the number of jujubes of
+Faiaj would be double the number of those of Ayaj. How many jujubes did each
+of them have?
+Solution : Let, the number of jujube of Faiaj be x and
+the number of jujube of Ayaj be y.
+According to the 1st condition, y + IO
+= 30-10)
+or, y+10=3x-30
+or, 3x-y=10+30
+or, 3x—y = 40...
+According to the 2nd condition, x + 20
+or, x+20=2y-40
+or, x-2y=-40-20
+or, x-2y=-60........ (2)
+Multiplying equation (l) by 2 and then subtracting equation (2) from it, we get
+6x-2y
+x-2y
+- 60
+5x = 140
+140
+= 28
+:.x=
+Putting the value of x in equation (l), we get
+or, — y = 40 — 84
+or, — Y = —44
+Y = 44
+Math
+The number of jujube of Faiaj is 28 and the number of jujube of Ayaj is 44.
+Example 3. 10 years ago the ratio of ages of father and son was 4 : l. After
+10 years the ratio of father and son will be 2 : 1. Find the present age
+of father and son individually.
+Solution : Let, at present father's age is x year and son's age is y year.
+According to the 1st condition, (x —10) : (y — 10) = 4 : 1
+x —10 4
+or,
+y-10 1
+or, x —10 = 4y —40
+x — = — 40
+According to the 2nd condition, (x + 10) •
+x+10 2
+or,
+or, x = -k 20
+or x-2y = 20-10
+. x— 2 y = 10........(ii)
+From equation (l) and (2) we get
+x — 4 y = —30
+10
+— 40
+— 40
+— = 20
+-2
+[by subtracting]
+Putting the value of y in (2), we get,
+or x = O + 40
+.x=50
+At present father's age is 50 years and son's age is 20 years.
+Simple Simultaneous Equations
+Example 4. If 7 is added to the sum of digits of a number of two digits, the
+summation will be thrice the digit of the tens place. But, if we subtract 18 from
+the number, the digits change their position. Find the number.
+Solution : Let x and y be the digits of ones and tens place of the two digit
+number respectively.
+The number is x + 10y.
+According to the 1st condition, x + y + 7 = 3y
+or, x+y—3y = —7
+or, x-2y = ...0)
+According to the 2nd condition, x + 1 Oy — 18 = y + 1 Ox
+or, x +10y—y—10x=18
+or, 9y—9x=18
+or,
+18
+-2
+or,
+9
+y x 2.........(2)
+Adding (l) and (2), we get, — y = —5
+Putting the value of y in equation (1), we get
+Required number is = 3+ 50 = 53
+Example 5. If 7 is added to the numerator of a fraction, the fraction will be
+2 and if we subtract 2 from the denominator, the fraction will be 1. Find the
+fraction.
+x
+Solution : Let the fraction be
+According to the 1st condition,
+x + 7 = 2y
+x -2y = -7...........(1)
+Math
+x
+According to the 2nd condition,
+x = y—2
+From the equations (l) and (2) we get,
+x-2y=-7
+[by subtracting]
+Putting y = 5 in equation (2) we get
+--2
+3
+Required fraction is
+5

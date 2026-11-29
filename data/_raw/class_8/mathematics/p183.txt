@@ -1,0 +1,110 @@
+178
+It is evident from the table that the
+Cumulative frequency = 115 and
+total number of data= 20
+The average of the Cumulative
+30--12
+115
+frequency —
+=5-75
+20
+Hence actual mean
+Estimated mean
++ average of the Cumulative frequency
+25 - 30
+= 30 + 5.75 = 35.75
+20 - 30
+-10=51
+Remark : For convenience and for
+— 12 = 49
+saving time, the subtraction and
+30=-10
+addition between columns can be
+calculated mentally and the result
+= 17
+can be written directly.
+19-30
+Data
+40
+41
+45
+18
+41
+20
+45
+41
+45
+25
+20
+40
+18
+20
+45
+47
+48
+48
+49
+19
+Math
+Cumulative
+frequency
+18
+20-30
+20
+47
+49
+40-30=10
+41 -30=11
+45 -30=15
+41 -30=11
+45 -30=15
+41 -30=11
+45 -30=15
+40-30=10
+18-30= -12
+45 -30=15
+¯ 30
+48-30=18
+48-30=18
+—30=19
+-10
+-10
+-11
+IO
+10+11=21
+21+15=36
+36-12
+24
+24 + II
+= 35
+35-10 = 25
+25 + 15
+= 40
+40 + II
+= 51
+51+15
+= 66
+66-5
+= 61
+61
+51+10
+= 61
+61
+49 — 10
+= 39
+39+15
+= 54
+54 -k 17
+= 71
+71+18
+= 89
+89+ 18
+= 107
+107 + 19 = 126
+126-11=115
+Activity: Based on the above data, considering the estimated mean of the
+data as 35, determine the Arithmetic Mean using short-cut method.
+Arithmetic Mean of Organized Data
+Of the marks obtained in Mathematics by 20 students in example 4, more than
+one student have obtained the same marks. The frequency distribution table of
+the marks obtained is placed below :

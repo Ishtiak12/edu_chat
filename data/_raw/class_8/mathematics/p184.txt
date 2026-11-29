@@ -1,0 +1,71 @@
+Information and Data
+Marks obtained
+18
+19
+20
+25
+40
+41
+45
+47
+48
+49
+Sum of
+Arithmetic Mean
+Frequency
+fli=l,.
+2
+1
+3
+1
+2
+3
+4
+1
+2
+1
+k = IO, n = 20
+715
+20
+179
+36
+19
+60
+25
+80
+123
+180
+47
+96
+49
+Total =715
+Total Frequency
+= 35.75
+Formula 1. Arithmetic Mean (Organized Data) : If frequency of k numbers
+of x x x ...,Xk of n number of data is .11 , L,...fk, arithmetic mean of the data
+x —II
+n
+where n is the total number of frequency
+Example 5. The frequency distribution table of the marks obtained in
+Mathematics by 100 students of a class is as follows. Find the arithmetic mean.
+Class Interval 25-34
+35-44
+Fre uenc
+5
+10
+45—54
+15
+55-64
+20
+65-74
+30
+75-84
+16
+85-94
+4
+Solution : It is not possible to know the individual marks of the students as the
+class interval is given. In this case, it is necessary to find the class mid-value of
+the class
+class higher value + class lower value
+Class mid-value
+2

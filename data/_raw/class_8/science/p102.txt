@@ -1,0 +1,47 @@
+Electric Circuits and Current Electricity
+97
+In the figure, resistance RI and R2, ammeter A and key K are successively
+connected. The ammeter is used to measure the current and it is connected in
+series with the other components of the circuit. If the ammeter terminals are
+marked as + and -, then the positive terminal marked as (+), must be connected
+to the positive terminal of the cell. In this circuit the same current flows through
+all the components of the circuit. However, the potential difference across each
+part may be different.
+b) A Parallel Circuit
+If in a circuit more than one resistance or electrical components are connected in
+such a way that one end of each of them are connected to one common end of a
+battery and the other ends of all the components are connected to the other end
+of the battery. Then such an arrangement forms a parallel circuit. In a parallel
+circuit different currents may flow through the individual components but the
+voltage will be the same between the two terminals of each components.
+In the figure the resistance RI , R2 and the voltmeter are
+- v + parallely connected to each other. A voltmeter is
+used to measure the difference of voltage between the
+two terminals of a resistance. This is why a voltmeter is
+connected to the two terminals in Parallel to a
+resistance. The positive terminal of the voltmeter
+marked + must be connected to the positive end of the
+battery; otherwise you may damage the instrument. Ifyou
+Volt meter
+Bulb
+Bulb
+Cell
+Fig. 9.6: Parallel Circuit
+z
+connect two bulbs in series to a battery, will both bulbs glow the same way as
+when only one bulb is connected to the battery?
+When the bulbs are in series the same current flows in both the bulbs but this
+current is lower than the case when one bulb is connected. As a result, the brightness
+of light will be less when the two bulbs are in series compared to when just
+one bulb is used.
+When the bulbs are connected in series and one of the bulbs is fused, the circuit
+will be broken and the other bulb will go off. In case the two bulbs are connected
+in parallel and one of the bulbs is fused, the circuit will not be broken and other
+bulbs will not go off. Thus in parallel connection we can put off any of the bulbs
+without disturbing the other bulbs. The voltage difference of the terminals of
+each bulb will be the same. That is, each bulb will experience the full voltage of
+the electric cell. As a result, the brightness of both bulbs will be the same. The
+brightness of the bulbs will be same whether they are connected in parallel or
+individually to electric cell. In our domestic uses, it is more convenient to use
+parallel circuits.
+Forma-13- Science, Class-8

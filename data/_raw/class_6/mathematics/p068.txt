@@ -1,0 +1,46 @@
+Mathematics
+2
+A and B together can do
+part ofa piece of work in I day
+63
+15
+1 part(total) „
+Required time is 7— days.
+2
+15
+1+
+days
+or I x
+15
+2
+15
+days or 7 —days
+2
+Example 19. A 5-member family has provision for 20 days with 40 kgs of
+rice. How many days will the same family do with 70 kg of rice ?
+Solution : For a 5-member family
+40 kgs of rice is enough for 20 days
+I kg
+70 kgs of
+Required time is 35 days.
+20
+40
+35
+20 x 70
+days or 35 days
+Example 20 : A contractor made an agreement to complete a 100 km road
+in 20 days. Recruiting 250 labourers, he completed 62.5% construction
+work of the road in 10 days.
+(a) If the first quantity is 62.5% of the second quantity, what will
+be second quantity : first quantity=c::::::::::::::] ?
+(b) If 100 labourers were recruited, how many kilometres of road
+would be constructed in 15 days?
+(c) Show that the work will be finished 4 days ahead of schedule.
+Solution :
+62.50
+a. Here, 62.50% =
+100
+5
+625-0-
+8
+5

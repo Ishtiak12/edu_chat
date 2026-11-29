@@ -1,0 +1,34 @@
+Mathematics
+77
+Let us consider the number of stairs getting on the roof as positive integer,
+the number of stairs going down into the godown as negative integer and
+the number representing ground level as zero.
+Read the following sentences and fill in the blank boxes with integers
+[two are worked out] :
+(a)
+(b)
+(c)
+(d)
+(e)
+(f)
+Going 6 stairs up from the ground
+Going 5 stairs down from the ground floor then going up 7 stairs
+Going 4 stairs down from the ground floor
+Going 2 stairs up from the ground floor and then from there going up
+another 3 stairs
+Going 4 stairs down from the ground floor and then going down from
+there another 2 stairs
+Going 5 stairs down from the grownd floor and then going up 3
+stairs form there •
+going 4 stairs up from the ground floor and then going 8 stairs down from
+there
+Activity
+Draw a number line in a group. Then prepare some questions similar to
+those above and write their answers.
+Exchange the works of one group with those of the other one according
+to your class teacher's advice and then evaluate them.
+Addition of integers with the help of a number line
+(i) Addition of 5 and 3 with the help of a number line (i.e. to find 5+3) :
+First we draw a number line
+-8-7 -6 -5 -4 -3 -2 -1 0 1 2 3 4 5 67 8
+figure-9

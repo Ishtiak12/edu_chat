@@ -1,0 +1,29 @@
+60
+Multiplication and Division of Algebraic Expressions
+Example 5. Multiply 5x y + 7 xy by 5x3y3 .
+Solution : (5x2y +7 xy ) x 5x3y3
+= (5x2y x 5x3y3) + (7 xy x Alternative Method :
+5x2y + 7 xy
+= (5 x 5) x (x 2 x y3)+ 7 x 5 x (x (Y2 xy3)
+x 5x y
+= 25x5y4 +35x4y5
+25x5y4 + 35x4y
+The required product is 25x y + 35x The required product is 25x y + 35x y
+Example 6. Multiply 2a — b 3 + 3abc by a 4b 2
+Solution : (2a3 —b3 + a4b2
+= (2a3 x a4b2) — (1)3 x a4b2) + (3abcx a4b2)
+= 2a7b2 — a4b5 +3a5b3c
+Alternative Method :
+2a3— 173 + 3abc
+x a4b2
+2a7b2 —a4b5 +3a5b3c
+The required product is 2a b —a b 5 +3a b3c .
+Example 7. Multiply —3x2zy3 + 4z3xy2 —5y4x3z2 by
+—6x2y2z .
+Solution : (—3x2zy3 + 4z3xy2 —5y4x3z2)x (—6x2y2z)
+= (—3x2zy3) (—6x2y2z) + (4z3xy2) (—6x2y2z) — (5y4x3z2) x (—6x2y2z)
+= {(—3) x (—6) x x 2 xx2 x y 3 x y 2 xzx z} + {4x xxx x2 x y 2 x Y2 xz3 x z}
+— {5 x x x 3 x x 2 xy x y 2 x z 2 x z}
+= 18x4y5z2 + (—24x3y4z4) — (—30x5y6z3)
+= 18x4y5z2 — 24x3y4z4 + 30x5y6z3
+The required product is 18x y z — 24x y z + 30x y z

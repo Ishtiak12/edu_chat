@@ -1,0 +1,9 @@
+Mathematics
+Short Answer Question
+109
+l. If A=3a2 + axa2 + B = a2 + 2b4 , find the value of A-B.
+2. Add the expressions 5x2 + 3xy -7y2 and 3x2 - 5xy + Y2 then find the
+coefficient xy of the sum.
+3. Ifthe price of one notebook is x taka, one pen is y taka, and one
+pencil is z taka, express in algebraic form the total cost of 3
+notebooks and 5 pens minus the cost of 2 pencils.

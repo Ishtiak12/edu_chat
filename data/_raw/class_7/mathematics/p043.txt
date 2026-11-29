@@ -1,0 +1,55 @@
+38
+Proportion, Profit and Loss
+Example 21. There are there pipes in a cistern. The empty cistern can be filled
+with water by the first and the second pipe in 30 minutes and 20 minutes
+respectivily. The filled cistern can be completely emptied by the third pipe in
+60 minutes.
+(a ) What part of the cistern can be vacated by the third pipe in 1 minute?
+(b) In how many minutes will the cistern be filled if all three pipes are opened?
+(c) When will the first pipe need to be closed so that the cistern is completely
+filled by the first and the second pipe in 18 minutes?
+Solution : (a) The third pipe in 60 minutes can vacate I cistern
+1
+1
+60
+1
+cistern
+Ans : —
+60
+(b) The first pipe in 30 minutes can fill I part
+1
+1
+30
+By the 2nd pipe in 20 minutes, I part is filled
+1
+1
+20
+And, by the 3rd pipe in 60 minutes, I part is vacated
+1
+1
+60
+1
+By opening all there pipes in I minute the part filled ( —+— —
+30 20
+2+3-1
+part
+60
+4
+1
+part
+part
+15
+part is filled in 1 minute
+1
+) part
+60
+Therefore ,
+1
+Ans :
+15
+1
+= (lx
+15
+1
+15 minutes
+minutes

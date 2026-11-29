@@ -1,0 +1,38 @@
+54
+Example 15. Find the square of 5a — 6b — 7c .
+2
+Solution : (5a — 6b — 7c)
+= {5a- (6b +
+= (5a)2
+-2 x 5a x (6b + 7c)+ (6b + 7c)2
+2 — I OCI (6b + 7 C) + (6b) 2 + 2 X 6b X 7 C + (7 C) 2
+= 25a
+2— 60ab — 70ac + 36b2 + 84bc + 49c2
+= 25a
+= 25a2+ 36B + 498- 60ab + 84bc - 70ac
+Alternative Solution :
+We know, (x + y + = x2 + + z2 + 2xy+ 2yz + 2xz
+Math
+Here, let, 5a = x, — 6b = y and — 7c = z
+(5a - 6b - 7c)2
++ 2 x (Sa) x (-6b) + 2 x (-6b) x (-7c)+2 x 5a x (-7c)
+= 25a2 + 36b2 + 49c2— 60ab + 84bc — 70ac
+Activity : Find the square by appropriate formula :
+1. ax+by+c
+2. 4x+ 5y-7z
+Exercise 4.1
+l. Find the square of the following expressions with the help of formulae :
+(d) ax— by
+(g) 6x2y— 5xy2
+(j) a2x3 — b2y4
+(m) 597
+(p) xy + yz — zx
+(s) 7a2 + 8b2 - 5c2
+(b) 6x+ 3
+(e) x3 + xy
+(k) 108
+(q) 3p + 2q — 5r
+(c) 7p — 2q
+(f) Ila - 12b
+(i) — xyz — abc
+(l) 606

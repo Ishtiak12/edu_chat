@@ -1,0 +1,28 @@
+148
+Step 2 Place a ruler with one of its edges
+along AB. Hold this firmly.
+Step 3 Place a set-square with one of its
+edges along the already aligned edge of the
+ruler in such way that the right-angled corner
+is in contact with the ruler. Slide the set-square
+along the edge of ruler until its right-angled
+corner coincides with P.
+Step 4 Hold the set-square firmly in this
+position. Draw PQ along the other edge of
+the set-square. Then PQ is perpendicular to
+AB. That is, PQL AB.
+Mathematics
+Observe: The symbol L is used to denote a perpendicular.
+Activity
+l. With a ruler and a set-square, draw a perpendicular to a line
+segment through a point on it. Verify with a protractor that the
+perpendicular line really passes through the mark of 900.
+Method 2
+(Ruler and compass method)
+The drawing of a perpendicular can be achieved through the 'ruler-
+compass' construction as follows :
+Step 1 Given a point P is on a line
+Step 2 With P as the centre and with
+convenient radius, construct an arc
+intersecting the line at two points A
+and B.

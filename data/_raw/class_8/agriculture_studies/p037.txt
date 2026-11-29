@@ -1,0 +1,116 @@
+32
+Agriculture Studies
+the following crop rotation mentioned in the chart below. In the crop rotation
+schedule, we can observe that the cropping pattern which was followed in the
+first year is the same in case of the closing of fourth year or at the beginning
+of fifth year.
+Year
+First
+year
+Second
+year
+Third
+year
+Fourth
+year
+Rabi
+Plot -1
+Rabi: Boro
+Kharif -1:
+Jute/broadcasting
+aus
+Kharif -2: Fallow
+Rabi: Cauliflower,
+cabbage, radish,
+tomato
+Kharif -1: Maize
+Kharif -2: Egg
+plant
+Rabi: Potato
+Kharif -1: Black
+gram
+Kharif -2:
+Transplanted
+aman
+Rabi:
+Mustard/wheat
+Kharif -1: Mung
+bean
+Kharif -2:
+Transplanted aman
+Plot-2
+Rabi:
+Mustard/wheat
+Kharif -1: Mung
+bean
+Kharif -2:
+Transplanted ama
+Rabi: Boro
+Kharif -1: Jute/
+broadcasting
+Kharif -2: Fallow
+Rabi:
+Cauliflower,
+cabbage, radish,
+tomato
+K harif -1: Maize
+Kharif -2: Egg plant
+Rabi: Potato
+Kharif -1: Black
+gram
+Kharif -2:
+Transplanted
+aman
+Plot-3
+Rabi: Potato
+Kharif -1: Black
+gram
+Kharif -2:
+Transplanted
+aman
+Rabi:
+Mustard/wheat
+Kharif -1: Mung
+bean
+Kharif -2:
+Transplanted aman
+Rabi: Boro
+Kharif -1:
+Jute/broadcasting
+aus
+Kharif -2: Fallow
+Rabi: Boro
+Kharif -1: Jute/
+broadcasting
+Kharif -2: Egg
+plant
+Kharif-I
+Plot -4
+Rabi: Cauliflower,
+cabbage, radish,
+tomato
+Kharif -1: Maize
+Kharif -2: Egg
+plant
+Rabi: Potato
+Kharif -1: Black
+gram
+Kharif -2:
+Transplanted
+aman
+Rabi:
+Mustard/wheat
+Kharif -1: Mung
+bean
+Kharif -2:
+Transplanted aman
+Rabi: Cauliflower,
+cabbage, radish,
+tomato
+Kharif -2:
+Transplanted
+aman
+Fig.
+/ ///ßauuuum
+-Vilillfiliilililli
+Crop rotation practice

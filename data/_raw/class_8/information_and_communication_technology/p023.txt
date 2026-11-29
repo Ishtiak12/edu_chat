@@ -1,0 +1,42 @@
+18
+Information and Communication Technology
+smaller than the image
+of
+that
+computer
+instantly comes to our
+mind. Small micro
+controller, FPGA (Field
+Programmable Gate
+Array), PLA
+(Programmable Logic
+Array), etc. that work as
+computers have been
+invented. By installing
+these devices into the
+machines, they can be
+made automatic and the entire
+research is made easier.
+As network can be used
+in practical research, the scientists need not stay physically in the laboratory.
+They can control the whole process of research remotely. This process is a part of
+virtual laboratory which can be used for practical research and experiments
+similar to a real laboratory. The example of such virtual laboratory is
+www.softpedia.com. Along side traditional computers used for experiment and
+research, sometimes, the scientists use powerful specialised computers.
+Group Activity:
+What will you do with 10 nail size computers if given to you? Write in details.
+Vocabulary: Micro controller, FPGA, PLA.
+l.
+2.
+Sample Questions:
+Which invention has created facilities for doing official works from home ?
+a. Computer
+b. The Internet
+c. Mobile phone
+d. Optical fibre
+Which one of the following is not a website for outsourcing?
+a. www.upwork.com
+c. www.guru.com
+b. www.elance.com
+d. www.bikroy.com

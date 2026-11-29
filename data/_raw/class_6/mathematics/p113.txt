@@ -1,0 +1,26 @@
+108
+3.
+Mathematics
+(i) Two terms 5ax2 and — 7x2a are similar.
+(ii) There are 4 terms in the algebraic expression 3x2 + 2x + y — 5x .
+(iii) If a = 2 and b =3, the value of4a — b will be 5.
+Which one is correct on the basis of above information ?
+(a) i & ii
+(c) i & iii
+(b) ii & iii
+(d) i, ii & iii
+4. 9x2 , 8x2 , 5 y 2 are three algebraic expressions. Then -
+(l) What is the sum of the numerical coefficients of three expressions ?
+(a) 13
+(c) 17
+(b) 14
+(d) 22
+(2) What is the index of the product of the first two expressions ?
+(a) 72
+Creative Question
+(b) 17
+Given three algebraic expressions:
+Oxy
+(a) How many terms are there in expression A?
+(b) Find the sum of A, B, and C.
+(c) Given x=2,y=l, calculate the value of 2A-B-C.

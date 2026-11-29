@@ -1,0 +1,39 @@
+122
+Simple Equations
+Ahona has got 83 marks in English and 93 marks in Mathematics.
+1
+Example 8. Jamil bought some pens from a shop. From those pens, he gave
+1
+of those to his brother. 5 more pens were left
+of the pens to his sister and
+with him. How many pens did he buy ?
+Solution : Let, Jamil bought x pens.
+1
+1
+x
+x
+of x or —
+pens to his sister and
+of x or
+pens to his
+He gave
+ä
+2
+brother.
+By the condition of the problem, x
+or, x—
+6x —3x — 2x
+3
+[In L.H.S., L.C.M. of denominators 2 and 3 is 6]
+or,
+6
+x
+or,
+6
+or, x = 5 x 6 [by cross-multiplication]
+or, x = 30
+Jamil bought 30 pens.
+Example 9. A bus started from Gabtoli with the speed of 25 km per hour
+reached Aricha. Again, started from Aricha with the speed of 30 km per
+hour returned to Gabtoli. It took 5— hours in total for its plying between the
+two places. What is the distance between Gabtoli and Aricha ?

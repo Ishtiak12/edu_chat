@@ -1,0 +1,29 @@
+Chapter Three
+Integers
+The ancient people used stones, sticks etc. to nurture animals and keep
+track of food items. Since accounting with these materials was difficult,
+various symbols were needed to write the numbers counted. It was from
+there that the counting of numbers through symbols began and the present
+number system developed. All numbers can be written using the digits 0 to
+9. In this chapter we will get the concept of negative integers. At the same
+time, we will discuss the process of placing integers on a number line,
+comparing them, and adding and subtracting.
+At the end of the chapter, the students will be able to—
+explain the characteristics of integers.
+identify integers.
+show integers on number line and compare small integers with
+large ones.
+add and subtract signed numbers and represent those on number lines.
+Concept of Negative Integers
+Toma and Salma are playing a game using a number strip which is
+marked from 0 to 25 at equal intervals. As per the rule of the game.
+To begin with, each of them placed a token at the zero mark. Two
+coloured dice, one is red and the other is blue, are placed in a bag and
+are taken out by them one by one. Ifthe dice is red in colour, the token
+is moved rightward as per the number shown on throwing this dice. If
+it is leftward, the token is moved as per the number shown when this
+dice is thrown. The dice is put back into the bag after each move so
+that both of them have equal chance of getting either dice. Then what
+will happen to the token when the drawn dice is blue ?
+Toma and Salma then finish the game after placing a similar blue
+number strip to the left of the previous one in the opposite direction.

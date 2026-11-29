@@ -1,0 +1,20 @@
+38
+Information and Communication Technology
+possible measures are taken to keep the network running. The large storehouses
+of information are called 'Data centres'. Measures are taken to protect these from
+malfunction, damage by fire, earthquake, and criminal attack.
+A different kind of insecurity is spreading in the Internet at an alarming rate,
+about which most of us do not have a clear idea. Nowadays, we rely on the Internet
+for all kinds of information, but not all of it is reliable. Somebody either
+knowingly or unknowingly confuses people by giving misinformation. There
+are numerous instances of propagating wrong information for political gain. So,
+we should verity the content before accepting any information as genuine from
+the Internet.
+.6
+Einstein and Zillard are seen in the photograph on the left, but the head of scientist Satyan
+Bose has been superimposed on that of Zillard on the right. This doctored photo is found in
+the Internet. If people do not know of the genuine picture, they could easily be misled.
+Group Activity
+Imaging what kind of catastrophe will befall on earth if network fails.
+Desribe the situation.
+Vocabulary: Firewall, Hacking, Hacker, captcha.

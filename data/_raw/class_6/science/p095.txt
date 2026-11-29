@@ -1,0 +1,33 @@
+90
+Science
+roof. Now move the torch to throw the light on the mirror at an angle. You will
+see that when the angles are changing, the position the lights falling on the
+mirror are also changing their directions.
+The angle created by the light falling on a mirror with the normal is called the
+angle of incidence. It the angle created by the light reftecting back from the
+mirror with the normal is called angle of reflection. It was found from the
+experiment that the angle of incidence is equal to the angle of reflection. That is,
+Angle of incidence = Angle of reflection.
+incidence ray
+angle of
+incidence
+normal
+reflected ray
+angle of
+reflection
+Fig: 9.7 Incidance and reflection angle
+Lesson 8: Formation of Image by Mirror
+We know that, we the objcet when light reflects on an object and falls on our
+eyes. But if the light reflected from the object falls on a smooth or glittering
+surface, an image of the object is formed on that surface. The formation example
+is the mirror or reflector and stagnant water. If we stand in front of a mirror, we
+can see our image.
+Stand in front of a large mirror (it might be the mirror of a dressing table). you
+will see your image. Now tell-,
+Is the image formed on the mirror equal to, greater than or smaller than your
+size?
+Is the distance of the image which is formed behind the mirror is
+equal to, greater than or smaller than the distance of your image?
+• Go one step forward to the mirror. Has the image come forward the
+equal distance toward you or gone back? Or, is it standing still at the
+same spot?

@@ -1,0 +1,33 @@
+72
+Math
+For example, the expression x y z is the L.C.M. of three expressions,
+x2yz, xy2and xyz.Again, the expression (x + is the L.C.M. of
+three expressions (x + y), (x + y) 2 and (x2 — y2) .
+Rules of finding L.C.M.
+At first, the L.C.M. of the numerical coefficients of the given expressions have
+to be determined. Then, we have to find the highest power of common prime
+factors. After that, the product of both is the L.C.M. of the given expressions.
+Example 4. Find the L.C.M. of 4a2bc, 8ab2c, 6a2b2c .
+Solution : Here, the L.C.M. of 4,8 and 6 = 24
+The factors with highest common power among the given expressions
+are a , 172, c respectively.
+L.C.M. 24a2b2c.
+3
+Example 5. Find the L.C.M. of x3 + x2y, x2y + xy2, x3 + y3 and (x + y)
+Solution : Here, the first expression = x + x y = x (x + y)
+The second expression x y + xy2 = xy(x + y)
+The third expression = x3 + y3 = (x + —xy+Y )
+The fourth expression = (x + = (x + y)(x + + y)
+L.C.M. = x2y(x + —xy+ y2) = x2y(x + + y3)
+Example 6. Find the L.C.M. of 4(x2 + ax)2, 6(x3 —a2x) and 14x3 (x 3 — a3)
+Solution : Here, thefirst expression = 4(x + ax)2 = 2 x 2 x x2(x + a)
+2
+The second expression = 6(xY— a2x) = x(xx— d) = + — a)
+The third expression = 14x3(x3 —a3) = 2 x 7 x x3 (x — + ax + a2)
+L.C.M. +ax+a2)
+= 84x3(x + — a3)
+Activity : Find the L.C.M. of :
+l. 5x3y, 10x2y, 20x4y2
+2. x 2 —y2, + y), 2x2y + 2xy
+2
+3. a3 —l, a3 +1, a4 -I-a2 -Fl

@@ -1,0 +1,30 @@
+138
+In the figure AB II CD and the transversal PQ
+intersects them at E and F respectively.
+Therefore,
+(a) Z AEF Corresponding ZEFD
+(b) ZPEB = alternate ZEFD
+(c) ZBEF + ZEFD= 2 right angles.
+Activity :
+Parallel Straight Lines
+D
+l. Take two points on a straight line. Draw two 600 angles at these points in
+the same direction. Verify whether the drawn sides of the angles are parallel.
+2.
+.40C
+IOO
+70D
+Find the value of angles made by the transversales.
+As a result of considering of the activity we reach at the following conclusion:
+When a transversal cuts two lines, such that the pairs of corresponding angles
+are equal, the lines have to be parallel.
+When a transversal cuts two lines, such that the pairs of alternate interior
+angles are equal, the Ilhes have to be parallel.
+When a transversal cuts two lines, such that the pairs of interior angles on
+the same side of the transversal are supplementary, the lines have to be parallel.
+In the figure the transversal PQ intersects the
+straight lines at E and F respectively and
+(a) ZAEF = alternate ZEFD
+or, (b) ZPEB = Corresponding ZEFD
+or, (c) ZBEF+ ZEFD= 2 right angles.
+Therefore, the straight lines AB and CD are parallel.

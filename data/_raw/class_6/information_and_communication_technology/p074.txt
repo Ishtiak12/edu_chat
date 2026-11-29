@@ -1,0 +1,36 @@
+Information and Communication Technology
+69
+For playing this game, one will be router, some will be switches and the rest of
+the class will be computers. Number will be given to each computer. Names of
+the switches will be- red, blue, green etc.
+Some computers along with the red switch will make the red network. Similarly,
+some computers along with the blue switch will make the blue network, and the
+green network will be made by the green switch.
+One switch will not communicate with the other switches directly. If it is needed
+it will be done through a router.
+Computers, now start communication with another computer. Write the name of
+the computer on a paper with which you would like to communicate (for
+example, green 13 or red 7). Send the paper to your network switch.
+If the switch sees that the paper is for a computer within the network, it will be
+sent immediately. If the switch sees that the paper is for another network, it will
+send it to the router. The router will send that paper to the appropriate network
+switch. Then the switch will send it to the specific computer.
+Find out how quickly you can communicate from one computer to another.
+New Learning: Network, Switch, Router
+Lesson 4: Websites
+We have seen that Internet is the network of networks. In this way a lot of
+computers can connect with one another. When computers are connected with
+one another then all people want to get the benefits in many ways. The easiest
+opportunity is the presentation of individual information in front of others. The
+processes which is adopted for this purpose is called a 'Website'. If anyone wants
+to collect lhformatlön from others, he has to visit their website. All information
+are presented in an organised manner in the website.
+For example, the universities publish the names of all departments,
+admission requirements, list of the teachers and their research areas in their
+websites.
+Those who design websites try to arrange all necessary information properly.
+You can collect information easily from there. If you want, you can read the
+newspaper from their websites, enjoy music from music websites and enjoy
+movies from the movie websites.
+Those who are involved in business, give information of their products on their
+websites. Institutions inform their institutional news. Nowadays, you

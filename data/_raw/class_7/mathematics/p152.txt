@@ -1,0 +1,58 @@
+Mathematics
+Activity :
+147
+l. Draw any three triangles. Measure the lengths of the sides of each triangl
+with a ruler and also the angles with a protractor and complete the table.
+3
+Triangle
+In AABC
+6
+750
+450
+4
+c
+Measure
+of sides
+AB = 3cm
+BC = 4cm
+CA = 6cm
+Measure of
+angles
+A - 600
+B = 750
+C = 450
+Comparison
+of sides
+or
+Comparison of
+angles
+In each case, compare any two sides and their opposite angles. What
+conclusion can you draw?
+Theorem 2
+If one side of a triangle is greater than another, the angle opposite
+to the greater side is greater than the angle opposite to the smaller side.
+Particular Enunciation: Let AABC be a triangle whose
+AC >AB. It is required to prove that Z ABC > ZACB.
+Construction: From AC we cut off AD equal to AB.
+The points B and D are joined.
+Proof:
+Steps
+(1) In triangle AABD, AB=AD
+ZADB=ZABD
+(2) In triangle ABDC, external
+ZADB > ZBCD
+. ZABD > ZBCD
+or UBD > ZACB
+(3) ZABC > ZABD
+c
+Justification
+[Base angles of an isosceles angle
+are equal]
+[An external angle is greater than
+each of the two opposite internal
+angles]
+[The angle Z ABD is a part of
+ZABC]
+Therefore,
+(Proved)
+ZABC > ZACB

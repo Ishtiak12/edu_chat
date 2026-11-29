@@ -1,0 +1,43 @@
+Mathematics
+Right angled triangle In the figure, the
+ZDFE is a right angle; the two other
+angles are acute. The triangle DEF is a
+right angled triangle. A triangle with one
+right angle, is a right angled triangle.
+Obtuse angled triangle
+In the figure, the ZGKH is an obtuse
+angle; the two other angles ZGHK and
+ZHGK are acute. The triangleGHK is
+an obtuse angled triangle.
+A triangle with one obtuse angle, is an
+obtuse angled triangle.
+135
+D
+Each of the three angles of an acute angled triangle is acute.
+One angle of a right angled triangle is a right angle, two other angles are
+acute.
+One angle of an obtuse angled triangle is an obtuse angle, two other angles are
+acute.
+Activity
+l. On assumption, draw an acute, a right and an obtuse angled
+triangle.
+(a) In each case, measure and note down the lengths of the sides.
+(b) In each case, measure and note down the angles. Find the sum of
+the three angles and see whether they are equal.
+2. Match:
+Characteristics of triangle
+(i) Three equal sides
+(ii) Two equal sides
+(iii) Three unequal sides
+(iv) Three acute angles
+(v) One right angle
+(vi) One obtuse angle
+(vii) One right angle and two equal sides
+Types of triangle
+(a) scalene
+(b) right angled isosceles
+(c) obtuse angled
+(d) right angled
+(e) equilateral
+(f) acute angled
+(g) isosceles

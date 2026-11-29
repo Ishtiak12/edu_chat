@@ -1,0 +1,42 @@
+Patterns
+In the figure 4, number of sticks
+= 20+1
+In the same way in the figure, A number of sticks 5xA+l
+= 5A+l
+The patterns can be expressed in Algebraic Expression : 5A+l
+C. From B, we get
+Algebraic expression of the pattern
+In the 50 pattern, number of sticks
+5A+l
+= 5>60+1
+= 250+1
+= 251
+6+11+16+21+.....
+9
+....+251
+Now, the summation of the sticks in the patterns =
+Here, the ISt term = 6
+the last term = 251
+number of terms 50
+I term+last term
+6+251
+Summation
+¯ [Sum =
+2
+257
+2
+= 257>05
+= 6425.
+x number of terms]
+2
+To form first 50 patterns the number of sticks required is 6425.
+Exercise 1
+Which one of the following terms will be divisible by 9?
+l.
+2.
+A. 52+25 B. 527+725 C. 412+234
+D. 75-57
+What is the sum of 'A' numbered series of natural odd numbers?
+B. 2A-1
+Forma-2- Mathematics, Class-8
+D. 2A+l

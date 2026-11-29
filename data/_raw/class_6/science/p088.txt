@@ -1,0 +1,39 @@
+Mixture
+83
+By applying heat, the solubility of some solutes increases while for some
+solutes it decreases.
+Filtration is such a process, by which solid and liquid substances can be
+separated from the heterogeneous mixture.
+The process by which liquid is converted into vapour by heating is called
+evaporation.
+The process by which vapour is converted into liquid by cooling is called
+condensation.
+Suspension is such a mixture, in which the components are partially
+separated after keeping it at rest.
+Colloid is one type of mixture, in which the small particles of one
+component remains scattered in another component.
+Sample Questions
+Multiple Choice Questions
+l. Which one is a liquid-gas solution?
+(a) Lemon juice
+(c) Vinegar
+(b) Soft drink
+(d) Saline
+2. Which one is a colloid?
+(a) Chalk and water
+(b) Flour and water
+(c) Fat and water
+(d) Soil and water
+Answer the questions 3 and 4 based on the stimulus:
+The solubility of sodium carbonate at room temperature is 21.6.
+3. How much sodium carbonate is required to prepare a saturated solution of
+sodium carbonate using 200 grams of water at room temperature?
+(a) 2.16 grams
+(c) 21.6 grams
+(b) 4.32 grams
+(d) 43.2 grams
+4. Ifthe amount of sodium carbonate is IO grams less, the solution is—
+(a) Saturated solution
+(c) Suspension
+(b) Unsaturated solution
+(d) Colloid

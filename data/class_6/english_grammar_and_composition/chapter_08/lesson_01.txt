@@ -1,0 +1,216 @@
+Class: 6
+Book: English Grammar and Composition (NCTB 2026, English version)
+Chapter 8: Punctuation &
+Lesson 1: Punctuation &
+Source PDF pages: 77-86
+------------------------------------------------------------
+
+Capitalisation
+There are no hard and fast rules about punctuation, but there are some good
+style guidelines. This is a list of ten most commonly used punctuation marks
+and a guide to their use. Read the rules carefully.
+1. Comma
+a. Use commas to separate independent clauses in a sentence, for example:
+Yesterday I went to the local stadium to watch the football match between
+Sobuj Songho and Torun Club. It was an interesting match. The game was over.
+but the crowd refused to leave.
+Yesterday was her brother's birthday, so Runi took his brother out to dinner.
+They went to a Thai restaurant and had some Thai soup, mo mo, and
+chawmin.
+b. Use comma after introductory words such as: yes, however, and well. For
+example:
+John
+Pat
+John
+pat
+• Do you like going to party?
+• Well, it depends. I don't like big gathering. The small ones are 0k.
+: Then are you coming to Samantha's birthday party? Only the close
+friends are invited.
+: Yes, I'm. She phoned me. However, I won't stay long.
+c. Use a pair of commas to separate additional information from the main
+body of the sentence. For example:
+Shakib Al Hasan, renowned cricket player, is from Magura. A few days ago I read
+a wonderful report on him in the Daily Star, the most popular English daily in
+Bangladesh.
+d. Use serial comma to separate all items in a list. For example:
+Khaled
+Abdallah
+I love apples, pears, and oranges. However, I don't like kiwi,
+tamarind, and Sharon. What about you?
+I like dates, melon, and pineapple. Mumbasa is 0k for me too.
+But I don't like banana at all.
+Note the comma after "pears". Many people prefer not to use this style and will
+omit the final comma. We call this the Oxford comma because it is the standard
+method taught at Oxford University.
+e. Use commas to separate all geographical names, items in dates (except the
+month and day), addresses (except the street number and name), and titles in
+names. For example:
+My father is from Gouranadi, Barishal. July 22, 1959 was a momentous day in
+my father's life. He was born on that day. He left Gouranadi when he was 25.
+Now our address is House no 25 Road 02 Dhanmondi, Dhaka.
+f. Occasionally, you will see a comma between a house number and street. For
+example:
+Now our address is House no 25, Road 02, Dhanmondi, Dhaka.
+This is not wrong, it is just old fashioned. It is not done in modern times,
+however.
+Forma-l(), English Grammar and Composition, 6
+2. Period or Full Stop
+a. The primary use of a period is to end a sentence. Its second important use is
+for abbreviations. For example:
+Mr. Jones is happy to see his wife. His wife has been working in Uganda for the
+last few years. She is with Jones for a holiday now and will be staying together
+for two months.
+b. If an abbreviated phrase is pronounced, we do not include periods. For
+example:
+NASA is correct, N.A.S.A is incorrect. In some cases the periods are omitted
+even when the word is not pronounced, usually because it is a very commonly
+known term. For example: UCLA (University of California, Los Angeles).
+c. In the case of a word like etc. we always include the period.
+3. Question Mark
+a. The question mark is a fairly easy punctuation mark to use. It has only one
+use. It goes at the end of a sentence which is a question. For example:
+Manik : What time is the English class?
+Drubo : At quarter past 11 after the Maths class.
+b. Do not include a period when using a question mark.
+WRONG: I wonder how many people will come to the party? (it will take a
+period or full stop not a question mark.)
+Note: While you are expressing a thought that seems to require an answer, you
+are doing so with a statement. In this situation, you need a 'full stop', not a
+question mark'. This is the most common mistake made when using a question
+mark.
+4. Exclamation Mark
+a. Only use this when issuing a command or speaking forcefully! In the case
+of the question mark, do not follow this with a period and do not combine it
+with other punctuation marks. Only one exclamation mark is enough. Two or
+three exclamation marks in a row is completely unnecessary. For example:
+This is completely unbelievable! He dribbles six players and scores a goal at
+direct shoot! Oh, what a goal!
+5. Quote Marks
+Quotation marks are used to quote another person's words exactly, whether
+they be spoken, or written. For example:
+Allen : What did John exactly say to you, Mimo?
+Mimo : John said, "We are going shopping because we have no milk." — note
+the capitalization of "We".
+Wrong: John said "We are going shopping because they had no milk." Note
+the omission of the comma in this case which is wrong.
+If you are quoting a person who is quoting another person, use a single
+quotation mark like this:
+My teacher referred to A P J Abdul Kalam who said, 'I'm not a handsome guy,
+but I can give my hand to someone who needs help. Beauty is in the heart,
+not in the face.'
+6. Colon
+a) A colon should be used after a complete statement in order to introduce one
+or more directly related ideas, such as a series of directions, a list, or a
+quotation or other comment illustrating or explaining the statement. For
+example:
+The daily newspaper contains four sections: news, sports, entertainment, and
+classified ads.
+7. Semicolon
+The semicolon is used to separate items in a series if the elements of the series
+already include commas. For example:
+A group of students are going to perform today during the break time. The
+group includes Nila, guiterist; Tonmoy, table player; Soam, keyboard player, and
+Lima, drumist. They all are some promising students of this school. Students are
+asked to come to the school auditorium to enjoy their performance.
+8. Apostrophe
+The apostrophe has three uses:
+a. to form possessives of nouns
+b. to show the omission of letters
+c. to indicate certain plurals of lowercase letters
+Forming possessives
+77
+The boy's name is Litu. His father is a teacher. His mother manages home. They
+are from Natore. Natore's sandesh is very famous. Once he brought some
+sandesh from Natore on his birthday. His brother's name, Pintu is also very
+common.
+If the noun after "of" is a building, an object, or a piece of furniture, then no
+apostrophe is needed. For example: The car door.
+To form the possessive of a plural noun that already ends in -s, add an
+apostrophe:
+the girls' swing set (the swing set belonging to the girls)
+the students' projects (the projects belonging to the students) was to
+make swim suits for boys more comfortable. The boys' new swim sets
+were really comfortable. The boys' hard work was successful. After
+presentation, they all went to the Johnsons' house (the house belonging
+to the Johnsons) for lunch.
+If the plural noun does not end in -s, add an apostrophe plus -s:
+the women's conference (the conference belonging to the women)
+the children's toys (the toys belonging to the children)
+the men's training camp (the training camp belonging to the men)
+Showing omission
+I'm Ritu. I'm a student of class six. Tomorrow I'll go to Rangamati with my
+parents. From there we'll go to Bandarbans. We've a plan to visit
+Khagrachari too.
+I'm: I am
+I'll=l will
+We'll-We will
+We've: We have
+Forming plurals
+Apostrophes are used to form plurals of letters that appear in lowercase. For
+example:
+Mind your p's and q's
+Activity 1
+Select the correctly punctuated sentence from the multiple choices below.
+1.
+a. Spain is a beautiful country; the beache's are warm, sandy and spotlessly
+clean.
+b. Spain is a beautiful country: the beaches are warm, sandy and spotlessly
+clean.
+c. Spain is a beautiful country, the beaches are warm, sandy and spotlessly
+clean.
+d. Spain is a beautiful country; the beaches are warm, sandy and spotlessly
+clean.
+a. The children's books were all left in the following places: Mrs Smith's room,
+Mr Powell's office and the caretaker's cupboard.
+b. The children's books were all left in the following places; Mrs Smith's room,
+Mr Powell's office and the caretaker's cupboard.
+c. The childrens books were all left in the following places: Mrs Smiths room, Mr
+Powells office and the caretakers cupboard.
+d. The childrens books were all left in the following places, Mrs Smiths', Mr
+Powell's office and the caretaker cupboard.
+a. She always enjoyed sweets, chocolate and toffee.
+b. She always enjoyed: sweets, chocolate and toffee.
+c. She always enjoyed sweets chocolate and toffee.
+d. She always enjoyed sweet's, chocolate, and toffee.
+a. I can't see Tim's car, there must have been an accident.
+b. I cant see Tim's car; there must have been an accident.
+c. I can't see Tim's car there must have been an accident.
+d. I can't see Tim's car; there must have been an accident.
+a. Tim's gran, a formidable woman, always bought him chocolate, cakes,
+sweets and a nice fresh apple.
+b. Tim's gran a formidable woman always bought him chocolate, cakes, sweets
+and a nice fresh apple.
+c. Tim's gran, a formidable woman, always bought him chocolate cakes sweets
+and a nice fresh apple.
+d. Tim's gran, a formidable woman, always bought him chocolate, cakes,
+sweets and a nice fresh apple.
+a. We decided to visit: Spain, Greece, Portugal and Italy's mountains.
+b. We decided to visit Spain, Greece, Portugal and Italys mountains.
+c. We decided to visit Spain, Greece, Portugal and Italy's mountains.
+d. We decided to visit Spain Greece Portugal and Italy's mountains.
+2.
+3.
+4.
+5.
+6.
+Activity 2
+Read the text below and use punctuation marks as needed in the underlined
+sentences.
+My best friend's name is Emil. Emil the only son of his parents has so many good
+qualities. He is intelligent brave and honest. We call him little detective. Hjs
+curiosity about anything is amazing. Afew days ago, he went to Dhaka from his
+home town alone. He went by train. In the station, one of his relatives was
+waiting for him. After his return, we asked him Emil. were you afraid in the
+train? He answered "Why should l? My father gave me clear instructions. And
+the people in the train loved me a lot ."
+Activity 3:
+Read the text below and use/change punctuation marks as needed.
+In Dhaka Emil's got some new friends — Adnan a student of St Gregory
+School, Sushen a student of Mirpur Govt Boys School, and Lovelu a student of
+Kisholoy School. Theyve good contact with Emil. Yesterday I went to Emil but I
+couldnt see him. He wrote on a piece of paper, Detective Emil is busy now. He
+stuck that piece of paper on his door So I left his place laughing.
+Part 2
+Forma-l I, English Grammar and Composition, 6
+Composition

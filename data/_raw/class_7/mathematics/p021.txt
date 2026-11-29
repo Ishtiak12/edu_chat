@@ -1,0 +1,32 @@
+16
+(B)
+Here,
+Rational and Irrational Numbers
+2 21952
+2 10976
+2 5488
+2 2744
+2 1372
+2 686
+7 343
+7 49
+7
+so, 21952=
+The number 21952 is not a perfect square. If we devide the number by 7, the
+gained number will be a perfect square.
+Ans : 7
+(C)
+Here,
+144
+5605
+49
+705
+576
+129
+74
+As the remainder is 129 in finding the square root, the given number is not
+perfect square. The last number where added to 5605 will make the total sum
+a perfect square and then its square roof will be 74+1=75
+square of 75 = 75 x 75=5625
+So, the required least number =5625—5605=20
+Ans : 20

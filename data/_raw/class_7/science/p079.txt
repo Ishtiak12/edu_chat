@@ -1,0 +1,32 @@
+74
+Lesson 1: Work, Power and Energy
+Let's take a look at the following pictures.
+Science
+Fig- 7.1: A student is pushing
+Fig-7.2: A boy is playing football
+Fig-7.3: Person standing bearing load
+the wall
+over head
+What are you thinking after seeing the above pictures? In the first picture, the
+student is pushing the wall. Is he really doing any work? In the second picture,
+another student is playing football. Is he working? And in the third picture: Is the man,
+standing with load over his head doing some work? Generally, each of the above
+example seems individually a work. But scientifically work means something
+more. In an easy term, when a displacement is happened by applying force on an
+object it called work. So, it is found from the above examples that the student
+who is pushing the wall or the man who is standing bearing load over his head is
+not working because no displacement happens. So scientifically no work is
+taking place in these two cases. Here he, who is playing football, has changed his
+position and the football too, so he is working. We can say, in the language of
+science that if force is applied to an object and the object changes from one
+position to another towards the force, work happens. There are two things
+related to work, one is force and another is the change of position. In The
+language of science, work is the multiplication of force and distance passed by
+the object.
+A rickshaw puller has to work in order to go from one place to another. In other
+case, a rickshaw pullar needs 10 minutes to go from one place to another and
+another needs 15 minutes to pass the same distance. Who works more between
+these two persons? Power is related to doing work quickly. The rate at which
+work is done is called power. Ifa rickshaw puller takes less time to go to a place,
+he/she uses more power. It means,if we multiply total work by total time, we get
+power.

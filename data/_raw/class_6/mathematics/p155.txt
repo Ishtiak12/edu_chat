@@ -1,0 +1,30 @@
+150
+Step 3 Without changing the radius,
+draw an arc with C as the centre which
+cuts the first arc at D. Again with the
+same radius on the compass and
+with D as the centre, draw an arc
+which cuts the first arc at E.
+Step 4 With the same radius on the
+compass and with D and E as the
+centre, draw two arcs on the same
+side, which cut at Q.
+Step 5 Join Q and P. QP is the required A
+perpendicular on AB at P, i.e. QP L AB.
+Activity
+Mathematics
+1. Use ruler and compass to draw a perpendicular bisector of
+a line segment of 8 cm in length.
+2. Draw a perpendicular CD to a point C on a line AB. Again,
+take any other point E on CD and draw a perpendicular at E.
+How do the perpendiculars look like?
+Construction 5
+Construct a perpendicular on a line through a point not on it
+Method 1. Using a ruler and a set-square
+A perpendicular from an external point can also be drawn by the
+'ruler-set-square' construction through the following steps:
+Step 1 Let AB be the given line and P be
+a point outside it.
+Step 2 Place a set-square on the opposite
+side of point P on AB in such a way that
+one arm of its right angle aligns along AB.

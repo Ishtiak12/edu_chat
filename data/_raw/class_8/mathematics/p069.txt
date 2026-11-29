@@ -1,0 +1,38 @@
+64
+= -k -k 1)2) — (b 2 + 2b -k l)
+Alternative rule :
+a2 +2ab-2b-1
+= (a2 -1) + (2ab - 2b)
+= (a + l)(a — l) + 2b(a — l)
+= (a — + 21) + I)
+3—8
+Math
+(d) Applying the formula, x 2 + (a + + ab = (x + a)(x + b) :
+(e) Expressing the expression in the form of cubes :
+8X3 + 36X2 + 54X + 27
+= (2x)3 (2x)2 2xx (3)2 + (3)3
+(f) Applying two formulae : a 3 + 103 = (a + — ab + 102) and
+a3 —b3 = (a — + ab+ 172) •
+8x3 + 125 = (2x)3 + (5)3 = (2x + - (2x) x 5 + (5)2}
+= (2x + -10x+ 25)
+27x3 -8 = (3x)3 -(2)3 = (3x- + (3x)x2+ (2)2}
+= (3x — + 6x + 4)
+Example-I: Factorize : 27x4 +8xy.
+3
+Solution : 27x4 + 8xy3 = x(27x3 + 8y3)
+= x{(3x)3 + (2y)3}
+= x(3x + 2y){(3x)2
+- (3x) x (2y) + (2y)2}
+= x(3x + 2y)(9x2 — 6xy + 4y2)
+Example-2: Factorize : 24x3 —81y3.
+Solution : 24x3— 81y
+Activity : Factorize :
+1. 4x2 — 2. 6ab2
+= 3 (8x3- 27y3)
+= (3y)3]
+= 3 [(2x - 3y + (3y)2
+= 3(2x
+— 24a
+3. x2 + 2 px+l) —4
+4. x3+27y
+5. 27a

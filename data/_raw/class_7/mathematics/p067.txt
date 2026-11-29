@@ -1,0 +1,44 @@
+62
+Multiplication and Division of Algebraic Expressions
+Example 9. Multiply a — 2ab + b2 by a — b.
+Solution : a
+a
+Adding, a
+— 2ab +
+a—b
+— 2a2b + ab2
+— a2b + 2ab2 —b3
+— 3a2b + 3ab2
+Multiplicand
+Multiplier
+Multiplying by a
+Multiplying by — b
+Product
+The required product is a — 3a b + 3ab2 — 173
+2X2 +3X —4 by 3x2 —4X—5.
+Example 10. Multiply
+Solution : 2x + 3x —4
+3x2 — 4x —5
+6x4 + 9x3 —12x
+2
+— 8x3 —12x2 +16x
+Multiplicand
+Multiplier
+2
+Multiplying by 3x
+Multiplying by — 4x
+— 10x2 — 15x + 20 Multiplying by — 5
+Adding,
+The required product is 6X + X — 34X + X + 20
+Activity : Multiply the first expression by the second expression :
+(b) a2 — -k 1)2, 3a -k 4b
+2
+10.1 A=x2 —xy+Y2, B=x2 + xy+Y
+and C
+4
+(a)
+(b)
+(c)
+Find the value of A — B
+Find product of A and B
+Show that, (C + A)/B=I

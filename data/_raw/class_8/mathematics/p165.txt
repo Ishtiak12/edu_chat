@@ -1,0 +1,42 @@
+160
+Activity
+Math
+1. Draw a circle of radius 4 cm with centre at O with the help of pencil
+compass. Take a few points A, B, C, D on the circle and draw the line
+segments from O to the points. Measure the lengths of the line segments.
+What do you see ?
+10.2 Chord and Arc of a circle
+In the adjacent figure, a circle is drawn with the centre at O.
+Taking any two points P, Q on the circle, draw their joining
+line segment PQ. The line segment PQ is called a chord of
+the circle . The chord divides a circle into two parts.
+Taking two points Y, Z on two sides of the chord we get
+two parts is P YQ and PZQ. Each part of the circle divided
+by the chord is called an arc of circle or in brief an arc. In
+the picture, two arcs, arc P YQ and arc PZQ are produced by the
+chord PQ.
+z
+The joining line segment at any two points of a circle is the chord of the circle. Each
+chord divides a circle into two arcs.
+10.3 Diameter and Circumference
+In the adjacent figure, a chord AB is drawn which passes
+through the centre of the circle at O. In this case we call
+the chord a diameter of the circle. The length of a diameter is
+also called diameter. The arcs made by the diameter AB
+are equal; they are known as semi-circle. Any chord that A
+passes through the centre is a diameter. The diameter is the
+largest chord of the circle. Half of the diameter is the radius
+of the circle. Obviously, diameter is twice the radius.
+The complete length of the circle is called its circumference. That means,
+starting from a point P, the distance covered along the circle until you reach the
+point P again, is the circumference.
+The circle is not a straight line, so its circumference can not be measured with a
+ruler. We can apply an easy trick to measure the circumference, Draw a circle in
+an art paper and cut along the circle. Mark a point on the circumference. Now,
+draw a line segment on a paper and put the circle in upright position so that the
+marked point can coincide with the end point of line segment. Now roll the circle
+along the line segment until the marked point touches the line segment again.
+Locate the touching point and measure the length from the other end of line
+segment. This is the length of the circumference. Observe that the diameter of a
+small circle is small; so is the circumference. On the other hand, the diameter of
+a larger circle is large, and the circumference is also larger.

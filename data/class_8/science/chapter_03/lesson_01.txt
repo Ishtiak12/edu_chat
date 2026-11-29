@@ -1,0 +1,52 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 3: Diffusion, Osmosis and Transpiration
+Lesson 1: Diffusion  (book: Lesson 1-2)
+Source PDF pages: 30-31
+------------------------------------------------------------
+
+We know, matters (substances) are made up of small molecules. These molecules
+are always in motion. In liquids and gases, the molecules move very fast. They
+move from areas with more molecules to areas with fewer molecules. This
+movement of molecules continues as long as the concentration of the two
+regions becomes equal. Diffusion stops at once when the concentration of
+molecules becomes equal in two regions. This type of movement of molecules is
+called diffusion.
+Because of the kinetic energy of molecules, a kind of pressure is
+created. This pressure causes molecules in liquids or gases to
+move from a region of higher concentration to a region of lower
+concentration. This type of pressure is called diffusion pressure.
+We can understand the meaning of diffusion through some
+experiments. By doing experiments and discussing them, we can
+gain practical knowledge about diffusion. A few experiments on
+diffusion are discussed below. We can see many examples of
+diffusion in our surroundings. For example, the smell of perfume,
+attar or burning incense spreads around the room. It happens due
+Fig. 3.1: Diffusion test
+to diffusion. The high density ofparticles from the incense spreads
+of Scent
+into the low-density air throughout the room. As a result, the
+whole room becomes scented.
+Activity: Observing diffusion of copper sulphate in
+water.
+Requirements: Copper sulphate, beaker, water, etc
+Method: Take some copper sulphate (blue vitriol)
+and pour them into the water of a beaker. Copper
+sulphate is soluble in water and water will take the
+colour of copper sulphate. Explain why it happens.
+Finally prepare a list of diffusion activities which
+occur around us.
+Crystal of
+blue vitriol
+Light blue Deep blue
+water
+water
+Importance of diffusion: Diffusion happens in almost every life process in
+living things. During photosynthesis, plants absorb carbon dioxide and release
+oxygen as a by-products. Diffusion makes this essential task possible. Living
+cells use oxygen to break down glucose. Oxygen enters into the cells through
+diffusion and the release of carbon dioxide also occurs in the same way. Loss of
+water in the form of water vapours through transpiration is the result of diffusion.
+In case of animal respiration, exchange of oxygen and carbon dioxide, carrying
+of food, oxygen etc. from blood to lymph and from lymph to cells occurs through
+diffusion.

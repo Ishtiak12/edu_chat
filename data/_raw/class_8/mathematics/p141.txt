@@ -1,0 +1,38 @@
+136
+Theorem 2
+Math
+The opposite sides and angles of a parallelogram are equal.
+Proposition: Let ABCD be a
+parallelogram and AC and BD be its two
+diagonals. It is required to prove that
+(a) AB = CD and AD = BC
+(b) ZBAD = ZBCD , ZABC = ZADC.
+Proof:
+Steps
+(l) AB II DC and AC is their transversal,
+therefore, ZBAC = Z ACD .
+(2) Again, BC II AD and AC is their transversal,
+therefore, Z ACB = ZDAC .
+(3) Now in AABC and AADC, ZBAC= ZACD,
+ZACB = ZDAC and AC is common.
+AABC AADC.
+Therefore, AB = CD, BC = AD and Z ABC = ZADC.
+Similarly it can be proved that AABD ABDC
+Therefore, ZBAD = ZBCD [Proved].
+Activity
+D
+Justification
+[alternate angles are equal ]
+[alternate angles are equal
+[ ASA theorem ]
+l. Prove that if a pair of opposite sides of a quadrilateral is parallel and equal, it is a
+parallelogram.
+2. Given that in the quadrilateral ABCD, AB = CD and ZABD = ZBDC. Prove that
+ABCD is a parallelogram.
+D
+Theorem 3
+The diagonals of a parallelogram bisect each other.
+Proposition: Let the diagonals AC and BD of
+the parallelogram ABCD intersect at O. It is
+required to prove that AO = CO, BO = DO.
+c

@@ -1,0 +1,39 @@
+112
+(1)
+(2)
+(3)
+(4)
+Mathematics
+If equal quantities are added to both sides of an equation, the sums
+remain equal.
+Such as, if a = + c = b + c ; here c is added to both sides.
+If equal quantities are subtracted from both sides of an equation, the
+differences remain equal.
+Such as, ifa= b, = b —c; here c is subtracted from both
+sides.
+If each of equal quantities is multiplied by the same quantity, their
+product will also be equal to one another.
+Such as, if a = b , ac = bc ; here both sides are multiplied by c .
+If each of equal quantities are divided by the same non-zero quantity,
+their quotient will also be equal to one another.
+Such as, if a = b,
+; here both sides are divided by c ,
+The above mentioned axioms are mostly used for simplification in
+solving equations.
+For example, we shall determine the value of x by solving the equation
+2x — I = 5 . Here, it is necessary to keep x only on the left side. So, first we
+are to remove — I from the left side . Then we are to make the coefficient
+of x equal to l. That is, to remove the coefficient 2 of x .
+Now, for the first case, 1 is to be added to — 1. But no quantity can be
+added to one side only ; it is to be added to both sides. Otherwise, both
+sides do not become equal.
+We add 1 to both sides of the equation 2x — 1
+5+1 or 2x = 6.
+Now, to remove the coefficient 2 of x from the left side, we are to divide
+both sides by 2.
+2x
+We write,
+2
+or X = 3.
+6
+2

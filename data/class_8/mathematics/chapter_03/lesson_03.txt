@@ -1,0 +1,34 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 3: Measurement
+Lesson 3: The units of measuring length  (book: Section 3.3)
+Source PDF pages: 36-36
+------------------------------------------------------------
+
+Metric System
+10 millimetres (mm)
+I centimetre (cm)
+IO centimetres (cm)
+I decimetre (deci m)
+IO decimetres (deci m)
+I metre (m)
+— I decametre (deca m)
+10 metres (m)
+IO decametres (deca m) —
+I hectometre (hm)
+IO hectometres (h.m)
+= I kilometre (km)
+British System
+12 inches
+3 feet
+1760 yards =
+6080 feet
+220 yards
+8 furlongs
+I foot
+I yard
+I mile
+I nautical mile
+I furlong
+I mile
+Unit of measurement of length : metre

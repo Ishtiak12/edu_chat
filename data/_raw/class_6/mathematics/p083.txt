@@ -1,0 +1,26 @@
+78
+Mathematics
+On the number line, we first move 5 steps to the right from 0 reaching 5,
+then we move 3 steps to the right of 5 and reach 8. Thus, we get 5 + 3 = 8
+(figure 9).
+(ii) Suppose we wish to find the sum of (+5) and (—3) on the number line i.e to find
+5 + (—3): First, we move to the right of 0 by 5 steps reaching 5. Then we
+move 3 steps to the left of 5 reaching 2. Thus, (+5) + (—3) = 2 (figure IO)
+-8-7 -6 -5 -4-3 -2 -1 0 1 2 3 4 5 67 8
+figure- 10
+(iii) Let us find the sum of (—5) and (+3) on the number line.
+First, we move 5 steps to the left of 0 reaching —5 and
+then from this point we move 3 steps to the right. We
+reach the point —2. Thus, (—5) + (+3) = —2 (figure I l).
+-8-7 -6 -5 -4 -3 -2 -1 0 1 2 3 4 5 67 8
+figure-I I
+(iv) Let us add —5 and —3 on the number line.
+On the number line, we first move 5 steps to the left of 0 reaching
+—5, then we move 3 steps to the left of —3 and reach —8. Thus,
+—8 (figure 12).
+-8-7 -6 -5 -4 -3 -2 -1 0 1 2 3 4 5 67 8
+figure- 12
+From above discussion, we see that when a positive integer is
+added to an Integer, the resulting integer becomes greater than
+the given integer. When a negative integer is added to an integer,
+the resulting integer becomes less than the given integer.

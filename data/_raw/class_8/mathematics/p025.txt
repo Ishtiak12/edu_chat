@@ -1,0 +1,44 @@
+20
+19.
+A.
+B.
+c.
+20.
+Math
+A fruit seller bought some bananas at the cost of Tk. 36 for 12 pieces from
+Jessore and Tk. 36 for 18 pieces from Kustia. He bought equal pieces of
+bananas both from Jessore and Kustia. His salesman sold the bananas at Tk.
+36 for 15 pieces.
+What was the cost price of 100 pieces from Jessore?
+Ifthe salesman sold all bananas, how much would be profit or loss?
+If the fruit seller wants to make 25% profit, what would be the selling
+price for 4 pcs of banana?
+A principal is turned to an amount in 3 years of Tk. 28,000 and in 5 years
+of Tk. 30,000 at simple interest.
+A. Using the symbols in details, write the formula for Principal.
+B. Find out the rate of interest or profit.
+C. How much principal should be deposited to get the amount of Tk.
+48, 000 at the same rate of interest ?
+2.4 Compound Profit
+In the case of compound profit, the profit of any amount of principal is added to
+the principal at the end of each year and the total sum is considered as the new
+principal. If a depositor deposits Tk. 1,000 in a bank and the bank gives him the
+profit at the rate of 12%, the depositor will get profit on Tk. 1,000 at the end of
+one year.
+12
+of Tk. 1,000 = Tk. 1,000 x
+100
+= Tk. 120.
+Then, for the 2nd year, his principal will be Tk. (1000 + 120) Tk. 1,120, which
+is his compound principal. Again, 12% profit will be given on Tk. 1,120 at the
+end of 2nd year.
+224
+2
+of Tk. 1120 =
+672 2-3
+= Tk.
+5
+5
+= Tk. 134.40.
+So, for the 3rd year the compound principal of the depositor will be Tk. ( 1120+
+134.40) Tk. 1254.40

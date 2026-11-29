@@ -1,0 +1,39 @@
+22
+Proportion, Profit and Loss
+Therefore, we can say, 25 : IO = 50 : 20. There are 4 quantities in this ratio.
+These 4 quantities have made one proportion. Among them if we consider first
+quantity as 25, second quantity as IO, third quantity as 50 and fourth quantity as
+20, then we can write:
+first quantity: second quantity third quantity : fourth quantity.
+Of the four quantities, if the ratio of first and second quantity and the ratio
+of third and fourth quantity are equal to each other, then the four quantities
+form a proportion. Each quantity of proportion is called proportional.
+The first and second quantities of a proportion will be of the same kind and the
+third and fourth quantities will be of the same kind. Hence it is not necessary
+that the four quantities should be of same kind. If two quantities of each ratio
+are of same kind, a proportion will be formed. The first and fourth quantities
+of proportion are called marginal quantities and second and third quantities
+are called mid-quantities. In proportion the symbol '
+is used instead of the
+symbol
+So, we can write 25 : 10 : : 50 : 20.
+marginal quantities
+mid quantities
+Again, first quantity : second quantity third quantity : fourth quantity
+third quantity
+first quantity
+or
+fourth quantity
+second quantity
+or first quantity x fourth quantity
+second quantity x third quantity
+The rule of three
+We know, first quantity x fourth quantity = second quantity x third quantity
+Suppose first, second and third quantities are 9, 18 and 20 respectively.
+Then, 9 x fourth quantity = 18 x 20
+fourth quantity
+2
+- X x 20
+1
+40
+The fourth quantity is 40

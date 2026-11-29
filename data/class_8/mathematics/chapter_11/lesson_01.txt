@@ -1,0 +1,1354 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 11: Information and data have an important role in and contribution to the wide
+Lesson 1: Information and data have an important role in and contribution to the wide
+Source PDF pages: 176-202
+------------------------------------------------------------
+
+expansion and rapid development of knowledge and science. Based on
+information and data, research is carried out and continuous research results are
+the unthinkable development ofknowledge and science. The use of numbers has
+expanded largely in the presentation of information and data. The number based
+information is statistics. So, the fundamental concepts and related contents of
+statistics are essential to learn. The basic contents of statistics have been
+presented in the previous class gradually. In continuation of the presentation, the
+central tendency and its measure namely mean, median and mode have been
+discussed in detail in this chapter.
+At the end of the chapter, the students will be able to—
+explain the central tendency;
+determine average, median and mode with the help of mathematical
+formulae and solve related problems;
+draw histogram and pie-chart.
+We have gained the fundamental concept and learnt it in detail in the previous
+class. Now, we shall discuss it in a small scale. We know, any information or
+data based on numbers or events is statistics. And the numbers used for
+information or events are the data of statistics. Suppose, out of 50 marks, the
+marks obtained by 20 participants in a competitive examination are 25, 45, 40,
+20, 35, 30, 35, 30, 40, 41, 46, 20, 25,30, 45, 42, 45, 47, 50, 30. Here the numbers
+used for marks obtained in Mathematics is statistics and the numbers are the data
+of statistics. The data can be collected directly from the source. The data collected
+directly from the source are more reliable. The data collected directly from the
+source are primary data. Since the secondary data are collected from indirect
+sources, it is less reliable. The numbers of the above data are not organized.
+They are not arranged in any order. The data of this type are disorganized data.
+The numbers of the data if arranged in any order would be organized data. The
+numbers arranged in ascending order will be 20, 20, 25, 25, 30, 30, 30, 30, 35,
+35, 40, 40, 41, 42, 45, 45, 45, 46, 47, 50, which are organized data. The
+arrangement of data in this way is very difficult and there is every possibility of
+making mistakes. The disorganized data can be made organized easily through
+classification and can be presented in a frequency distribution table.
+11•2 Frequency Distribution Table
+The following steps are used to make a frequency distribution table :
+Math
+Determination of (1) range (2) number of classes (3) class interval ( 4)
+frequency using tally. Range of data to be investigated
+(highest
+number — lowest number) + 1.
+Class Interval : After the determination of the range of data under investigation
+it is required to find the class interval. The data are divided into some class
+taking convenient intervals. Generally, the classification is made depending
+upon the number of data. There is no hard and fast rule of classification. But
+usually, the limit of class interval is maintained between minimum 5 and
+maximum 15. Hence, there is a highest and a lowest value of each interval. The
+lowest value of any class is its lower limit and the highest value is its higher
+limit. The difference between the higher and lower limits of any class is its class
+interval. For example, let, 10-20 be a class; its minimum value is IO and
+maximum value is 20 and (20-10) 10 and its class interval IO + I 11. It is
+always better to keep the class intervals equal.
+Number of class : The range divided by the class interval is number theof classes.
+Hence, number of classes =
+range
+(converted into integer)
+class interval
+Tally Marks : The numerical information of the data must belong to some
+class. For a numerical value, tally mark is put against the class. Ifthe number of
+tally in a class is 5, the 5th one is put crosswise.
+Frequency : The numerical values of information in the classes are expressed
+by tally marks and frequency is determined by the numbers of tally marks. The
+number of frequency of a class will be the number of the tally marks, which is
+written in frequency column against the tally marks.
+Range, class interval and number of classes of the above data under
+consideration are as follows :
+Range = (highest numerical value of the data — lowest numerical value) + 1
+31
+If the class interval is taken to be 5, the number of classes will be
+5
+which will be 7 after converting into integer. Hence the number of classes is 7.
+In respect of above discussion, the frequency distribution table of the stated data is:
+Class interval
+20—24
+25-29
+30-34
+35-39
+40-44
+45-49
+50-54
+total
+Tall
+marks
+Ill/
+Ill/
+20
+Fre
+173
+uenc
+2
+2
+4
+2
+4
+5
+1
+20
+Activity : Form groups of 20 from your class and put the heights of the
+members in a frequency table.
+11•3 Diagram
+The presentation of information and data by diagram is a widely used method. If
+the data used in any statistics are presented through diagram, they become easy
+to comprehend and convenient to draw conclusion. Moreover, the data presented
+through diagram also become attractive. That is why frequency distribution of
+data is presented in diagram for easy comprehension and for drawing
+conclusion. Though there are different types of diagrams in presenting the
+frequency diagrams, here only Histogram and Pie-chart will be discussed.
+Histogram : One of the diagrams of frequency distribution is histogram. For
+drawing histogram x-axis and y-axis are drawn in a graph paper. The class
+interval and the frequency are placed along x-axis and y-axis respectively and
+the histogram is drawn. The base of rectangle is the class interval and height is
+the frequency.
+Example 1. The frequency distribution table of the heights of 50 students is as
+follows. Draw a histogram.
+Class interval of
+114-124 124-134 134-144 144-154 154-164 164-174
+heights (in cm)
+Frequency
+(number of students)
+3
+5
+10
+20
+8
+4
+Considering one unit of graph paper to represent 2 of the class interval along the
+x-axis and one unit of graph paper to denote I of the frequency along the y-axis,
+the histogram of frequency distribution has been drawn. The broken segments
+from the origin of x-axis to 114 indicate that the previous intervals are omitted.
+Activity :
+Math
+124
+134
+144
+154
+174
+1. Form groups of 30. Put the frequency distribution of the marks obtained in
+Mathematics of the members.
+2. Draw histogram of the frequency distribution.
+Pie-chart : A pie-chart is also a diagram. Sometimes the collected statistics
+consists of the sum of the elements or it is divided into some classes. If these
+classes are expressed by different slices of a circle, the diagram thus obtained is
+a pie-chart. A pie-chart is also known as a circular diagram. We know that the
+angle subtended at the centre ofa circle is 3600. If statistics is presented as a part
+of 3600, it will be a pie-chart.
+We know that the runs are scored by l, 2, 3 ,4 and 6 in a cricket game. Extra runs
+are also scored by no-ball and wide ball. The runs scored by Bangladesh cricket
+team in a match is placed in the following table.
+Run scored
+Scored Run in
+different wa s
+66
+50
+36
+48
+30
+Extra
+10
+Total
+240
+Ifthe data of cricket match is shown by a pie-chart, it becomes attractive as well
+as so easy to understand. We know that the angle subtended at the centre is 3600
+If the above stated data is presented as a parts of 3600, we get the pie-chart
+of the data.
+For 240 runs, the angle is 3600
+1
+66
+3600
+240
+33
+6613660
+= 990
+1
+50
+2 Run
+3 Run
+1 Run
+Extra Run
+6 Run
+Similarly for 50 runs, the angle will be
+36
+48
+30
+10
+240
+36
+x 3600
+240
+48
+240
+30
+x 3600
+240
+10
+—x 3600=150
+240
+4 Run
+750
+= 540
+x 3600=720
+= 450
+Here, the angles obtained are drawn as parts of 3600, which is the pie-chart
+of the data.
+Example 2. The table of death due to accidents in a year is given below. Draw a pie-chart :
+Accident
+bus
+truck
+350
+car
+250
+45
+vessel
+150
+3
+total
+1200
+Number of deaths 450
+Solution :
+The angle for death of 450 due to bus accident =
+= 1350
+IMO
+350
+x 3600 = 1050
+The angle for death of 350 due to truck accident =
+1200
+250
+The angle for death of 250 due to car accident —
+x 3600 = 750
+1200
+150
+x 3600 = 450
+The angle for death of 150 due to vessel accident =
+1200
+Bus
+Truck
+Vessel
+Car
+Here, the angles are drawn as parts of 3600 to form the required pie-chart.
+Math
+Example 3. How many of 450 death due to accident are women
+is shown through pie-chart. How many of them are women ? The angle subtended
+for women is 800.
+Solution : We know, The angle at the centre of a circle is 3600.
+Hence 3600 represents 450 persons
+10
+800
+450
+360
+450
+x 80
+360
+women
+800
+100
+Required number of women is 100.
+Activity :
+l. Form groups of 6 students in your class. Measure the heights of
+the members of the groups and show the data through a pie-chart.
+2. Draw a pie-chart with the ages of all members of your family.
+Exchange your notebook with the next student to find the ages of
+individuals from the fixed angle of the individual.
+11•4 Central Tendency
+Let the time (in second) taken by 25 girl students to solve a problem be as
+follows:
+22, 40,43
+The numbers arranged in ascending order are :
+16, 20, 22, 25, 30, 35, 36, 37, 50, 50, 55, 60, 60, 62,
+64. The stated data are centred round the middle value of 43 or 44. This tendency
+is also seen in frequency distribution table. The frequency distribution table of
+the data is
+Interval
+Fre uenc
+16-25
+26-35
+36-45 46-55
+56-65
+4
+2
+10
+5
+4
+From this frequency distribution table, it is to be noted that the maximum of the
+frequency occurs in the class 36—45. Hence, it is clear from the above discussion
+that the data cluster round the value at centre or middle. The tendency of
+clustering of the data to the value at middle or centre is called central tendency.
+The central value of the data is a representative number which measures the
+central tendency. Generally, measurement of central tendency are (1) Arithmetic
+Mean, (2) Median, (3) Mode.
+11•5 Arithmetic Mean
+We know that if the sum of the numerical values of data is divided by the number
+of data, we get Arithmetic mean. Let the number of data be n and their
+numerical values are x x x ... xn . If the arithmetic mean of the data is x,
+1
+n
+Here y(sigma) is a Greek letter. It denotes summation of the numerical values of
+given data.
+Example 4. Out of 50 in an examination, the marks obtained by 20 students are
+the
+arithmetic mean of the marks.
+Solution : Here n 20, x I = 40, x 2 = 41, x 3 = 45,...etc.
+sum of numbrs
+Ifthe arithmetic mean is i, —
+number of numbers
+40+41+45 + ...+19
+20
+715
+—=35-75
+20
+Arithmetic Mean is 35.75
+Arithmetic Mean of disorganized Data (short-cut method) :
+If the numbers of data are large, to find the arithmetic mean by the previous
+method is difficult and there is every possibility to make mistakes in finding the
+sum of such large numbers of the data. In this context, it is convenient to use
+a short-cut method.
+In the short-cut method, the possible arithmetic mean is estimated through proper
+and careful observation of central tendency. Through careful observation of
+central tendency of the above example, it is clear that the arithmetic mean is a
+number between 30 and 46. Let the mean be 30. Here the estimated arithmetic
+mean 30 has to be subtracted from each of the numbers to determine the
+subtracted value. If the number is larger than 30, the result will be positive and
+if the number is less than 30, the result will be negative. Then the algebraic sum
+of the differences has to be determined. The two successive differences are
+added to find the cumulative sum and the process continues. The sum of all
+differences is equal to the final cumulative frequency. Here the arithmetic mean of
+the data used in the above example can be determined by the short-cut method.
+Let, the data is (i = l, 2,..., n) and the estimated mean of the data is a, (a 30).
+It is evident from the table that the
+Cumulative frequency = 115 and
+total number of data= 20
+The average of the Cumulative
+30--12
+115
+frequency —
+=5-75
+20
+Hence actual mean
+Estimated mean
++ average of the Cumulative frequency
+25 - 30
+= 30 + 5.75 = 35.75
+20 - 30
+-10=51
+Remark : For convenience and for
+— 12 = 49
+saving time, the subtraction and
+30=-10
+addition between columns can be
+calculated mentally and the result
+= 17
+can be written directly.
+19-30
+Data
+40
+41
+45
+18
+41
+20
+45
+41
+45
+25
+20
+40
+18
+20
+45
+47
+48
+48
+49
+19
+Math
+Cumulative
+frequency
+18
+20-30
+20
+47
+49
+40-30=10
+41 -30=11
+45 -30=15
+41 -30=11
+45 -30=15
+41 -30=11
+45 -30=15
+40-30=10
+18-30= -12
+45 -30=15
+¯ 30
+48-30=18
+48-30=18
+—30=19
+-10
+-10
+-11
+IO
+10+11=21
+21+15=36
+36-12
+24
+24 + II
+= 35
+35-10 = 25
+25 + 15
+= 40
+40 + II
+= 51
+51+15
+= 66
+66-5
+= 61
+61
+51+10
+= 61
+61
+49 — 10
+= 39
+39+15
+= 54
+54 -k 17
+= 71
+71+18
+= 89
+89+ 18
+= 107
+107 + 19 = 126
+126-11=115
+Activity: Based on the above data, considering the estimated mean of the
+data as 35, determine the Arithmetic Mean using short-cut method.
+Arithmetic Mean of Organized Data
+Of the marks obtained in Mathematics by 20 students in example 4, more than
+one student have obtained the same marks. The frequency distribution table of
+the marks obtained is placed below :
+Marks obtained
+20
+25
+40
+41
+45
+47
+48
+49
+Sum of
+Arithmetic Mean
+Frequency
+fli=l,.
+2
+1
+3
+1
+2
+3
+4
+1
+2
+1
+k = IO, n = 20
+715
+20
+179
+36
+19
+60
+25
+80
+123
+180
+47
+96
+49
+Total =715
+Total Frequency
+= 35.75
+Formula 1. Arithmetic Mean (Organized Data) : If frequency of k numbers
+of x x x ...,Xk of n number of data is .11 , L,...fk, arithmetic mean of the data
+x —II
+n
+where n is the total number of frequency
+Example 5. The frequency distribution table of the marks obtained in
+Mathematics by 100 students of a class is as follows. Find the arithmetic mean.
+Class Interval 25-34
+35-44
+Fre uenc
+5
+10
+45—54
+15
+55-64
+20
+65-74
+30
+75-84
+16
+85-94
+4
+Solution : It is not possible to know the individual marks of the students as the
+class interval is given. In this case, it is necessary to find the class mid-value of
+the class
+class higher value + class lower value
+Class mid-value
+If the class mid-value is (i
+25 — 34
+35 — 44
+45 — 54
+65 — 74
+85 _ 94
+Math
+the table containing mid-values
+will be as follows :
+Class
+interval
+55
+75
+— 64
+— 84
+Class mid-value
+29-5
+39-5
+49-5
+59-5
+69-5
+79•5
+89-5
+Total
+Frequency
+5
+10
+15
+20
+30
+16
+4
+100
+1
+147-5
+395-0
+742-5
+1190-0
+2085-0
+1272-0
+348-0
+6190-00
+Required arithmetic mean —
+100
+=61-9
+11•6 Median
+We have already learnt about median of the data under consideration in
+statistics in class VII.
+Let 5, 3, 4, 8, 6, 7, 9, 11, 10 be a few numbers. If arranged in ascending
+order, they will be 3, 4, 5, 6, 7, 8, 9, 10, II. Ifthe ordered arranged numbers
+are divided into two equal parts, they will be
+3, 4, 5, 6, 7 8, 9, 10, 11
+It is evident that the number 7 divides the numbers in two equal parts and its
+position is in the middle. Hence, here the mid-term is the 5th term. The value of
+the 5th term or mid-term is 7. Therefore, the median of the numbers is 7. Here,
+the number given is odd. Ifthe number of data is even such as 8, 9, IO, II, 12,
+13, 15, 16, 18, 19, 21, 22, what will be the median ? If the numbers are
+divided into two equal parts, they will be,
+12, 13,15 16, 18, 19, 21, 22
+8, 9, 10, 11,
+It is evident from the above that 13 and 15 divide the numbers into two equal
+parts and their positions are in the middle. Here mid-terms are 6 and 7th terms.
+Therefore, the median will be average of the numbers of 6th and 7th terms. The
+13+15
+average of the numbers of 6 and terms is
+or 14 i.e. the median is 14.
+2
+From the above discussion, we can conclude that if there is n number of data
+and if n is add, the median of the data will be the value of
+th term. But
+2
+if n is even number, the median will be average of the numerical values of
+n
+n
+—th and
+—+1 th terms.
+2
+2
+If the data are arranged either in ascending or descending order, the value
+which divides the data into two equal parts is the median. If there are two data
+in the middle, median is the average of the two data.
+Example 6. Find the median of the following numbers : 23, II, 25, 15, 21,
+12, 17, 18, 22, 27, 29, 30, 16, 19.
+Solution : The numbers if arranged in ascending order will be
+11, 12, 15, 16, 17, 18, 19, 21, 22, 23, 25, 27, 29, 30
+Here the number of data is even, i.e. n = 14
+14
+Value of sum of
+th and
+2
+Median
+14
++1 th terms
+2
+value of sum of 7th and 8 terms
+2
+19+21 40
+Median
+= 20
+2
+2
+Therefore, median is 20.
+Activity : Form 3 groups of 19, 20 and 21 students studying in your class.
+Each group will find the median of their roll numbers.
+Example 7. The frequency distribution table of the marks obtained by 50
+students in Mathematics is given below. Find the median.
+Marks obtained
+Fre uenc
+3
+2
+60
+5
+65
+4
+70
+10
+75
+15
+80
+5
+90
+3
+95
+2
+IOO
+Math
+Solution : Frequency table for finding median
+Marks
+obtained
+45
+50
+60
+65
+70
+75
+80
+90
+95
+100
+Frequency
+3
+2
+5
+4
+10
+15
+5
+3
+2
+1
+Here, n = 50 which is an even number.
+Cumulative
+frequency
+3
+5
+10
+14
+24
+39
+44
+47
+49
+50
+50
+50
+Median —
+Sum of numerical values of
+thand —+1 th
+2
+2
+2
+Sum of numerical values of 25 and 26th terms
+2
+75+75
+or 75
+2
+Median of marks obtained is 75
+Observe : The numerical value of the terms from 25th to 29th is 75.
+Activity: Form 2 groups by all the students of your class.
+(a) Make a frequency distribution table of time taken to solve a problem by each
+of the students
+(b) From the frequency distribution table, find the median.
+11-7 Mode
+Suppose 11, 9, IO, 12, II, 12, 14, 11, IO, 20, 21, 11, 9 and 18 are the data. If the
+data are arranged in ascending order, it will be
+9, 9, 10, 10, 11, 11, 11, 11, 12, 12, 14, 18, 20, 21.
+It is to be noted that in arranged data, II appears 4 times which is maximum
+times of repetition. Since 11 appears maximum times, 11 is the mode of the data.
+The number which a ears maximum time is the mode of the data.
+1.
+Example 8. The marks obtained in English by 30 students in annual
+examination are as follows. Find the mode of the data.
+75,65.
+Solution: The data are arranged in ascending order: 35, 40, 40, 60, 65, 65, 65,
+70, 72, 75, 75, 75, 75, 75, 93, 95.
+In presentation of the data, 40 repeats 2 times, 65 repeats 4 times, 75 repeats 5
+times, 80 repeats 8 times and the rest appears once. Hence the mode is 80.
+. Required mode is 80.
+Example 9. Find the mode of the following :
+4, 6, 9, 20, 10, 8, 18, 19, 21, 24, 23, 30.
+Solution : If the data are arranged in ascending order, they are : 4, 6, 8, 9, 10,
+18, 19, 20, 21, 23, 24, 30.
+It is to be noted that no number appears more than once. So, the data don't have
+any mode.
+Exercise 11
+The marks obtained by 25 students in the annual examination are given
+below:
+72,85, 78,84, 78, 74, 77, 79,69, 74, 75,69, 63,
+75, 86, 66, 71.
+(a) Find the arithmetic mean of the marks obtained directly.
+(b) Make the frequency distribution table with 5 as class interval and find
+the arithmetic mean from the table.
+(c) Show the difference between the arithmetic means found in two
+different ways.
+2.
+Math
+A table is given below. Find the arithmetic mean. Draw the histogram of
+the data :
+Marks
+obtained
+Fre uenc
+6-10
+5
+11-15
+17
+16-20 21-25 26-30 31-35 36-40 41-45
+30
+38
+35
+10
+7
+3. Find the arithmetic mean from the following table :
+Dail Income in Tk. 2210 2215 2220 2225 2230 2235 2240 2245
+Frequency
+2
+3
+5
+7
+6
+5
+5
+4
+3
+2250
+3
+4. Weekly savings (in taka) of 40 house wives are as follows :
+155, 173, 166, 143, 168, 160, 156, 146, 162, 158, 159, 148, 150, 147, 132,
+156, 140, 155, 145, 135, 151, 141, 169, 140, 125, 122, 140, 137, 175, 145,
+150, 164, 142, 156, 152, 146, 148, 157, 167.
+Find the arithmetic mean, median and mode of weekly savings.
+5. Find the arithmetic mean and draw the histogram of the data :
+Age (in years)
+Frequency
+5-6
+25
+7-8
+27
+9-10 11-12 13-14 15-16
+28
+31
+29
+28
+17-18
+22
+6.
+The frequency distribution table of monthly wages of 100 labours of an
+industry is given below. What is the arithmetic mean of monthly wages of
+the labours ? Draw the histogram of the following data.
+Monthly wages 51-55 56-60 61-65 66-70 71-75 76-80 81-85 86-90
+(in 100 taka)
+Frequency
+7. Marks obtained in English by 30 students of class VIII are :
+45, 42, 60, 61, 58, 53, 48, 52, 51, 49, 73, 52, 57, 71, 64, 49, 56, 48, 67,
+63, 70, 59, 54, 46, 43, 56, 59, 43, 68, 52.
+(a) What are the numbers of classes with 5 as class interval ?
+(b) Make a frequency distribution table with 5 as class interval.
+(c) Find the arithmetic mean from the table.
+8. Daily savings of 50 students are given below :
+185
+Saving (in taka) 41—50
+Fre uenc
+6
+51-60
+8
+61-70
+13
+71-80
+10
+81-90
+8
+91-100
+5
+(a) Make a cumulative frequency table.
+(b) Find the arithmetic mean from the table.
+9. The favourite fruits of 200 students are given in the table. Draw a pie-chart :
+Fruit
+Number of students
+Man 0
+70
+Jackfruit
+30
+Litchi
+80
+Java apple
+20
+10. The subjects chosen by
+Express in numbers.
+720 students are presented in the pie-chart.
+English
+Math
+Bangali
+300
+500
+900
+600
+500
+Science
+800 Music
+Religion
+II.
+12.
+Math
+The frequency distribution table of the marks obtained in Mathematics by
+50 students is as follows:
+Marks
+Obtained
+Fre uenc
+60
+5
+65
+8
+70
+11
+75
+15
+80
+8
+85
+3
+A. Find out the Median.
+B. Find out the Arithmetic mean.
+C. Draw the pie-chart of the given data.
+Weekly savings (in taka) of 40 house-wives are given below :
+155, 173, 166, 143, 168, 160, 156, 146, 162, 158, 159, 148, 150, 147, 132,
+136, 154, 140, 155, 145, 135, 151, 141, 169, 140, 125, 122, 140, 137, 175,
+145, 150, 164, 142, 156, 152, 146, 148, 157, 167.
+A. Arrange the data in ascending order.
+B. Find out the Median and Mode.
+C. Make a frequency distribution table with 5 as class interval and find out
+the Arithmetic mean
+Sample Questions
+Multiple Choice Questions:
+l.
+2.
+3.
+What is the arithmetic mean of the numbers 8, 12, 16, 17, 20 ?
+(a) 10-5
+(b) 12-5
+(c) 13-6
+What is the median of the numbers IO, 12, 14, 18, 19, 25 ?
+(a) 11-5
+(c) 16
+(d) 18-6
+What are the modes of the numbers 6, 12, 7, 12, 11, 12, 11, 7, 11 ?
+(a) II and 7
+(b) II and 12
+(c) 7 and 12 (d) 6 and 7
+The frequency distribution table of the marks obtained in Mathematics
+by 40 students of your class is as follows :
+Class interval
+Frequency
+41 —55
+6
+56 -70
+10
+71 -85
+20
+In the context of the table, answer the questions 4 & 5 :
+4.
+5.
+Which one is the class interval ?
+(b) 10
+(c) 12
+Which one is mid-value of the 2nd class ?
+(a) 48
+(b) 63
+Creative Questions:
+6. A table is given below :
+Class Interval 20-29
+Fre uenc
+10
+30-39
+6
+(c) 78
+40-49
+18
+50-59
+12
+86 - 100
+4
+(d) 15
+(d) 93
+60-69
+8
+A. Find the median of the data : 7, 5, 4, 9, 3, 8.
+B. Find out the Arithmetic mean from the data (table)
+C. Draw the Histogram on the data.
+Short Answer Questions:
+7. (a) Out of 120 students, find the angle representing 20 students in a pie chart.
+(b) Find the average (mean) of the numbers: 16, 14, 4, 3, 6, 5, 9, 13, 2, 8.
+(c) Find the median of: 11, 17, 12, 3, 4, 9, 6, 16.
+(d) Find the mode of: 4, 3, 3, 11, 12, 13, 11, 15, 17.
+(e) Ifthe minimum value ofa data set is 25, the maximum is 74, and the class
+width is 5, determine the number of classes.
+1. Tk. 400
+4. Tk. 1050
+9. Tk. 14000
+12. Tk. 1600
+15.
+Math
+Answer
+Exercise
+2. Tk. 2650
+5. Tk. 180
+10. Tk. 1230
+16. 12 years
+3. There will no loss or profit
+6.9% 7. 12.5% 8. Tk. 7500
+11. Tk. 960
+13. capital Tk. 1200, Profit 10.5%
+14. 9.2%
+18. Tk. 30,000
+17. 5 years
+Exercise 2.2
+1. d 2. Tk. 10648 3. Tk. 155
+4. Tk. 6250
+5. Tk. 11772.25, Tk. 1772.25
+Exercise 3
+3. 636 sq. metres 4. 402.31 metres (app.) 5. 60 metres (app.)
+7. Tk. 1672
+6. 186 sq.
+metres 7. 520.8 sq. metres 8. 4864 sq. metres 9. 24 metrse 10. 3 metres
+II. 2408.64 grams 12. 673.547 cubic c.m. 13. 44000 litres, 44000 kg
+14. Tk. 750 15. 37.5 metres 16. Tk. 7656 17. Tk. 569.50 18.52; Tk. 10,400
+19. 450 cubic c.m. 20. 5 hours 20 minutes 21. 97.92 c.m. (app.)
+Answer
+1. (a) 25a2 + + 49b2
+(d) a2x2 —2abxy + b2y2
+Exercise
+(b) 36x2 + 36x +9
+(e) x 6 + 2x4y+ x2y2
+189
+(c) 49/72
+2
+— 28pq + 4q
+(f) 121a2 - + 144b2
+(g) 36x4y2 — 60x3y3 + 25x2y4 (h) x 2 + 2xy + y 2 (i) x2y2z2 + 2abcxyz + a2b2c2
+(j) a4x6 —2a b xy +b y
+2 2 34
+(k) 11664 (l) 367236 (m)356409
+(n ) a + + c — — 2bC -k 2CCl (o) a2X2 -k -k 2abX + 4b + 4
+(p) x y + y z +z2x2 +2xy2z—2xyz2 —2x yz
+(q) 9p2 + 4q2 +25r2 +12pq — 20qr —30pr
+4
+—2x y +2 y z —2z x
+(s) 49a4 + 64b4 + 25c4 +112a2b2 -80b2c2
+— 70c2a2
+(d) 9x2
+2. (a) 4x2
+3. (a) x 2 —49
+(b) 9a2
+(c) 36x4
+(b) 25x2 -169
+(e) a2 7 a 12
+(e) 16
+(c) x2y2
+(f) a2x2 + 7ax+12
+(d) a2x2 —b2
+(g) 36x2 + 24x - 221
+(j) 9a2 -45a+50
+(h) a8 —178 (i) a2x2 —b2y2 —c2z2 + 2bcyz
+(k) 25a2 +4b2 -9c2 +20ab
+(I) a2X2
+5.11 6. 194
+4. 576
+7. 168100
+11. 36, 90
+12. 178, 40
+13. (a) (3p+2q)2
+— (2 p — 5q)2
+(c) (5x)2
+- (2x-5y)2
+(b) (8b -a)2 -(b+ 7a)2
+(d) (5x)2 -(13)2
+(c) 125p3 + 150p2q + 60pq2 +8q
+(e) 216/ -756122 +8821) -343
+(g) 8p6 —36p4r2 + 54p2r4 —27r6
+Exercise
+(b) X6 3X2y2 -F
+3
+(d) a6b3 +3a4b2c2d + 3a2bc4d2
+(f) a3x3 —3a2x2by + 3axb2y2 —b3y3
+(h) x9 + 6x6 -F 12x3 8
+Math
++ c6d3
+(i) 81113 +27113 +125p3 +36m n —60m p +54mn +150mp
+—13511 p +225p n —180mnp
+(j) x 6 —y 6 +z6 —3x4y2 +3x2y4 +3x4z2 +3y4z2 +3x2z4 —3y2z4 —6x2y2z2
+(k) a6b6 —3a bc d +3a b cd —c6d6 (l) a6b3 —3a4b5c+3a2b7c2 —b9c3
+4 4 22
+22
+(m) x 9 —6x6y3 +12x3y6 —8y
+9
+(o) x 9 +3x6y3 + 3x3y6 + y
+9
+2. (a) 216x3 (b) 1000q3
+3. 152 5. 793
+6. 170
+(n) 1331a3 -4356a2b+ 4752ab2 -1728M
+(c) 64y3 (d) 216
+7. 27
+(e) 8x3
+10. 722
+14. 140 15. (a) a 6 +176 (b) a3x3 —b3y3
+(e) 343a3 + (f) 64a6 -1
+Exercise
+(c) 8a3b6 —1 (d) x 6
+6
+(h) 15625a
+(f) 8x3
+11. 1
+3
+6 - 729b6
+1.
+3.
+5.
+(a + — 2a + 4)
+a(2a + 3b)(4a2 — 6ab + 9172)
+(4a - +20ab+ 25b2)
+2.
+4.
+6.
+2 — + 49)
+(2x +
+(9a - + 36abc
+16b 2 C 4)
+Answer
+7. b3 (3a 4c)(9a2 —12ac 16c2)
+9. 3x(1 +
+12. (a —b + p)(a —b— p)
+191
+8. 7(2x 6xy — 9y2)
+10. (2x + y)(2x — y)
+11.3a(y + — 4)
+14. + + p2)
+15. 2(a + — 2ab +4172) 16.
+17. (a - 2b +1)
+18.
+20.
+21.
+22.
+28.
+31.
+34.
+40.
+43.
+(x + y)(x —
+19. (x —6) 2
+— 2xy—xz+yz+ z2)
+8(2x +2xy+ y2) 23. (x + 10) 24. —8)
+25. (x 26. (a
+27. (p —8q)
+(X — 5 Y) 29. (X 2 — —X —5) 30. (a2 + + — 22)
+(a + — + +9) 32. (x + a + + 2 a + 3b) 33. (2x + _ 5)
+(x + + — — 2) 35. (x + — 1) 36. (3x + — 6)
+37. 38. 39. -IOxy+4y2)
+(2 p —2q) 41. (x + y— 2 y +1) 42. (x +
+3y) 44. (a —ab + 172)
+Exercise 44
+7.(3). (d)
+8. 18a2c2
+9.
+2232
+5x yab
+IO. (x — 3)
+11. 20 -k y)
+Math
+12. ab(a2 + ab + 172) 13. a(a +2) 14. a7b4c3 15. 30a2b3c3 16. 60x4y4z2
+17. (x+ -8)
+18. (2x + + 2)
+(a + (a2 —ab + b2)2
+19.
+1.
+2.
+Exercise
+2
+4 yz
+(a)
+3
+(f)
+2
+36x
+(c)
+(d)
+a—b—c
+(h)
+(e)
+xy(x + y)
+2
+(g)
+x z xy yz
+xyz xyz xyz
+x2(x + y) xy(x
+(c)
+x(x2 — y2) ' x(x
+(b)
+z(x—y) x(y —z) y(z —x)
+xyz
+¯ Y) z(x — y)
+¯y2) ' x(x2 —Y2)
+b((a — + 173)
+xyz
+xyz
+(y — z)(x — —xy+ y2)
+(d)
+(e)
+(a
+a(a3 +1)3)
+c(a
+—b3) ' (a3 —173) ' (a
+3)
+—b3)
+(f)
+(x — 2)(x
+(x — 2)(x — 3)(x — 4)(x — 5) ' (x — 2)(x — 3)(x
+222
+ab c
+abc
+abc
+-5)
+— 4)(x — 5) ' (x — 2)(x — 3)(x
+— 4)(x
+-5)
+(x — + z)(z + x) (y — z)(x + y)(z + x)
+(h)
+(z — x)(x + y)(y + z)
+3.
+4.
+5.
+7.
+Answer
+2)
+— yz — zx)
+-c
+a +2ab —b2
+(a)
+ab
+2(x2 + Y
+(d)
+2
+2
+2
+(b)
+(h)
+-Fb2
+a
+abc
+(x — l)(x
+2
+2
+-18x+26
+3 xyz
+(c)
+(f)
+xyz
+3a + a2b2
+2
+ax + 3a — a
+2
+(a)
+(h)
+(a)
+(b)
+xy(x2 — Y2)
+(c)
+(d)
+8ab
+a2 —16b 2
+(e)
+x + y + z —xy—yz—zx
+(y + z)(x + y)(z + x)
+6xy2
+15a2b2c4
+2
+— z)(z — x)
+(j)
+- 2ab
+4
+8x4
+(f)
+x 6 — 64
+2ab + 2bc + 2ca — a
+Exercise
+2
+193
+—b4
+—b3)
+2
+2
+b)
+(b)
+2233
+32a b y z
+4
+x
+(x 2 —xy+ Y2)2
+(d)
+(h) a(a —b) (i) (x
+x(x —
+-y)
+(f)
+bx
+(g)
+8.
+9.
+a—b
+IO.
+(a)
+(b)
+3
+45zx
+(a)
+2
+8ay
+9a2b2c2
+27bc
+(b)
+(c)
+222
+x
+(d)
+(e)
+(a)
+1
+(a)
+2
+2
+2
+1
+(c)
+2
+x
+— 2ca
+(d)
+1
+(01 (g) 1 (h) —
+2ab
+3x2 -k Y'
+2
+(b)
+2 xy
+Exercise
+Math
+a
+(j)
+a
+(d) (a2 + 1)2)
+1. (3,1) 2. (2, 1) 3. (2, 2) 4. (1, 1) 5. (2, 3) 6.
+ab
+ab
+7.
+ab
+— ab
+8.
+13. (5, 1)
+19. (4, 2)
+24. (2, 3)
+14. (2, 1)
+172 + ab
+15. (3, 1)
+ab — c
+26. (a, -b)
+Exercise
+9. (1, 1) 10. (2, 3) 11.(2, 1) 12. (2, 3)
+17. (2, 3) 18. (2, 3)
+16. (3, 2)
+21. (4, 3) 22. (6, -2) 23. (2, 1)
+20.
+25.
+5. 60, 40 6. 120, 40
+7. 11, 13
+8. Father's age 65 years and Son's age
+3
+3
+II. 37 or 73 12. length 50 m
+25 years 9. Fraction
+10. Proper fraction
+4
+11
+and width 25 m 13. Price of NotebookTk16 and price of pencil Tk. 6 14. Tk. 4000
+and TIC. 1000
+15. (a) (4, 2)
+Answer
+Exercise 7
+6.
+7.
+8.
+10.
+(a) {5, 7, 9, 11, 13}
+(c) {3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33}
+(a) {x : x is a natural number and 2 < x < 9}
+(b) {x : x is a multiple of 4 and x < 28}
+(c) {x : x is a prime number and 5 < x < 19}
+{1, 3, 5, 7, 21, 35}
+18. 340 sq. cm
+Exercise 8.1
+19. 253.5 sq. cm
+Exercise 10.3
+(b) 87.92 cm (Approx)
+8. (a) 62.8 cm (Approx)
+(c) 131.88 cm (Approx)
+13. (a) 452.16 sq. cm (Approx) (b) 907.46 sq. cm (Approx)
+(c) 1384.74 sq. cm (Approx)
+5. 24.5 cm; 886.5 cm (Approx) 6.4752 taka
+9. 466.29 sq. cm.
+8. 598.86 sq. cm (Approx)
+4.
+5.
+6.
+7.
+Math
+Answer 11
+1. (a) 75 (b) 75-02 (c) 0-02 2.23-31
+3. Tk. 2230-33
+Arithmetic mean Tk. 15043 Median Tk. 150 Mode Tk. 140 and Tk. 156
+Arithmetic mean I I •44 years.
+Arithmetic mean Tk. 66•65.
+(a) 7 (c) 55.83 Approx. 8. (b) 69.7
+IO. Bengali 180, English 60, Mathematics 100, Science 120, Religion 160,
+Music 100.
+The End
+2026 Academic Year
+Class Eight : Mathematics
+Call 333 (Call Centre) for information, services and remedy of social problems.
+Call 109 (Toll free, 24 hours) National Help Centre to redress and
+prevent violence against women and children.
+For free distribution by the Government of the People's Republic of Bangladesh.

@@ -1,0 +1,38 @@
+118
+Science
+It has been observed experimentally that in this case the light ray instead of
+being refracted, is reflected back in the medium from the surface level. Thus the
+boundary surface here acts as a reflecting surface, and this reflection occurs
+according to the laws of ordinary reflection. This phenomenon is called total
+internal reflection.This means that the light ray from a denser medium, in this case
+is reflected at the boundary surface following the ordinary law of reflection and
+returns completely to the denser medium.
+According to the figure the angle of incidence corresponding to the incident ray
+PO is less than the critical angle and the corresponding reflected ray is OP. For
+the incident ray QO, the angle of incidence is equal to the critical angle, and the
+corresponding reflected ray is OQ which is traveling along the boundary
+surface. This means the corresponding angle of refraction is 900. For the ray RO,
+the angle of incidence is greater than the critical angle. In this case the ray OR is
+reflected back due to the total internal reflection. Now the question is: what
+is the difference between ordinary reflection and total internal reflection?
+In the case of ordinary reflection, there is always some partial refraction along
+with the reflection. However, in the total reflection, it is observed that the incident
+ray is completely reflected.
+The conditions for total internal reflection
+I) It occurs only when a light ray travels from a denser medium to a rarer
+medium.
+2) The angle of incidence in the denser medium must be greater than the
+critical angle that corresponds to the selected pair of media.
+Lesson 8: Optical Fibre and Magnifying Glass
+Optical Fibre
+The optical fibre is a very thin fibre of glass. It is even thinner than human hair
+and is flexible and extremely transparent. It serves as the carrier of the light rays.
+When light rays enter in this fibre, they undergo repeated total internal reflection
+at the walls of the fibre. This process continues till the rays reach the other end
+of the fibre. Usually, doctors use a bundle of optical fibres in a flexible tube to
+guide light rays for examining different internal parts of the human body like the
+stomach or colon. Another application of optical fibre is in optical
+communication. Since light consists of high frequency electro-magnetic waves,
+it can carry much more information. Signal strength loss is minimal in optical
+fiber, facilitating the transmission of information over long distances and along
+curved paths.

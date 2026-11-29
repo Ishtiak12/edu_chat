@@ -1,0 +1,47 @@
+Quadrilateral
+149
+Exercise 8.2
+In which of the following the diagonals bisect at right angles?
+1.
+2.
+3.
+4.
+5.
+6.
+A. Square and Rectangle
+C. Rectangle and Kite
+B. Rhombus and Parallelogram
+D. Rhombus and Kite.
+What will be the length of its side if the length of two diagonal of a rhombus
+are 6c.m. and 8 c.m.?
+A. 4.9c.m.(approx.) B. 5 c.m.
+C. 6.9 c.m(approx.) D. 7 c.m.
+The perimeter of a Kite is 24 c.m.and the ratio of the unequal sides is 2 : l.
+What will be the length of the smallest side in c.m.?
+Distance between the parallel sides of a trapezium is 3 c.m. and its area is 48
+sq.c.m. What will be the average length of the two parallel sides in c.m.?
+B. 16
+For all parallelograms
+c. 24
+D. 32
+i. opposite sides are equal and parallel.
+ii. bisectors of the opposite angles are parallel to each other.
+iii. Area the product of two adjacent sides.
+Which one of the following is correct?
+A. i and ii
+B. i and iii
+C. ii and iii
+D. i, ii and iii
+Construct quadrilateral from the following given data :
+a) The lengths of four sides are 3 c.m., 3.5 c.m., 2.8 c.m., 3 c.m. and one angle
+is 450.
+b) The lengths of four sides are 4 c.m., 3 c.m., 3.5 c.m., 4.5 c.m. and one angle
+is 600.
+c) The lengths of four• sides are 3.2 c.m., 3.5 c.m., 2.5 c.m., 2.8 .cm. and one
+diagonal is 5c.m.
+d) The lengths of four sides are 3.2 c.m., 3 c.m., 3.5 c.m., 2.8c.m. and one
+diagonal is 5 c.m.
+e) The lengths of three sides are 3 c.m., 3.5 c.m., 2.5 c.m. and two angles are 600
+and 450.
+f) The lengths of three sides are 3 c.m., 4 c.m., 4.5 c.m. and two diagonals are
+5.2 cm and 6 c.m.

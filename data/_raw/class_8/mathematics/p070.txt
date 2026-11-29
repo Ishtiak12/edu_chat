@@ -1,0 +1,34 @@
+Algebraic Formulae and Applications
+65
+Factors of the expression of the form x2 + px+ q .
+We know, x 2 + (a + b) x + ab = (x + a)(x + b) . If the expression of the left-
+hand side of this formula is compared with the expression x + px + q ,
+it is found that in both the expressions there are three terms. The first term
+is x2 whose coefficient is 1 (one), the second or middle term x whose
+coefficients are (a + b) and p respectively and the third term is free from
+x, where there are ab and q respectively.
+x + (a +b)x+ ab consists of two factors. Therefore, the expression x +px+q
+has also two factors.
+Let, two factors of x2 + px+q be (x + a) and (x + b)
+Hence, x 2 + px+q = (x + a)(x + b) = x 2 + (a + b)x + ab
+Then, p = a + b and q = ab
+Now, in order to find the factors of x2 +px+q, q is to be expressed in
+two such factors that their algebraic sum is equal to p . This method
+is called Middle term breakup.
+If it is required to factorize x +7x+12, the number 12 is to be expressed
+into two such factors whose sum is 7 and the product is 12. The possible
+pairs of factors of 12 are 1, 12; 2,6 and 3, 4. Of them, the sum of the pair
+3,4 is 3+4 = 7 and the product is 3 x 4= 12.
+X2 + 7 X -k 12 = (X 4)
+Remark : In each case, considering both p and q positive, in order to
+factorize the expressions x2 + px + q, x2 — px + q, x2 + px —q
+and x2 —px—q , both the factors of q will be of the same sign i.e.
+both the factors will be either positive or negative since q is positive in
+the first and the second expressions. In this case, if p is positive, both the
+factors of q are positive and if p is negative, both the factors of q are negative.
+In the third and the fourth expression, q is negative i.e. (—q) and hence
+two factors of q will be of opposite sign and if p is positive, the positive
+number of two factors will be greater than the absolute value of the
+negative number and if p is negative, the absolute value of negative number
+of two factors will be greater than the positive number.
+Forma-9- Mathematics, Class-8

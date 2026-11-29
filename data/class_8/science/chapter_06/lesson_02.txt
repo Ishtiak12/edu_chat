@@ -1,0 +1,69 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 6: The Structure of Atoms
+Lesson 2: Atomic Number, Mass Number and Isotopes  (book: Lesson 4-6)
+Source PDF pages: 65-66
+------------------------------------------------------------
+
+Different elements have different types of atoms. For example, a hydrogen atom
+is different from an oxygen atom. The atom of one element differs from that of
+another in terms of atomic size, atomic mass, and properties. Why is there this
+difference? The difference in the behavior of atoms comes from the difference in
+the number of protons and electrons. We know that in a normal atom the net
+charge is zero. Therefore, the number of electrons is equal to the number of
+protons. To explain the behaviour of an atom, the number of protons is usually
+used. The number of protons in the nucleus of an atom is its atomic number.
+There is only one proton in the hydrogen atom, therefore the atomic number is
+l. There are 8 protons in an oxygen atom and its atomic number is 8. What
+information can you get from the atomic number?
+Carbon has atomic number 6. Since the atomic number indicates the number of
+protons in the atom of a particular element and the number of protons is equal to
+the number of electrons in each atom, we can understand that Carbon atom must
+have 6 electrons.
+Is it possible to know how many neutrons are there in an atom from its atomic
+number? No, it is not possible to know the number of neutrons in an atom from
+its atomic number. To know the number of neutrons in an atom one has to know
+the atomic number and the mass number of the atom.
+The mass of the electrons in an atom is negligible. Most of the mass of an atom
+is due to the mass of the nucleus. Again the mass of a proton is nearly equal to
+the mass of a neutron. The mass number of an atom of an element is expressed
+as the total number of protons and neutrons in the atom. Thus the mass number
+of an element is equal to the number of protons in an atom of the element plus
+the number of neutrons in the atom.
+For example, there are 8 protons and 8 neutrons in the nucleus of an oxygen
+atom; therefore, the mass number of oxygen is 16. In the case of sodium, there
+are eleven protons and twelve neutrons. So the mass number of sodium is II +
+12 = 23. As discussed earlier, if the atomic number and mass number are known,
+the number of neutrons in the atom can be found. You will see it clearly from the
+following example.
+Example: For an element A the atomic number is 17 and the mass number is 35.
+Find the number of protons and neutrons in an atom of this element?
+The Structure of Atoms
+Solution: The atomic number of element A is 17. Since the atomic number is
+equal to the number of protons the number of protons in the atom of the element
+is 17. Also the number of electrons in an atom equals the number of protons.
+So, the number of electrons is 17.
+In an atom, number of protons + numbers of neutrons = mass number of an atom.
+Therefore, the number of neutrons in an atom of element 'A' = Mass number of
+the element 'A' the number of protons in the atom of element 'A'
+Thus, the number of neutron of an atom of element 'A' 35-17=18
+Isotope: You have learned that an atom of an element has a definite number of
+protons and electrons, but an element may have different mass numbers. This is
+because the atoms of the same element can have different numbers of neutrons.
+(a) Protium
+(b) Deuterium
+Electron
++ Proton
+O
+Neutron
+(c) Tritium
+Figure 6.2: Hydrogen isotope
+For example, every hydrogen atom has one electron and one proton. Most of
+hydrogen atoms (protium) have no neutrons. But some hydrogen atoms have one
+neutron; these have a mass number of 2. Others have two neutrons, giving them
+a mass number of 3. These isotopes are shown in Fig. 6.2. In the same way,
+different atoms of an element that have the same number of protons and
+electrons but different mass numbers are called isotopes of that element. Most
+of the carbon atoms have 6 protons and 6 neutrons in their nuclei. But some
+atoms have 7 or 8 neutrons in their nuclei. Thus, carbon mainly has three
+isotopes.

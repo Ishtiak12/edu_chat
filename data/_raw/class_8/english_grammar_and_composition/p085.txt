@@ -1,0 +1,44 @@
+80
+Examples:
+English Grammar and Composition
+She is not only a good student but also a social worker.
+The book is neither interesting nor practical.
+Subordinating Conjunctions
+They connect a dependent clause and an independent clause and establish a
+relationship between them. They are used at the beginning of a sentence
+(with a comma in the middle separating the clauses) or in the middle of a
+sentence with no comma.
+List of subordinating conjunctions
+after
+if only
+unless
+as long as
+rather than
+where
+even if
+that
+Examples:
+if
+till
+as if
+once
+whenever
+before
+than
+while
+though
+as
+now that
+when
+because
+so that
+wherever
+although
+in order that
+until
+as though
+since
+whereas
+even though
+If it rains, they will not play.
+Wait here until she comes back.

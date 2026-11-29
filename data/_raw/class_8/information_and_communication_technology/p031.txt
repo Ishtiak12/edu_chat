@@ -1,0 +1,26 @@
+26
+Information and Communication Technology
+the tickets with them to the airport, but now the system of e-ticket has been
+introduced in the whole world. The airlines officers can access all relevant
+information of the passenger from his identity and can arrange everything for
+him. In the future, no one will have to carry passports for travelling. The
+information of a person can be searched in the database by taking finger prints or
+by scanning the retina of his eyes.
+Another important use of network is to share software
+related to information technology. In the past, it was
+necessary to load the required software separately in every
+computer. Now it is unnecessary to keep software in
+personal computer. Softwares are kept either in the main
+computer or in a server, and the other computer users can use
+that software kept in the server. Thus, a user can use software
+for free or subscribing at a minimum charge. In this way, a
+user can keep his personal files of information in a different
+location. He can use it from anywhere of the world. Dropbox
+Scanning finger print
+is the name of such a popular service and it has been
+used to store all the information at the time of writing this book.
+Get to work, with a lot less work
+Home page of Dropbox
+Group Activity
+Write five use of networks that are not mentioned here.
+Vocabulary: e-ticket, Retina scan, dropbox.

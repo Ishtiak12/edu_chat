@@ -1,0 +1,33 @@
+Algebraic Formulae and Applications
+15. Find the product with the help of formula :
+63
+(a) (a2 +1) — a2b2 -k 174)
+(c) (2ab2 + 2ab2 + l)
+(e) (7a -28ab +16B)
+(b) (ax — + abxy + b2y2)
+(d) (X 2 + — + (12)
+(g) (X + — CIX + — + + a2)
+(h) (5a + -15ab+ - 27173)
+44 Resolving into Factors :
+Factor : If an expression is the product of two or more expressions, each of
+these two or more latter expressions is termed as factor of the first expression. For
+example, a2 —b2 = (a + b)(a —b) , here (a + b) and (a —b) are two factors of the
+expression (a2— b2).
+Resolving into factors : When any expression is expressed as the product of
+two or more expressions, it is said to have been factorized and each of such
+expressions is called the factor of the first expression.
+For example, x2 +2x = x(x+2) [here, x and (x +2) are the factors].
+Rules of factorization are stated below :
+(a) Arranging conveniently :
+px—qy +qx—py is arranged as, px+ qx — py— qy .
+Now, PX+ qx— py—qy = x(p + q) — y(p + q) = (p + q)(x — y).
+Again, px—qy +qx—py is arranged as, px—py + qx—qy .
+Now, px—py+qx—qy = p(x — y) + — y) = (x— y)(p + q).
+(b) Expressing an expression in the form of square :
+x2 + + 4y2 = (x)2 + 2 x x x 2y + (2y)2
+= (x + 2y)2 = (x + 2y)(x + 2y)
+(c) Expressing an expression as the difference of two squares and
+applying the formula a2— b2 :
++2ab-2b-1
+= a + 2ab + —b2 —2/7—1 [Here, 172 is added and then subtracted. In this way,
+there is no change of the value of expression]

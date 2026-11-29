@@ -1,0 +1,44 @@
+138
+Rectangle
+A rectangle is a parallelogram with one
+right angle. Also, a parallelogram with all
+right angles is a rectangle. In the
+adjoining figure, ABCD is a rectangle.
+Notice that if one of the angles of a
+parallelogram is a right angle, the others
+are right too. Thus, all the angles of a
+rectangle are right angles and the opposite
+sides are equal. The diagonals of a
+rectangle are equal and bisect each other.
+We can easily construct a rectangle by
+two identical set-squares as shown in the
+123
+figure.
+Square
+A square is a rectangle with equal sides. So, a
+square is a parallelogram with all sides equal and
+all angles right. In the adjoining figure, ABCD is
+a square. The opposite sides of a rectangle are
+equal. So, if any two adjacent sides of a rectangle
+are equal, it becomes a square. Therefore, a
+45 6
+Mathematics
+8 9 10 11 12 13
+square is a rectangle with any two adjacent sides
+equal. Put in another way, a square is a
+parallelogram with two equal adjacent sides and
+one right angle. The sides of a square are all
+equal and all the angles are right angles. On the
+other hand, the square is a rhombus as well. The
+diagonals of a square are equal and they bisect
+perpendicularly. We can easily draw a square by
+two similar set-squares.
+6
+2
+3
+7
+4
+5
+6
+7
+8

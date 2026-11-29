@@ -1,0 +1,30 @@
+130
+Theorem 2
+Mathematics
+When two straight lines intersect, the vertically opposite angles formed
+are equal.
+Let AB and CD be two straight lines, which intersect at O. As a result, the
+angles ZAOC, ZCOB, ZBOD, LAOD are formed. We want to prove
+that LAOC vertically opposite angle LBOD and LCOB vertically opposite
+angle LAOD.
+Now, the ray OA meets the line CD at O.
+So, LAOC + LAOD = I straight angle = 2
+right angles. (Theorem l)
+Similarly, the ray OD meets the line AB at O.
+so, LAOD + LBOD = 1 straight angle = 2
+right angles. (Theorem 1)
+Thus, AOC + GOD = LAOD + ZBOD.
+LAOC = ZBOD [ Omitting LAOD from both sides]
+Similarly, we can prove that ZCOB = ZAOD. [ Proved]
+6.4 Parallel lines
+D
+Two straight lines in a plane are parallel if they do not meet or intersect.
+If the perpendicular distances from any two points on one line to the other
+are equal, the lines are parallel. Two parallel lines will never intersect each other.
+Explaining parallel lines using perpendicular distances
+c IVI Q N 1)
+In the figure above, two straight lines AB and CD are parallel to each other.
+The perpendiculars LM, PQ, RN are drawn from the points L, P, R on the
+line AB to the line CD. The lengths of LM, PQ, RN, if measured with a
+ruler, will be equal. The length of any other perpendicular will also be
+of the same measure. This is a characteristic property of parallel lines.

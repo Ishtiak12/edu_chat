@@ -1,0 +1,39 @@
+172
+11•2 Frequency Distribution Table
+The following steps are used to make a frequency distribution table :
+Math
+Determination of (1) range (2) number of classes (3) class interval ( 4)
+frequency using tally. Range of data to be investigated
+(highest
+number — lowest number) + 1.
+Class Interval : After the determination of the range of data under investigation
+it is required to find the class interval. The data are divided into some class
+taking convenient intervals. Generally, the classification is made depending
+upon the number of data. There is no hard and fast rule of classification. But
+usually, the limit of class interval is maintained between minimum 5 and
+maximum 15. Hence, there is a highest and a lowest value of each interval. The
+lowest value of any class is its lower limit and the highest value is its higher
+limit. The difference between the higher and lower limits of any class is its class
+interval. For example, let, 10-20 be a class; its minimum value is IO and
+maximum value is 20 and (20-10) 10 and its class interval IO + I 11. It is
+always better to keep the class intervals equal.
+Number of class : The range divided by the class interval is number theof classes.
+Hence, number of classes =
+range
+(converted into integer)
+class interval
+Tally Marks : The numerical information of the data must belong to some
+class. For a numerical value, tally mark is put against the class. Ifthe number of
+tally in a class is 5, the 5th one is put crosswise.
+Frequency : The numerical values of information in the classes are expressed
+by tally marks and frequency is determined by the numbers of tally marks. The
+number of frequency of a class will be the number of the tally marks, which is
+written in frequency column against the tally marks.
+Range, class interval and number of classes of the above data under
+consideration are as follows :
+Range = (highest numerical value of the data — lowest numerical value) + 1
+31
+If the class interval is taken to be 5, the number of classes will be
+5
+which will be 7 after converting into integer. Hence the number of classes is 7.
+In respect of above discussion, the frequency distribution table of the stated data is:

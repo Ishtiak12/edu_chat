@@ -1,0 +1,26 @@
+156
+(3) Again construct ZECG equeal to ZA at C of
+of line CE. CG and BF intersect each other at A. G
+The triangle ABC is the required triangle.
+B
+Proof: By construction, ZABC ZECD ,
+Since these are corresponding angles or BF II CE
+BA II CE . Now BA II CE and AC is their
+transversal.
+ZBAC= alternate LACE = Z A.
+Again, in triangle AABC, ZBAC =ZA. ZABC
+ZB and BC = a Therefore, ABC is the required
+triangle.
+Construction 5
+Triangles
+a
+A triangle is to be constructed when the two of its sides and an angle
+opposite to one of them are given.
+Let b and c be the two given sides and ZB the given
+angle opposite the side b. We are to construct the
+triangle.
+Construction:
+(l) Draw any ray BD.
+(2) We draw ZDBE equal to ZB at B on BD.
+We cut off BA equal to the side c from
+BE.

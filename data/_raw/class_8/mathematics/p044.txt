@@ -1,0 +1,36 @@
+Measurement
+39
+Example 8. The capacity ofcontaining water of a tank is 8000 litres. The length
+of the tank is 2.56 metres and breadth is 1.25 metres. What is the depth of the tank ?
+Solution : The area of the bottom
+= 2.56 x 1.25 metres
+256 cm x 125 cm
+32000 sq. cm
+The capacity of containing water is 8000 litres or 8000 x 1000 cc [1 litre=1000 cc]
+Therefore, the volume is 8000000 cubic cm
+The depth of the tank = 8000000
+cm = 250 cm
+32000
+— 2.5 metres
+Alternative method
+The area of the bottom of the tank = 2.56 metres x 1.25 metres
+3.2 sq. metres
+The capacity of the tank is 8000 litres or 8000 x 1000 cubic cm
+Volume of the tank = 8000 x 1000 cubic cm = 8 cubic metres [1000000 cc = I cubic m]
+1000000
+Depth of the tank = 8
+metres
+3.2
+— 2.5 metres
+Example 9. The length ofa house is 3 times the breadth. To cover the floor of
+the room by carpet an amount of Tk. 1102.50 is spent at the rate of Tk. 7.50 per
+sq. metre of carpet. Find the length and the breadth of the house.
+Solution : Tk. 7.50 is spent for 1 sq. metre
+Tk. 1
+Tk. 1102.50
+1
+sq. metres
+7.50
+1 x 1102.50
+sq. metres
+7.50

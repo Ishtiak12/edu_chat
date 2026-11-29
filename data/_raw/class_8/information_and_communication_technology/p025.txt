@@ -1,0 +1,5 @@
+Chapter Two
+Computer Network
+At the end of this chapter, we will be able to —
+I. explain the idea of computer network;
+2. explain different network related devices.

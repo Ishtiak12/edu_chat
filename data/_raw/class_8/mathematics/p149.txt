@@ -1,0 +1,38 @@
+144
+Math
+Sometimes special quadrilaterals can be constructed with fewer data. In
+such cases five data can be retrieved logically.
+A square can be constructed if only one side is given. Here, four sides are
+equal and an angle is a right angle.
+A rectangle can be constructed if two adjacent sides are given. Here the
+opposite sides are equal to each other and one angle is a right angle.
+A rhombus can be constructed if a side and an angle are given. Here four
+sides are equal.
+A parallelogram can be constructed if two adjacent sides and the
+included angle are given. Here the opposite sides are equal and parallel.
+Construction 1
+Four sides and an angle are given. Construct a quadrilateral.
+Let the lengths of four sides of a quadrilateral
+be a,b,c,d and Z x be the angle included between
+a and b. The quadrilateral is to be constructed.
+Construction:
+(1) From any ray BE, take BC=a and draw
+ZEBF=ZxatB.
+(2) From BE, take BA=b. With A and C as
+centre, draw two arcs of radius c and d
+respectively within the angle ZABC. The arcs
+intersect at D.
+(3) Join A and D, C and D. Then, ABCD is
+the required quadrilateral.
+Proof: According to construction,
+AB = b, BC = a, AD = c, d and UBC =zx.
+Therefore, ABCD is the required quadrilateral.
+a
+b
+x
+b
+b
+x
+b
+Activity l. Four sides and an angle are required to construct a quadrilateral.
+Can you construct a quadrilateral if these five are of any measurement?

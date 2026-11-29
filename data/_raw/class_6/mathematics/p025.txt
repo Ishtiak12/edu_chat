@@ -1,0 +1,38 @@
+20
+5.
+6.
+7.
+8.
+9.
+IO.
+II.
+12.
+13.
+Mathematics
+What is the greatest number which divides 100 and 184
+with the remainder 4 each time ?
+What is the greatest number which divides 27, 40 and 65
+with remainders 3, 4, 5 respectively?
+Which smallest number will have 5 as remainder each time
+when divided by 8, 12, 18 an 24?
+Which smallest number will have 15, 20, 25,31 and 43 as
+remainders respectively when divided by 20, 25, 30, 36 and 48 ?
+The length of a iron-sheet and a copper-sheet is 672 cm and
+960 cm respectively. What will be the length of the highest piece
+of equal size cut from the two sheets ? Determine the number
+of pieces of each sheets ?
+What is the least number of 4 digits which is divided by 12, 15, 20
+and 35 ?
+What is the greatest number of 5 digits which will be divided by
+16, 24, 30 and 36, with 10 as remainder each time?
+Four buses travel a distance of 10 km, 20 km, 24 km. and
+32 km respectively from a bus-stand after a definite interval.
+What is the minimum distance travelled by the buses when
+they meet together ?
+The product of two numbers is 3380 and their H.C.F. is 13.
+Determine the L.C.M. of the two numbers.
+Fractions
+1•11 Common Fractions
+In previous class, we have learnt about fractions.Here, we shall discuss
+common fractions. Common fractions are of three types. They are :
+Proper fractions, Improper fractions and mixed fractions.

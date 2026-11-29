@@ -1,0 +1,37 @@
+16
+Mathematics
+The required L.C.M. is the successive multiplication of the
+divisors and the numbers of the last row.
+1•10 Relationship between L.C.M. and H.C.F.
+Prime factors of any two numbers IO and 30 are determined below :
+H.C.F. of IO and = 10 and L.C.M.
+Again, product of 10 and 30
+= 10 x 30 = (2>6) x
+= H.C.F. x L.C.M.
+Product of two numbers is equal to the product of L.C.M. and
+H.C.F. of those numbers.
+Product of two numbers = H.C.F. of two numbers x L.C.M.
+of two numbers.
+Activity :
+Determine the H.C.F. and L.C.M. of two or three numbers consisting
+of two digits and do a quick quiz contest between yourselves.
+Example 5. Determine L.C.M. of 30, 36 and 40 with the help of prime factors.
+Solution: Here, 30 2 x 3 x 5
+. prime factors of 30 are 2, 3, 5
+prime factors of 36 are 2, 2, 3, 3
+and
+prime factors of 40 are 2, 2, 2, 5
+L.C.M. of 30, 36,
+Required L.C.M. is 360
+Example 6. Determine the H.C.F. of 42, 48 and 56 by division method :
+Solution : Here, 42 ) 56 ( I
+42
+14) 42 (3
+42
+0
+Last divisor is 2
+Required H.C.F. is 2
+Again, 14 ) 48 ( 3
+6) 14 (2
+12
+6

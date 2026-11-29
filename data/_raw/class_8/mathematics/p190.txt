@@ -1,0 +1,50 @@
+Information and Data
+7. Marks obtained in English by 30 students of class VIII are :
+45, 42, 60, 61, 58, 53, 48, 52, 51, 49, 73, 52, 57, 71, 64, 49, 56, 48, 67,
+63, 70, 59, 54, 46, 43, 56, 59, 43, 68, 52.
+(a) What are the numbers of classes with 5 as class interval ?
+(b) Make a frequency distribution table with 5 as class interval.
+(c) Find the arithmetic mean from the table.
+8. Daily savings of 50 students are given below :
+185
+Saving (in taka) 41—50
+Fre uenc
+6
+51-60
+8
+61-70
+13
+71-80
+10
+81-90
+8
+91-100
+5
+(a) Make a cumulative frequency table.
+(b) Find the arithmetic mean from the table.
+9. The favourite fruits of 200 students are given in the table. Draw a pie-chart :
+Fruit
+Number of students
+Man 0
+70
+Jackfruit
+30
+Litchi
+80
+Java apple
+20
+10. The subjects chosen by
+Express in numbers.
+Forma-24- Mathematics, Class-8
+720 students are presented in the pie-chart.
+English
+Math
+Bangali
+300
+500
+900
+600
+500
+Science
+800 Music
+Religion

@@ -1,0 +1,41 @@
+Heat and temperature
+101
+Then what have you understood the difference between heat and temperature?
+Heat is a kind of energy which gives us the sensation of hot or cold for anything. On the
+other hand, temperature of anything is the measure of how much hot or cold the thing
+is i.e. temperature is the thermal condition of anything.
+Lesson 3-5: Measurement of Temperature
+You have seen before that the hot water glass gets hotter gradually if you touch the
+glass after every two minutes. One morning we feel less hot but we feel hotter at noon.
+We can understand by means of the touch anything or with our skin whether the hotness
+is more or less. We understand a bit how much the heat has increased. But temperature
+of an object cannot be determined accurately by means of touch. For correct
+measurement an instrument is used. The name of the instrument used to
+measure temperature is thermometer. Temperature of a human body is
+measured by means of thermometer. Meteorologists use thermometer to
+measure the temperature of air. Constant temperature is kept in industries.
+That's why in industries they also use thermometer to measure the
+temperature.
+You will learn very clearly in the next lessons that when temperature chang-
+es, the volume of liquid increases or decreases. Temperature can be mea-
+sured by the variation of the volume of liquid. Temperature is measured by
+using different liquids such as: mercury, alcohol etc. A description of a
+mercury thermometer is given below:
+Mercury Thermometer
+The type of thermometer that uses mercury as an indicator of temperature is
+called the mercury thermometer. You have certainly seen the thermometer
+which is used to measure fever. It is mercury thermometer. It consists of a
+thick-walled glass tube with a narrow and uniform bore. At one end there is
+a thin walled bulb. The other end is kept open at first. The bulb is filled with
+pure and dry mercury through the open end. The rest of the tube does not
+contain anything except a small amount of mercury vapour. The tube is then Fig: 9.1
+graduated according to a fixed scale for measuring temperature. The bore in
+the tube of the thermometer is extremely narrow. So mercury goes upward to
+a great extent if the temperature of the bulb slightly increases. How much
+temperature increases can be understood by observing the mercury level on
+the scale.
+Do yourself: Determination of fever by using thermometer.
+The normal temperature of human being is 98.40 Fahrenheit. It is called fever when
+temperature goes beyond that. Measure the temperature of five learners of your class
+using clinical thermometer and write down them. Decide from these whether anyone
+feels feverish.

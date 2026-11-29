@@ -1,0 +1,59 @@
+Mathematics
+161
+Example 2. The bowling statistics of 5 bowlers of a cricket team
+are shown below in tabular form.
+Sl. No.
+2
+3
+4
+5
+Name
+Over Maiden over Run iven Wicket taken
+5
+Shahadat Hossain
+Mustafizur Rahman 5
+Taskin Ahmed
+Towhid Hridoy
+Nahid Rana
+4
+3
+5
+2
+1
+0
+3
+35
+32
+40
+35
+30
+2
+3
+1
+0
+1
+Activity :
+1.
+2.
+Put the following information of two score boards of a cricket
+game in tabular form
+(a) The name of 5 bowlers, overs, maiden overs, run given, wicket
+taken
+(b) The name of 5 batsmen, run, ball faced, duration of batting.
+Collect the number based information of heights, weights
+and secured marks in mathematics of any 10 students of your
+class and organize them and put the organized data in tabular
+form.
+8-3 Mean
+The requirement of rice of a family in a year is 420 kgs. The
+requirement is not the same for all the months. The requirement
+varies from month to month. To know the exact requirements for all
+the months, it is kept in writing which is cumbersome. To avoid
+this, we want to know the average requirement of rice and ask
+how much rice is required on an average in a month. The answer is
+very simple, (420 + 12 = 35) and we can say the average requirement
+of rice in a month is 35 kgs. Here, the average requirement of rice is
+determined by dividing the quantity of rice by the number of months.
+Thus average is widely used in our day to day life. For example, the
+students of your class do not come to school everyday. The attendance
+Forma-21, Mathematics, Class-6

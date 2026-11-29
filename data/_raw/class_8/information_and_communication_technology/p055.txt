@@ -1,0 +1,52 @@
+50
+l.
+2.
+Information and Communication Technology
+Sample Questions:
+Which one is a malicious software?
+a. Microsoft Word
+c. Google Chrome
+The ethical hackers are-
+a. Black hat hacker
+c. Blue hat hacker
+b.
+d.
+b.
+d.
+Trojan Horse
+Mozila Firefox
+White hat hacker
+Gray hat hacker
+3. For password security, we must:
+i. Use a long password
+ii. Use a password that cannot be easily guessed
+iii. Change the password from time to time
+Which one is correct?
+a. i & ii
+c. ii & iii
+b. i & iii
+d. i, ii & iii
+Read the writing below, and answer the question nos. 4 & 5:
+Some sample passwords are :
+A. rakib.
+C. Shaymol
+B. baBualAmin1985
+D. Piku2014
+4.
+5.
+Which password is the most useful according to what you have learnt?
+If any password is used except the appropriate one-
+i. the others can easily get to know it;
+ii. secrecy may be violated;
+iii. it may be difficult to remember the password;
+Which one is correct?
+a. i & ii
+c. ii & iii
+Short Answer Questions
+b. i & iii
+d. i, ii & iii
+l. What is malware? Give one example.
+2. Why is CAPTCHA used?
+3. How does e-tendering play a role in reducing corruption?
+4. Why is hacking done?
+5. What is cybercrime? Explain with example.

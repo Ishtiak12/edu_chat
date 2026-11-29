@@ -1,0 +1,32 @@
+Mathematics
+5. The actual information of the data is
+(i) the highest number is 16
+171
+(ii) the difference between the highest and the lowest number
+is 12
+(iii) the lowest number scored in the examination is 40%
+Which one is correct?
+(a) i and ii
+(b) i and iii
+(c) ii and iii
+(d) i, ii and iii
+Creative Question
+A student was asked to write IO numbers between 20 and 40, and the
+numbers written are:
+35, 28, 36, 25, 20, 38, 31, 36, 26, 34
+(a) Find the mean of the given data.
+(b) Determine the median and mode of the data.
+(c) Draw a bar chart of the data and write a description of the chart
+based on the drawing.
+Short Answer Question
+1.
+2.
+3.
+4.
+In the annual exam of class six at a school, 10 students scored the
+following marks in Mathematics: 76, 82, 65, 88, 56, 49, 80, 75, 68,
+82. Find the average of the marks.
+Find the median of the following data: 12, IO, 9, 14, 7, II, 8, 13, 6, 8
+Find the mode of the following data: 10, 7, 13, 8, 9, 11, 8, 14, 12, 8, IO
+The heights (in cm) of 6 students of class six are: 145, 140, 155, 150,
+165, 160. Draw a bar graph for this data.

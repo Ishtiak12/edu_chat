@@ -1,0 +1,68 @@
+4
+Mathematics
+• Again, if even number of zeros are at the right of a number, the number
+may be a perfect square. For example, 100, 4900 etc. are perfect squares.
+Activity :
+l. From the table construct a rule for square numbers whose digit in the
+units place is 4.
+2. What is the digit in the units place of the following numbers:
+1273, 1426, 13645, 9876474, 99580?
+A table of a few perfect squares along with their square roots are given below :
+Sq. number Sq. root Sq. number
+Sq. root
+Sq. number Sq. root
+1
+4
+9
+16
+25
+36
+49
+1
+2
+3
+4
+5
+6
+7
+64
+81
+100
+121
+169
+196
+8
+9
+10
+11
+12
+13
+14
+225
+256
+289
+324
+361
+400
+441
+15
+16
+17
+18
+19
+20
+21
+Symbol of Square Root
+symbol is used. The square root of 25 is
+To express a square root,
+written as 25 .
+We know, 5x 5 25, so the square root of 25 is 5.
+Activit : Make a list of erfect s uares from a few natural numbers.
+Finding the square root by prime factorization
+By resolving 16 into prime factors we get:
+Taking one factor out of every pair of factors, we get 2 x 2
+Square root of 16
+16 = 4
+Again, by resolving 36 into prime factors, we get:
+2 16
+28

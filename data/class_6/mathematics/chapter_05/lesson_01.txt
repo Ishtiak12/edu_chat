@@ -1,0 +1,424 @@
+Class: 6
+Book: Mathematics (NCTB 2026, English version)
+Chapter 5: Simple Equations
+Lesson 1: Simple Equations
+Source PDF pages: 115-127
+------------------------------------------------------------
+
+In the fourth chapter, we learned about algebraic symbols and
+variables. We also learned how to make algebraic expressions using
+these symbols and variables. In this chapter, we shall learn how to
+form equations by using algebraic expressions. Equations play an
+important role in solving mathematical problems. For the students,
+gaining knowledge about forming and solving equations is essential
+for solving real life problems. In this chapter, topics related to
+equations have been presented.
+At the end of this chapter, students will be able to—
+explain what equation is.
+explain and solve the simple equations.
+form and solve equations based on real life problems.
+Equation
+A shopkeeper puts a weight of 5 kg on the
+left scale-pan of a balance scale and some
+potatoes on the right scale-pan. Have the
+weights on the two scale-pans become
+equal ?
+Now the shopkeeper puts a weight of 1 kg
+with the potatoes on the right scale-pan.
+Then the weights of the things on two
+scale-pans have become equal. If the
+unknown weight of potatoes is supposed to
+be x kg, the total weight of the things
+together with the weight of weighing metal
+on the right scale-pan will be (x+l) kg.
+Therefore, we can write, x+l = 5. This is an
+equation.
+I kg
+x + 1 = 5 is a mathematical open sentence as well as an equality. A
+mathematical open sentence associated with equality sign is called an
+equation. Here the unknown or unspecified quantity x is called a
+variable.
+Therefore, we can say that a mathematical sentence containing an
+unknown quantity or variable, operational sign and equal sign (=) is called
+an equation.
+An equation has two sides. The expression on the left side of the equal sign
+(=) is called the left hand side (LHS) and the expression on the right side
+is called the right hand side (RHS).
+Activity :
+Each of you write down five equations involving y and five equations
+involving z.
+Simple Equations
+Equations having variables of degree 1 is called a simple equation.
+x+l=5, u -1=3, 2y+3=y-5, 2-1=0, all these are
+equations having one variable of degree l, or simple equations.
+x + y = 3, 2x = y — 5, are simple equations with two variables. In this
+chapter, we shall discuss the simple equations with one variable only.
+Solution to simple equations
+The process of determining the value of the variable from an equation is
+called the solution to the equation. The value of the variable is called the
+root of the equation. This means when the root is substituted into the
+equation, the left hand side (LHS) becomes equal to the right hand side
+(RHS).
+Following axioms are used in solving equations. The letters a, b, c used
+in the following examples of the axioms may be any positive or negative
+integer or any fraction.
+(1)
+(2)
+(3)
+(4)
+If equal quantities are added to both sides of an equation, the sums
+remain equal.
+Such as, if a = + c = b + c ; here c is added to both sides.
+If equal quantities are subtracted from both sides of an equation, the
+differences remain equal.
+Such as, ifa= b, = b —c; here c is subtracted from both
+sides.
+If each of equal quantities is multiplied by the same quantity, their
+product will also be equal to one another.
+Such as, if a = b , ac = bc ; here both sides are multiplied by c .
+If each of equal quantities are divided by the same non-zero quantity,
+their quotient will also be equal to one another.
+Such as, if a = b,
+; here both sides are divided by c ,
+The above mentioned axioms are mostly used for simplification in
+solving equations.
+For example, we shall determine the value of x by solving the equation
+2x — I = 5 . Here, it is necessary to keep x only on the left side. So, first we
+are to remove — I from the left side . Then we are to make the coefficient
+of x equal to l. That is, to remove the coefficient 2 of x .
+Now, for the first case, 1 is to be added to — 1. But no quantity can be
+added to one side only ; it is to be added to both sides. Otherwise, both
+sides do not become equal.
+We add 1 to both sides of the equation 2x — 1
+5+1 or 2x = 6.
+Now, to remove the coefficient 2 of x from the left side, we are to divide
+both sides by 2.
+2x
+We write,
+2
+or X = 3.
+by solving the equation 2x — I —
+5 , we get 3 as the value of x . But
+we are to verify, whether the solution is correct or not. It is the verification
+of correctness of the solution.
+For this, we are to put the value of x in the given equation.
+Left side = 2x—l = = 6—1
+5 = Right side.
+the solution is correct.
+If the variable remains in both sides, the value of the variable is to be put
+on both sides separately.
+Activity : Each of you write down an example for each of the four axioms
+and simplify.
+Example 1. Solve and verify the correctness of the solution : x + 1 = 5
+Solution : x + 1 = 5
+or, x + I — I = 5 —l [Subtracting I from both sides]
+or, X = 4
+solution : x = 4
+To verify the correctness of the solution : Putting x + I = 5 in the given
+equation, left side = x + I = 4 + I = 5 = right side
+the solution is correct.
+Example 2. Find the root of the equation : x— 3 = 7.
+Solution : x— 3 =7
+or, x —3 + 3 = 7 +3 [Adding 3 on both sides]
+or, x = IO
+The root of the given equation is IO.
+Example 3. Solve : 2z+ 5 15.
+Solution: 2z+ 5
+or, 2z + 5 — 5 = 15 —5 [Subtracting 5 from both sides]
+or, 2z = 10
+10
+[Dividing both sides by 2]
+or,
+or, z — 5
+solution : z 5
+Solve: 5 —x = 7.
+Example 4.
+Solution: 5 —x —7
+or, 5 — x — 5 = 7 —5 [subtracting 5 from both sides]
+or, — x = 2
+or, (—x) x (—1) = 2 x (—1 ) [multiplying both sides by (—1)]
+or, x=-2
+solution: x = —2.
+Example 5. Find the root of the following equation and verify the
+correctness of the solution :
+5y-2=3y+8.
+10
+Solution :
+or,
+or,
+or,
+or,
+or,
+5y-2=3y+8
+5 y — 2 + 2 = 3 y + 8 +2 [adding 2 on both sides]
+5y=3y +10
+5 y — 3 y = 3 y + 10 — 3 y [subtracting 3y form both sides]
+2
+10
+[dividing both sides by 2]
+2
+The root of the given equation is 5.
+Verification of the solution :
+Putting y = 5 in given equation,
+left side 5 y —2=5 x 5—2 = 25 —2
+= 23
+right side = 3 y + 8 = 3 x 5 + 8 = 15 + 8
+= 23
+the solution to the equation is correct.
+Activitiy :
+1.
+2.
+Solution of the equation 2x+5 = 9 is x = 2 . Verify the
+correctness of the solution.
+Solve the equation 3x—8 = x+2 and verify the
+correctness of the solution.
+54 Formation of equations related to real life problems and its
+solutions:
+You had some chocolates. Out of them you gave your sister Rita 3
+chocolates. You still have 7 more chocolates. Can you say, how many
+chocolates you had at first?
+It is unknown, how many chocolates you had at first. Let us suppose,
+you had at first x chocolates. Then after giving your sister Rita 3
+chocolates, your chocolates will be less by 3. So, you will have then
+(x-3) chocolates. according to the question, you still have 7 choco-
+lates left. Therefore, we can write,
+x -3=7
+or, x — 3 + 3 = 7 +3 [adding 3 on both sides]
+or, x = IO
+You had 10 chocolates in total.
+Here, the formed equation is x — 3 = 7
+and its solution is x = IO.
+Activity :
+The breadth ofa rectangular garden is 3 meters less than its length.
+Each of you write down the length and the breadth of the garden in
+terms of x.
+Example 6 . If 5 is added to twice a number, the sum will be 17.
+What is the number ?
+Solution : Let us suppose that the number is x . Its twice is 2 x .
+If 5 is added to it, the sum will be 2x + 5
+By the question, 2x + 5 = 17
+..2x+5=17
+or, 2x + 5 — 5 = 17 —5 [subtracting 5 from both sides]
+or, 2x = 12
+2x 12
+[dividing both sides by 2]
+or,
+2
+2
+or, x = 6
+the number is 6
+Example 7. The sum of two consecutive odd natural numbers is 16. Find
+the numbers.
+Solution : Let the first odd natural number be x . Then the second natural
+number will be x + 2 .
+According to the question,
+x + x + = 16
+or, 2x + 2 = 16
+or, 2x + 2 — 2 = 16 —2 [subtracting 2 from both sides]
+or, 2x = 14
+2 x 14
+[dividing both sides by 2]
+or,
+2
+2
+or,
+The first odd number is 7 and the second odd number is x + 2
+the numbers are 7, 9
+Activity :
+Make a problem similar to example 7 and solve it.
+= 7+2=9.
+Example 8. What number is to be added to the antecedent of the ratio
+2 : 3, so that the ratio will be 5 : I ?
+Solution : Let, x is to be added to the antecedent of the ratio 2 : 3. Then
+the ratio will be (2 + x) : 3 .
+According to the question,
+3
+5
+or,
+3
+x 3 [Multiplying both sides by 3]
+or, 2+x=15
+or, 2 + X — 2 = 15 — 2 [subtracting 2 from both sides]
+or, x 13
+13 is to be added with the antecedent.
+Example 9. Mina had 12 marbles. Out of them she gave some marbles
+to her friend Kanak Chakma. Then she was left with 7 marbels. How
+many marbles did Mira give Kanak?
+Solution : Let Mira gave x marbles to her friend Kanak. Then
+(12 — x) marbles were left with her. according to the question, 7
+marbles were left with her.
+12-x=7
+or, 12 — x — 12 = 7 —12 [subtracting 12 from both sides]
+or, — x — —5
+or, x (—x) = (—1) x (—5) [multiplying both sides by ( - 1)]
+or, x —5
+Mira gave Kanak Chakma 5 marbles.
+Activity :
+1. Make a problem similar to example 9 and solve it.
+Example 10. Sihab bought 6 pens from a shop and gave a note of
+50 taka to the shopkeeper. The shopkeeper returned 20 taka. Sihab
+bought 3 exercise books each costing y taka from another shop. Then,
+a. Form an equation by supposing each pen costing x taka.
+b. Find the cost of each pen.
+c. Ifthe cost of 3 exercise books be equal to the cost of 6 pens,
+what does each exercise book cost ?
+Solution :
+a. If the cost of each pen is x taka, the cost of 6 pens will be
+6 x x taka = 6x taka. But according to the question, the total cost
+of 6 pens = ( 50 — 20) taka = 30 taka.
+b.
+= 30
+6x = 30
+6x 30
+[dividing both sides by 6
+or,
+6
+6
+or, x = 5
+each pen costs 5 taka.
+c. The cost for 3 exercise books = (3 x y) taka =3y taka.
+Again, the cost of 6 pens (6 x 5) taka 30 taka
+By the question, 3y = 30
+3y 30
+[dividing both sides by 3]
+or,
+3
+3
+or, y = IO
+each khata costs 10 taka.
+Activity :
+Make a problem similar to the example IO and solve it.
+Example 11 If 5 is subtracted from the four times of a number, the
+obtained subtraction will be 19 more than twice the number.
+a. If the number is x, make an equation in the light of the information.
+b. Determine the number.
+c. If the number is the sum of three consecutive natural numbers,
+determine the smallest number.
+Solution :
+a. Suppose the number is x
+If 5 is subtracted from the four times of the number, the subtraction
+will be 4x-5 and
+if 19 is added to twice the number, the sum will be 2x+19
+according to the question, 4x-5 = 2x+19
+b.
+c.
+'a' we get, 4x-5 = 2x+19
+From
+Or, 4x-5+5 = 2x+19+5 [adding 5 to both the sides]
+Or, 4x-2x = 2x+24-2x [Subtracting 2x from both the sides]
+2X = 24
+Or, 2x —24 [dividing both sides by 2]
+or, x 12
+So, the number is 12.
+From 'b' we get the number is 12
+Suppose, The 1st consecutive number is y
+The 2nd consecutive number will be Y+l
+The 3rd consecutive number will be Y+2
+According to the condition,
+or, = 12
+or, 3y+3 = 12
+or, 3y+3-3 = 12-3 [Subtracting 3 from both the sides]
+or, 3y = 9
+3y _ Y (dividing both sides by 3]
+or,
+or, y = 3
+So, the smallest number is 3.
+Exercise 5
+Solve the following equations (1-12)
+1.
+4.
+7.
+10.
+y-5=11
+7x-2
+= x + 16
+2.
+5.
+8.
+x +5=9
+z+3=15
+3 — x = 14
+3.
+6.
+9.
+12.
+3x=12
+3x-5=17
+2x+9=3
+Solve by forming equation (13-18):
+13.
+14.
+15.
+16.
+17.
+18.
+If 6 is added to twice a number, the sum will be 14. What is the
+number?
+If 5 is subtracted from a number, the difference will be 11. What
+is the number ?
+What is the number whose 7 times will be equal to 21 ?
+If 3 is added to 4 times a number, the sum will be 23. What is the
+number ?
+Ifthe price of a pen is less than its specified price by 2 taka, the price
+would be 10 taka. What is the price of the pen ?
+Monika has 4 times more chocolates than Kanika. They have 25
+chocolates together. How many chocolates does Kanika have ?
+Sample Question
+Multiple Choice Question
+1.
+2.
+What is the peremeter of a rectangular garden having length of x
+metre and breadth of y metre?
+(a) x-y
+(b) 2(x-y)
+(c) x+y
+(d) 2(x+y)
+Find out the value of x when 3 is added to twice x that gives a
+sum of 9.
+3.
+4.
+5.
+If a, b, c refer to any number and a
+(i) ac = bc
+(ii) a-FC = b4-C
+(iii) a-c = b-c
+Which one is correct?
+(a) i and ii
+(c) ii and iii
+(b) i and iii
+(d) i, ii and iii
+Answer question 4-5 using the information given below.
+The subtraction of two numbers is 30 and the greater number
+is 4 times the smaller number.
+What is the ratio of greater and smaller number?
+What is the smaller number?
+(b) 10
+40
+(c) 27
+Creative Question
+Scenario l: The sum of three consecutive natural numbers is 33.
+Scenario 2: Rony goes to the market and buys 5 apples and I dozen
+bananas for 216 taka, where the price of one apple is equal to the price
+of three bananas.
+If 7 times a number is 35, then what is 3 times that number?
+(a)
+(b)
+According to Scenario l, find the largest of the three natural
+numbers.
+(c)
+According to Scenario 2, determine the price of one apple.
+Short Answer Question
+1.
+2.
+3.
+4.
+5.
+6.
+solve: 8x -3 = 3x+ 17
+If three times a number plus 7 equals 34, find the number.
+If 3 times number is added to 5 times that number, the sum will be
+32. Find the number.
+If twice ofa number is subtracted from four times the number, the
+difference will be 24. Find the number.
+The sum of two consecutive even natural numbers is 30. Find the numbers.
+The sum of three consecutive odd natural numbers is 27. Find the numbers.

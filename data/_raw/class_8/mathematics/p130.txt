@@ -1,0 +1,34 @@
+Set
+125
+Suppose, in class eight, out of 60 students, 9 students are absent. If the set of all
+the students of class eight is considered as a universal set, the set of those 9 absent
+students will be the compliment set of the set of (60 - 9) or 51 present students.
+Example 6. If U = {1, 2, 3, 4, 5, 6} and A = {2, 4, 6} , determine A
+Solution : Given, U = {l, 2, 3, 4, 5, 6} and A = {2, 4, 6}.
+1
+AC = The complement set of A
+3
+The set of the elements excluding the elements of A
+6
+5
+Required set AC = {1, 3, 5}
+Activity : If A = {a, b, c}, find the subsets of A and find the complementary set of
+any three of them.
+7.6 Set operations
+Union of sets
+Let P={2, 3, 4} and {Q = 4, 5, 6} be two sets. Here, all the
+elements included in sets P and Q are 2, 3, 4, 5, 6.
+The set formed by all the elements of sets P and Q
+is {2, 3, 4, 5, 6}, which is the union set of P and Q.
+PuQ
+The set formed by all the elements of two or more sets is called a union set.
+Let, A and B be two sets. The set formed by all the elements of the sets A
+and B is expressed as A u B and read as ' A union B '
+In set builder method, Au B = {x : x e A or xe B }
+Example 7. C = {Razzaq, Sakib, Alok} and D = {Alok, Mushfiq}, then
+find C u D .
+Solution : Given that, C = {Razzaq, Sakib, Alok} and D = {Alok, Moshfiq}
+C u D = {Razzaq, Sakib, Alok} u {Alok, Mushfiq}
+= {Razzaq, Sakib, Alok, Mushfiq}
+Example 8. R = {x : x is factor of 6} and S = {x: x is factor of 8}, then
+find R u S .

@@ -1,0 +1,43 @@
+44
+Information and Communication Technology
+4. There is a scope to verify the strength of password online. we should Verify
+the strength of password, and if it seems weak, strengthen it;
+5. If we use any system used by many people (as in Cyber cafe, Union
+Information and Service Centre), log out before leaving the place;
+6. We can use password manager, such as, Last pass, Keepass, etc. as many
+users use;
+7. We should routinely change passwords;
+Computer Hacking
+Hacking means getting into any computer system or network without the permission
+of the concerned authority or the users. Those who do this are called hackers .
+A hacker hacks other's computers
+for numerous reasons. To earn
+illegally, harm a person, humiliate an
+organization of disrupting the peace
+and security are some of the reasons
+for hacking. Sometimes hacking is
+used as a means to protest or
+challenge. Some computer security
+experts do not like to call them
+hackers. They like to call them
+crackers though they are recognized
+as hackers through out the world.
+1*.10 users 16:0
+L 27 I
+•sees 413
+I group
+d>DecimaJ
+O!OlOilO iOTO
+00
+The hacker community has divided themselves into different groups: white hat
+hacker, black hat hacker, gray hat hacker, etc. White hat hackers try to find out the
+loopholes of the security measures of a system. They are called 'Ethical Hackers'.
+On the other hand, black hat hackers get into a system for dishonest purposes.
+Hacking is considered a crime in many countries around the world. It is also a crime
+in Bangladesh. According to the Cyber Security Ordinance, 2025, if someone
+commits a crime like hacking, he can be punished with a maximum of 5 years in
+prison or a maximum fine of 5 million taka, or both.
+Group Work
+Discuss in groups and describe the difference among malware, virus
+and hacking.
+Vocabulary: Hacking, Hacker.

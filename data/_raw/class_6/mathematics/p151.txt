@@ -1,0 +1,27 @@
+146
+By the use of ruler and compasses
+Follow the following steps to make a
+copy of AB whose length is not known.
+Step 1 Draw a line segment AB of a
+convenient length.
+Step 2 Place the pointer of the pencil-
+compass on A and the pencil end on B. The
+opening of the instrument now gives the
+length of AB.
+Step 3 Draw any ray CE. Choose a point C on
+the ray. Without changing the compass
+setting, place the pointer on C. Swing an arc
+taking equal radius of AB line segment that
+cuts the ray CE at a point, say, D. Now CD
+is a copy of AB.
+Activity
+Mathematics
+l. Draw a line segment of the length 7 cm.Use a ruler and a compass to draw
+a copy of th1S Ime segment and veV1fy that the lengthofthe copy is really 7 cm.
+Construction 3
+The perpendicular bisector of a line segment
+Suppose AB is a given line segment. Follow the steps below to bisect
+the line segment:
+Step 1 Draw a line segment AB of any
+length.
+B

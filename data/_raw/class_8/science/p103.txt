@@ -1,0 +1,41 @@
+98
+Science
+Activity: Draw the diagram of series circuit and parallel circuit on a white
+paper and show the direction of current flow.
+Lesson 9-10 : Ammeter and Voltmeter
+Ammeter
+An ammeter is an electrical instrument that allows us to directly measure the
+current in a circuit. It is connected to a circuit in series. In this instrument
+there is a moving coil galvanometer. The galvanometer is an instrument
+by which one can identify and measure the current in a circuit. You will learn
+in detail about it later.
+To see the direction in the moving coil of the galvanometer
+there is a needle or pointer. The pointer is calibrated in units of
+ampere, milliampere or microampere and can move along a
+scale. Like an electric cell, there are two connecting terminals on
+an ammeter, marked as positive and negative terminals.
+Usually, the positive end is indicated in red and the negative
+end is indicated in black. The symbol of ammeter is +6) ¯
+Voltmeter
+Fig. 9.7: Ammeter
+The instrument by which the potential difference between two points in a circuit
+can be measured in ampere is called a voltmeter. The voltmeter is connected in
+parallel between the two points where we want to measure the potential
+difference.
+There is a galvanometer in this instrument.To observe its
+deflection a needle or pointer is connected to it. The pointer
+moves over a scale which is marked in volts. The voltmeter
+is connected in parallel between the two points where the
+voltage difference is to be measured. As in the electric cell
+or the ammeter there are two terminals in the voltmeter.
+One of which is positive and the other is negative. Usually
+the positive end is marked red and the negative end is
+marked black. The symbol of voltmeter is + O ¯
+Lesson 11: Fuses
+Fig: 9.8: Voltmeter
+If the current in an instrument that we use in our day to day life exceeds a certain
+limit, the instrument will be damaged.ln case, the current in the electric circuit of
+our house flows too high, it can cause even fire. To avoid such accidents some
+special arrangements are made in the circuit. The special arrangement is the use of
+fuse. A fuse is usually made of a thin wire of an alloy of tin and lead. It is fixed over a
+ceramic structure. The wire is thin and its melting point is low. If the current flows

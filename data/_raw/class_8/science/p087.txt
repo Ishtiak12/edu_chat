@@ -1,0 +1,46 @@
+82
+The Rules of Writing Chemical Equations are as Follows
+Science
+I.
+2.
+3.
+4.
+5.
+In a chemical equation the formula or symbols of the reacting substances or
+reactants are written on the left of the sign of euqality ( =) and the symbols or
+formulas of the products are written on the right of it.
+Ifthe reactants or products are more than one, a plus ( +) sign is put between
+the formula and the symbols.
+If the number of molecule is more than one then the number is used before
+the formula.
+An arrow sign ( is used to indicate that the reaction moves towards the
+products from the reactants. Instead of an arrow sign, an equals sign ( =)
+may also be used. However, the equation has to be balanced on both sides.
+The number of atoms of different elements present in the reactants before
+chemical reaction must be equal to the number of atoms of different elements
+in the prodcuts formed after the reaction. So, to make balance the symbol or
+formula must be multiplied by the required number.
+To Balance the Chemical Equation
+The reaction of hydrogen and oxygen produces water. So the formula of hydrogen and
+oxygen is to be written on the left of the equals Slén (=) and the formula of the product
+will be written on the right. The reaction may be expressed as follows :
+02
+H20
+The number of H and O atoms before the reaction and their numbers after the
+reaction should be same. To make the number equal it will have to multiplied on
+the right side by 2. The equation now stand as •
+2H2
+02
+From the above equation the total number of oxygen
+before and after of the reaction can be calculated :
+2H2
+or, 4
+or, 6
+102
+2
+2H20
+and hydrogen atoms
+2H201
+2 x (2+1)
+6
+Therefore, the number of atoms before and after the reaction is equal.

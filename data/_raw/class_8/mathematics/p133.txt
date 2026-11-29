@@ -1,0 +1,21 @@
+128
+Activity :
+4, 5, 6,7} and Q = {4, 6, 8}
+l. FindPuQ and PnQ.
+2. Express P u Q and P n Q in set builder form.
+Math
+Example 13. Express the set E = {x : x is a prime number and x < 30} in
+tabular method.
+Solution : The required set will be the set of prime numbers less than 30.
+Here, the prime numbers less than 30 are 2, 3, 5, 7, I l, 13, 17, 19, 23, 29
+Required set is {2, 3, 5, 7, 11, 13, 17, 19, 23, 29}.
+Example 14. If A and Bare sets of all factors of 42 and 70 respectively,
+find A n B.
+Solution :
+Here 42
+Factors of 42 are 1, 2, 3, 6, 7, 14, 21, 42
+A = {1, 2, 3, 6, 7, 14, 21, 42}
+Again,
+Factors of 70 are l, 2, 5, 7, IO, 14, 35, 70
+B = {1, 2, 5, 7, 10, 14, 35, 70}
+An B = {1, 2, 7, 14}

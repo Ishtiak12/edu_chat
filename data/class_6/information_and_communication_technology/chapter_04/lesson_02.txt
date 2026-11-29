@@ -1,0 +1,223 @@
+Class: 6
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 4: Word Processing
+Lesson 2: Importance of Word Processor in ICT
+Source PDF pages: 62-68
+------------------------------------------------------------
+
+There is a saying , " A picture is worth a thousand words." We will try to justify
+whether this saying is true or not. What can be done with a word processor? Why
+is it so important? You are shown two pictures without telling anything more. In
+one picture there is a hand written page. You are shown the same page typed in
+word processor. Notice these two pictures and you try to explore what you can
+do with the word processor.
+LI.—Ä....,•
+Hand written page
+New form of the write up in the word processor
+Road Accident: A Curse
+Road Accident in our country is a curse. When we read about road accidents in
+the newspapers, we hardly perceive the pain and sorrow of the victims ' relatives,
+as they are not our acquaintances. When the only bread earner ofa family dies in
+an accident, the family become helpless. Many families turn bankrupt in bearing
+the expenses of medical treatment.
+To reduce road accidents, we all have some responsibilities, which can be
+outlined as follows
+Serial No. Stakeholder
+1
+2
+3
+4
+5
+6
+Pedestrian
+Passenger
+Driver
+Vehicle
+Owner
+Police
+Media
+Responsibility
+Watch both sides before crossing the road.
+Always use foot overbridge to cross the road.
+Never travel on vehicle roof. Warn
+the drive if he drives recklessly.
+Do not drive without a proper driving
+license. Follow the traffic rules.
+Never allow unfit vehicles
+Enforce the law ro erl
+Enforce laws correctly.
+Create public awareness.
+We all must work together to free ourselves from the curse of road accidents.
+From a very young age, we must be careful so that no one from our family
+has to die in a road accident.
+19 September 2025
+Lessons 3-28: Open a New File and Write in It by
+Using Word Processor
+So far we have studied computer and ICT only in the book. Now, it is time to
+work practically with the computer. We will first use the word processor.
+It is not possible to tell which operating system and word processor are there in
+the computer of your school lab; so we cannot discuss the use of any particular
+word processor; but this will not be a problem for two reasons. The first reason
+is - all word processors are more or less of the same type. The second reason is -
+learners of your age have an excellent skill in using computer. Children of your
+age can easily do and understand what the older people cannot. Now, let's start:
+First of all, switch on the power of computer. Operating system will start
+functioning when the power is on if the electric connection is proper. After
+checking when you find that everything is okay, and the computer can be used,
+you will see some icons on the monitor. Icon means a small picture. The picture
+of icon appears with the writing, because it is easier to understand from a picture
+than from a writing. If you now move the mouse, you will find a sign moving in
+the monitor. Those who have not used a mouse before, will have to learn it. You
+should learn first in which direction the sign moves when the mouse is moved.
+Now, set the mouse on the word processor. You may take help from your teacher
+to identify which the icon of word processor is. If the mouse is properly set on
+the icon of the processor, its shape will be changed slightly.
+Now click the left button of the mouse twice. New learners may initially have
+some problems but don't worry about that. The word processor will start
+functioning if you can properly click the mouse twice without moving it. In
+computer language, it will be 'open'.
+Eile Edit
+pagel / I
+T it-nes New Rornan
+Default
+x
+English (USA)
+INSRT
+STO
+Open Office
+Microsoft Word
+Microsoft Word and the Open Office Writer look quite similar though they are
+completely different word processors.
+Whichever word processor you may use, you will find a page, like a
+white paper, open in the entire monitor. A vertical straight line (cursor) will start
+"blinking" at the beginning of the page which means your word processor is
+ready for writing. Now you may start writing.
+You will need some time to learn how to write by using keyboard. But there is
+no need to write something meaningful at this stage. Press the keys of the
+keyboard and you will find writings on the white screen. You may pay attention
+to the writings that appear after pressing the different keys. You will have an
+advantage if you know some rules. These are
+a. If you press the shift key, writings will be in capital letters, not in small
+letters.
+b After writing a word, press the "space bar" and you will get a blank space.
+c. If you press ' 'Enter" key after finishing a paragraph a new paragraph will
+start.
+d. When you write something, the cursor remains at the end of your writing; if
+you move the mouse, the cursor will also go there. You may start writing
+from that place by clicking the mouse.
+e. If you press the "Delete" key, writings after the cursor will be deleted. If
+you press "backspace" writings before the cursor will be deleted.
+(You may do many other things with the Control, Alt or Function keys of the
+keyboard; but it is better not to press those keys at this moment)
+It is possible for you to write everything by using the word processor if you
+know the five rules mentioned above. You can go to the second phase for using
+the word processor when you have learnt to write something (either meaningful
+or meaningless). The second phase is to save what you have written.
+The system of saving your writings is almost the same in all word processors. If
+you look at the top of the word processor, you will find a ribon. If you click the
+menu of the left corner of the ribon, a menu will open.
+File
+mouse on
+Many things may be written there. Find the word 'save' and click; word processor
+will start to save what you have written. When you save what you have written,
+it becomes a file; each file is saved after giving if a particular name. When you
+save something for the first time, it is not named; so the word processor will ask
+you to give it a name. Then you will have to type a name (it is better to give your
+own name to your file if the computers of your school lab are used by many
+students). When the file is saved, it will be written in the hard drive of the
+computer.
+Now close your word processor. There are many ways of doing that; for the time
+being, select the Exit option by clicking on menu. Take the cursor of
+the mouse there and click; the word processor will be closed.
+Congratulations to you; you have opened a file for the first time by using
+the word processor of the computer.
+Now, we can go to the third phase. Let's, open the file that you saved in your
+name and do some work here. You can do it in many ways. Let's use the method
+which is familiar to us.
+Let's double click on the icon of the word processor just as we did earlier. The
+word processor will open a file as before, but we will not write anything there.
+We will again click on the menu. If you click 'Open' , the names of
+all files that have been prepared will appear. You now look for the file in your
+name and click the file twice; thus you can open your file. The works that you
+have done will be there; nothing will be lost or deleted.
+You may write some other things in your file. Save it again when you finish
+writing.
+Congratulations once again. You have learnt the basics of using the word
+processor. You now have to practice only. You may also check the menu to find
+out what else can be done.
+Activity
+1. Open a file and write "The quick brown fox jumps over a lazy dog." Can you tell the
+specially of this sentence?
+2. Write the above sentence again and again and see how quickly you can write in how many
+times. Start a competition among yourselves and see who can write most quickly.
+The above sentence contains all the letters of English alphabet. So if any one can write this
+sentence, it means that he/she can write all letters.
+New Learning: Menu, Option, Cursor, File, Save, Icon
+Sample Questions
+1.
+2.
+3.
+Which software is used for writing on the computer?
+a. Graphics software
+b. Utility software
+c. Word processing software d. Spreadsheet software
+What is the function of "Enter" in the word processor?
+a. To delete selected parts
+b. To put the cursor in the following line
+c. To delete the letters in the left side of the cursor
+d. To cancel menu or dialog box.
+What is ribon?
+a.
+b.
+c.
+d.
+Direction of arranged title
+List of commands serialised by picture
+List of commands according to the task
+List of editing commands arranged by the picture
+4.
+5.
+6.
+Where do you click to open an old file using menu ?
+a. New
+c. Save
+b. File
+d. Text
+Where do you click to save a written document using menu ?
+a. New
+c. Save
+b. Close
+d. File
+Where do you click to close a file using
+File
+menu 'P
+a. Exit
+c. File
+b. Save
+d. Open
+Read the following passage and attempt the questions Nos. 7-8 :
+Minalearnt that the condition of the women are miserable in five countries
+of the world. She decided that she would do research and present the results
+in a seminar. Besides, she thought that she would exchange her views with
+the intellectuals.
+7. Which of the following softwares can Mina use for her work?
+a. Customized software
+b.
+c. Word processing software d.
+Graphics software
+Utility software
+8. Which of the following medium can be appropriate for exchanging the views
+with the intellectual persons?
+a. Mobile phone
+c. Internet
+Short Answer Questions
+b. Land phone
+d. Fax
+1.
+2.
+3.
+Considering the storage facility, what is the advantage of a word
+processor over handwriting?
+How to save a file in a word processor?
+How to give a space at the end of a word and write a new paragraph
+using the keyboard ?

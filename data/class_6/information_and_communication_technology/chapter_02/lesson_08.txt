@@ -1,0 +1,49 @@
+Class: 6
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 2: and Communication Technology
+Lesson 8: Application Software
+Source PDF pages: 41-43
+------------------------------------------------------------
+
+Those who have studied the previous chapters, have already known what
+application softwares mean. We have already mentioned that the use of
+computers depends on our creativity. Finding a task to do, we can develop an
+application software for that task.
+There are two types of application softwares: Package Software and Customized
+Software.
+Many people separately prepare application softwares for the works that most
+people need to do; for example — the application software for writing which is
+called "Word Processor". Many interesting word processors have been created
+as everyone wants to use them. Similarly, specific softwares have been made for
+drawing pictures, listening to music, watching videos, playing different
+computer games and for browsing internet. These softwares are called package
+softwares. Just as how many companies produce TV, car and camera, and sell
+them in the market and earn money, many companies develop package
+softwares and sell them to people and earn money. You will be astonished to hear
+that many of the richest people of the world have become rich by selling package
+softwares.
+We have just told you that there are application softwares for all types of work.
+Then the question is- "Is there a software for making softwares"? Surely, there
+is; we have told you before that when you grow a bit older and learn how to do
+programming, you will be able to create softwares for making other softwares
+and create special softwares of different types. When a special software is
+prepared for doing a particular work, it is called a "customised software".
+The great computer scientists of the world have created operating systems so
+that people can get those without any cost. Package softwares have also been
+created for the same reason. You can get these package softwares almost free of
+cost for your use. Scientists all over the world are trying to reach all types of
+softwares to all people almost free of cost. When you grow older, you may also
+join in this effort!
+The view of a monitor at the time of using different types
+softwares:
+AaB
+A.'BbC'
+Software for Writing
+Software for drawing pictures
+37
+of application
+Software for playing games
+Activity
+• Make a list of work that can be done by using application softwares.
+• Everyone in the class should try to include at least ten application softwares in the list.
+New Learning: Package Software, Customised Software, Word Processor

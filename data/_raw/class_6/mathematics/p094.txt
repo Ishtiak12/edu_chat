@@ -1,0 +1,45 @@
+Mathematics
+89
+alphabet a, b, c,... p, q, r,...x,y,z etc. are used to express known or
+unknown numbers or expressions in algebra.
+Let us suppose that Moli has got some mangoes. It is not said
+here exactly how many mangoes are there with Moli. She may
+have any number of mangoes. But, this can be expressed in algebra
+that she has x number of mangoes. If the numerical values of x
+is 5, then she has 5 mangoes ; if x is IO, then she has 10 mangoes etc.
+Variable : The numerical values of letter x may be 5 or 10 or
+any number. These unknown expressions or alphabetléal symbols
+are called variables in algebra. So, x is an examples of variable. Here
+x has been used as a variable. Why is not y a symbol instead of
+x? The letter Y or any other symbol can be used instead of x .
+Observe : * Variable is such a symbol of which meanig is changeable.
+* The value of variable is not fixed.
+* The variable can take different values.
+Operational signs : Previously, in arithmetic we have learnt about
+addition, subtraction, multiplication and division. The signs used
+to express these operations are called operational signs.
+Operational
+signs of
+Arithmetic
+Operational
+signs of
+Algebra
+x
+Addition Subtraction Multiplication
+Plus
+Minus
+Multiplication
+or dot
+Division
+Division
+Let, x and y be two variables. Then
+x
+x
+x
+x
+plus y is written as x + y
+minus y is written as x — y
+multiplied by y is written as x x y, or x. y, or xy
+x
+division y is written as x + y, or
+Forma-12, Mathematics, Class-6

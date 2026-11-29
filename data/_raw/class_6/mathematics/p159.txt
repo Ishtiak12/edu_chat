@@ -1,0 +1,32 @@
+154
+Step 2 With B as the centre, draw an arc in
+the interior of ZA whose radius is more
+than half of the length BC.
+Step 3 With the same radius and with C as
+the centre, draw another arc in the interior of
+ZA . Let the two arcs intersect at D. Then
+the line segment AD is the required bisector
+of ZA .
+Activity
+Mathematics
+D
+D
+c
+l. In Step 2 above, what would happen if we take radius smaller than
+half of the length BC ?
+Angles of special measures
+There are some elegant and accurate methods to construct some angles of
+special sizes which do not require the use of the protractor. Examples of
+such angles are 600, 1200, 300, 45 etc.
+Construction 9
+Constructing a 600 angle
+Follow the steps below to construct a 60 angle:
+Step 1 Draw a line I and mark a point O on it.
+Step 2 Place the pointer of the compass
+at O and draw an arc of convenient radius.
+The arc cuts the line at a point say, A.
+Step 3 With the pointer at A as the centre,
+using the same radius draw an arc that
+intersects at point B.
+Step 4 Let the two arcs intersect at B. Join
+O, B. We get ZBOA whose measure is 600.

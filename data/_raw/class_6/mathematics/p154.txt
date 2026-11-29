@@ -1,0 +1,26 @@
+Mathematics
+Step 3 With A and B as centres and
+a radius greater than AP construct
+two arcs at the same side of AB which
+cut each other at Q.
+step 4 Join PQ. Then PQ
+is perpendicular toAB. We denote
+it by PQL AB.
+Activity
+149
+l. Use a ruler and a compass to draw a perpendicular bisector of
+a line segment of 6.8 cm in length.
+2. Draw a perpendicularCD to a point C of a line AB. Again, take
+any other point E on the same line AB and draw a perpendicular
+at E. How do the perpendiculars look like?
+Method 3
+(Second method using ruler and compasses)
+The drawing of a perpendicular can also be done through the 'ruler-
+compass' construction as follows:
+Step 1 Draw any line AB and take a
+point P on it.
+Step 2 Place the pointer of the
+compass at P and draw an arc of
+convenient radius which cuts the line
+at C.
+c

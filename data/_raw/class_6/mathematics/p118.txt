@@ -1,0 +1,37 @@
+Mathematics
+113
+by solving the equation 2x — I —
+5 , we get 3 as the value of x . But
+we are to verify, whether the solution is correct or not. It is the verification
+of correctness of the solution.
+For this, we are to put the value of x in the given equation.
+Left side = 2x—l = = 6—1
+5 = Right side.
+the solution is correct.
+If the variable remains in both sides, the value of the variable is to be put
+on both sides separately.
+Activity : Each of you write down an example for each of the four axioms
+and simplify.
+Example 1. Solve and verify the correctness of the solution : x + 1 = 5
+Solution : x + 1 = 5
+or, x + I — I = 5 —l [Subtracting I from both sides]
+or, X = 4
+solution : x = 4
+To verify the correctness of the solution : Putting x + I = 5 in the given
+equation, left side = x + I = 4 + I = 5 = right side
+the solution is correct.
+Example 2. Find the root of the equation : x— 3 = 7.
+Solution : x— 3 =7
+or, x —3 + 3 = 7 +3 [Adding 3 on both sides]
+or, x = IO
+The root of the given equation is IO.
+Example 3. Solve : 2z+ 5 15.
+Solution: 2z+ 5
+or, 2z + 5 — 5 = 15 —5 [Subtracting 5 from both sides]
+or, 2z = 10
+10
+[Dividing both sides by 2]
+or,
+2
+2
+Forma-15, Mathematics, Class-6

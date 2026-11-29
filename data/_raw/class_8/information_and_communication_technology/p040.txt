@@ -1,0 +1,55 @@
+Safe and Ethical Use of Information and Communication Technology
+35
+1.
+2.
+3.
+Sample Questions:
+In which topology is a computer connected to two more computers?
+a. Mesh topology
+c. Star topology
+b. Ring topology
+d. Tree topology
+In which topology is every computer connected to each other?
+a. Mesh topology
+c. Star topology
+b. Ring topology
+d. Tree topology
+What is the asset of the new world?
+a. Information
+c. Computer
+b. Data
+d. The Internet
+4. The functions of a Network Interface Card are—
+i. Providing information from media to the client
+ii. Taking information from the client and supplying it to the network
+iii. Providing protection for computer hardware
+Which of the following is correct?
+a) i and ii
+b) i and iii
+c) ii and iii
+d) i, ii and iii
+Read the text below, and answer the question nos. 5 & 6:
+Mr. Karim preserves scanned copies of his academic certificates, National ID
+card, driving licence etc. in his drop box. Once he was attending a seminar in
+London. He got a chance to pursue higher education while there. He had to
+submit certain certificates, and he was able to do it very easily.
+5. How did Mr. Karim get the certificates?
+a. Through postal delivery;
+c. By using computer;
+b. Through fax;
+d. By using the Internet;
+6. Mr. Karim was able to complete the task easily because—
+i. Dropbox can be accessed from anywhere
+ii. Information in Dropbox remains confidential and secure
+iii. Dropbox data can be retrieved even without an internet connection
+Which of the following is true?
+a) i and ii
+b) i and iii
+c) ii and iii
+d) i, ii and iii
+Short Answer Questions
+l. What is a client in networking? Give an example.
+2. What is a protocol in computer networking?
+3. What is the function of a router?
+4. What does a modem do?
+5. What is the necessity of a LAN card?

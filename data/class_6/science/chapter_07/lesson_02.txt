@@ -1,0 +1,122 @@
+Class: 6
+Book: Science (NCTB 2026, English version)
+Chapter 7: Properties of Matter and External Effect
+Lesson 2: Propertes of Metals and Non-matals  (book: Lesson 4-6)
+Source PDF pages: 66-69
+------------------------------------------------------------
+
+Based on their different properties, matters are classified into two types: metals
+and non-metals. Now, we will learn about some characteristics of metals and
+non-metals.
+Metals: We use various types of aluminium pots, gold jewellery, electric wire
+made of copper for many purposes. How do these matters look like? They all
+shine or glitter. This is a common characteristic of most metals.
+On the other hand, we use aluminium pots or iron pans for cooking. Why?
+Because they transmit the heat from the oven fire to the main ingredients of
+cooking (rice, fish, etc.) and the ingredients get boiled due to that heat. Hence,
+another characteristic of metals is, they conduct heat very well. So, metals are
+called good thermal conductors.
+Again, what is the cause of the use of copper for electric conductivity? To
+Metals are good electric conductors of electricity. So, we can say that metal or
+metallic matters are shiney, and they conduct heat and electricity.
+Non-metal: Can you tell how gases such as nitrogen, oxygen or hydrogen look
+like? You will not be able to answer this question because these gases neither
+glitter like metals nor they have any visible feature to mark. Again, they do not
+conduct heat or electricity like metals. So, non-metals are called non-conductors
+or insulators.
+Task: Take magnesium ribbon, zinc-plate and scales made of plastic,
+wood and steel scales and keep them in the sun one after another.
+Observe which of them glitter and which do not. Write down the findings
+of your observation in the table below.
+Table
+Name of the Matter
+Property
+Task: To observe the thermal conductivity of a metal (copper)
+Required Accessories: Thick copper
+wire (20 cm), two pieces of cork, safety
+matches, candle or spirit lamp.
+Procedure: Insert the copper wire
+carefully through the cork so that the
+cork remains in the middle of the wire.
+Light the candle. Now, holding one end of
+the wire, place its other end on the
+candle-flame. In this way, hold the wire
+until your hand does not feel warm
+(hot).
+Fig .7.1 Thermal conductivity
+of a metal
+Here, what is the reason of using the cork? It is used so that the heat from the
+flame cannot reach directly to the hand. Why do you feel the heat at the end of
+the copper wire that you are holding in your hand? One end of the wire receives
+the heat from the flame and it travels to other end because copper is a good
+conductor of heat. If it was not so, you may not have felt the heat. Therefore, it is
+proved by this experiment that copper is a good thermal conductor. In fact, all
+metals conduct heat like copper. That is why metals are used where thermal
+conduction is essential (for example: in refrigerator, air conditioner, solar panel,
+etc.). Therefore, it is our moral duty to ensure proper uses of metals as well as to
+avoid wastage of them.
+Properties of Matter and External Effect
+Task: Observing the thermal conductivity
+of various matters
+Required accessories: I glass-spoon, 1
+plastic-spoon, 1 aluminium-spoon, 3 one
+taka coins, I beaker of 600 mL, 300 mL
+water, a spirit lamp, wax, safety matches
+and stop-watch.
+Procedure: Make the wax soft by heating
+it moderately. Add a little soft wax on the
+handle of each spoon. Now, place the coins
+on the wax with pressure so that the coins
+get stuck on the spoon. Take about 300 mL
+water in the beaker and put it on the spirit
+63
+lamp. Now, immerse the three spoons in the Fig.7.2 Thermal conductivity of various
+beaker by holding them with threads in
+matters
+such a way that the coins stay outside the upper portion of the beaker. Light
+up the sprit lamp and continue to heat the beaker. Carefully observe the coins.
+Use the stop watch to record the time to determine the time taken by each
+coin for being separated from the spoon.
+From which spoon do the coins get separated at first and from which it happened
+last of all? Why are the coins separated? Undoubtedly, the coin on the
+aluminium spoon is separated at first because the aluminium is a good
+conductor. So, heat from the hot water in the beaker reaches the wax of
+aluminium spoon comparatively faster through conduction. As a result, the wax
+melts down and the coin is separated. On the other hand, as the thermal
+conductivity of plastic is the least among the three, the heat from the hot end of
+the plastic spoon transmits slowly to the cold end that is towards wax due to
+conduction. As a result, it takes a longer time to melt the wax and the coin on it
+is separated last of all. Again, thermal conductivity of wood is less than
+aluminium but greater than plastic, so heat reaches the wax on wood faster than
+plastic but slower than aluminium. As a result, the time taken to separate the coin
+from the wax of wooden spoon is more than aluminium but less than plastic.
+Lessons 7-8: Electrical Conductivity of Metal and Non- matals
+You have known earlier that metals are generally electric conductors and non-
+metals are electric non-conductors or insulators. Now, you will see yourself
+how metals act as electric conductors and non-metals act as electric non-
+conductors.
+Task: Observation of electrical conductivity of metal
+Required Accessories: One electric cell (battery),
+one electrical bulb, 2 electrical wires, steel spoon,
+piece of aluminium, rubber, wood, plastic spoon.
+Procedure : Take the electric cell and see that there
+is a positive (+) sign at one end a and negative (-) sign
+at the other end. Connect one copper wire at one end of
+the cell and another copper wire at the other end of
+the cell (as in the fig.).One of you take the electrical
+bulb. You will see two raised metallic points or
+Fig.7.3 Electrical conductivity
+thick wire like points at one end of the bulb which
+end is supposed to go into the socket. Now, connect
+the open end of one wire with one of the connecting points of the bulb and
+connect the other wire with another connecting point.
+What do you see? The bulb is illuminating. As copper is an electric conductor,
+it transmits electricity taking from the cell and send it to the bulb. For this
+reason, the bulb lights up. If the copper wire was not an electric conductor, it
+could not conduct electricity, and the bulb would not illuminate.
+Now, disconnect the copper wire and give connection between them with an iron or
+aluminium wire. See what happens? Next, connect the two wires by a piece of wood,
+plastic, rubber, etc.
+Is the electric bulb on now? No it is off. Since rubber, plastic and piece of
+wood-all these are electric non-conductors, they cannot conduct electricity
+from the cell. That's why the bulb has not illuminated .

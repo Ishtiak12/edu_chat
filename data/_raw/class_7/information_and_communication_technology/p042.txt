@@ -1,0 +1,56 @@
+Computer Oriented Devices
+Sample Questions:
+37
+1. You want to make a digital copy of a photograph. Which device will you
+use?
+a. Plotter
+b. Keyboard
+c. Printer
+d. scanner
+2. Processor is called the head of a computer because—
+i. it is connected to the motherboard;
+ii. it gives commands to the computer;
+iii. it processes the data;
+Which of the following is correct?
+a. i and ii
+b. i and iii c. ii and iii d. i, ii and iii
+3. Which device will you use to save a photograph taken on your digital camera?
+a. ROM
+b. RAM
+c. Processor
+d. Hard disc
+4. Which device is used to watch images and to talk together?
+a. Mobile phone & Webcam b. Webcam & Microphone
+c. Computer & Microphone
+d. Computer & Webcam
+Read the passage below, and answer the question nos. 4&5:
+Kona, the eldest granddaughter of Mr. Matin, is watching the cricket match
+between Bangladesh and South Africa. Noticing her watching the cricket match,
+Mr. Matin asked her, 'Have you taken satellite connection to your laptop?'
+Kona recorded the match.
+5. Kona can watch the match by...
+i. the Internet.
+ii. connecting TV card to laptop.
+iii. connecting television-laptop.
+Which one is correct?
+b. i & iii
+d. i, ii & iii
+a.i&ii
+c. ii & iii
+6. What's the convenient device to record the match?
+a. Hard disc drive b. Pen drive
+d. DVD
+c.CD
+Short Answer Questions
+1.
+2.
+3.
+4.
+5.
+6.
+Why is the keyboard called an input device?
+Why is the mouse called an input device?
+Give a brief introduction to two output devices.
+What is an external hard disk? Write one advantage of an external hard disk.
+Why is the processor called the most important part of a computer?
+Why is a touch screen called both an input and an output device?

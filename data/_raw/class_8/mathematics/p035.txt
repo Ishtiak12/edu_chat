@@ -1,0 +1,59 @@
+30
+Math
+The unit of measurement of length is I metre. One part of I crore parts of the
+distance from the North Pole of the earth to the equator along the longitude over
+Paris is considered to be one metre. Later, the length of a rod made by platinum
+and iridium kept in Paris Museum has been recognised as one metre. Linear
+measurements are made considering this length as unit. For measurement
+of small length, centimetre is used while larger length is expressed in kilometres.
+The term metric system is derived from this unit of length- metre.
+The metric unit of measurement of weight is gram. For measurement of small
+weights, gram is used while larger weights are expressed in kilograms (kg).
+The unit of measurement of volume of liquid is litre. It is also a unit of metric
+system. For measurement of small volumes of liquids, litre is used and to
+measure larger quantity of liquids, kilolitre is used.
+In metric system, to convert from larger unit into smaller unit and vice versa, the
+digits are written side by side and decimal point is moved right or left as
+required.
+For example, 5 km. 4 hm.7 deca.m 6m. 9 deci.m 2 cm 3 mm
+(50, oo,ooo + 4, oo,ooo + 70, ooo + 6,000 + 900 + 20 + 3) mm
+mm 5,47, 692.3 54, 769.23 deci.m= 5,476.923 m
+547.6923 deca.m = 54.76923 h.m = 5.4768213 km
+We know that in any decimal numbers the place value of any digit is ten times
+of the place value of the digit just to the right of it and the place value of that
+digit is one tenth of the place value of the number just to the left. In metric
+system, there exists such relation among the units of measurement of length,
+weight and volume. Hence, in metric system, the measured length, weight or
+volume can be easily expressed in any other unit. The list of place value taken
+from Greek and Latin is as follows :
+From Greek
+thousand hundred
+1000
+kilo
+100
+hecto
+ten
+10
+deca
+Unit
+1
+metre
+gram
+litre
+One tenth
+1
+10
+deci
+From Latin
+One hundredth
+1
+- .01
+100
+centi
+One thousandth
+1
+= .001
+1 ooo
+milli
+The multiples from Greek and parts from Latin have been added as prefixes to
+the units.

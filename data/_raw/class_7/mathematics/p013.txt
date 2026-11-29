@@ -1,0 +1,32 @@
+8
+Rational and Irrational Numbers
+Problems related to square numbers and square roots.
+Example 4. What is the least number which is to be subtracted from 8655 to
+get a perfect square number ?
+Solution :
+183
+8655 93
+81
+555
+5 49
+6
+Here, 6 is the remainder in finding the square root of 8655 by division.
+Therefore, if 6 is subtracted from the given number, then the number will be
+a perfect square.
+The required least number is 6.
+Example 5. What is the least number which is to be added to 651201 to get a
+perfect square number ?
+Solution :
+1606
+65 1201 806
+64
+1 1201
+96 36
+15 65
+Here, the ramainder is 1565 in the process of finding the square root. So the
+given number is not a perfect square. A least number can be added to 651201
+which makes the sum a perfect square and then its square root will be
+1 = 807
+Square of 807 (807)2
+807 x 807 651249.
+The required least number is 651249 — 651201 = 48.

@@ -1,0 +1,19 @@
+30
+Information and Communication Technology
+Lesson 5 : Processor and Motherboard
+Every part of a computer is very important. Computer cannot work in absence of
+any part. Even then, the most important part is the processor. We have already
+discussed that the processor of a computer takes information from the memory,
+processes them, and gives them back to the memory. Like memory, processor is
+inside the computer, so we cannot usually see it from the outside. But if we open
+a computer, the processor will clearly be noticed.
+If we open a computer, we will normally find a board with innumerable small
+electronic parts attached to it. The board is called the motherboard and it is the
+most significant part of a computer. This board holds and protects all the parts of
+the computer as a mother does to all her children. So this board has been named
+"Motherboard". We can find a fairly big device in all motherboards with a big
+fan attached to it. That is the processor. A large amount of electricity flows
+through a processor as it does millions of calculations every moment. So, the
+processor becomes so hot that it needs to be cooled down with a fan; otherwise
+the processor may be burnt down.
+Motherboard

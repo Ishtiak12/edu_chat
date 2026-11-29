@@ -1,0 +1,44 @@
+Quadrilateral
+Construction 2
+Four sides and a diagonal are given, construct a quadrilateral.
+Let the lengths of four sides of a quadrilateral
+be a,b,c,d and e be the length of a diagonal,
+where a+b>e and also c+d>e. The
+quadrilateral is to be constructed.
+Construction:
+(l) From any ray BE, take BD=e. With B and D
+as centres, draw two arcs of radius a and b
+respectively on the same side of BD. The arcs
+intersect at A.
+(2) Again, with B and D as centres, draw two
+arcs of radius d and c respectively on the side
+of BD opposite to A. The arcs intersect at C.
+(3) Join A and B, A and D, B and C, C and D.
+Then, ABCD is the required quadrilateral.
+Proof: According to construction,
+AB = a, AD = b, BC = d, CD the
+diagonal BD = e.
+Therefore, ABCD is the required quadrilateral.
+Activity
+b
+145
+E
+b
+D
+b
+c
+1. The lengths of four sides and a diagonal are required to construct a
+quadrilateral. Do you think five of any measurement can construct the
+quadrilateral? Justify your answer.
+2. A student attempted to draw a quadrilateral PLAY where PL = 3 cm, LA = 4 cm,
+AY = 4.5 cm, PY = 2 cm and LY = 6 cm, but could not draw it. What is the reason?
+Construction 3
+Three sides and two diagonals are given, construct a quadrilateral.
+Let the lengths of three sides of a quadrilateral
+be a,b,c and d and e be the length of two
+diagonals respectively, where a+b>e. The
+quadrilateral is to be constructed.
+Forma-19- Mathematics, Class-8
+a
+b
+c

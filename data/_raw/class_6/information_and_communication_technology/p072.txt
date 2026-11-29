@@ -1,0 +1,25 @@
+Information and Communication Technology
+67
+The answer is very simple. Internet was not invented with a single computer of
+a person. Internet is the network of millions of computers of the world! Those
+who are connected with the internet can communicate with millions of
+computers if they wish; they can also download the information from any
+computer. Can you imagine how big the information storehouse will be, even if
+there is only a few information in the millions of computers?
+Activity
+Divide the whole class in some groups. One group makes a list of how we can use Internet in
+education. Another group makes a list of how we can use Internet in the health sector.
+Regarding games or recreation another group makes a list. After combining all the lists, you
+will see that the list has become very long!
+New Learning: Website, Download, MP3
+Lessons 2-3 : Internet Connection and Playing with Network
+In the previous chapter, we have learnt about the various functions of internet.
+You must be very interested to know how it works.
+We have already mentioned before that Internet is the worldwide computer's
+network. We need to discuss what we mean by network. Suppose, there are
+many computers in your school's computer lab and all computers are connected
+with a machine called 'switch'. Then one computer will be able to communicate
+with another, and we will say that, your school has a computer network.
+Le neighbouring
+neighbouüg
+Two networks connected with one another to setup a network's network.

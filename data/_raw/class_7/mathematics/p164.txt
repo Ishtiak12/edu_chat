@@ -1,0 +1,29 @@
+Mathematics
+159
+II. The lengths of the hypotenuse and other one side of a right-angled triangle
+are given. Construct the triangle.
+(a) 7 cm and 4 cm
+(b) 4 cm and 3 cm
+12. Aside ofa right-angled triangle is 5 cm and one of the acute angles is 450.
+Construct the triangle.
+13. There are three points A, B and C which are not collinear.
+(a) Draw a triangle through the three points.
+(b) Draw perpendicular from the vertex to the base of the drawn triangle.
+(c) If the base of the drawn triangle is the hypotenuse of right angled
+isosceles triangle, then draw the triangle.
+14. Two sides a 3 cm, b 4 cm and an angle ZB=300 ofa triangle are given.
+(a) Draw an angle equal to LB.
+(b) Draw a triangle whose two sides are equal to a and b and the included
+angle is equal to LB.
+(c) Draw a triangle whose one side is b and the opposite side of ZB is 2a.
+15.
+(a) What is the hypotenuse in the figure?
+(b) Find the measure the hypotenuse in centimetres and draw an angle equal
+to the angle ZACB.
+(c) Draw a right-angled triangle whose hypotenuse is 2 cm larger than that
+of the drawn triangle and an angle equal to ZACB.
+16. Two parallel straight lines AB and CD and the line PQ intersects
+AB and CD at E and F respectively.
+(a) Draw the figure based on information.
+(b) Show that, UEP = ZCFE
+(c) Prove that, + ZCFE 2 right angles

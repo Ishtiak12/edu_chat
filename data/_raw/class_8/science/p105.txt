@@ -1,0 +1,36 @@
+100
+Science
+To avoid the use of electricity for cooking and use pressure cooker which
+saves 25% energy.
+Avoid using the air conditioner unnecessarily.
+When buying refrigerators, one should avoid larger ones than necessary.
+Large factories can generate their own electricity with generators, reducing
+energy transmission expenses.
+Take initiative to use solar energy, which is renewable.
+New words : Electric potential, electric current, resistance, Ohm's Law,
+Alternating flow, electric circuit, ammeter, unidirectional flow, voltmeter, fuse
+What we have learned at the end of this chapter-
+When two conductors with a potential difference are connected the electrical
+state that determines the direction of the flow of charge is what we call
+electrical potential.
+- As long as there is a difference of potential between two points on a conductor,
+the current will flow.
+- If we can maintain the potential difference between the points in the conductor,
+the current will continue to flow.
+- The property ofa conductor that opposes the flow of current through it when
+a voltage is applied is called its resistance.
+- At a constant temperature, the current flowing through a conductor is
+proportional to the potential difference between its two ends.
+- When the current flows in a single direction all the time, it is called direct
+current.
+When the current changes its direction periodically, it is called alternating
+current.
+There are two ways of connecting electrical equipment in a circuit.. These are
+called series connections and parallel connection.
+With the help of an ammeter the current in a circuit can be measured directly
+in the units of ampere.
+The instrument used to measure the potential difference between two points
+in a circuit in units of volts is called a voltmeter.
+- Fuse is a special device in the circuit designed to prevent accidents.
+- Everyone must be aware of the proper use of electricity and work to stop
+wasting it.

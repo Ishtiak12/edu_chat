@@ -1,0 +1,25 @@
+Simple Simultaneous Equations
+Here, putting y = 2 in equation (3) we get ,
+x=2+3
+Required solution is (x, y) = (5, 2).
+103
+[Verification : If we put x = 5 and y = 2 in both the equations, L.H.S of
+(l ) is 5+2=7 = R.H.S and L.H.S of(2) 5-2=3 = R.H.S.]
+Example 2. Solve the equations
+2x-y=3
+Solution : Given equations
+..(1)
+From (2) we get y —
+- 2x - 3.........(3)
+Putting the value of y in equation (1) we get, x + 2(2x
+or, x +4 x —6=9
+or, 5 x = 6+9
+or, 5 x = 15
+15
+or, x =
+5
+Now putting the value of x in equation (3 ) we get,
+Required solution : (x, y)
+Example 3 . Solve the equations
+2y+5z
+y-2z --1

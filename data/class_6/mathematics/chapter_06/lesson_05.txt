@@ -1,0 +1,107 @@
+Class: 6
+Book: Mathematics (NCTB 2026, English version)
+Chapter 6: Basic Concepts of Geometry
+Lesson 5: Triangles  (book: Section 6.5)
+Source PDF pages: 138-140
+------------------------------------------------------------
+
+A triangle is a figure enclosed by three line segments. The line
+segments are known as sides of the triangle. The point common to any
+pair of sides is a vertex. Any two sides of a triangle form an angle at
+the vertex where they meet. A triangle has three sides and three
+angles. The sum of the the lengths of the three sides of the triangle is
+the perimeter. By a triangle we also denote the region enclosed by the
+sides.
+In the figure ABC is a triangle. A, B, C
+are three vertices. AB, BC, CA are three
+sides and ZBAC, ZABC, ZBCA are
+three angles of the triangle. The sum of
+the measurements of AB, BC and CA is
+the perimeter of the triangle.
+In respect of sides, the triangles are of three types : equilateral,
+isosceles, scalene.
+Equilateral Triangle
+An equilateral triangle is a triangle of
+equal sides. The triangle ABC is an
+equilateral triangle, because, side AB
+side BC = side CA.
+Isosceles Triangle
+Only two sides of an isosceles triangle
+are equal. The triangle ABC is an isosceles
+triangle, because side AB = side
+CA side BC.
+c
+Scalene Triangle
+Sides of a scalene triangle are
+unequal. The triangle ABC is a scalene
+triangle since measures of its sides
+AB, BC, CA are unequal.
+Activity:
+1. On assumption, draw an equilateral, an isosceles and a scalene
+triangle. In each case measure the lengths of three sides of the triangle
+and note it down.
+2. Identify the following triangles by sides.
+5 cm
+(a)
+10 cm
+(d)
+8 cm
+(b)
+5.2 cm
+(e)
+7 cm
+(c)
+(f)
+Triangles are of three types in respect of angles: acute angle,
+angle and obtuse angle.
+Acute angled triangle
+A triangle having all the three angles
+acute is acute angled triangle. In the
+figure, the triangle ABC is acute angled.
+Measure the three angles with a protrac-
+tor to see that each of them is acute, i.e.
+less than 900 . Therefore, AABC is an
+acute angled triangle.
+right
+Right angled triangle In the figure, the
+ZDFE is a right angle; the two other
+angles are acute. The triangle DEF is a
+right angled triangle. A triangle with one
+right angle, is a right angled triangle.
+Obtuse angled triangle
+In the figure, the ZGKH is an obtuse
+angle; the two other angles ZGHK and
+ZHGK are acute. The triangleGHK is
+an obtuse angled triangle.
+A triangle with one obtuse angle, is an
+obtuse angled triangle.
+135
+D
+Each of the three angles of an acute angled triangle is acute.
+One angle of a right angled triangle is a right angle, two other angles are
+acute.
+One angle of an obtuse angled triangle is an obtuse angle, two other angles are
+acute.
+Activity
+l. On assumption, draw an acute, a right and an obtuse angled
+triangle.
+(a) In each case, measure and note down the lengths of the sides.
+(b) In each case, measure and note down the angles. Find the sum of
+the three angles and see whether they are equal.
+2. Match:
+Characteristics of triangle
+(i) Three equal sides
+(ii) Two equal sides
+(iii) Three unequal sides
+(iv) Three acute angles
+(v) One right angle
+(vi) One obtuse angle
+(vii) One right angle and two equal sides
+Types of triangle
+(a) scalene
+(b) right angled isosceles
+(c) obtuse angled
+(d) right angled
+(e) equilateral
+(f) acute angled
+(g) isosceles

@@ -1,0 +1,34 @@
+Mathematics
+51
+Such as, 3 : 5 is a simple ratio. Here, 3 is antecedent and 5 is consequent.
+Ratio of less inequality
+If the antecedent is smaller than the consequent of a simple ratio, the
+ratio is called the ratio of less inequality. For example 3 : 5 and 4 : 7 both
+are the ratios of less inequality.
+In a school, the average age of the students of class III is 8 years and that
+of the students of class V is IO.
+Here, the ratio of the average ages of the students of class III and class V is
+The antecedent being smaller than the consequent, it is called the ratio of
+less inequality.
+Ratio of greater inequality
+If the antecedent is greater than the consequent of a simple ratio, it is called
+the ratio of greater inequality. Such as 5 : 3, 7 : 4 and 6 : 5 all are the
+ratios of greater inequality.
+Sadia bought a packet of biscuit for Tk. 32 and a cone ice-cream for Tk. 25.
+Here, the ratio of prices of biscuit and ice-cream is 32 : 25. The antecedent
+32 of this ratio being greater than the consequent 25, it is the ratio of
+greater inequality.
+Unit Ratio
+The ratio in which the antecedent and the consequent are equal is called
+unit ratio.
+For example, Arif bought a ballpen for Tk. 15 and a notebook for Tk. 15.
+Here, the prices of ballpen and notebook are the same and the ratio of prices
+is 15 : 15 or 1 : I. So, it is unit ratio.
+Inverse Ratio
+The ratio formed by interchanging the antecedent and consequent of a simple
+ratio is called inverse ratio.
+For example, 5 : 13 is the inverse ratio ofa simple ratio 13 : 5.
+Mixed or Compound Ratio
+The ratio formed by whose antecedent and consequent are formed
+by the products of antecedents and consequent of more than one simple
+ratio is called mixed or compound ratio.

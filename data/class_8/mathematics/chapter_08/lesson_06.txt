@@ -1,0 +1,373 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 8: Quadrilateral
+Lesson 6: Construction of Quadrilaterals  (book: Section 8.6)
+Source PDF pages: 148-156
+------------------------------------------------------------
+
+In previous grades, we have learnt that if three sides are given, a particular
+triangle can be constructed. But, if the four sides of a quadrilateral are given, it is
+not possible to construct a particular quadrilateral. For the construction of a
+quadrilateral more data are required. A quadrilateral has four sides, four angles
+and two diagonals. Essentially, five unique data are required for constructing a
+quadrilateral. For example, if the four sides and a particular angle are given, a
+quadrilateral can be constructed. A particular quadrilateral can be constructed if
+any one of the following combinations of data is known:
+(a) Four sides and an angle
+(b) Four sides and a diagonal
+(c) Three sides and two diagonals
+(d) Three sides and two included angles
+(e) Two sides and three angles.
+Math
+Sometimes special quadrilaterals can be constructed with fewer data. In
+such cases five data can be retrieved logically.
+A square can be constructed if only one side is given. Here, four sides are
+equal and an angle is a right angle.
+A rectangle can be constructed if two adjacent sides are given. Here the
+opposite sides are equal to each other and one angle is a right angle.
+A rhombus can be constructed if a side and an angle are given. Here four
+sides are equal.
+A parallelogram can be constructed if two adjacent sides and the
+included angle are given. Here the opposite sides are equal and parallel.
+Construction 1
+Four sides and an angle are given. Construct a quadrilateral.
+Let the lengths of four sides of a quadrilateral
+be a,b,c,d and Z x be the angle included between
+a and b. The quadrilateral is to be constructed.
+Construction:
+(1) From any ray BE, take BC=a and draw
+ZEBF=ZxatB.
+(2) From BE, take BA=b. With A and C as
+centre, draw two arcs of radius c and d
+respectively within the angle ZABC. The arcs
+intersect at D.
+(3) Join A and D, C and D. Then, ABCD is
+the required quadrilateral.
+Proof: According to construction,
+AB = b, BC = a, AD = c, d and UBC =zx.
+Therefore, ABCD is the required quadrilateral.
+a
+b
+x
+b
+b
+x
+b
+Activity l. Four sides and an angle are required to construct a quadrilateral.
+Can you construct a quadrilateral if these five are of any measurement?
+Quadrilateral
+Construction 2
+Four sides and a diagonal are given, construct a quadrilateral.
+Let the lengths of four sides of a quadrilateral
+be a,b,c,d and e be the length of a diagonal,
+where a+b>e and also c+d>e. The
+quadrilateral is to be constructed.
+Construction:
+(l) From any ray BE, take BD=e. With B and D
+as centres, draw two arcs of radius a and b
+respectively on the same side of BD. The arcs
+intersect at A.
+(2) Again, with B and D as centres, draw two
+arcs of radius d and c respectively on the side
+of BD opposite to A. The arcs intersect at C.
+(3) Join A and B, A and D, B and C, C and D.
+Then, ABCD is the required quadrilateral.
+Proof: According to construction,
+AB = a, AD = b, BC = d, CD the
+diagonal BD = e.
+Therefore, ABCD is the required quadrilateral.
+Activity
+b
+145
+E
+b
+D
+b
+c
+1. The lengths of four sides and a diagonal are required to construct a
+quadrilateral. Do you think five of any measurement can construct the
+quadrilateral? Justify your answer.
+2. A student attempted to draw a quadrilateral PLAY where PL = 3 cm, LA = 4 cm,
+AY = 4.5 cm, PY = 2 cm and LY = 6 cm, but could not draw it. What is the reason?
+Construction 3
+Three sides and two diagonals are given, construct a quadrilateral.
+Let the lengths of three sides of a quadrilateral
+be a,b,c and d and e be the length of two
+diagonals respectively, where a+b>e. The
+quadrilateral is to be constructed.
+a
+b
+c
+Construction:
+(1) From any ray BE, take BD=e. With B and D
+as centre, draw two arcs of radius a and b
+respectively on the same side of BD. The arcs
+intersect at A.
+(2) Again, with D and A as centre, draw two
+arcs of radius c and d respectively on the side
+of BD opposite to A. The arcs intersect at C.
+(3) Join A and B, A and D, B and C, C and D,
+Then, ABCD is the required
+quadrilateral.
+Proof: According to construction,
+AB = a, AD = b, CD= c and the diagonals
+BD = e and AC = d. Therefore, ABCD is the
+required quadrilateral.
+Construction 4
+Three sides and two included angles are
+quadrilateral.
+Let the lengths of three sides of a
+quadrilateral be a,b,c and two included
+angles of the sides a, b and a, c be Zx and
+Zy respectively. The quadrilateral is to be
+constructed.
+Construction:
+D
+D
+Math
+E
+E
+a
+b
+e
+given, construct a
+a
+x
+F
+From any ray BE, take BC=a. Construct two angles
+ZCBF= zx and ZBCG= zy at B and C
+respectively. Cut BA b and CD c from BF and
+CG respectively.
+Join A and D. Then ABCD is the required
+quadrilateral.
+Proof: According to construction,
+AB b, BC a, c and ZABC=Zx, ZBCD=Zy.
+Therefore, ABCD is the required quadrilateral.
+x
+b
+x
+a
+a
+c
+c
+Quadrilateral
+Construction 5
+Two adjacent sides and three angles are given, construct a
+147
+quadrilateral.
+a
+b
+Let a, b be the two adjacent sides of a quadrilateral
+and three angles be Zx, Zy and zz. The
+x
+quadrilateral is to be constructed.
+Construction:
+From any ray BE, take BC=a. Construct two angles
+ZCBF= Lx and ZBCG= Zy at B and C respectively.
+Cut BA=b from BF. Construct an angle ZBAH= Zz at
+A. AH and CG intersect at D. Then, ABCD is the
+required quadrilateral.
+Proof: According to construction,
+AB = b, BC = a, ZABC=Zx, ZDCB=Zy and
+ZBAD =zz.
+Therefore, ABCD is the required quadrilateral.
+Activity :
+b
+x
+a
+x
+a
+z
+c
+1. The lengths of two sides which are not adjacent and three angles are given. Can
+you construct the quadrilateral?
+2. A student attempted to draw a quadrilateral STOP where ST= 5 cm, TO 4 cm,
+ZS 200, Z T = 300, ZO 400 ; but could not draw it. What is the reason?
+Construction 6
+Two adjacent sides and the included angle are given, construct
+a parallelogram.
+Let a,b be the two adjacent sides of a
+parallelogram and Zx be the included angle
+between them. The parallelogram is to be constructed.
+Construction:
+From any ray BE, take BC=a. Construct an angle
+ZEBF= zx at B. Take BA=b from BF.
+With A and C as centre, draw two arcs of radius a and b
+respectively within ZABC. The arcs intersect at D.
+Join A and D, C and D. Then, ABCD is the required
+quadrilateral.
+a
+b
+F
+b
+x
+a
+c
+E
+Proof: Join A, c. In AABC and AADC
+AD=BC=a and AC is the common side.
+A ABC AADC.
+Therefore, ZBAC=ZDCA. But, these are alternate
+angles. :. AB II CD.
+Similarly, it can be proved that, BC II AD . Hence,
+ABCD is a parallelogram.
+Again, according to the construction ZABC=Zx.
+Therefore, ABCD is the required parallelogram.
+b
+b
+x
+a
+F
+c
+a
+Math
+E
+D
+b
+Observe : A square can be constructed when the length of only one side is
+given. The sides of a square are equal and the angles are all right angles. So
+the necessary five conditions to construct a square can easily be satisfied.
+Construction 7
+One side is given, construct a square.
+Let a be the length of a side of a square. The
+square is to be constructed.
+Construction:
+From any ray BE, take BC=a. Construct
+BF -L BC at B cut BA=a from BF.
+With A and C as centre, draw two arcs of radius
+a within the angle Z ABC. The arcs intersect
+each other at D. Join A and D, C and D. Then,
+ABCD is the required square.
+Proof : In the quadrilateral AB = BC = CD
+DA = a and ZABC= I right angle.
+So, it is a square.
+Therefore, ABCD is the required square.
+a
+a
+B
+a
+a
+a
+a
+c
+a
+c
+Quadrilateral
+Exercise 8.2
+In which of the following the diagonals bisect at right angles?
+1.
+2.
+3.
+4.
+5.
+6.
+A. Square and Rectangle
+C. Rectangle and Kite
+B. Rhombus and Parallelogram
+D. Rhombus and Kite.
+What will be the length of its side if the length of two diagonal of a rhombus
+are 6c.m. and 8 c.m.?
+A. 4.9c.m.(approx.) B. 5 c.m.
+C. 6.9 c.m(approx.) D. 7 c.m.
+The perimeter of a Kite is 24 c.m.and the ratio of the unequal sides is 2 : l.
+What will be the length of the smallest side in c.m.?
+Distance between the parallel sides of a trapezium is 3 c.m. and its area is 48
+sq.c.m. What will be the average length of the two parallel sides in c.m.?
+B. 16
+For all parallelograms
+c. 24
+D. 32
+i. opposite sides are equal and parallel.
+ii. bisectors of the opposite angles are parallel to each other.
+iii. Area the product of two adjacent sides.
+Which one of the following is correct?
+A. i and ii
+B. i and iii
+C. ii and iii
+D. i, ii and iii
+Construct quadrilateral from the following given data :
+a) The lengths of four sides are 3 c.m., 3.5 c.m., 2.8 c.m., 3 c.m. and one angle
+is 450.
+b) The lengths of four sides are 4 c.m., 3 c.m., 3.5 c.m., 4.5 c.m. and one angle
+is 600.
+c) The lengths of four• sides are 3.2 c.m., 3.5 c.m., 2.5 c.m., 2.8 .cm. and one
+diagonal is 5c.m.
+d) The lengths of four sides are 3.2 c.m., 3 c.m., 3.5 c.m., 2.8c.m. and one
+diagonal is 5 c.m.
+e) The lengths of three sides are 3 c.m., 3.5 c.m., 2.5 c.m. and two angles are 600
+and 450.
+f) The lengths of three sides are 3 c.m., 4 c.m., 4.5 c.m. and two diagonals are
+5.2 cm and 6 c.m.
+7. The length ofa side ofa square is 4 c.m. Construct the square.
+Math
+8. The length ofa side of a rhombus is 3.5 c.m. andoneangle is 750. Construct the rhombus.
+9. The lengths of the adjacent two sides ofa rectangle are 3 c.m. and 4 c.m. respectively.
+Construct the rectangle.
+IO. Two diagonals AC and BD of a quadrilateral ABCD intersect each other at the
+point O in such a way that OA = 4.2 c.m., 0B = 5.8 c.m., OC = 3.7 c.m.,
+OD = 4.5 c.m. and ZAOB = 1000. Construct the quadrilateral ABCD.
+11.
+12.
+13.
+14.
+15.
+The lengths of two adjacent sides of a rectangle are given. Construct the rectangle.
+The length of a diagonal and a side are given. Consfruct the rectangle.
+The length of one side and two diagonals are given. Construct the parallelogram.
+The length of one side and a diagonal are given. Construct the rhombus.
+The lengths of two diagonals are given. Construct the rhombus.
+Sample Questions
+Multiple Choice Questions:
+l.
+2.
+How many independent and unique data are necessary to draw a quadrilateral?
+The length of the adjacent sides of a rectangle are 4 c.m. and 3 c.m.
+i. Half of the perimeter is 7 c.m.
+ii. The length of the diagonal is 5 c.m.
+iii. The area is 12 sq.c.m.
+Which one of the following is correct?
+A. i and ii
+B. i and iii
+C. ii and iii
+D. i, ii and iii
+Answer the questions 3 & 4 in the light of the figure below:
+8 cm
+c
+x
+6 cm
+x
+Figure
+B
+Quadrilateral
+3.
+4.
+5.
+What is the length of BD in c.m.?
+c. 10
+151
+D. 12
+What is the perimeter of the quadrilateral ABED in c.m.?
+A. 24
+B. 26
+c. 30
+D. 36
+Two adjacent sides of a parallelogram are 4 cm and 3cm and their included angle is 60
+(a) Express the above information in a figure.
+(b) Draw the parallelogram with the description of drawing.
+(c) Draw a square whose diagonal is equal in length to the sum of the two
+adjacent sides of the given figure.
+Creative Question:
+6. Two specific lines are a = 6 cm, b = 4.5 cm and two angles areZx = 75
+and Zy = 850.
+(a). Draw Lx with pencil and compass.
+(b). Consider two lines adjacent sides. Draw a rectangle (Labelling and
+description of construction is needed).
+(c). Draw a Trapezium considering a and b two parallel sides and two given
+angles on the side 'a' (Labelling and description of construction is needed).
+Short Answer Questions:
+7. (a) A quadrilateral has sides of lengths 2 cm, 3 cm, 3.5 cm, and 4.5 cm. Find
+its perimeter.
+(b) A trapezium has parallel sides of lengths 7 cm and 5 cm, and the
+perpendicular distance between them is 4 cm. Find its area.
+(c) A cube has edges of 3 cm. What is the total surface area?
+(d) If one angle of a rhombus is 750, find the adjacent angle.

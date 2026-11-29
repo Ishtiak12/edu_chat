@@ -1,0 +1,83 @@
+Mathematics
+33
+The 1--1.C.F. of the numerators of the given fractions
+The H.C.F. of the given fractions =
+The L.C.M. of the denominators of the given fractions.
+Activity :
+15
+l. Determine all the common factors of— and
+21
+7
+2. Determine H.C.F. of the fractions 2 —
+4' 16' 20
+Example 5. What is the greatest number which gives an integer as quotient
+7
+when
+and 5
+are divided by that number ?
+32' 80
+16
+5
+Solution: The required greatest number will be the H.C.F. of
+7
+7
+and 5
+16
+80
+7 87
+Here, 5
+16 16
+5
+The numerators of the fractions
+32
+5, 7, 87=1
+32
+87
+7
+, — and
+are The H.C.F. of
+16
+80
+and the L.C.M. of the denominators 32, 80, 16 = 160
+H.C.F. of the numerators
+the H.C.F. of fractions —
+L.C.M. of the denominators
+1
+Required greatest number is
+160
+Common multiples of fractions :
+1
+The H.C.F. of the denominators 4, 16, 20 of the fractions —
+4
+4 and the L.C.M. of the numerators l, 3, 9 is 9
+9
+3
+16
+1
+160
+9
+IS
+20
+Now, let us consider a fraction
+, whose denominator is the H.C.F. of the
+denominators of the given fractions and the numerator is the L.C.M.
+of the numerators of the given fractions.
+If we divide —
+by
+4' 16' 20
+respectively, we get
+9.1
+474
+9.3
+4 • 16
+9 16
+9
+= 12 and
+4
+9
+20
+9
+4
+20
+9
+Forma-5, Mathematics, Class-6

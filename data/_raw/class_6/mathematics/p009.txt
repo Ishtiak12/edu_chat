@@ -1,0 +1,32 @@
+4
+:. The number is 7, 05, 90, 007.
+Mathematics
+Example 3. Write down the greatest and the smallest numbers
+consisting of seven digits.
+Solution : We know that 9 is the greatest number having of single
+digit. The place value of 9 in any place in the enumeration of any
+number will be the greatest.
+Hence, the greatest number consisting of seven digits will be formed
+by writing the digit 9 seven times successively. Therefore, the
+required greatest number is 99, 99, 999.
+Again, least number is 0 (Zero). The number remains 0 by writings
+seven zeros successively. Hence, The smallest number will be formed
+by writing smallest significant digit 1 (one) in the extreme left and
+then putting successively six O(zero)s.
+Therefore, the required least number is 10, 00, 000.
+Example 4. Form the greatest and the least numbers consisting of six
+digits 8, 0, 7, 5, 3, 4 using each of the digits only once.
+Solution : The place value of greater digit is greater than that of smaller
+digit in the same position in enumeration.
+Here, >
+Hence, the greatest number consisting of six digits will be formed
+if the digits are placed in the descending order in enumeration.
+Therefore, the required greatest number is 8, 75, 430.
+Again, 8
+Hence, the smallest number will be formed if the digits are placed in
+ascending order in enumeration. But if 0 (zero) is placed in the
+extreme left, it will not be a significant number consisting of six
+digits. It will be a number of five digits. Therefore, the smallest
+number is formed by placing the smallest digit, except zero, in the
+extreme left and by writing the digits including zero in ascending
+orders in enumeration.

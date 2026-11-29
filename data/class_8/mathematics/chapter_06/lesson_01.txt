@@ -1,0 +1,25 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 6: Simple Simultaneous Equations
+Lesson 1: Simple Simultaneous equations  (book: Section 6.1)
+Source PDF pages: 106-107
+------------------------------------------------------------
+
+x + y = 5 is an equation. Here x and y are two unknown expressions or
+variables. The variables are of single power. This is an example of simple
+equation. Here, the pair of numbers whose sum is equal to 5, will satisfy the
+equation. For example, the equation will be satisfied by an infinite number of
+such pairs of numbers x=4, y=l; or, x = 3, y = 2; or, x = 2, y = 3; or, x = l, y=4 etc.
+Again, if we consider the equation x —y = 3, we see that the equation is
+satisfied by the infinite number of the following pairs of numbers x = 4, y = l;
+—l, or,x=l, y = —2, x = 0, y = —3 etc.
+Here, if we consider the equations x + y = 5 and x— y =3, both equations are
+simultaneously satisfied by x =4, y =l. If two or more equations are satisfied by
+the same set of variables, the equations are called simultaneous equations, and if
+each of the variables is of one dimension, they are known as simple
+simultaneous equations.
+Math
+The values of the variables by which equations are satisfied simultaneously, are
+called the roots or solution of simultaneous equations. Here the equations x + y
+= 5 and x —y = 3 are simultaneous equations. Their only solution is x= 4, y = 1
+which can be expressed by (x, y) (4, l).

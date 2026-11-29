@@ -1,0 +1,30 @@
+Mathematics
+Proof:
+Steps
+167
+Justification
+(l) Place the AABCon the ADEF, so that B falls
+on E, BC along EF and A falls on the side of EF as
+D. Then, since BC = EF, C coincides with F.
+(2) Again because ZB =ZE, BA must fall along ED [congruence of sides ]
+and because ZC= ZF, CA must fall along FD. [congruence of angles]
+(3) The common point A of BA and CA coincides
+That is, AABC falls on ADEG equally.
+with the common point D of ED and FD .
+ZABC=ADEF ( Proved)
+Corollary:
+If one side and two angles of a triangle are respectively equal to one side and
+two angles of another triangle, the triangles are congruent.
+Activity :
+Ifin AABC and ADEF, BC-EF and ZB=ZE and ZC-ZE,
+Show that, A ABC ADEF
+Hints : ZA+ZB+ZC = ZD+ZE+ZF = 2 right angles.
+:. Since, LB-ZE, ZC=ZF, then ZA=ZD
+Then apply theorem 4.
+Example 1:
+If the bisector of the vertical angle of a triangle is perpendicular to the base,
+prove that it is an isosceles triangle.
+Particular Enunciation:
+In the figure, the bisector AD of the vertical angle ZA is perpendicular at
+the point D on the base BC of the triangle ABC.
+It is required to prove that, AB =AC.

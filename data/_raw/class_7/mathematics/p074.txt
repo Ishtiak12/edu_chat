@@ -1,0 +1,31 @@
+Mathematics
+Example 17. Divide 2x — 7 xy + 6y by x — 2y .
+69
+Solution : Here, both the expressions are arranged in descending order of
+the powers of X .
+x —2 y ) 2x2 —7xy + 6y2 (2x —3y
+2x2 — 4xy
+— 3xy + 6y2
+— 3xy + 6y2
+¯ö¯
+The required quotient is 2X — 3y .
+2x2 + x = 2x
+— 3xy + x = —3
+Example 18. Divide 16x4 + 36x2 + 81 by 4x2 — 6x + 9
+Solution : Here, both the expressions are arranged in descending order of
+the powers of X .
+4X2 — 6X + 9) 16X4 36X2 81 ( 4X2 + 6X +9
+1st step: 16x4
+16x4 +36x2 —24x3
+24x3 +81
+24x3 —36x2 + 54x
+36x2 — +81
+36x2 —54x +81
+0
+The required quotient is 4X + 6X + 9.
+2
+= 6x
+2nd step: 24x3 +4x2
+3rd step: 36x2
+Remark : In the second step, the new dividend has also been arranged in
+descending order of the powers of X .

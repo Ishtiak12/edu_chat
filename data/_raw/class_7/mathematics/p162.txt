@@ -1,0 +1,28 @@
+Mathematics
+(3) Now with centre at A and radius equal to the
+side b, we draw an arc which cuts line segment BD
+at C and C' . We join A with C and C' . Then both
+the AABC and AABC' are the required triangles.
+Proof : According to construction, in the AABC, BA
+157
+c, b and ZABC
+ZB and in the AABC' , BA=c AC'= b and ZABC'=ZB.
+Therefore, both AABC and AABC' are the required triangles.
+Construction 6
+A right angled triangle is to be constructed when the hypotenuse and one
+side are given.
+Let a be the given hypotenuse of a right angled b
+triangle and be the given side. We are to
+a
+construct the triangle.
+Construction:
+(l) We cut Off BC equal to b from any ray BD.
+(2) We draw a perpendicular BE to BC at B.
+3) With centre at C and radius equal to a, we
+draw an arc which cuts BE at A. We join A and
+C. Then AABC is the required triangle.
+Proof : By construction, the hypotenuse AC=
+a, BC b and ZABC= 1 right angle. Therefore
+AABC is the required triangle.
+B
+b

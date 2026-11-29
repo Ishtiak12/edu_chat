@@ -1,0 +1,42 @@
+Force and Simple Machines
+113
+Task: Make a lever by binding a pencil with a scale with a rubber band.
+Here, the pencil will act as pivot. At first,make the scale parallel to th
+ground by moving it forward and backward. Now keep five 50 paisa
+coins on each end of the scale in such a way that the scale
+remains again parallel to the ground. Now, again keep 5 TKgoins on th
+right side. What happens? Surely the right hand leans toward the ground.
+Now again moving the scale forward and backward, make it parallel to
+the ground by keeping 5 coins on the left side and IO coins on the
+right side of the scale. What happens now? The length of the load-arm
+decreases and the length of the force-arm increases. We can tell that
+mechanical efficiency has been obtained. That is by the application
+of less force more weight has been lifted. Again, by putting 5 more
+coins we may see what happens.
+Lessons 5-6: Classificatiom of Lever
+The Levers can be classified into three types on the basis of applied force, load and
+pivot.
+Class I lever: In this case, the position of the pivot is in the middle of
+applied force and the load. For example, scissors, forceps, balance, handle
+of tube-well, watering-can, husking pedal, etc.
+Class II lever: In this case, the load remains in the middle and the position
+of the applied force and the pivot are on the two edges. For example,
+nut-cracker, one wheeled push cart, bottle openers, etc.
+Class III lever: In this case, the applied force is effective in the middle. The
+load and pivot remain on the two edges. For example: pincers.
+Now we will see how we can do work easily with scissors, nut-cracker
+and pincer.
+Firstly: At the time of cutting something (says cloth)
+by scissors it will be much easier to cut the thing
+placing closer to the pivot. Basically, in this case the
+mechanical efficiency is increased by trying to
+decrease the length of the load-arm.
+Secondly : In case of nut-cracker, the closer the pivot
+is to the load (for example : betel nut), the less force
+will be required to apply. In this case, we get
+mechanical advantage also by decreasing the length
+of the load-arm, that means, by increasing the length
+of the force-arm.
+Science - Class-6, Forma-15
+Fig 11.6 : Scissors
+Fig. 11.7 : Nut cracker

@@ -1,0 +1,36 @@
+Mathematics
+163
+What information is needed to prove that two triangles are congruent? In
+order to find them, perform the following group activity.
+Activity :
+l. Draw a triangle AABC such that AB= 5 cm, BC 6 cm and ZB=600
+(a) Measure the length of the third side and the two other angles.
+b Com are our results within the rou . What do ou find?
+Theorem 1 (SAS theorem)
+If two sides and the angle included between them of a triangle are equal
+to two corresponding sides and the angle included between them of another
+triangle, the triangles are congruent.
+Particular Enunciation: In the AABC andADE1f AB -DE, AC DF and the
+included ZBAC= the included ZEDF. It is required to prove that
+AABC -ADEF.
+Proof :
+Steps
+(1) Place AABC on ADEF so that the point A falls on
+the point D, the side AB along the side DE and C falls
+on the same side of DE as F. Now as AB=DE, the
+point B must coincide with the point E.
+(2) Again, since AB falls along DE. and ZBAC
+=ZEDF, AC must fall along DF .
+(3) Now since AC DF, the point C must coincide
+with the point F.
+(4) Then since B coincides with E and C with F the
+side BC must coincide with the side EF. Hence the
+AABC coincides with the ADEF. AABC=DEF
+(Proved).
+Justification
+[congruence of sides ]
+[congruence of angles]
+[congruence of sides]
+[A unique line can
+be drawn through two
+points]

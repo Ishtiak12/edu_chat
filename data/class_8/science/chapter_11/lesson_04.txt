@@ -1,0 +1,45 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 11: Light
+Lesson 4: Total Internal Reflection and Critical Angle  (book: Lesson 6-7)
+Source PDF pages: 122-123
+------------------------------------------------------------
+
+When a ray of light enters a rarer medium from a denser medium, the refracted
+ray bends away from the normal line drawn at the pölnt of Inéldence. As a result,
+the angle of refraction becomes larger than the angle of incidence. Thus, as the
+angle of incidence increases the corresponding angle of refraction also increases.
+For a particular combination of a pair of media there is a
+certain value of the angle of incidence, which must be less
+than 900. In this case, the corresponding angle of refraction
+becomes 900 indicating that the refracting ray travels along
+the surface of separating of the two media. The angle of
+incidence which corresponds to this situation is called the
+critical angle. Now, what will happen if the angle of
+incidence exceeds the critical angle? The angle of
+refraction can not, naturally, be greater than 900
+Fig. 11.7: Total internal reflection
+and critical angle
+It has been observed experimentally that in this case the light ray instead of
+being refracted, is reflected back in the medium from the surface level. Thus the
+boundary surface here acts as a reflecting surface, and this reflection occurs
+according to the laws of ordinary reflection. This phenomenon is called total
+internal reflection.This means that the light ray from a denser medium, in this case
+is reflected at the boundary surface following the ordinary law of reflection and
+returns completely to the denser medium.
+According to the figure the angle of incidence corresponding to the incident ray
+PO is less than the critical angle and the corresponding reflected ray is OP. For
+the incident ray QO, the angle of incidence is equal to the critical angle, and the
+corresponding reflected ray is OQ which is traveling along the boundary
+surface. This means the corresponding angle of refraction is 900. For the ray RO,
+the angle of incidence is greater than the critical angle. In this case the ray OR is
+reflected back due to the total internal reflection. Now the question is: what
+is the difference between ordinary reflection and total internal reflection?
+In the case of ordinary reflection, there is always some partial refraction along
+with the reflection. However, in the total reflection, it is observed that the incident
+ray is completely reflected.
+The conditions for total internal reflection
+I) It occurs only when a light ray travels from a denser medium to a rarer
+medium.
+2) The angle of incidence in the denser medium must be greater than the
+critical angle that corresponds to the selected pair of media.

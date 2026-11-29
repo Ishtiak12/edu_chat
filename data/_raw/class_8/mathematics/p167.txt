@@ -1,0 +1,42 @@
+162
+Math
+Exercise 10.1
+1. Prove that, if two chords of a circle bisect each other, their point of
+intersection will be the centre of the circle.
+2. Prove that the line joining the midpoints of two parallel chords
+passes through the centre and is perpendicular to the two chords.
+3. Two chords AB and AC of a circle make equal
+angles with the radius through A. Prove that AB=AC.
+4. In the figure, O is the centre of the circle and the
+chord AB = chord AC. Prove that ZBAO = ZCAO.
+O
+c
+5. A circle passes through the vertices of a right-angled triangle. Show
+that the centre lies on the midpoint of the hypotenuse.
+6. A chord AB of one of two concentric circles intersect the other at C
+and D. Prove that AC=BD.
+Theorem 2
+Equal chords of a circle are equidistant from the centre.
+Proposition: Let AB and CD be two equal chords of a
+circle with the centre O. It is to be proved that the chords
+AB and CD are equidistant from the centre.
+Construction: Draw from O, the perpendiculars OE
+and OF to the chords AB and CD respectively.
+Join and O,C.
+Steps
+(l) OEL AB and OF LCD
+Therefore, AE=BE and CF=DF.
+AE=-AB and CF=-CD
+2
+2
+(2) But AB=DC
+1
+1
+(3) Now between the right-angled AOAE and A OCF
+Justification
+[Perpendicular from the
+centre bisects the chord]
+[ supposition]
+[radius of same circle]
+[Step 2]
+[ RHS theorem]

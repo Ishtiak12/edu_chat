@@ -1,0 +1,43 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 3: Measurement
+Lesson 5: Measurement of Weights  (book: Section 3.5)
+Source PDF pages: 37-38
+------------------------------------------------------------
+
+Objects around us have weights. Their weights are measured by using different
+units in different countries.
+Metric Units of Measurement of Weights
+IO milligrams (mg)
+IO centigrams (cgm)
+10 decigrams (deci gm)
+IO grams (gm)
+10 decagrams (deca gm)
+10 hectograms (hgm)
+Unit of weight : gm
+I centigram (cgm)
+I decigram (deci gm)
+I gram (gm)
+I decagram (deca gm)
+I hectogram (hgm)
+I kilogram (kg)
+I kilogram or I kg = 1000 grams
+There are two more units used for measurement in metric system. The units
+quintal and metric ton are used in order to measure large quantity of goods.
+100 kilograms
+1000 kilograms
+Activity :
+I quintal
+I metric ton
+l. Find the weight of your 5 books by the balance with a pointer.
+2. Find your weight by a digital balance.
+Measurement
+Example 2. How much rice each of them will get if 1 metric ton rice is
+distributed among 64 labours ?
+Solution: 1 metric ton = 1000 kg
+64 labours get 1000 kg rice
+1 ooo
+kg rice
+64
+= 15 kg 625 gm rice
+Each labour will get 15 kg 625 gm rice.

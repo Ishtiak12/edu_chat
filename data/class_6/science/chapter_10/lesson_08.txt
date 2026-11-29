@@ -1,0 +1,38 @@
+Class: 6
+Book: Science (NCTB 2026, English version)
+Chapter 10: Motion
+Lesson 8: Distance and Displacement  (book: Lesson 9)
+Source PDF pages: 107-108
+------------------------------------------------------------
+
+Supose, Anila moves 10 meters toward south
+from a fixed point. Then, she turns round and
+walks up to 4 meters toward the north. Here, Anila
+traversed a distance of (10+4) meters or 14
+meters. But Anila's displacemert from north to
+south is (10-4) meters = 6 meters.
+Fig. 10.11 : Displacement and distance
+Motion
+Can you say the reason? Because, distance is the total length covered by an object from a
+fixed point. Here, the distant is 14 meter.
+Again, displacement is the direct minimum distance between initial and final position
+of an object in a particular direction. Which is (10-4) meter = 6 meter.
+Hence, the distance is the total length covered by an object in any direction and
+displacement is the linear distance covered in a particular direction. Displacement is
+the linear distance and direction from initial position towards the final position.
+Example
+Mrs. Rashida walked 7 kilometers forward. Then turns
+back and walked 5 kilometer backward. How many How
+many kilometers did he travel, and how many kilometers
+is his displacement?
+The distance traversed by Mrs. Rashida is: Total distance
+traversed = 7km + 5km = 12km
+7
+Fig. 10.12 : Displacement
+and distance
+Displacement of Mrs. Rashida= linear distance in a particular direction
+from initial to final position = 7 kilometer-5 kilometer = 2 kilometer.
+Solve the problem
+Mr. Rashed travelled 4 kilometers toward north on a bicycle in the
+morning. After coming back, he travelled 7 kilometers towards south. What
+distance did he travel and how many kilometers was his displacement?

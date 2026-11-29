@@ -1,0 +1,23 @@
+70
+3. Click on 'Create account'
+Information and Communication Technology
+The following devices are neede
+to open an email account:
+l. A computer or ICT device
+1. Internet connection
+This form will be seen on the monitor after clicking on 'Create Account'
+4. Fill up the form : All the information should be given in English.
+(a) Write the first part of your name in the box written 'First name' and the
+last part of your name in the box 'Last name'
+(b) Write your ID in the box written 'Yahoo username.'
+i. You have to start writing your ID with letters. Its length should be 4-32
+characters. In the ID letters, numbers, underscore ( ) and a dot (.) can be
+used. Here, you can see the advice of Yahoo. You can accept it if you like.
+ii. Keep your ID easy and understandable
+iii. Sample ld : Suppose, the name ofa student is 'Anika'
+Anika's Yahoo ID may be : anika_dhaka. Then Anika's Yahoo mail
+account will be : anika dhaka@yahoo.com.
+(c) Type the password :
+i. The length of the password should be limited between 6-32 letters. For
+password, capital letters and small letters are considered as different
+letters. The name of any place, person or yahoo ID should not be used

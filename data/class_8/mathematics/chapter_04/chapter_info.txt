@@ -1,0 +1,24 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 4: Algebraic Formulae and Applications
+Lessons: 4
+------------------------------------------------------------
+
+In day to day life, applications and uses of algebra are widely in practice in
+solving mathematical problems. Any general rule or corollary expressed by
+Algebraic symbols is known as algebraic formulae or in short formulae.
+Different types of mathematical problems can be solved by algebraic formulae.
+The first four formulae and the corollaries related to them have been discussed
+in detail in class VII. In this chapter those are repeated and some examples are
+given to show their applications so that the students can acquire sufficient
+knowledge regarding their applications. In this chapter, finding of the squares
+and cubes of binomial and trinomial expressions, middle term distribution,
+factorization by the use of algebraic formulae and by their help how to find
+H.C.F. and L.C.M. of algebraic expressions have been discussed in detail.
+At the end of the chapter, the students will be able to-
+find the square of binomial and trinomial expressions, simplify and
+evaluate by applying algebraic formulae;
+find the cube of binomial and trinomial expressions, simplify and evaluate
+by applying algebraic formulae;
+factorize the expressions with the help of middle term distribution ;
+find H.C.F. and L.C.M. of algebraic expressions.

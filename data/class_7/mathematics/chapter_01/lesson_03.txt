@@ -1,0 +1,508 @@
+Class: 7
+Book: Mathematics (NCTB 2026, English version)
+Chapter 1: Rational and Irrational Numbers
+Lesson 3: Finding the square root of a decimal fraction  (book: Section 1.4)
+Source PDF pages: 14-24
+------------------------------------------------------------
+
+The way in which the square root of the perfect square number or whole
+number is determined by long division, the square root of the decimal
+fraction is also determined in the same way. There are two parts of a decimal
+fraction. The part on the left side of decimal point is the whole or integral part
+and the part on the right side of decimal point is called decimal part.
+Rules for finding a square root
+In the whole number part, starting from the unit digit, a horizontal bar is
+placed over every pair of digits moving to the left.
+In the decimal part, horizontal bar is to be drawn over the digits in pairs
+from the right side of decimal point. If one digit remains at the end, a zero
+Class-7,
+is added after it, and the bar is placed over two digits.
+In the standard process of finding the square root, a decimal point must be
+placed in the square root result just before bringing down the first pair of
+digits after the decimal point.
+Rational and Irrational Numbers
+• For each pair of zeros in the decimal of a number, one zero is to be put
+after decimal point in the square root.
+Example 1. Determine the square root Example 2. Determine the square
+of 26•5225.
+Solution :
+275225
+25
+5•15
+root of 0•002916
+Solution :
+104
+0-002916 0•054
+25
+101
+1025
+1 52
+101
+51 25
+51 25
+0
+The required square root
+416
+416
+0
+0•054
+The required square root = 5 • 15
+Determination of square root in approximate value
+To find the square root correct upto three decimal places, at least 6 digits
+after the decimal are to be taken. If needed, after the last digit, zero is to be
+added to the right as required. It does not change the value of the number.
+Example 3. Determine the square root of Example 4. Determine the square
+9-253 upto three decimal places.
+(approximate)
+3ToToö 3•0418
+Solution :
+9
+604 25 30
+24 16
+6081
+1 14 oo
+60 81
+60828 53 19 00
+48 66 24
+4 52 76
+root of 123 upto three decimal
+places. (approximate)
+Solution: 123. OO OO OO 11.090
+1
+21
+23
+21
+22 09 200 00
+1 98 81
+1 1900
+The required square root 3 •042 (approx.) The required square root = I I •090 (approx.)
+N.B. : In the above square root, the fourth digit after decimal being 8, 1 is
+added with third digit and the required value of square root (upto 3
+decimal places) becomes 3•042.
+Rules for finding approximate value of square root
+• To find the square root upto two decimal places, the square root upto
+three decimal point is to be determined.
+• If the next digit after decimal place upto which square root is to be
+determined is 0, l, 2, 3 or 4, I should not be added with the previous digit.
+• If the next digit after decimal place upto which square root is to be
+determined is 5, 6, 7, 8 or 9, 1 is to be added to the previous digit.
+Activity:
+l. Find the square root of 50•6944.
+2. Find the square root of 7•12 upto two decimal places.
+Perfect square fraction
+50
+25
+Writing — in its lowest terms, we get:
+32
+16
+25
+Here, the numerator of the fraction
+is 25, which is a perfect square number
+16
+and denominator 16 is also a perfect square number.
+25
+is a perfect square fraction. :. When the numerator and denominator
+so,
+16
+of a fraction are perfect square or numerator and denominator of a reduced
+fraction are perfect square, the fraction is called a perfect square fraction.
+Square root of a fraction
+The square root of a fraction is determined by dividing the square root of
+numerator by the square root of denominator of the fraction.
+64
+Example 5. Find the square root of
+81
+Solution : Square root of the numerator 64 of the fraction
+64 = 8
+and square root of denominator 81 —
+81 = 9
+64
+Square root of
+81
+The required square root
+64 8
+Example 6. Find the square root of 52
+1-
+Rational and Irrational Numbers
+9
+9
+Solution : Square root of 52
+16
+9
+52
+16
+841
+16
+29
+1
+9
+Square root of 52
+16
+1
+If the denominator of an fraction is not a perfect square number then it is
+to be transformed into perfect square by multiplication.
+Example 7. Find the square root of 2— upto three decimal places.
+15
+8
+Solution : The square root of 2
+8
+2
+570
+225
+38
+15
+23 • 8747
+15
+15
+1•5916 (app.)
+The square root upto three decimal places 1 •592 (approx.)
+Activity :
+46
+l. Find the square root of 27
+49
+2. Find the square root of l— upto two decimal places.
+Rational and irrational numbers
+etc. are natural numbers. These numbers can be expressed
+in the form of a fraction of two natural numbers.
+1
+2
+i'
+2
+6
+2
+Again, 0.1, 1-5, 2-03, ..... .....
+. etc.
+etc. are decimal numbers.
+15
+1
+203
+which are
+Here, 0-1
+1-5
+2-03
+10'
+10
+100
+the numbers.
+the fractional
+forms of
+Again, 0
+, is a fractional number.
+The numbers discussed above are rational numbers.
+So, zero, all natural numbers and fractions are rational number.
+13
+Irrational Numbers: v15= 1.4142135...
+After the decimal point, the digits
+never end and never repeat in a regular pattern. Therefore, such numbers that
+cannot be written as a ratio of two integers are irrational numbers. Similarly, the
+number , JS , 6.... etc. can not be expressed in a fractional form of two
+natural numbers. These are irrational numbers.
+Observe : 45, US, ...... etc. are irrational numbers and the
+numbers 2,3,5,6, .
+. etc. are not perfect squares. So, the square root of the
+numbers which is not perfect square is an irrational number.
+Example 8. Choose the irrational number from the following numbers
+49
+0 V2,us, 095,
+7
+Solution : Here, 0-12 = —
+25,
+72 -
+7
+0-12, 25,
+Activity :
+12
+3
+, which is a fractional number.
+100 - 25
+2
+5 = 5, which is natural number
+2 x 62 = 645 , which can not be written as fraction
+72
+7
+= I , which is a natural number
+7
+7
+49
+are rational numbers and 72 is an irrational number.
+7
+I. Separate the rational and irrational number from
+4
+2' 25
+27
+1-0563, 05, 121 •
+16
+Expression of rational and irrational numbers in a
+number line .
+Rational numbers of number line •
+Observe the number line below :
+Rational and Irrational Numbers
+The dark point on the above number line denotes the position of 2.
+1
+Again, in the above number line, the position of the dark point lies between I
+and 2. The denoted dark point lies at 3 out of 4 parts. Hence, the dark point
+3
+denotes I + — or 1
+4
+4
+Irrational numbers on the number line
+3 is an irrational number where 1.732 .
+1.7 (approx.)
+Now, dividing the segment between I and 2 into IO equal parts. Mark the 7th part
+with a dark point which denotes I •7-that is it denotes approximately equal to VS.
+0
+1
+2
+3
+So, the darkened point is the location of of on the number line.
+3
+, 1.455 and on the number line.
+Activity : l. Locate the numbers 3,
+2
+Example 9. There are 1,296 mango trees in a garden. If the number of mango
+trees is the same in each row along both the length and the width of the garden,
+determine the number of trees in each row.
+Solution : There are equal number of mango trees in each row along both
+length and breadth of the garden.
+The number of trees in each row will be the square root of 1296.
+Here,
+66
+36
+9
+3 96
+3 96
+0
+The required number of mango trees is 36.
+Example 10. A scout team can be arranged in 9, 10 and 12 rows. Again, they
+can be arranged in a square form. Find the minimum number of scouts in that
+scout team.
+Solution : The scout team can be arranged in 9, 10 and 12 rows. Therefore,
+the number of scouts is divisible by 9, 10 and 12. This least number will be
+L.C.M. of 9, 10 and 12.
+Here,
+2 9, 10, 12
+L.C.M. 0f9, 10 and 12 x 3 x 5 = (2 x 2) x (3 x 3) x 5
+But obtained L.C.M. (2 x 2) x (3 x 3) x 5 can not be arranged in square
+form.
+To make a perfect square (2 x 2) x (3 x 3) x 5 is to be multiplied by at
+least 5.
+The number required to arrange in 9, IO and 12 rows and also in square
+form is (2 x 2) x (3 x 3) x (5 x 5) 900
+The required number of scouts is 900.
+Example 11. 21952 and 5605 are two numbers.
+(a) Check whether the square root of
+is a rational number.
+27
+(b) If the first number is not perfect square number, what is the least
+number by which it is divided to get a perfect square number?
+(c) What is the least number to be added to the second number so that total
+sum is a perfect square number?
+Solution :
+12
+(a) The square root of
+12
+27
+9
+3
+12
+The square root of
+is a rational number.
+(B)
+Here,
+Rational and Irrational Numbers
+2 21952
+2 10976
+2 5488
+2 2744
+2 1372
+2 686
+7 343
+7 49
+7
+so, 21952=
+The number 21952 is not a perfect square. If we devide the number by 7, the
+gained number will be a perfect square.
+Ans : 7
+(C)
+Here,
+144
+5605
+49
+705
+576
+129
+74
+As the remainder is 129 in finding the square root, the given number is not
+perfect square. The last number where added to 5605 will make the total sum
+a perfect square and then its square roof will be 74+1=75
+square of 75 = 75 x 75=5625
+So, the required least number =5625—5605=20
+Ans : 20
+Exercise
+Which one of the following is the square root of
+l.
+2.
+3.
+4.
+5.
+6.
+7.
+13
+(a)
+19
+17
+(b)
+19
+361
+19
+(c)
+13
+Which one of the following is the square root of l. 1025 ?
+(a) 1.5
+(b) 1.005
+(c) 1.05
+17
+19
+(d)
+17
+(d) 0.05
+If the digit in unit place of a number is either 2 or 8, the digit in units
+place of its square will be
+By which number the multiplication or division of 3x7x5x7x3 will be
+a perfect square number?
+(a)
+3
+(b)
+5
+Which one is an irrational number?
+(c)
+(c)
+7
+16
+(d)
+(d)
+11
+25
+A farmer buys 595 plants for making a garden. The price of each plant is
+Tk. 12
+(a) Check whether 1.2 is a rational number.
+(b) How many of the plants will be left if number of plants in each row
+of the garden is equal to number of rows?
+(c) What is the least number that must be added to the difference between
+the total amount spent (in taka) and the number of plants so that the sum
+becomes a perfect square?
+Determine the square root:
+(a) 0•36
+(d) 641-1024
+(b) 2-25
+(e) 0-000576
+(c) 0-0049
+(f) 144-841225
+8.
+9.
+IO.
+II.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+Rational and Irrational Numbers
+the square root upto two decimal places:
+Determine
+Determine
+1
+(a)
+64
+Determine
+6
+(a)
+7
+(b) 23-24
+(c) 0-036
+the square root of the following fractions:
+49
+121
+97
+241
+(d) 32
+324
+the square root upto three decimal places:
+5
+6
+9
+13
+At least how many soldiers is to be removed or is to be added with
+56728 soldiers so that the soldiers can be arranged in the form ofa square?
+2704 students of a school are arranged in a square for display. Find the
+number of students in each row.
+Each member of a cooperative society subscribes 20 times the number
+of the members in Takas. The total amount raised being Tk. 20480, find
+the number of members of the society.
+In a garden 36 trees were left excess while planting 1800 trees in square.
+Find out the number of trees in each row.
+What is the least perfect square number which is divisible by 9, 15 and 25 ?
+Labours were employed to reap paddy from a paddy field. The daily
+wage of each labour is IO times of their numbers. If the total daily wage
+is Tk. 6250, find the number of the labours.
+Find two such least consective numbers so that the difference of squares
+of them is a perfect square number.
+A troops can be arranged in 6,7 and 8 rows, but not in a square formation.
+(a) Find out factors of 8.
+(b) What is the least number by which the number in troops is to
+multiplied so that the troops can be arranged in a square form?
+(c) At least how many troops should have to join to arrange troops
+obtained in a square form ?
+be
+so
+Sample Questions
+Multiple Choice Questions:
+l.
+2.
+Which of the following is the square root of 0.01 ?
+19
+(d) 0.0001
+(a) 0.01
+The number 16 is
+(b) 0.1
+(c) 0.001
+(i) A rational number
+(ii) A perfect square
+(iii) A prime number
+Which of the following is correct?
+(a) i & ii
+(b) i & iii
+(c) ii & iii
+(d) i, ii & iii
+The difference of squares of two consequitve numbers is 19. Based on this
+information answer questions no. 3 and 4.
+3.
+4.
+If one number is 10, what is the other number?
+(a) 12
+(b) 11
+How much should be subtracted from the difference of the squares of the
+two numbers so that the square root of the result is a rational number?
+(a) 12
+Creative Question:
+384 and 2187 are two numbers.
+5.
+(a) Show the number
+on a number line.
+(b) If the first number is not a perfect square, determine the smallest
+number by which it should be multiplied so that the product becomes a
+perfect square.
+(c) Determine the smallest number that should be added to the second
+number so that the sum becomes a perfect square.
+Short Answer Questions:
+6.
+(a) The difference of squares of two consecutive numbers is 37. Find the
+two numbers.
+32
+(b) Check whether the number
+— is a rational number.
+54
+(c) Find the square root of 3.27 up to two decimal places.
+(d) Determine how many rows can be formed using 39 saplings.

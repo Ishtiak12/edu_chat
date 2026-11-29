@@ -1,0 +1,57 @@
+Class: 7
+Book: Science (NCTB 2026, English version)
+Chapter 10: Phenomena of Electricity and Magnet
+Lesson 7: What is Magnet?  (book: Lesson 9 and 10)
+Source PDF pages: 121-122
+------------------------------------------------------------
+
+There is a story in ancient Greece that there was a shepherd named Magnes who
+used to live at a place named Magnesia in Asia Minor. He used to graze sheep in
+the fields by day and back them home in the evening. One day while returning
+home, he noticed that he could not lift up his stick from the ground. The head of
+it was stuck to a stone. He noticed that the stone hold the iron made top of the
+stick. That means, Magnes observed that iron attracted that unknown stone. This
+stone was named after the name of Magnes. Bengali word of magnet is
+chumbok. We have also observed that magnet has power to attract iron.
+Attraction is a kind of force. Work can be done by force. Therefore, a magnet has
+capacity of doing work. So, magnet is a kind of energy.
+Properties of Magnet
+Work : Property of magnet.
+Necessary equipments: white paper, iron
+fillings, pin, a bar magnet.
+Method: Sprinkle some iron fillings over a
+white paper. Keep a bar magnet over the
+sprinkled iron fillings or the pins, and lift it
+up after moving it a few times. What has
+been observed? You will observe that iron
+Fig-10.10
+fillings or pins remain stuck to the body of
+the magnet. It will be seen by careful observation that most of the iron fillings
+or pins remain stuck to the two ends of the magnet. Amount of iron fillings
+Phenomena of electricity and magnet
+stuck to the magnet gradually decreases from the end to its middle. You may
+not observe any iron fillings or pins in its middle. It is understood from this,
+that the power of attraction of the magnet is maximum at two points near the
+two ends of the magnet.
+Now take two similar bar magnets close
+to each other. You don't know about the
+poles here. Suspend the bar magnets by
+tying it with a thread at the middle.
+What has been seen? The magnet is
+practically lain pointing north and south.
+Do the same thing with the other magnet.
+It will be seen that the magnet will also
+practically be positioned pointing north
+Fig-10. I l: Properties of Magnet
+and south. It is understood from this that hanging magnets, without obstruction,
+always lie pointing towards north and south.
+Now let us mention north and south poles of magnets respectively by N and S.
+Now bring the north pole of the first magnet near the north pole of the second
+magnet. What are you seeing? Repulsion occurs. From this it is understood that,
+like poles of magnets repel each other.
+Now bring the north pole of the first magnet near the south pole of the second
+magnet. What has been observed? Similarly bring the north pole of the second
+magnet near the south pole of the first magnet. They have come close to each
+other very easily. From this we can take decision that, unlike poles of magnets
+attract each other. Therefore, like poles of magnets repel each other and unlike
+poles of magnets attract each other.

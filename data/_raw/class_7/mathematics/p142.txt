@@ -1,0 +1,40 @@
+Mathematics
+As a result of the group activity we reach the following conclusion:
+137
+When a transversal cuts two parallel straight lines, the corresponding angles
+are equal.
+When a transversal cuts two parallel straight lines, the alternate angles are
+equal.
+When a transversal cuts two parallel straight lines, that pair of interior angles
+on the same side of the transversal are supplementary,
+These three properties of parallel lines cannot be proved separately. These are
+all variations of Euclid's 5th theorem. Considering either of these as definitions
+of parallel straight lines, the remaining two natures can be explained. That is, if
+any one of these three properties can be explained as true by the other two
+natures, then we can assume the first definition to be correct.
+A Nature of Parallel Lines: Another property of parallel lines is explained
+below, assuming that every pair of corresponding angles formed by an
+intersection of two parallel lines is equal.
+The ratio of the angles formed by an intersection of two parallel straight lines:
+Theorem 1
+If a straight line intersects two parallel straight lines, the alternate angles
+are equal.
+Particular Enunciation: Let AB II CD
+and the transversal PQ intersect them at
+E and F respectively. It is required to
+prove that ZAEF alternate ZEFD
+Proof:
+Steps
+Justification
+(l) ZPEB= Corresponding ZEFD [According to the definition of parallel
+(2) ZPEB Vertically opposite
+ZAEF
+Therefore, ZAEF=ZEFD
+lines, corresponding angles are equal.]
+[ Vertically opposite angles are equal]
+[From (1) and (2)]
+(proved)
+Activity :
+1. Prove that when a transversal cuts two parallel straight lines, the sum of
+interior angles on the same side of the transversal is two right angles.
+Class-7, Mathematics, Forma-18

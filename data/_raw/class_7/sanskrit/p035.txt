@@ -1,0 +1,4 @@
+o-q-csf< qcf 'ft' qcf '4' 'ft' I
+: I qcfg + =
+1 'nfg' (g) '5' 'zi' I
+o

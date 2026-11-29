@@ -1,0 +1,33 @@
+Mathematics
+Therefore, the common factors are 2, x, x, y, z, z.
+2
+The required H.C.F. 2 xxxxxyxzxz = 2x yz
+Example 33. Determine the H.C.F. of 2(a2 — 172) and (a2 — 2ab + 172) .
+Solution : quantity = 2(a2 — 172) = 2(a + b)(a — b)
+2nd quantity = a2 — 2ab + b 2
+= (a — b)(a — b)
+Here, H.C.F. of the coefficients 2 and I is l.
+and that of the common factors is (a — b)
+The required H.C.F. is x (a — b)
+Example 34. Determine the H.C.F. of x 2 — 4, 2x+4 and x +5x + 6 .
+Solution : ISt expression
+93
+2nd expression = 2X + 4 = + 2)
+3rd expression = x +5x+ 6 = x +2x + 3x+6 resolving into factors
+Here, the H.C.F. of the numerical coefficients of the given expressions I, 2
+and I is l. Common factor = (x + 2)
+The required H.C.F. is 1 (x + 2) = (x + 2)
+Activity : Find the H.C.F.
+1. 3x3y2, 2x2y3
+3. (x2 -25), (x-5)2
+2. 3xy, 6x2y, 9xy
+2
+4. x2 —9, x2 +7 x +12, 3x+9
+Least Common Multiple (L.C.M.)
+In Arithmetic, we know,
+The multiples of 4 are 4, 8, 12, 16, 20, 24, 28, 32, 36, ..... .....
+The multiples of 6 are 6, 12, 18, 24, 30, 36, ..... ..
+The common multiples of 4 and 6 are 12, 24, 36 ,
+The least common multiples of 4 and 6 is 12.
+The L.C.M. of two or more numbers is such a number which is the least
+amon the common multi les of those uantities.

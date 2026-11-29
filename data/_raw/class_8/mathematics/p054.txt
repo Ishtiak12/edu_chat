@@ -1,0 +1,44 @@
+Algebraic Formulae and Applications
+49
+Observe that, the area of the whole square = the sum of the areas of the parts of
+—a2 + 2ab + b
+the square.. (a +
+In class VII, Formulae and corollary, which we have known, are as follows:
+Formula 1. (a+b)2
+= a2 +2ab+b
+In words, the square of the sum of two quantities the square of first quantity +
+2 x first quantity x second quantity + the square of second quantity.
+— a2 —2ab + b
+Formula 2. (a—b)
+In words, the square of the difference of two quantities the square of first
+quantity —2 x first quantity x second quantity + the square of second quantity.
+Formula 3. a2— = (a +b) (a —b)
+In words, the difference of squares of two quantities the sum of two quantities x
+the difference of two quantities.
+Formula 4. (x+a)(x+b) x2 +(a +b) x+ab
+In words, if the first terms of two binomial expressions are the same, their
+product will be equal to the sum of square of the first term, product of the first
+term with the sum of their second terms with their usual signs and product of the
+second two terms with their usual signs. That is, (x + a) (x + b) = x2 + (algebraic
+sum ofa and b) x + (product of a and b ).
+Corollary 1.
+Corollary 2.
+Corollary 3.
+Corollary 4.
+Corollary 5.
+Corollary 6.
+= (a + — 2ab
+= (a — + 2ab
+= (a — + 4ab
+= (a + — 4ab
+2(a2 -k b2) = (a -F -F (a
+4ab = (a + — (a —
+2
+2
+or, ab
+2
+2
+Example 1. Find the square of3x + 5y.
+Solution : (3x + 5y)2 = (3x)2+ 2 x 3x x 5y + (5y)2
+= 9x2+ 30xy + 25y2
+Forma-7- Mathematics, Class-8

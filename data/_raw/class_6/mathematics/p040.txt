@@ -1,0 +1,68 @@
+The order that must be followed in case of simplification is : Brackets,
+Of, Division, Multiplication, Addition and Subtraction. Again, among the
+brackets, the operation of the first ( ) , second { } and the third [ ] brackets
+should be done as per order. If there is no sign before the brackets, a
+Mathematics
+1•19 Simplification of Fractions
+12—4
+12-2
+35
+presence of 'OF' is considered there.
+It is convenient to remember the acronym 'BODMAS'
+initial letter of all operations in doing simplification.
+15
+Example 7. Simplify : I
+formed with the
+3
+Solution : 1
+7
+4
+3
+15
+Of — — — 3 — + 2
+1579
+4 • 824
+35-8-70+45
+20
+Example 8. Simplify : — 4
+Solution :
+4
+80-78
+4
+8
+5
+4
+7
+I
+of
+3
+9
+10
+6
+5
+8
+7
+4
+20
+7
+2
+2
+5
+9
+4
+7
+2
+9
+4
+20
+2
+20
+2
+2 24—4
+1
+of
+10
+of
+6
+3
+of

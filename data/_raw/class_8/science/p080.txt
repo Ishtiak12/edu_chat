@@ -1,0 +1,40 @@
+The Earth and Gravitation
+75
+Lesson 6: The Acceleration due to Gravity and the Weight of an Object are
+Different at Different Places on the Earth
+The weight of an object depends on the acceleration due to gravity 'g'. The
+reasons why 'g' changes are also the reasons why an object's weight changes.
+The weight of an object is not an invariant quantity. Its value changes from place
+to place on earth. The reasons, for which the weight of an object changes are
+described below—
+(A) At different places on the surface of the earth: The weight of an object is
+different at different locations on the earth because of the shape of the earth and
+its different locations.
+(1) For the shape of the earth: Since the earth is not a perfect sphere,all points
+on the surface of the earth are not at equal distance from the centre of the earth.
+As the value of g at a point depends on its distance from the centre of the earth,
+the value of g becomes different in different places on the earth's surface. At the
+equilateral area, the radius of the earth is largest and the value of g is lowest (9.
+78 meter/ sec2) there. This is why weight of an object is minimum in this
+region. As we move from the equator to the poles, the radius of the earth
+decreases and the value of g increases (9.83 meter/ sec2). Because of this the
+weight of an object also increases. At the poles the radius of the pole is minimum
+and the value of g is maximum. As a result, the weight of an object is highest in
+this region.
+(2) For the diurnal rotation of the earth: Gravitational acceleration decreases
+because of the earth's rotation around its own axis. If the earth did not rotate
+(meaning no day and night), the value of gravitational acceleration would be
+slightly greater than it is now.
+(3) For angular distance (latitude) from pole: Gravitational acceleration
+increases progressively from equatorial region to polar region. This also
+increases the weight of the object.
+(B) For the increase of height from the earth's surface: As we go to higher
+altitudes, the acceleration due to gravity decreases. Because of this greater
+height, the weight of an object also becomes less. Thus the value of 'g' is less at
+the top of a mountain.
+(c) At a point inside the earth: As we go deeper inside the earth, the
+acceleration due to gravity keeps decreasing. Because of this, the weight of an
+object also decreases the deeper we go. Thus the weight of an object is less
+inside a mine. At the centre of the earth the value of the acceleration due to
+gravity is zero. Therefore, if we take an object to the earth's centre, there will be
+no force of attraction on it, and its weight will be zero.

@@ -1,0 +1,39 @@
+Safe and Ethical Use of Information and Communication Technology
+Lesson 15: The Idea of Security
+37
+You have already come to know that information technology plays a very vital
+role in our daily life, in running the state and preserving its security. We
+take the help of ICT to make our life beautiful, easy and productive. Now no one
+is isolated from others because of widespread global network. In one sense,
+everyone is related to each other. It is a unique creation, but it creates a new kind
+of risk.
+As people are connected to the network, some unscrupulous persons try to enter
+the territory where he should not. They try to get the information kept secret.
+Those who have created the network try their level best so that no one can get
+access to any information unethically. Every computer or network has its own
+security measures, and the owners want their sites not to be visited by those
+breaking the security wall. The invisible security wall is called the firewall. In
+spite of tight security measures, devious people entering other users' personal
+sites view, make copy and sometimes destroy their information. This is called
+hacking, and those who hack are called hackers. A hacker hacked into the
+networks of the organizations like Dell, Yahoo, Amazon, e-bay, CNN, etc. in
+2000, and caused damage worth about $ 100 crore.
+Specific password are provided for the
+user to connect to the network to ensure
+Stream
+security. The password is given in such a
+secret way that no one can easily guess it.
+But a special kinds of computer or
+robots have already been invented to These letters are written in such a way that only
+humans will recognise it, but a robot will not
+guess the passwords. All the time these
+understand. It is called 'Captcha'.
+try to know the passwords of other
+users by using all possible passwords until they get the right one. That is why,
+nowadays, even after entering the right password the user does not get access
+immediately. He has to type some stylized characters that he can easily
+understand, but a machine or a robot cannot. This process to differentiate
+between a man and a machine is called 'captcha'.
+As time passes, we are relying more and more on information technology
+and network. If this network stops for even a moment for any reason, a
+catastrophe will befall the earth. The world will fall into chaos. That is why all

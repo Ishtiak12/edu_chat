@@ -1,0 +1,36 @@
+48
+Measurement
+In cities and villages, scales and weights are used for measuring weight of
+goods. The weights are of 5 gm, IO gm, 50 gm, 100 gm, 200 gm, 500 gm, 1 kg,
+2kg, 5 kg, IO kg etc.
+Now a days in cities weights are measured using graduated balances.
+These balances look like the lower part of a truncketed pyramid. Goods to be
+weighed are kept on top of the balance and one of the lateral sides is graduated
+like a clock. The pointer of the balance moves clockwise like the minutes'
+hand of a clock. When something is placed on the balance, the digit at the tip
+of the pointer represents its weight. Here each kg is divided into IO parts and
+identified this part with lines.
+11 12
+1
+9
+2
+4
+8
+5
+Graduated balances
+uu
+Digital balances
+Presently, digital balances are replacing the graduated balances. The digital
+balance looks like a small box with a digital display on one side. The weight
+is measured in grams. Some of them are capable of calculating the price of
+goods to be measured just like a calculator. For this reason, the use of these
+balances is more convenient. However, for measurement of large amount of
+goods, classical balances are still in use.
+Activity :
+Use a normal or digital balance to measure the weight of your ruler, books,
+tiffin box etc. in groups and write them in metric units.
+34 Measuring Volume of Liquids
+The space occupied by liquid is the volume of the liquid. A solid has
+length, width and height. But liquid has no definite shape. It takes the shape
+of its container. So liquids are measured by a measuring pot of definite volume.
+Usually we use a I litre measuring container. These measuring containers

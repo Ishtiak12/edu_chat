@@ -1,0 +1,52 @@
+102
+4a2bc
+Example 1. Reduce the fraction
+6ab c
+4a bc 2><2xaxaxbxc
+Solution :
+6ab2c
+2><3xaxbxbxc
+4a2bc
+2abc x 2a
+Alternative method :
+2abc x 3b
+6ab c
+Algebraic Fractions
+2a [H.C.F. of numerator and
+3b denominator is 2 abc]
+Fill in the blank spaces below through reduction of fraction .
+9
+12
+2
+ab
+3x
+6xy
+3
+4
+211 -F 3CIb
+23
+24
+3
+x
+x
+2mn
+2
+Example 2. Simplify
+into its lowest terms.
+4 a2 —9102
+2a + 3ab
+2a + 3ab
+Solution :
+4a2 — 9b2
+(2a)2 - (3b)2
+a(2a + 3b)
+a
+-3b) 2a-3b
+(2a + 3b)(2a
+Example 3. Reduce :
+Solution :
+x + x+2x+2
+xxxxx
+x
+xxx
+— Y2 = (x + y)(x

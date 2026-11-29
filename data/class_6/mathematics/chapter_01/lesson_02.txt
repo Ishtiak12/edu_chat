@@ -1,0 +1,1829 @@
+Class: 6
+Book: Mathematics (NCTB 2026, English version)
+Chapter 1: Natural Numbers and Fractions
+Lesson 2: International Counting System  (book: Section 1.3)
+Source PDF pages: 10-49
+------------------------------------------------------------
+
+In this system, the places from ones to billions are arranged successively as
+follows :
+Billions Millions Thousands Hundreds Tens Ones
+111
+111
+111
+1
+1
+1
+The digits in the places of Ones, Tens and Hundreds are read and
+expressed in words as our local system. The place just to the left of the
+hundreds is the place of thousands. A number consisting of not more
+than three digits can be written in the places of thousands and the
+written number is read as so many thousand. Such as, the written
+number in thousands in the above table is one hundred eleven and the
+number is read as one hundred and eleven thousand. The place to the
+left of the thousands is the place of millions and a number consisting
+of not more than three digits can be written in the place of millions.
+The written number is read as so many million. Such as, the written
+number in the place of million in the table is one hundred eleven and
+it is to be read as one hundred and eleven million. The place to the left
+of million is billion. The number written is read as so many billion.
+Such as, the number written in the table is one hundred eleven and
+read as one hundred and eleven billion.
+A comma (,) is placed after every three digits starting from the right
+to facilitate the reading of the numbers and it is known as the
+international system of counting.
+Relationship between Local and International Systems
+Crore Nijut Lac Ajut Thousands Hundreds Tens Ones
+Billions
+111
+Observe :
+Millions
+111
+Thousands
+111
+Hundreds Tens Ones
+1
+1
+1
+*
+The place value of the digit I to the extreme right in the
+place of millions is I million. This is the position of
+Nijut in the local system and its place value is I
+nijut or 10 lac.
+* The place value of the digit 1 to the extreme right in
+the place of billions isl billion. But the place value of
+this digit 1 in the local system is 100 crore.
+Hence, we get
+1 Million
+1 Billion
+10 lac
+100 crore
+Example 5. Express the number 204340432004 in words in the
+International System.
+Solution : By placing comma ( , ) after every three digits starting
+from the right, we get 204,340,432,004. Hence, the number expressed
+in words is two hundred four billion three hundred forty million
+four hundred thirty two thousand and four.
+Example 6.
+(a)
+Solution :
+(b)
+(a)
+(b)
+How many lacs make 5 millions ?
+How many billions make 500 crore ?
+I million 10 lac
+. 5 millions = (5 x IO) lac = 50 lac
+= I billion
+100 crore
+— (1+100) billion
+1 crore
+500 crore (500 + 100) billion 5 billion
+Exercise 1-1
+l. Write down the following numbers in digits :
+(a) Twenty thousand seventy ; thirty thousand eight; fifty five
+thousand four hundred.
+(b) Four lac five thousand ; seven lac two thousand seventy five.
+(c) Seventy six lac nine thousand seventy ; Thirty lac nine hundred
+four.
+(d)
+(f)
+(h)
+(i)
+Five crore three lac two thousand seven.
+Ninety eight crore seven lac five thousand nine.
+One hundred two crore five thousand seven hundred eight.
+Nine hundred fifty five crore seven lac ninety.
+Three thousand five hundred crore eighty five lac nine
+hundred twenty one.
+Fifty billion three hundred one million five hundred thirty eight
+thousand.
+2. Write the following numbers in the words:
+(a) 45789 ; 41007 ; 891071.
+(b) 200078 ; 790678 ; 890075.
+(c) 4400785 ; 6870509 ; 7105070.
+(d) 50877003 ; 94309799 ; 83900765.
+3. Determine the place value of the significant digits in the following
+numbers :
+(a) 72 (b) 359 (c) 4203 (d) 70809 (e) 130045078 (f) 250009709
+(g) 5900007845 (h) 900758432 (i) 105780923004.
+4. Write down the greatest and the smallest numbers consisting of nine
+digits.
+5. Form the greatest and the smallest numbers consisting of seven
+digits using the digits only once:
+6 . Express in words the number formed by arranging the digits of the
+number 73455 conversely.
+1 •5 Prime Number and Composite Number
+The factors of some numbers are written below :
+Numbers Factors
+2
+5
+13
+1, 13
+Observe : The factors of each of the numbers 2, 5 and 13 in the above
+table are only 1 and the number itself. Such numbers are called Prime
+Numbers.
+Numbers
+6
+9
+12
+Factors
+1, 2, 3, 4, 6, 12
+Again, the factors of 6, 9 and 12 are I and there are numbers more than
+one other than that. Such numbers are called Composite Numbers.
+1 •6 Co-Prime Numbers
+8 and 15 are two natural numbers.
+Here, and
+Observe : The factors of 8 are l, 2, 4, 8 and the factorsof15 are l, 3,
+5, 15. We can see that there is no common factors except 1 of the
+numbers 8 and 15. That is why numbers 8 and 15 are Co-Prime
+numbers to each other.
+Again, there is no common factors except I of the numbers 10, 21
+and 143. So, the numbers are co-prime to each other.
+If the common factor of two or more numbers is only 1, then
+the numbers are Co-Prime to each other.
+Activity :
+I. Write ten prime numbers of 2 digits
+2. Determine the prime numbers from 101 to 150.
+3. Determine co-prime numbers of the following pairs :
+(a) 16, 28 (b) 27, 38 (c) 31, 43 (d) 210, 143
+Divisibility
+Divisible by 2
+Writing some multiples of 2 we get
+= 10, = 12, = 14, = 16, = 18 etc.
+9
+Let us observe the process of the product. Any number when multiplied
+by 2, the ones place of the product will be 0, 2, 4, 6 or 8. Therefore,
+the numbers having 0, 2, 4, 6 or 8 in ones place will be divisible by
+2. Such numbers are called Even Number.
+Ifthe digit of the ones place ofa number iso (zero) or an Even
+Number, the number is divisible by 2.
+Divisible by 4
+If the number 3512 is written in terms of place value, we get,
+3512 = 3000 + 500 + 10 +2
+Here, IO is not divisible by 4 but the digits on the left of tens place is
+divisible by 4.
+Again, 3512 = 3000 + 500 + 12
+Here, 12 is divisible by 4. Therefore, 3512 is divisible by 4, i.e since
+the number formed by the digits of ones and tens is divisible by 4, the
+given number will be divisible by 4.
+If any number formed by the digits of ones and tens place
+of a number is divisible by 4, the given number will be divisible
+by 4.
+Again, if the number of both tens and ones place is 0, the number
+will also be divisible by 4.
+Divisible by 5
+Let us write some multiples of 5 :
+= 10,
+= 25, = 30,
+= 35,
+= 15,
+= 40,
+= 20,
+= 45 etc.
+If we observe the process of products,we see that each of the product
+has O or 5 in its ones place. Therefore ,if any number has 0 or 5 in its
+ones place, that number will be divisible by 5.
+If any number has 0 or 5 in its ones place, the number
+will be divisible by 5.
+Divisible by 3
+147
+place value of 7= 7
+place value of 4 = 40 = 36 + 4 = (3 x 3 x 4) +4
+place value of 1
+= 100=99+1
+Here, numbers 3 x 3 x 4 and 3 x 3 x II are divisible by 3 and the sum of the
+digits in ones, tens and hundreds place is = 1 + 4 + 7 = 12 which is divisible
+by 3.
+The number 147 is divisible by 3.
+Again, let us consider a number 148:
+148
+place value of 8
+place value of 4 =
+40 36 + 4 (3 x x 4) —l—
+place value of I
+= 100 = 99 + 1 = + 1
+Here, numbers 3 x 3 x 4 and 3 x 3 x 11 are divisible by 3 but the sum of
+digits in ones, tens and hundreds place is —
+I + 4 + 8 = 13 which is
+not divisible by 3.
+The number 148 is not divisible by 3.
+If the sum of the digits of a number is divisible by 3, the number
+is also divisible b 3.
+Divisible by 6
+Any number divisible by 2 and 3 will also be divisible by 6.
+Divisible by 9
+Let us consider a number 378.
+378
+place value of 8 = 8
+11
+place value of 7 = 70 = 63 + 7 = (7 x 9) + 7
+place value of 3 = 300 = 297 +3 = (33 x 9) +3
+Here, each of the numbers 7 x 9 and 33 x 9 is divisible by 9 and
+the summation of digits in ones, tens and hundreds place is 3 + 7+8 = 18
+which is divisible by 9. So, 378 is divisible by 9.
+If the sum of the digits of any number is divisible by 9, the given
+number will also be divisible by 9.
+Activity :
+Write numbers consisting of 3 or 4 or 5 digits which are divisible by 3
+and 9.
+Example 1: When Zarif asked Jawad to write six numbers consisting
+of one digit, he wrote 2, O, 3, 8, 7 and 4. Writing 2, Zarif told
+Jawad there are some digits which, if put in the blank place, make
+numbers which are divisible by 3 each time.
+a) Separate prime numbers from the numbers written by Jawad and
+explain why they are prime numbers.
+b) Show that the subtraction of the greatest and the smallest number
+formed by the numbers written by Jawad is divisible by 9.
+c) Determine which number will be put in the blank D.
+Solution:
+(a) The digits written by Jawad are : 2, 0, 3, 8, 7 and 4. Of these digits
+the prime numbers are 2, 3, 7
+Because, x 2, x 7
+Therefore, the factor of 2, 3, 7 is I and the number itself.
+(b) The digits written by Jawad are : 2, 0, 3, 8, 7 and 4.
+Here,
+Therefore, the greatest number formed by 2, 0, 3, 8, 7 and 4 is
+874320 and the smallest number = 203478.
+Now, the subtraction of the greatest number and the smallest number
+formed 874320-203478 670842
+Again, the sum of the digits of the number 670842 = 6+7+0+8+4+2
+= 27, which is divisible by 9.
+So, the subtraction of the greatest and the smallest number formed is
+divisible by 9 (shown).
+(c) The sum of the digits used in 47502 is 4+7+5+2 = 18; which is
+l.
+2.
+3.
+4.
+5.
+6.
+divisible by 3. So, if 0 is placed in D the number will be divisible by
+3. If 3 is added to the sum of the digits, it becomes 18+3 = 21 which
+is divisible by 3. Therefore, if 3 is put in the number formed
+thereby will be divisible by 3. Similarly, 18+6 24 which is divisible
+by 3. So, if either of 6 or 9 is placed in D, the number formed will
+also be divisible by 3. Therefore, if any of the digits 0, 3, 6, 9 is put
+in D, the number formed will be divisible by 3 in each case.
+Exercise
+Write down the prime numbers between 30 to 70 :
+Determine which of the following pairs are co-prime :
+(a) 27,54 (b) 63, 91
+(c) 189, 210 (d) 52, 97
+Which of the following numbers are divisible by the numbers as
+indicated?
+(a) 545, 6774, 8535 by 3
+(b) 8542, 2184, 5274 by 4
+(c) 2184, 1074, 7832 by6 (d) 5075, 1737, 2193 by 9
+Which digits are to be put in the blanks so that each of the
+following numbers is divisible by 9 ?
+(a) 5 0 4723 (b) 074 (c) 0 41578 (d) 5742
+Determine the smallest number of 5 digits which is divisible by 3.
+Determine the greatest number of 7 digits which is divisible by 6.
+7. Determine whether the greatest and the smallest numbers formed
+by the digits 3, 0, 5, 2, 7 are divisible by 4 and 5.
+1-8 Highest Common Factor (H.C.F.)
+We know that factors of 12 are 1, 2, 3, 4, 6 and 12
+and factors of 30 are 1, 2, 3, 5, 6, 10, 15 and 30
+Here, common factors of 12 and 30 are l, 2, 3 and 6
+Among those common factors, the highest common factor is 6.
+H.C.F. of 12 and 30 is 6.
+The greatest of the factors among the common factors of the
+given numbers is called the Highest Common Factor, shortly
+written as H.C.F.
+Again, we know, prime factors of 12 are 2, 2, 3 and prime factors of 30 are
+Common prime factors of 12 and 30 are 2, 3
+H.C.F. of 12 and 30=2 x
+The product of the common prime factors of the given
+numbers is the H.C.F.
+Example 1. Determine H.C.F. of 28, 48 and 72 by the help of
+factors and both prime factors.
+Solution : Determination of H.C.F. by the help of factors :
+Here, factors 0f28 are 1, 2, 4, 7, 14, 28
+factors 0f48 are 1, 2, 3, 4, 6, 8, 12, 16, 24, 48
+and factors of 72 are 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72
+Among common factors of 28, 48 and 72, the highest common
+factor is 4.
+H.C.F. 0f28, 48 and 72 is 4.
+Determination of H.C.F. by prime factors :
+Here, prime factors of 28 are 2, 2, 7
+prime factors of 48 are 2, 2, 2, 2, 3
+and
+prime factors of 72 are 2, 2, 2, 3, 3
+Common prime factors of 28, 48 and 72 are 2, 2
+H.C.F. 0f28, 48 and 72 = 2 x 2=4.
+Determination of H.C.F. by division method :
+Example 2. Determine the H.C.F. of 12 and 30.
+Solution : Here, 12) 30 (2
+24
+6) 12 (2
+12
+0
+The last divisor is 6.
+H.C.F. of 12 and 30 is 6.
+Example 3. Determine H.C.F.
+Solution : 28) 48 (l
+28
+20) 28 (1
+20
+8) 20(2
+16
+8
+0
+of 28, 48 and 72.
+Again,
+4) 72 ( 18
+4
+32
+32
+Here, the last divisor is 4 which is H.C.F of 28 and 48 and 72 is
+divisible by 4 .
+H.C.F. 0f28, 48 and 72 is 4.
+Activity:
+Write the smallest number consisting of 4 digits and the greatest
+number consisting of 3 digits in each of which 8 will be in ones
+place. Find the H.C.F. of these two numbers by prime factors
+and division process.
+Lowest Common Multiple (L.C.M.)
+We know, multiples of 4 are : 4, 8, 12, 16,20, 24, 28, 32, 36, 40,44, etc.
+multiples of 6 are : 6, 12, 18, 24, 30, 36, 42, $ , 54 etc.
+and multiples of 8 are : 8, 16, 32, 40, as, 56, 64 etc,
+We can see, common multiples of 4, 6 & 8 are 24, 48 etc. and among
+them the lowest multiple is 24.
+L.C.M. 0f4, 6 and 8 is 24.
+The lowest common multiple of two or more numbers is called
+their Lowest Common Multiple (L.C.M.).
+Again, if we analyze the prime factors of 4, 6, 8,we get
+In prime factors of 4, 6, 8 the maximum repitition of 2 is 3 times
+and that of 3 is I time. So, successive multiplication of 3 times
+of 2 and 1 time of 3 gives 2 x 2><2><3 or 24 which is L.C.M. of
+the given numbers.
+Determination of L.C.M. by Euclid's Process :
+Example 4. Determine L.C.M. of 12, 18, 20, 105.
+Solution :
+2 12, 18, 20, 105
+2 6, 9, 10, 105
+3 3, 9, 5, 105
+5 1, 3, 5, 35
+Required L.C.M. x 3 x 1260
+It is to be noted from the above example:
+The numbers are written in a row placing comma (,)
+betwen them and a line L is drawn under them.
+At least two of the given numbers are divided by a prime number.
+The quotients of the numbers divisible by the factor are written
+below the line along with the indivisible numbers which remained
+unchanged.
+Similar activity has been done with the numbers of the row down.
+The process continues until the numbers in the last row are co-prime
+numbers.
+The required L.C.M. is the successive multiplication of the
+divisors and the numbers of the last row.
+1•10 Relationship between L.C.M. and H.C.F.
+Prime factors of any two numbers IO and 30 are determined below :
+H.C.F. of IO and = 10 and L.C.M.
+Again, product of 10 and 30
+= 10 x 30 = (2>6) x
+= H.C.F. x L.C.M.
+Product of two numbers is equal to the product of L.C.M. and
+H.C.F. of those numbers.
+Product of two numbers = H.C.F. of two numbers x L.C.M.
+of two numbers.
+Activity :
+Determine the H.C.F. and L.C.M. of two or three numbers consisting
+of two digits and do a quick quiz contest between yourselves.
+Example 5. Determine L.C.M. of 30, 36 and 40 with the help of prime factors.
+Solution: Here, 30 2 x 3 x 5
+. prime factors of 30 are 2, 3, 5
+prime factors of 36 are 2, 2, 3, 3
+and
+prime factors of 40 are 2, 2, 2, 5
+L.C.M. of 30, 36,
+Required L.C.M. is 360
+Example 6. Determine the H.C.F. of 42, 48 and 56 by division method :
+Solution : Here, 42 ) 56 ( I
+42
+14) 42 (3
+42
+0
+Last divisor is 2
+Required H.C.F. is 2
+Again, 14 ) 48 ( 3
+6) 14 (2
+Example 7. What is the greatest number which divides 365 and 463
+with the remainders 5 and 7 respectively ?
+Solution: With the remainders 5 and 7 respectively, when 365 and
+463 are divided by the greatest number, the greatest number will
+be the H.C.F. of (365 - 5) or 360 and (463 - 7) or 456.
+Here, 360 ) 456 ( 1
+360
+288
+72) 96 (1
+72
+24) 72 (3
+72
+0
+H.C.F of 360 and 456 is 24.
+Required greatest number is 24.
+Example 8. What is the greatest number which divides 57, 98 and
+183 with no remainder ?
+Solution : Required greatest number will be the H.C.F. of 57, 98 and 183.
+Here, 57 = 3 x 19, 93 = 3 x 31 and 183 = 3 x 61
+H.C.F. of 57, 93 and 183 is 3.
+Required greatest number is 3.
+Example 9. Which is the smallest number when added by 5 the
+summation will be divided by 16, 24 and 32 ?
+Solution : The required number will be 5 less than L.C.M. of 16,
+24 and 32.
+2 16, 24, 32
+2 8, 12, 16
+1,32
+L.C.M. of 16, 24 and 32 x 2
+Required least number will be (96 — 5) or 91.
+= 96
+Example 10 :
+159 mangoes
+basket 1
+227 black
+berriers
+basket 2
+401 litchis
+basket 3
+a) Determine the factors of 159 and then separate the prime factors.
+b) If 9 mangoes, 7 black berries and 1 litchi rotted, find out the
+L.C.M. of the remaining fruits by Euclid's method.
+c) What is the highest number of boys among whom the fruits can be
+equally distributed with 3 mangoes, 6 black berries and 11 litchis left?
+Solution
+(a) 159=1 x 159
+= 3 x 53
+the factors of 159 are 1, 3, 53 and 159. Of them 3 and 53 are prime
+factors.
+(b) The number of good mangoes in basket 1 is 159-9 = 150
+The number of good black berries in baskets 2 is 227-7 = 220.
+The number of good litchis in basket 3 is 401-1 = 400.
+Now,
+2 150, 220, 400
+275 110 200
+5 75 55 100
+5 15, 11,20
+3, 11, 4
+. The L.C.M. of 150, 220 and 400 is 2 x 2 x 5 x 5 x 3 11 = 13200
+(c) Here, 159-3 = 156
+227-6 221
+401-11 = 390
+The required number of boys will be the H.C.F. of 156, 221 and 390.
+Here,
+130
+52
+26
+Again,
+13) 390 ( 30
+39
+0
+so, the L.C.M of 156, 221 and 390 is 13.
+So, the number of boys is 13
+Alternative Method
+2 156
+2 78
+339
+13
+so, 156=2x2x3x3x13
+13 221
+17
+so, 221 = 13 x 17
+2 390
+3 195
+5 65
+13
+so, 390=2 x
+So, the prime factor of 156,
+221 and 390 is 13
+So, the number of boys is 13.
+l.
+2.
+3.
+4.
+Exercise
+Determine H.C.F. using prime factors :
+(a) 144, 240, 612 (b) 525, 495, 570 (c) 2666, 9699
+Determine H.C.F. by division method :
+(a) 105, 165
+(b) 385, 286, 418
+Determine L.C.M. using prime factors :
+(b) 22, 88, 132, 198 (c) 24, 36, 54, 72, 96
+(a) 15, 25, 30
+Determine L.C.M. by Euclid's method :
+(a) 96, 120
+(b) 35, 49, 91
+(c) 33, 55, 60, 80, 90
+5.
+6.
+7.
+8.
+9.
+IO.
+II.
+12.
+13.
+What is the greatest number which divides 100 and 184
+with the remainder 4 each time ?
+What is the greatest number which divides 27, 40 and 65
+with remainders 3, 4, 5 respectively?
+Which smallest number will have 5 as remainder each time
+when divided by 8, 12, 18 an 24?
+Which smallest number will have 15, 20, 25,31 and 43 as
+remainders respectively when divided by 20, 25, 30, 36 and 48 ?
+The length of a iron-sheet and a copper-sheet is 672 cm and
+960 cm respectively. What will be the length of the highest piece
+of equal size cut from the two sheets ? Determine the number
+of pieces of each sheets ?
+What is the least number of 4 digits which is divided by 12, 15, 20
+and 35 ?
+What is the greatest number of 5 digits which will be divided by
+16, 24, 30 and 36, with 10 as remainder each time?
+Four buses travel a distance of 10 km, 20 km, 24 km. and
+32 km respectively from a bus-stand after a definite interval.
+What is the minimum distance travelled by the buses when
+they meet together ?
+The product of two numbers is 3380 and their H.C.F. is 13.
+Determine the L.C.M. of the two numbers.
+Fractions
+1•11 Common Fractions
+In previous class, we have learnt about fractions.Here, we shall discuss
+common fractions. Common fractions are of three types. They are :
+Proper fractions, Improper fractions and mixed fractions.
+is a common fraction. In this fraction numerator is
+Proper fraction : —
+3 and denominator is 5. Here the numerator is less than the denominator. So, it
+is a proper fraction.
+8
+Improper fraction
+In the fraction
+the numerator is greater than
+S'
+the denominator. It is an improper fraction.
+2
+Mixed fraction : In the fraction I
+there is an integral part and an another
+2
+part which is a proper fraction. I
+is a mixed fraction.
+15
+5
+Equivalent fractions :
+and — are two fractions.
+21
+7
+Here, the numerator of the first fraction x the denominator of the second
+fraction = 5 x 21
+= 105
+The denominator of the first the fraction x the numerator of the second
+fraction = 7 x 15 = 105
+The two fractions are equivalent :
+15 5 x 3 The Numerator of the first fraction x 3
+Again,
+21 = 7 x 3 The Denominator of the first fraction x 3
+5 15+ 3 The Numerator of the second fraction +3
+and
+7 ¯ 21 +3 ¯ The Denominator of the second fraction+3
+If we multiply or divide the numerator and the denominator of a
+fraction by the same number, except by 0 (zero), we get a
+fraction which is equivalent to the given fraction.
+2
+into a common fraction.
+Example 1. Express 2
+5
+2
+Solution: 2
+2
+2
+i.e., 2
+S
+5
+Explanation :
+2>6+2
+5
+Formula for Expressing a mixed fraction into a common fraction :
+Integer x Denominator + Numerator
+Mixed fraction =
+Denominator
+1•12 Comparison of fractions
+5 and are two common fractions.
+Here, the product of the numerator of the first fraction and the
+denominator of the second fraction = 5 4 = 20 Again, the product of the
+numerator of the second fraction and the denominator of the first fraction
+As 20 < 21, so, —<— or — >
+Again, L.C.M. of the denominators 7 and 4 of the fractions
+= 7 x 4 = 28
+5 20
+:.The first fraction
+7 - 7x4 - 28
+And the second fraction
+[ as 28 +7=4]
+21
+[ as 28 +4=7]
+28
+20
+21
+The denominators of the fractions
+are same i.e., they are
+and
+28
+28
+equal denominators. But, the numerator 20 of the first fraction is less than
+the numerator 21 of the second fraction.
+20 21
+or, — < — or — >
+28 28
+If the denominators of two fractions are equal, the fraction
+having a greater numerator is greater than the other.
+Again, the numerators of the fractions— and — are 5 and 3 respectively and
+the L.C.M. of 5 and 3 = 3 = 15
+1 st fraction
+[as 15+5=3]
+7
+3
+15
+2nd fraction
+[as 15 .
+-3=5]
+4
+20
+15
+15
+23
+Here, the numerators of
+21 and
+are same i.e. equal numerator.
+20
+15
+Here,
+as 15 x 20 < 15 x 21
+21 20
+If the numerators of two fractions are equal, the fraction having
+a greater denominator is less than the other.
+J A and-T in ascending order of their values.
+Example 2. Arrange the fractions
+8' 16
+24
+Solution: The L.C.M. of the denominators 8, 16 and 24 of the given
+fractions = 48
+1
+1st fraction
+3
+2nd fraction
+16
+6
+[as 48+8=6]
+¯ 48
+9
+[as 48 + 16=3]
+16 x 3 ¯ 48
+7 x 2 14
+7
+3rd fraction
+[as 48+ 24=2]
+24 - - 48
+6 9 14
+If we compare the numerators of the fractions
+having
+48 ' 48 ' 48
+equal denominator
+we get, 6<9 < 14, .
+6
+1
+3
+7
+i.e. — < — <
+48 48 48
+8 16 24
+7
+Arranging the given fractions in ascending order we get, — < — < —
+8 16 24
+5 7 11
+1
+Activity : l. Arrange the fractions
+in descending order of
+and
+8'12'16
+24
+values
+1•13 Addition and Subtraction of fractions
+Adding the fractions
+13 13
+13
+7
+and we get,
+The sum of the fractions having the same denominator is a
+fraction whose denominator is the denominator of the given
+fractions and the numerator is the sum of the numerators of
+the given fractions.
+2
+Again, subtracting
+from we get,
+13
+13
+7 2 7-2 5
+13 - 13
+13
+13
+The difference of the fractions having the same denominator
+is a fraction whose denominator is the denominator of the given
+fractions and the numerator is the difference of the numerators
+of the given fractions.
+1
+3
+7
+Example 3.
+8 16 24
+Solution : The L.C.M. of the denominators 8, 16 and 24 of the
+fractions is 48
+1
+Now,
+3
+16
+7
+and ,
+24
+1
+3
+8 x 6 ¯ 48
+9
+16><3 ¯ 48
+14
+24 X 2 ¯ 48
+7
+6
+9 14
+S 16 24 - 48 48 48
+29
+Required sum
+48
+The sum of fraction by short method :
+6+9+ 14
+48
+29
+48
+The L.C.M. of the denominators 8, 16, 24 of the fractions
+1
+3
+6+9+14 29
+7
+= 48
+S 16 24
+48
+29
+48
+48
+Required sum
+Example 4. 2 +1
+Solution : 2—+1
+13
+26
+13
+26
+25
+13
+11
+26
+26
+26
+11
+26
+26
+11
+Required sum = 3
+26
+The sum of fraction by alternative method :
+13
+29
+13
+89
+26
+26
+31
+26
+11
+26
+13
+26
+11
+26
+Required sum —
+Example 5. Simplify :
+Solution : 2+1
+24 + 9
+12
+44 — 9
+12
+11
+35
+12
+[Expressing as improper
+26
+fractions]
+58+31
+26
+11
+12
+Required value : 2
+Activity :
+1. Simplify : 2—+3
+Example 6. Add : 20 metre l— cm + 7 metre 2— cm
+Solution : 20 metre 1— cm + 7 metre 2— cm
+10
+5
+= 20 metre + 7 metre + l— cm + 2— cm
+10
+8 23
+— (20+7) metre + —+
+cm
+5 10
+16+23
+39
+27 metre +
+cm 27 metre +
+cm
+10
+10
+— 27 metre 3 cm
+10
+Required sum = 27 metre 3— cm
+10
+Example 7. A man walked 2— km path on foot, 3 km by
+ricshaw and 8 km by bus. What is the total path travelled by
+20
+the man ?
+Solution : The total distance travelled by the man
+26
+l.
+— 2 — km+ 3 — km + 8 km
+4
+8
+9 29 163
+4 8 20
+561
+20
+90 + 145 + 326
+40
+km = 14 km
+40
+40
+Required travelled distance is 14 km
+40
+Exercise
+Determine whether each of the following pairs of fractions
+are equivalent or not :
+5 15
+7 14
+38 114
+(a)
+11' 33
+50' 150
+8 24
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+-3
+27
+Express the fractions below as fractions having equal denominators :
+17 23 67
+(a)
+5' 10' 40
+25' 40' 120
+Arrange the fractions below in ascending order of their values :
+6 7 16 50
+65 31 53 17
+(a)
+7' 9' 21' 63
+72' 36' 60' 24
+Arrange the fractions below in descending order of their values :
+3675
+4'7'8'12
+Add :
+3
+17 23 51 67
+25' 40' 65' 130
+6
+7
+(b) 6+1
+(c) 8 +12
+8 16
+13
+26
+7
+3
+(d) 70 metre 9—cm + 80 metre 17
+cm+ 40 metre 27— cm
+10
+Subtract :
+4
+(a)
+15
+13
+45
+50
+20
+(c) 20-9
+21
+(d) 25 kg 10— gm— 17 kg 7 gm
+Simplify
+1
+3
+25
+4
+7
+7
+15
+16
+—4
+2
+5
+15
+Mr. Azmaine received 20 quintals of Aman, 30
+10
+25
+8 32
+quintals of
+20
+Irri and 10 quintals of Aush paddy from his land in a year.
+50
+How much paddy in quintal did he receive from his land in
+a year ?
+Of a 25 metre long bamboo, 5 metre is painted black,
+25
+7— metre painted red and 4— metre painted yellow colours.
+10
+What length in metres of the bamboo remains unpainted ?
+10. Amina got 105 gm of gold from her mother and 98— gm
+of gold from her brother. How much of gold she requires to
+get from her father to make it 400 gm ?
+11. Of the total distance, Zabed travelled 10 part by rickshaw, S
+part by bicycle, part on foot and the remaining 2 km path by
+horse cart. It takes an average of 5 minutes to travel each km
+by rickshaw and bicycle.
+-E 2 and in ascending order.
+(a) Arrange
+(b) Determine the total distance of the travelled path.
+(c) How much time did Zabed spend to travel by rickshaw and
+bicycle?
+1 •14 Multiplication of fractions
+Multiplication of fractions by integer :
+Multiplication of 7 by 3 means the addition of 7 three
+5
+5
+times. Similarly,
+x 3 means the addition of
+three times.
+5
+i.e.
+13
+13
+5
+5
+5
+13 13 13
+5
+5+5+5
+13
+15
+13
+13
+15
+13
+Observe :
+13
+13
+:. fraction x integer —
+The numerator of the fraction x integer
+The denominator of the fraction
+Multiplication of a fraction by a fraction
+length metre
+breadth =
+I metre
+metre
+I metre
+From the figure above, we observe :
+The area of the square lmxlm= 1 sq. m.
+The length of the square is divided into 7 parts and breadth
+is divided into 4 parts. That is why the whole square is
+divided into 28 rectangles. The area of each rectangle is
+28 sq. m.
+The length of the dark part isnm. and breadth is— m. whose
+area is
+sq.m.
+Again, there are 15 small rectangles in the dark part. So the area of
+1
+the dark part is=
+x15 sq. m.
+28
+15
+15
+I.e.
+7 4 28
+7 x 4 28
+15
+sq. m.
+28
+The product of the two fractions —
+The product of the numerators of the two fractions
+The product of the denominators of the two fractions
+2
+Example 1. 2— x 3
+Solution :
+5
+3
+2 17
+17
+[expressing into improper
+2
+x
+7
+5
+7
+289
+35
+5
+9
+35
+fraction]
+The meaning of "of" :
+is known as three-fifth of 12 or (
+12 x
+S
+- of 12).
+3
+3
+i.e.
+of 12=12 x
+11
+9
+Example 2. 2
+of
+12
+35
+11
+9
+9
+of
+Solution : 2
+12
+35
+35
+1•15 Division of Fractions
+35
+12
+3
+4
+In the above figure, the region is divided into 20 equal parts, of which
+12 parts are dark.
+12
+The dark part
+20
+3
+part
+5
+3
+In each row, the dark part —
+part of the region
+20
+1
+In each row, the dark part
+part of the total dark part
+4
+1
+The dark part in each row = —
+of the total dark part
+4
+1
+part of the — part of the whole region
+1
+3
+of
+part of the whole region.
+4
+5
+3
+Observe : To divide — by 4 refers to the same meaning as to multiply
+5
+1
+by
+3
+—4
+5
+1
+Here, reciprocal fraction of 4 is
+To divide a fraction by another fraction, we need to multiply the first
+fraction by the reciprocal of the second fraction.
+5
+Example 3. 3
+-2
+12
+8
+3 41 .19
+5
+Solution : 3
+-2
+8 - 12 • 8
+12
+Activity :
+41
+12
+8
+19
+82
+57
+125
+57
+Find the value of the fractions 5 and I —
+using the sign addition,
+14
+subtraction, multiplication, division and 'of' between them.
+Example 4. A man gave — part of his property to his wife,— part to his son
+and— part to his daughter. The value of rest of his property is Tk. 60,000.
+Determine the value of his total property.
+Solution : The property the man gave to his wife, son and daughter from his
+1
+total property — + — +
+7
+part
+part
+S
+If his total property is 1 part, then the property that remains to him
+8-7
+7
+is (l—
+— ) part or
+part or — part
+8
+8
+According to the question, Value of — part of his property = Tk. 60,000
+1
+Value of total part = Tk. 60000 —
+or Tk. or Tk.
+8
+The value of total property is Tk. 4,80,000.
+1•16 Factors and Multiples of Fraction
+Let us consider two fractions whose quotient is an integer.
+4.2_4 9
+2
+We can say, — is exactly divisible by
+In this case the first fraction is
+9
+known as the multiple of the second fraction and the second fraction is the
+factor of the first. A fraction has an infinite number of factors.
+The denominators of
+are 5, 15, 3 respectively.
+The L.C.M. of 5, 15 and 3 is 15. The reciprocal fraction of the L.C.M. 15 is
+We see that each of the fractions
+and — is divisible by
+S' 15
+15
+1
+— is the factor of each of
+5'15'3
+15
+are 4, 8, 2. The H.C.F. of 4,
+Again, the numerators of the fraction
+8, 2 is 2 and the L.C.M. of the denominators 5, 15 and 3 is 15.
+Now, dividing
+and — separately by — , we get,
+S' 15
+15
+2.2 2 15
+4 . 2 4 15
+8
+2
+8 15
+= 4 and
+s • 15 -s x 2
+15715 - 15 x 2
+2
+2
+All the fractions are divisible by
+Therefore,
+is also a factor
+15
+15
+2
+of the fractions
+and
+5' 15
+3
+Observe
+(l) The numerator of the factor fraction is common factor of the numerators
+ofthe given fractions.
+(2) The denominator of the factor fraction is the common multiple
+of the denominators of the given fractions.
+. A common factor of the given fractions
+a common factor of the numerators of the given fractions
+a common multiple of the denominators of the given fractions.
+Remarks : The given fractions may have more than one common factors.
+1-17 H.C.F. of Fractions
+1
+2
+From the above discussion about common factors we get that
+and
+32
+1
+Now, we divide each of the fractions separately by
+15
+4 . 4 15
+8
+1
+8 x 15
+2.1
+= 8 and
+= 12,
+S 715
+S 715
+15
+15
+5
+S' 15
+2 15
+1
+are two common factors of
+4
+> — i.e. among the common factors of
+Here,
+15 15
+5'
+2
+The H.C.F. of
+15
+8
+15'
+2
+15
+15
+2
+— is the greatest.
+The 1--1.C.F. of the numerators of the given fractions
+The H.C.F. of the given fractions =
+The L.C.M. of the denominators of the given fractions.
+Activity :
+15
+l. Determine all the common factors of— and
+21
+7
+2. Determine H.C.F. of the fractions 2 —
+4' 16' 20
+Example 5. What is the greatest number which gives an integer as quotient
+7
+when
+and 5
+are divided by that number ?
+32' 80
+16
+5
+Solution: The required greatest number will be the H.C.F. of
+7
+7
+and 5
+16
+80
+7 87
+Here, 5
+16 16
+5
+The numerators of the fractions
+32
+5, 7, 87=1
+32
+87
+7
+, — and
+are The H.C.F. of
+16
+80
+and the L.C.M. of the denominators 32, 80, 16 = 160
+H.C.F. of the numerators
+the H.C.F. of fractions —
+L.C.M. of the denominators
+1
+Required greatest number is
+160
+Common multiples of fractions :
+1
+The H.C.F. of the denominators 4, 16, 20 of the fractions —
+4
+4 and the L.C.M. of the numerators l, 3, 9 is 9
+9
+3
+16
+1
+160
+9
+IS
+20
+Now, let us consider a fraction
+, whose denominator is the H.C.F. of the
+denominators of the given fractions and the numerator is the L.C.M.
+of the numerators of the given fractions.
+If we divide —
+by
+4' 16' 20
+respectively, we get
+9.1
+474
+9.3
+4 • 16
+9 16
+9
+= 12 and
+is the common multiple of
+4' 16' 20
+Common Multiples of the given fractions
+a common multiple of the numerators of the given fractions
+a common factor of the denominators of the given fractions
+1•18 L.C.M. of fractions
+9
+is a common multiple of the fractions
+as discussed earlier.
+4' 16' 20
+4
+18 27 36
+Again, multiples of — are
+etc.
+4'4'4
+9 18 27 36
+But — < — < — < — etc.
+9
+i.e.
+is the smallest common multiple of the fractions — ' —
+4 16' 20
+4
+L.C.M. of the numerators of the fractions
+:.The L.C.M. of the given fractions =
+H.C.F. of the denominators of the fractions.
+Activity : 1. Find out 5 common multiples of the fractions
+3
+3
+1
+2. Determine the L.C.M of the fractions I
+17
+7
+22
+Example 6. Which smallest number is exactly divisible by 7 — , 2
+and
+5 25
+19
+5
+25
+22
+Solution : The given fractions are 7—, 2
+5 25
+19
+5
+25
+36 72
+l,e,
+5' 25
+22
+Required smallest number will be the L.C.M. of 7— 2
+and
+5' 25
+The L.C.M. of the numerator of the fractions 36, 72, 144 is 144
+The H.C.F. of the denominators of the fractions 5, 25, 25 is 5
+36 72 144 The L.C.M. of numerators
+. .The L.C.M. of
+5 ' 25 ' 25 ¯The H.C.F. of denominators
+5
+4
+Required smallest number is 28
+5
+25
+19
+5
+25
+4
+= 28
+The order that must be followed in case of simplification is : Brackets,
+Of, Division, Multiplication, Addition and Subtraction. Again, among the
+brackets, the operation of the first ( ) , second { } and the third [ ] brackets
+should be done as per order. If there is no sign before the brackets, a
+1•19 Simplification of Fractions
+12—4
+12-2
+35
+presence of 'OF' is considered there.
+It is convenient to remember the acronym 'BODMAS'
+initial letter of all operations in doing simplification.
+15
+Example 7. Simplify : I
+formed with the
+3
+Solution : 1
+7
+4
+3
+15
+Of — — — 3 — + 2
+1579
+4 • 824
+35-8-70+45
+20
+Example 8. Simplify : — 4
+Solution :
+4
+80-78
+4
+8
+5
+4
+7
+I
+of
+3
+9
+10
+6
+5
+8
+7
+4
+20
+7
+2
+2
+5
+9
+4
+7
+2
+9
+4
+20
+2
+20
+2
+2 24—4
+1
+of
+10
+of
+6
+3
+of
+l.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+Multiply .
+Divide :
+Simplify :
+15
+16
+1
+1
+Exercise
+1 27
+7
+7
+13
+3 32
+26
+27
+7
++4
+32
+26
+7
+(b) 0f4
+12
+5' 10
+24 15
+38' 34
+7
+325
+4 17 19
+3
+4
+(c) 27
+—+14
+4
+5
+(a) 1 — of
+Determine H.C.F..
+1
+Determine L.C.M.
+1
+(a) 5-,1
+1
+(c)
+2
+1
+3
+of —xl
+4
+2
+3
+15
+5
+4
+5
+22
+5' 25
+Mr. Zamal is the owner of
+part of his father's property. He
+18
+distributed — part of his property equally to his 3 children.
+Find out the amount of property of each of his children.
+1
+The product of two fractions is 48
+If one of the fractions is
+8
+13
+find the other fraction.
+1
+32
+The weight of a bucketful of water is 16—kg.
+contains water weighing 5— kg, determine the
+bucket.
+Show that, the product of the fractions 5— and 2
+of their L.C.M. and H.C.M.
+1
+If
+of the bucket
+4
+weight of the empty
+is equal to the product
+Simplify (from IO to 15) :
+9
+7
+of
+of
+10.
+11.
+12.
+13.
+15.
+2
+1
+3
+4
+of 5
+1
+3
+3
+—2
+2
+3
+of 1
+20
+1
+x
+23
+2
+4
+16
+32
+7
+7
+1
+6
+14
+12
+8
+2
+of I
+2
+4
+Decimal Fraction
+1•20 Addition of decimal fractions
+10•5, 2•08 and 16745 are three decimal fractions. In 16•745 there is the
+digit '5' in the position of the thousandth. There is no digit in the place
+of thousandth in the number 2•08.
+10-500
+2-080
+16-745
+29-325
+In case of addition of decimal numbers we need to arrange
+them in such a way that the decimal points remain one below the
+other according to their position.
+Example 1. Add : 33-01 +3-7 + 14-85
+Solution: 33•01
+3-70
+14-85
+51-56
+Alternative method .
+• 33-01 +3-7 + 14-85
+3301 37 1485
+3301+370+1485
+100 10 100
+100
+5156
+= 51.56
+100
+1•21 Subtraction of decimal fractions
+Similar to the case of addition of decimal fractions, we need to arrange
+the given fractions keeping the decimal points directly one below
+another and then we have to subtract them.
+Example 2. Subtract 1 •71 from 23•657.
+Solution : By arranging the given numbers keeping the decimalpoints
+one below another according to their position , we get
+23-657
+1-710
+21-947
+1 •22 Multiplication of decimal fractions
+Example 3. Multiply 0•0657 by 0•75.
+Solution :
+657
+75
+3285
+45990
+49275
+= 0-049275
+Observe
+Firstly, the decimal points are avoided and the numbers are multiplied
+as in the ordinary multiplication of numbers. After omitting the decimal
+point from the multiplicand, the zero on its extreme left has been omitted.
+There are 4 digits in the multiplicand and 2 digits in the multiplier after
+the decimal point i.e. after total (4 + 2) or 6 digits in the multiplicand
+and the multiplier. The product is formed by placing the decimal point
+on the left of 6 digits counting from the right side of the product.
+It requires put a 0 (zero) before the decimal point on the left of 6 digits
+counting from the right of the product.
+Alternative method : •0657 x •75
+657
+75
+[Expressing decimal fractions into common fractions]
+x
+10000 100
+657 x 75
+49275
+10000 x IOO 1000000
+•049275 ['Expressing in decimal fraction]
+1 •23 Division of decimal fractions
+Example 4. Divide 808•9 by 25.
+Solution :
+25) 808.9 ( 32-356
+75
+58
+50
+89
+75
+140
+125
+150
+150
+0
+Required quotient is 32•356.
+Observe
+Alternative method :
+Solution : 808•9 + 25
+808-9 3235-6
+25
+100
+=32-356
+Division has been done on as in the case of division of integers.
+The decimal point has been inserted in the quotient just after
+the completion of division of integral part, because the decimal part
+has been divided.
+The process of division is performed placing 0 (zero) on the right
+of the remainder.
+1•24 H.C.F. and L.C.M. of decimal fractions
+Determination of H.C.F. and L.C.M. of 2, and 0•08
+Given fractions are exactly equal to 2•00, I •20 and 0•08
+Now, H.C.F. of 200, 120 and 8 is 8 and L.C.M. = 600
+The required H.C.F. = 0-08 and the L.C.M. = 6-00
+Observe :
+In some cases, zeroes are put as required in the given decimal
+fractions in order to make the number of digits equal after the decimal
+point. Then the H.C.F. and the L.C.M. of the fractions are determined
+considering them a whole number. After that, decimal points are to be
+put in the formed H.C.F. and L.C.M. after as many digits from its
+right as there are in each of the changed decimal fractions after their
+decimal points. Then we will get our required H.C.F. and L.C.M.
+Alternative method
+Expressing the given numbers in their lowest common fractions, we get,
+2
+12 6
+8
+2
+and •08—
+2-- 1-2-
+1
+10 5
+100 25
+H.C.F. of numerator 2, 6 and 2 of the fraction = 2 and L.C.M. = 6 and
+L.C.M. of denominator 1, 5 and 25 of the fractions = 25 and H.C.F. = 1
+2
+6
+H.C.F. of the fractions —
+= .08 and L.C.M
+=6.oo
+25
+1
+Example 5. Mr. Azim sold 50 quintals of rice at Tk. 30•75 per kg., 5
+quintals of onion at Tk. 2025 per kg. and 17 quintals of wheat at Tk.
+17•50 per kg. He deposited an amount of Tk. to a bank
+account from the fund obtained. How much will be left with him ?
+Solution : I quintals
+= 100 kg.
+. Cost of 50 quintals of rice = Tk. (30-75 x 100 x 50) = Tk. 153,750-00
+Cost of 5 quintals of onion = Tk. (2025 x 100 x 5) = Tk.
+Cost of 17 quintals ofwheat = Tk. (17-50 x 100 x 17) = Tk. 29,750-00
+Mr. Azim got the amount in total
+= Tk. (1 + 10,125-00 + 29,750-00)
+= Tk.
+:. The amount left with him is Tk.
+= Tk. 83,625-00
+Exercise
+l. Find the sum :
+(a) 0•325 + 2•368 + I •2 +
+(b) 13-001 + 23-01 + 0-005 + 80-6
+2. Find the difference :
+(a) 95-02-2-895
+3. Multiply :
+(b) 3-15- 1-6758
+(c) 899 - 23-987
+4. Determine the quotient :
+(a) 9-75+25 (b) 97-17+0123
+(c) .168+.0125
+5. Simplify :
+[3-5 {7-8-2-3-(12-75-9-25)}] +5
+6. Toma had Tk. 50. She gave her younger brother Tk. 15•50 and her
+friend Tk. 12•75. What amount of money was left with her ?
+7. Parul Begum has 100 hundredths of land. She cultivated rice in 40•5
+hundredths of it, Capsicum in 20•2 hundredths and potato in 10•75
+hundredths. The rest of the part is used for the cultivation of brinjal.
+How much part of the land was used the for cultivation of brinjal ?
+8. 1 inch = 2•54 cm. Then, inch
+cm ?
+9. A car goes 45•6 km per hour. How much time will the car take to go
+319.2km ?
+IO. A teacher bought oranges of Tk. 722-15 at the rate of Tk. 60.60 a
+dozen and distributed the oranges equally among 13 of his students.
+How many oranges will each student get?
+11. 0•15 part of the total length of a bamboo is in the mud and 0•65 part
+is in water. If the length of the bamboo above the water is 4 m. ,
+what is the length of the whole bamboo ?
+12. Abdur Rahman gave •125 part of his property to his wife. He gave
+•50 part of the rest of the property to his son and •25 part to his
+daughter. After that he noticed, he was still left with property worth
+Tk. What is the total value of Abdur Rahman's
+property
+Sample Question
+Multiple Choice Question
+1.
+2.
+3.
+Which one of the following are co-prime pairs ?
+(a) 12, 18 (b) 19, 38
+(c) 22, 27
+What is the H.C.F. of 12, 18 and 48 ?
+In one digit natural numbers, there are
+(i) 4 prime numbers
+(ii) 4 composite numbers
+(iii) 5 odd numbers
+Which of the following is correct?
+(a) i and ii (b) i and iii
+(c) ii and iii
+(d) 28, 35
+(d) 12
+(d) i, ii and iii
+In the light of the following information, answer questions 4 and 5
+Figure : in the square figure each rectangle is equal
+4.
+5.
+Into how many rectangles is the square divided ?
+How much part of the square is every rectangle?
+(d) 24
+1
+part
+24
+(a) — part
+Creative Question
+(b) — part
+(c) — part
+A post has 3 of its length in mud, and in water. The part above the
+water is 29 meters long.
+(a) Express 0.15 in its lowest fractional form.
+(b) Determine the total length of the post.
+(c) Convert both fractions in the stem to like denominators, and iden-
+tify which part (in mud and in water) is longer.
+Short Answer Question
+1. Write the greatest and the smallest numbers consisting of seven
+digits having 7 in the first and 6 in the last position of the numbers ?
+2.Find the HCF (Highest Common Factor) of 12 and 30 using prime
+factorization.
+5
+3. What has to be added to the sum of the fractions IO
+and
+14
+11
+in order to make the sum 100 ?
+38
+4.1f3 inches = 7.62 cm, find how many centimeters are in 9.5 inches.

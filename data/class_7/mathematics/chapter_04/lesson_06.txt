@@ -1,0 +1,395 @@
+Class: 7
+Book: Mathematics (NCTB 2026, English version)
+Chapter 4: Multiplication and Division of Algebraic
+Lesson 6: Division of a Polynomial by a Polynomial  (book: Section 4.10)
+Source PDF pages: 73-82
+------------------------------------------------------------
+
+In the case of division of a polynomial by another polynomial, at first both the
+dividend and the divisor are arranged in descending order of the powers of their
+common algebraic symbol. Such as: x2+2x+48x is a polynomial. anchor Writing
+the polynomial in deserding orders of the power of x, we get 2x2+x2-48x+110.
+Now, follow these steps for the division:
+Step to follow:
+• Divide the first term of the dividend by the first term of the divisor.
+This gives the first term of the quotient.
+Multiply the entire divisor by this quotient term.
+Write the result under the dividend, aligning like terms.
+• Subtract this from the dividend.
+The result (difference) becomes the new dividend.
+Repeat the process using the new dividend.
+• Continue this process until all terms have been divided or a remainder is
+left that cannot be divided.
+Example 16. Divide 6x2 + x —2 by 2x —l .
+Solution : Here, both the dividend and the divisor are arranged in descending
+order of the powers of X .
+2x l) 6x2 +x—2(3x+2
+6x2 —3x
+The required quotient is 3X + 2
+Here, 6x2+2x 3x
+The divisor 2x-l multiplying by this
+3x, the product is writen below the
+like terms of the dividend and them
+is subtracted.
+In the case of new dividend 4x-2,
+the same rule is followed.
+Example 17. Divide 2x — 7 xy + 6y by x — 2y .
+Solution : Here, both the expressions are arranged in descending order of
+the powers of X .
+x —2 y ) 2x2 —7xy + 6y2 (2x —3y
+2x2 — 4xy
+— 3xy + 6y2
+— 3xy + 6y2
+¯ö¯
+The required quotient is 2X — 3y .
+2x2 + x = 2x
+— 3xy + x = —3
+Example 18. Divide 16x4 + 36x2 + 81 by 4x2 — 6x + 9
+Solution : Here, both the expressions are arranged in descending order of
+the powers of X .
+4X2 — 6X + 9) 16X4 36X2 81 ( 4X2 + 6X +9
+1st step: 16x4
+16x4 +36x2 —24x3
+24x3 +81
+24x3 —36x2 + 54x
+36x2 — +81
+36x2 —54x +81
+0
+The required quotient is 4X + 6X + 9.
+2
+= 6x
+2nd step: 24x3 +4x2
+3rd step: 36x2
+Remark : In the second step, the new dividend has also been arranged in
+descending order of the powers of X .
+Example 19. Divide2x + I IO — 48x by 4x + I I + x .
+Solution : By arranging both the dividend and the divisor in descending order
+of the powers of x , we get,
+- -22x2 -48x+110
+-q
+Multiplication and Division of Algebraic Expressions
+dividend
+2x4 +110 = 2x4 - +110
+2
+divisor = 4 x + 11 + x
+NOW, x2 + 4x + ) 2x4 — 48x 1 ( 2x2 — 8x -k O
+2x4 + + 22x2
+— 8x3 — 32x2
+1 ox2
+1 ox2
+The required quotient is 2X — 8X + I
+Example 20. Divide x —l by X +1.
+0
+Solution : Here, both the expressions are arranged in descending order
+of the powers of X .
+2
+—x2 —l
+0
+The required quotient is X — l.
+Activity : 1. Divide 2m — 5mn + 2112 by 2m — n.
+2. Divide a + a2b2 + b4 by a2 — ab + 172 .
+3. Divide 8 Ip 4 + q 4 — 22 p q by 9p2 + 2pq
+Exercise
+Divide the first expression by the second expression
+1. 45a4, 9a
+2
+3. 30a4x3,
+—6a x
+5. —36a3z3y2,
+— 4ayz
+7. 3a3b2 — 2a2b3, a2b2
+9. a3b4 —3a7b7,
+— a3b3
+15x3y3 +12x3y2 —12x5y3, 3x2y2
+11.
+13.24a2b2c—15a4b4c4 —9a b c
+2 6 2, —3ab2
+6x2 + x — 2, 2x — 1
+15.
+17.
+161) 4 —81q4, 2p+3q
+19.
+x2 — 8xy + 16y2, x —4y
+21.
+23.
+2a2b2 + 5abd + 3d2, ab + d
+25.
+I—x6, I—x+x
+2
+27.
+29.x3y — 2x2y2 + axy, x2 — 2xy + a
+31.a2x — 4ax + 3ax2, a + 3x —4
+33. 12a4 I -k 2, 3a2 2
+35. a5 + Ila —12, a — 261+3
+4•11 Use of Brackets
+2
+2. —24a5, 3a
+4. —28x4y3z2, 4xy z
+6. — 22x3y2z, — 2xyz
+8. 36x4y3 + 9x5y2, 9xy
+6a5b3 —9a3b4, 3a2b2
+6x8y6z — 4x4y3z2+ 2x2y2z2
+a3b2 +2a2b3, a +2b
+6)' 2 + 3x2 —l lxy, 3x —2 y
+71
+2x2y2z
+IO.
+12.
+14.
+16.
+18.
+20
+22.
+24.
+26.
+28.
+30.
+32.
+222
+a +4axyz+4x y z , a+2xyz
+.64—a3, a—4
+X4 + 8X2 + 15, X2 5
+4a4 + b4 — 5a2b2, 4a2 — 172
+x4y4 — l, x2y2 +1
+x 2 —8abx+15a2b2, x—3ab
+a bc+b2ca+c ab, a+b+c
+81x4 + y 4 —22x2y2, 9x2 +2xy—y
+2
+2
+34. x + xy + y, x —xy+y
+The Managing Committee of a school sanctioned Tk. a from poor welfare fund
+for 10 poor students of the school. From that money 2 note-books (each costing
+Tk. b) and I pen (costing Tk. c) are distributed to each student. After the
+distribution some money remained as surplus. Tk. d is added to that money and
+that money is divided equally among 2 students with special needs.
+We can express the information mentioned above in terms of algebraic
+expression as:
+Multiplication and Division of Algebraic Expressions
+Here, first, ( ) second { } and third [ ] brackets have been used. The rule for
+placing the brackets is [ Besides that, +,—,x and + sign have been used
+in the expression. In the simplification of such expression, the rule of
+'BODMAS' is followed. BODMAS stands, (B for Bracket, O for order, D for Division,
+M for Multiplication, A for Addition, S for Subtraction ) Again, in case of brackets,
+the operations of first, second and third are done successively.
+Elimination of brackets :
+Observe : b > c
+a+ b-c)
+In figure, a + (b — c) = a + b—c
+a+(b-c)
+If (+) sign precedes a bracket, signs of the terms inside the bracket will
+not be chan ed when the bracket is removed.
+Again, observe : b > c, a > b —c
+a
+a—b+c
+a
+a
+b
+In figure it is seen, a — (b — c) — a —b + c
+Observe : a — (b — c)
+[ The additive inverse of -(b-c) is (b-c)]
+Again a-b+c + (b-c) a
+Therefore a-(b-c)= a-b+c
+If (—) sign precedes a bracket, signs of the terms inside the bracket will
+be changed to their opposite signs when the bracket is removed.
+Activity : Remove the brackets from the following expressions :
+expressions with brackets
+8-(6-2)
+p+q-(r-s)
+expressions without brackets
+8-6+2
+Activity: Place the brackets while keeping the values of the following
+expressions unchanged
+expression
+7+5—2
+a—b+c—d
+a—b—c—d
+sign before
+brackets
+position of bracket
+2nd & 3rd terms
+within 1st bracket
+I.e., (5-2)
+I.e.,
+-5+2
+3rd & 4th terms
+within 1st brackets
+express
+ion
+with
+bracket
+7+(5-2)
+7-(5-2)
+Example 21. Simplify : 6— 2{5 — (8 — 3) + (5 + 2)}.
+Solution : + (5+2)}.
+= — 14
+Example 22. Simplify : a + {b
+Solution : a + {b — (c — d)}
+Multiplication and Division of Algebraic Expressions
+Example 23. Simplify : a — [b — {c — (d — e)} — f]
+Solution : a — [b — {c — (d — e)} — f]
+Example 24. Simplify : 3x — [5 y — {IOz — (5x — IO y + 3z)}].
+Solution : 3x — [5y — {IOz — (5x — 10y + 3z)}]
+= 3x —[5y — {1 Oz —5x + — 3z}]
+= 3x —[5y — {7 z —5x + IOy}]
+=3x-5x+5y+7z
+= -2x+5y+7z
+=5y-2x+7z.
+Example 25. Insert the third and fourth terms of 3X — 4)' — 8z + 5 within
+first bracket by putting (—) sign before the bracket. Then insert the second
+term and the expression inside the first bracket together within second bracket
+by putting (—) sign before it.
+Solution : The third and fourth terms of the expressions 3x — 4 y — 8z + 5
+are 8z and 5 respectively.
+According to the question, 3x — 4 y
+Again, 3x — {4y + (8z — 5)}.
+Activity : Simplify :
+l. x—{2x — (3 y —4x + 2 y)}
+2. — {5x— (4x —3x
+— (8z — 5)
+Exercise
+7 . x what ?
+1. Which one of the following is the product of 3a2b and —4ab2?
+(d) —12a3b3
+32 (c) —12a2b3
+(a) —12a2b2
+2. Which one of the following is the quotient if 20a6b3 is divided by 4a3b ?
+(a) 5a3b
+— 25x3y
+(b) 5a6b2
+(c) 5a3b2
+2
+—5x
+(c)
+2
+(d) 5a3b3
+what ?
+3.
+3
+5 xy
+(a) — 5x2y2
+2
+(b) — 5x3 Y2
+— 5x
+(d)
+2
+4. If a = 2, what is the value of (8a — 2b) + (—7a + 4b) ?
+(d) 15
+5.
+6.
+7.
+8.
+9.
+Which one of the following is the quotient if is divided by
+—5x y z
+(a) — 2x4y2z3
+(b) — 2x4y3z2
+(c) — 2x3y3z3
+(d)
+(d) — 2x4y3z3
+If x = 3, y = 2 , what is the of (nd))' ?
+(a)
+(b)
+m
+If a 0, what is the value of ao ?
+(a)
+x
+(a)
+o
+x
+as x (—a3)xa
+—5
+(b)
+x
+— what ?
+(b)
+a
+(c)
+(c)
+(c)
+(c)
+m
+1
+x
+a
+IO. what is the simple solution of [2 — {(1 + l)
+(a)
+—4
+(d)
+(d)
+(d)
+6
+1
+a
+x
+Simplify (11 - 24):
+Multiplication and Division of Algebraic Expressions
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+21.
+22.
+23.
+24.
+25.
+26.
+27.
+7 + 21-8 - {-3 - (-2-3)} - 4]
+-5 - [-8 - {-4 - (-2 - +13]
+7 - 2[-6 + 3{-5 + -
+3x + (4y — z) — {a —b — (2c — 4a) — 5a}
+— a — [—3b — {—2a — (—a — 4b) } ]
+— a + [—6b — {—15c + (—3a — 9b — 13c)
+— 2x — [—4y — {—6z — (8x —1 Oy + 12z) } ]
+4x + [—5 y — {9z + (3x — 7 y + x)}]
+20 +3b) - (5a 2b)) +6]
+15a + 213b + 3{2a - 2(2a +
+[8b - 3{2a - + 5) - - - 3b
+Insert the second, third and fourth terms of a — b + c — d within the
+first bracket by putting (—) sign before the bracket.
+The (—) Sign precedes the first bracket to enclose the third and fourth terms
+Of 7x — 5y + 8z —9. Then enclose the second term and the expressions
+within first bracket within the second bracket preceded by (+) sign.
+15x + 7 x —2 and 5x — I are two algebraic expressions.
+(a) Subtract the second expression from the first expression.
+(b) Determine the product of the two expressions.
+(c) Divide the first expression by the second expression.
+Sample Questions
+Multiple Choice Questions:
+1.
+2.
+If x = —l, which one of the following is the value of x + 2x
+For the expression 4x4 — 6x3 + 3x + 14,
+i. Variable: x
+ii. Number of terms: 4
+iii. Coefficient ofx3 is 6
+Which of the following is correct?
+(b) i & iii
+(a) i & ii
+(c) ii & iii
+(d) i, ii & iii
+Answer to the question no. 3 & 4 based on the following information:
+Two Algebraic expressions are x + y and x — {x — (x — y)}
+3. Which of the following is the value of the second expression?
+(b)
+4. Which of the following is the product of the two expressions?
+Creative Question:
+5. A = x2 — XY + Y' , B = x2 + XY Y' and C = x 4 + x 2 Y 2 Y' .
+4
+(a) Determine the quotient when (x 4 — l) is divided by (x2 — l).
+(b) Determine product of A and B
+(c) Determine BC +B2—A
+Short Answer Questions:
+(a) Slinpllfy {— 7x— ( — 3x — 6) + 4}.
+(b) If (x2y — xy2) is divided by xy, then what is the quotient?
+4x3y x (— 5x2y7)
+(c) Simplify :
+(d) For the expression 5x — 2y —z— I enclose the 3rd and 4th terms in the
+first bracket preceded by (—), and then enclose the 2nd term and the
+first bracketed expression in a second bracket preceded by (+).

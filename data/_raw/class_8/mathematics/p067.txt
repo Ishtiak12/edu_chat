@@ -1,0 +1,35 @@
+62
+1.
+2.
+10.
+11.
+12.
+13.
+14.
+Math
+Exercise
+Find the cube of the following expressions with the help of formula :
+(a) 3x+y (b) x2+y (c) 5p +2q (d) a2b+ c2d (e) 6p—7 (f) ax—by
+(g) 2p2 —3r2 (h) x3+2 (i) 2m +3n —5p (j) x 2 —Y2 +z2 (k) a2b2 —c2d2
+(l) a2b—b3c (m) x3 — 2y3 (n) Ila —12b (o) x3 + y
+Simplify :
+(a) (3x + y) 3 -k 3(3x + y) 2 (3x — y) -k 3(3x + — y) 2 + (3x — y) 3
+(b) (2 p + 5q)3 -k 3(2p + 5q)2 (5q — 2 p) + 3(2p + — 21)) 2 -k (5q
+(c) (x + 2y)3 — 3(x + — 2y) + 3(x + 2y)(x — 2y)2 — (x — 2y)3
+(d) (6m + — 3(6m + 2)2(6m — 4) + 3(6m + 2)(6m —4)2 — (6m —
+(e) (x —y) 3 +6x(x2 —y 2)
+If a+b=8 and ab = 15 , what is the value of a3 +b3 ?
+If x + y = 2, show that x3 + y3 +6xy=8 .
+If 2x+3y = 13 and xy=6, find the value of 8x3 +27y3 .
+If p —q = 5, pq = 3, find the value of p3 —q .
+If x—2y = 3 , find the value of x3 — 8y3 —18xy .
+If 4x—3 = 5, prove that 64x3 —27 —180x = 125
+—3 and b = 2 , find the value of 8a3 + 36a2b + 54ab2 + 27173 .
+If a-
+If a = 7 , find the value of a3 + 6a2 +12a +1 .
+If x = 5, what is the value of x 3 —12x2 + 48x — 64 ?
+If a2 +172 = , prove that +126 +3a2b2c2 = c
+— 2p)3
+If a--
+4, prove that x 3 +
+= 5 , what is the value of a —

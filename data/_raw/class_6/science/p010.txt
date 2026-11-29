@@ -1,0 +1,41 @@
+Scientific Process and Measurement
+Unito of Measurement
+5
+Task: Each of you will measure the length of a piece of rope (about 20 ft.) using
+your hand as the scale. What results have you got? How long is the rope as each
+of you have measured it? As the size of each of your hand is different, yo
+will have different results every time a member of your group measures the rope.
+As a result, one student might say that the rope is 16 hands long while another
+student finding it 17 hands long.
+What decision can we reach from the above exercise? How this difference in
+measurement can be eliminated? Basically, a standard amount is considered in
+measurement in order to eliminate this type of difference. A suitable quantity (or a
+minimal fraction) of measuring something is considered as a standard. This
+known small fractional quantity of the standard is the unit of measurement.
+Generally, while measuring something, a certain fraction of the measurable
+article is considered as standard. In case of measuring the length a convenient
+length, in case of measuring the mass a convenient mass and in case of measuring
+the time a convenient time is considered to be the standard. The length, mass,
+time and temperature of various things are measured in terms of the respective
+standard quantity.
+In each case of measurement, the result is expressed by a unit. For example, suppose
+you are measuring the length of a room. You have found that the room is IO meters
+in length. But if you say the room-length is only IO, it will not mean anything. Hence,
+in order to express measurement of any quantity, there must be one magnitude (number)
+and one unit.
+Task: At least 10 of you measure the length of your classroom each by your own feet and
+write the results in a table.
+Lesson 6: Fundamental and Derived Units
+What we measure is generally called a quantity. For example, the length of a
+table is a quantity, and the height is a quantity. There are different units for
+measuring these quantities. Any unit can be used to directly measure something.
+For example, the length of an object can be directly measured with units. The
+units of length, mass, time, temperature, electric current, luminous intensity, and
+the amount of substance are currently considered fundamental units. Other
+quantities cannot be measured with just a single fundamental unit. For example,
+measuring the area of a classroom depends on the product of two units of length.
+In the case of volume, the product of three units is needed. These combined units
+are called derived units. For example, the unit of area is the product of the units
+of length and width. Similarly, the unit of volume is the product of the units of
+length, width, and height of an object. The unit of velocity is the ratio of the unit
+of length to the unit of time.

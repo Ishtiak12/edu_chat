@@ -1,0 +1,37 @@
+Mathematics
+Proof:
+Steps
+(1) ZBAC=ZACE
+(2) ZABC =ZECD
+(3) ZBAC + ZABC = ZACE + ZECD
+= ZACD
+(4)
+145
+Justification
+[BA and CE are parallel and AC is
+a transversal]
+[ the alternate angles are equal]
+[BA and CE are parallel and BD is
+a transversal]
+[ the corresponding angles are
+equal]
+[Adding ZACB to both sides]
+ZBAC + ZABC + ZACB = ZACD + ZACB
+(5) ZACD+ ZACB = 2 right angles
+ZBAC+ZABC+ZACB= 2 right
+angles [Proved]
+Corollary 1: If a side of a triangle is extended, an exterior angle is
+formed equal to the sum of the two opposite interior angles.
+Corollary 2: If a side of a triangle is extended, the exterior angle is
+formed which is greater than each of the two interior opposite angles.
+Corollary 3: The acute angles of a right angled triangle are complementary to
+each other.
+Corollary 4: In an equilateral triangle each angle measures 600.
+Exercise
+l. Determine the value of Z ABD, ZCBD and ZBCD.
+A 480
+D
+c
+2. The vertical angle of an isosceles triangle is 500. Find value of the other two
+angles.
+Class-7, Mathematics, Forma-19

@@ -1,0 +1,39 @@
+14
+Rational and Irrational Numbers
+The dark point on the above number line denotes the position of 2.
+0
+1
+Again, in the above number line, the position of the dark point lies between I
+and 2. The denoted dark point lies at 3 out of 4 parts. Hence, the dark point
+3
+denotes I + — or 1
+4
+4
+Irrational numbers on the number line
+3 is an irrational number where 1.732 .
+1.7 (approx.)
+Now, dividing the segment between I and 2 into IO equal parts. Mark the 7th part
+with a dark point which denotes I •7-that is it denotes approximately equal to VS.
+0
+1
+2
+3
+So, the darkened point is the location of of on the number line.
+3
+, 1.455 and on the number line.
+Activity : l. Locate the numbers 3,
+2
+Example 9. There are 1,296 mango trees in a garden. If the number of mango
+trees is the same in each row along both the length and the width of the garden,
+determine the number of trees in each row.
+Solution : There are equal number of mango trees in each row along both
+length and breadth of the garden.
+The number of trees in each row will be the square root of 1296.
+Here,
+66
+36
+9
+3 96
+3 96
+0
+The required number of mango trees is 36.

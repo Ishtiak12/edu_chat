@@ -1,0 +1,46 @@
+Mathematics
+39
+There are 4 digits in the multiplicand and 2 digits in the multiplier after
+the decimal point i.e. after total (4 + 2) or 6 digits in the multiplicand
+and the multiplier. The product is formed by placing the decimal point
+on the left of 6 digits counting from the right side of the product.
+It requires put a 0 (zero) before the decimal point on the left of 6 digits
+counting from the right of the product.
+Alternative method : •0657 x •75
+657
+75
+[Expressing decimal fractions into common fractions]
+x
+10000 100
+657 x 75
+49275
+10000 x IOO 1000000
+•049275 ['Expressing in decimal fraction]
+1 •23 Division of decimal fractions
+Example 4. Divide 808•9 by 25.
+Solution :
+25) 808.9 ( 32-356
+75
+58
+50
+89
+75
+140
+125
+150
+150
+0
+Required quotient is 32•356.
+Observe
+Alternative method :
+Solution : 808•9 + 25
+808-9 3235-6
+25
+100
+=32-356
+Division has been done on as in the case of division of integers.
+The decimal point has been inserted in the quotient just after
+the completion of division of integral part, because the decimal part
+has been divided.
+The process of division is performed placing 0 (zero) on the right
+of the remainder.

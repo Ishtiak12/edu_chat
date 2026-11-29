@@ -1,0 +1,43 @@
+Word Processing
+Sample Questions:
+1. Which one is the writing software in the computer?
+61
+a. Graphics Software
+b. System Software
+c. Word processing Software d. Spreadsheet Software
+2. Which one is Bangla Phonetic Software?
+a. Science
+b. Probortan c. Lekhoni
+d. Avro
+3. Why is 'Enter' key used?
+a. To delete a selected part
+b. To move the cursor down a line
+c. To delete the letter before the cursor d. To cancel menu or dialogue box
+4. Where of the following should be clicked to copy something?
+a.
+b.
+d.
+c.
+Read the chapter below, and answer the question nos. 5 & 6:
+Ranu was born in America. She can talk, but not write anything in Bangla. She
+has decided to design an Eid greeting card, and to send it to her grandpa
+wishing in Bangla.
+5. Which software will Ranu use to design the card?
+a. Bijoy
+b. Lekhoni
+c. Proshika
+d. Avro
+6. To design the card, Ranu beautifully and easily can—
+i. copy some words
+ii. insert picture
+iii. correct the spelling through editing
+Which one is correct?
+d. i, ii & iii
+b. i & iii c. ii & iii
+a.i&ii
+Short Answer Questions
+1. Why is the keyboard called the main input device of a word processor?
+2. What is unicode software? What is the reason for unicode's popularity
+among young people?
+3. When is it necessary to copy in a word processor? Mention the process of
+copying.

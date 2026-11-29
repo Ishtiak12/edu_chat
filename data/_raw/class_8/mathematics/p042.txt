@@ -1,0 +1,42 @@
+Measurement
+37
+Example 5. The area of Jahangirnagar University is 700 acres. Express it in
+hectors in the nearest integer.
+Solution : 2.47 acres I hector
+1
+700
+1
+2.47
+1 x 700 x 100
+hectors
+247
+= 283.4 hectors
+Therefore, required area is 283 hectors (app.)
+Example 6. The length of a rectangle is 40 metres and the breadth is 30 metres
+30 cm. What is the area of the rectangle?
+Solution : Length of the rectangle = 40 metres
+= cm = 4000 cm
+and breadth = 30 metres 30 cm
+= cm + 30 cm
+= 3030 cm
+Required area = sq. cm = 12120000 sq. cm
+— 1212 metres = 12 ares 12 sq. metres
+Therefore, the area of the rectangle is 12 ares 12 sq. metres.
+3.8 Volume
+Volume is the cubic measurement of solid
+Volume of rectangular solid = length x breadth x height
+Volume of a solid is determined by expressing length, breadth and height of the
+solid in the same units. The volume of a solid body of I cm length, I cm breadth
+and I cm height is I cubic centimetre.
+Metric Units of Measuring Volume
+1000 cubic centimetres (c.cm)
+1000 cubic deci metres
+I cubic metre
+IO stayor
+I cubic cm. (cc) = I millilitre
+1 cubic decimetre (c.dm.)
+I cubic metre (c.m)
+1 stayor
+I deca stayor
+I litre
+I cubic inch = 16.39 millilitres(app.)

@@ -1,0 +1,35 @@
+Simple Simultaneous Equations
+This straight line intersects the
+previous one at the point A. A is the
+common point of both the straight
+lines. Both the equations are
+satisfied by coordinates of A. From
+the graph, we see that the abscissa
+of A is 2 and the ordinate of A is 1.
+Therefore, the required solution is
+117
+x
+Y'
+Graph
+Exercise
+Which one of the following does not denote the equation for the straight
+l.
+2.
+3.
+4.
+5.
+6.
+line?
+A. 3x—3y 0
+1
+B. x+y 5 C. x—
+D. 4x+5y 9
+What would be the value of x in the system of equations x-2y = 8 and
+3x—2y = 4?
+How many variables are there in the equation-
+Which one is the co-ordinate of the main point?
+4X+5y 9'?
+If the sum and the difference of two numbers are 100 and 20
+respectively, find the two numbers.
+Ifthe sum of two numbers is 160 and one number is thrice the other, find the
+two numbers.

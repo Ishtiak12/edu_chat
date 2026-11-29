@@ -1,0 +1,38 @@
+52
+Measurement
+Solution : (A) Let the breadth of the reetangular house be 'A' metre.
+Length 3A metres
+Therefore, Area Length x Breadth = (3A x A) sq. metres
+— 3A2 sq. metres
+(b) Tk 75 is spent to cover lsq.m of floor of the house
+11025
+1
+75
+75
+= 147 sq.m floor of the house
+Therefore, the area of the floor is 147 sq. metres
+As per question, 3A2= 147 [got from 'A']
+147
+or, A2 —
+or, A2 49
+3
+or, A = 49 = 7 metres
+Therefore , the breadth of the house is 7 metres
+Therefore, the length of the house 3A m (3 x 7) 21 metres
+Ans. Length 21 metres, breadth 7 metres.
+(c) From part (b), the length of the rectangalar house is 21 metres
+and breadth is 7 metres.
+The perimeter of the rectangular house 2 (21+7) metre
+— 56 metres
+The perimeter of the square house 56 metres
+56
+The length of side of square house
+metres = 14 metres
+4
+The area of floor of square =(14 x 14) sq.metres= 196 sq.metres
+Area of a square tile 40 cm x 40 cm
+0.4m x 0.4 m = 0.16 sq. metres
+196
+Therefore, the number of tiles needed to cover the floor is
+0.16
+1225

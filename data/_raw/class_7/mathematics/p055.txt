@@ -1,0 +1,39 @@
+50
+Measurement
+Example 1. If 420 metric tons of potatoes are produced in 16 acres of land,
+then how much potatoes are produced in 1 acre of land?
+Solution: 16 acres of land produce 420 metric tons of potatoes
+420
+16
+— 26— metric tons or 26 metric tons 250 kg.
+The production of potato per acre is 26 metric tons 250 kg.
+Example 2. Raihan produces 400 kg paddy from one acre of land. If he gets
+700 gm of rice out of 1 kg of paddy, What quantity of rice does he get ?
+Solution: 1 kg of paddy gives 700 gm of rice
+400 "
+700 x 400 "
+= 280000 gm
+= 280 kg
+The obtianed amount of rice is 280 kg.
+Example 3. A car burns IO litres of diesel to run 80 km. How much diesel
+does it require to run I kilomtre?
+Solution: The car runs 80 kilimetres by burning 10 litre of diesel
+IO
+1000
+1
+80
+millilitres or 125
+8
+millilitres of diesel
+:. The required volume of diesel is 120 millilitres.
+Example 4. The base and height of a triangular field are 6 metres and 4
+metres respectively. What is the area of the triangular region?
+1
+x (base x height)
+Solution: The area of the triangular region —
+2
+1
+— x (6 ><4) sq. metres
+2
+= 12 sq. metres
+The required area of the triangular region is 12 square metres.

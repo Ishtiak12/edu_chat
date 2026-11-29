@@ -1,0 +1,37 @@
+120
+4.
+5.
+Math
+Answer to the questions 4 and 5 on the basis of the following statement:
+Half of the difference between the numbers x and y is 4. Three times of
+the smaller number is added to the greater number to get the sum 20. Here, x>y.
+Which one is the first condition?
+Which one is the value of (x, y)?
+A. (3, 11)
+C. y—x = 4
+c. (11, 7)
+D. (11, 3)
+Creative Questions:
+6.
+7.
+Two rectangular gardens have a perimeter of 200 meters each. The length of
+the first garden is one and a halftimes its width, and the length of the second
+garden is 10
+meters more than twice its width.
+(a) At which point does the line 2x-y=5 intersect the Y-axis?
+(b) Determine the length and width of the first garden.
+(c) Form a system of equations and, using a graph, determine the length and
+width of the second garden.
+7x—3y = 31 and 9x—5y = 41 are two equations.
+A. Find out which equation is satisfied by the co-ordinate (4,
+B. Find out (x, y) by substitution method.
+C. Solve the equation with the help of the graph.
+Short Answer Questions:
+(a) Ifthe sum of three times a number and twice the same number is 85,
+what is the number?
+(b) Solve the pair of equations: 2x+y=9 and x+2y=9.
+(c) Find the value of x by solving the system: 3x+2y=13 and 2x-y=4.
+(d) A father's age is four times his son's age. Four years ago, the sum of their
+ages was 52 years. Find the father's current age.
+(e) At which points does the straight line 3x+2y=12 intersect the X- and
+Y-axes?

@@ -1,0 +1,74 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 5: Co-ordination and Secretion
+Lesson 1: Co-ordination in Plants  (book: Lesson 1-3)
+Source PDF pages: 52-54
+------------------------------------------------------------
+
+Inside each plant cell, different physiological activities occur under some rules
+and regulations. So, co-ordination is an essential activity of the organism. In
+absence of this co-ordination, life of living beings will be disorganized. Different
+stages of life cycle of a plant, such as- germination, flowering, fruit formation,
+decaying, dormancy etc. maintain an order. The influence of weather and
+climatic factors are notable here.
+Different physiological activities of plants, including growth and movement, are
+performed systematically following some specific orders. One activity does not
+hamper another activity. Scientists tried to know how plants co-ordinate all these
+activities. They opined that growth and development, origin of different organs etc.
+of plants are controlled by some intrinsic secretion of plants. This organic
+compound is known as phytohormone or growth regulating substance. It
+controls all the physio-chemical activity of the plant. Plant hormones are the
+natural growth substances, which are usually synthesized in one part of a plant
+and are translocated to other parts where they exert their influences. Hormones
+found in plants are- auxins, gibberellins and cytokinins which enhance growth.
+Abscisic acid and ethylene act as growth-retarding agents. Florigen is
+synthesized in leaves and translocated to leaf base(stalk) and it transforms buds
+into flower buds. So, it is found that florigen influences the initiation of flowers.
+Auxin: Charles Darwin first discovered this hormone. He observed the effect of
+light on the plumule membrane. When light falls obliquely on one side, the
+plumule grows towards the light source by bending gradually. In fact, the
+substance of the apical part of the plumule was a growth hormone auxin. Auxins
+can induce adventitious roots in stem cutting and plays an important role in
+inhibiting the process of abscission of fruits.
+Gibberellin: It is found in seedlings, cotyledon and growing parts of leaves. Due
+to its effect the internode of the plants elongate. For this reason, when applied
+to a dwarf plant it grows in height. Gibberellins are known to overcome the
+dormancy of seeds.
+Ethylene: This gas has been found to be very significant as it is produced by
+almost all the fleshy fruits during the process of ripening. For this reason,
+ethylene is now regarded as a gaseous phytohormone. This hormone is also
+present in fruits, flowers, seeds, leaves and roots. Ethylene can stop the normal
+geotropic responses of seedlings, which can produce deformed seedlings.
+Movement: Like other living organisms, plants also have sensitivity. Due to
+this, the effect of internal or external stimuli on the plant body creates sensation,
+and consequently, the plant moves and grows. This type of movement is known
+as tropic movement.
+Co-ordination and Secretion
+Experiment on Phototropism of Plants
+Requirements: A transparent bottle with wide mouth, nutritive solution, cork
+with a hole, a fresh seedling.
+Light
+Experiment: Take a bottle and fill it with a nutritive
+solution. Fix a cork with a hole so that the roots of the
+seedling remain submerged in the solution. Now keep
+the bottle on a window sill.
+49
+Positive
+phototropism
+Negative
+Observation: After four or five days it will be observed phototropism
+that the stem and leaf stalks respond by growing towards
+the light i.e. they bend so that the leaves face the light.
+Light
+'i
+Fig. 5.1: Plant responses to light.
+The roots bend in opposite direction of the light source.
+Inference: From this experiment it is proved that the stems generally show a
+curvature towards the source of light but the roots grow away from the source of
+light.
+Task: After discussion with your teacher set an experiment to verify that
+gravity affects the growth of plant.
+Use of hormone: Auxin and other artificial hormones induce root in stem
+cutting. Indole acetic acid (one type of auxin) helps in repair of wear and tear.
+Application of auxin delays the abscission of fruits. Different stimuli like light,
+water, gravity etc. influence the growth of plants.

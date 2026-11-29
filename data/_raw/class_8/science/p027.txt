@@ -1,0 +1,34 @@
+22
+Science
+The nucleus of a cell contains a fixed number of thread-like obj ects that carry the
+hereditary traits of the organism. These objects are called chromosomes. They
+are only visible when a cell is about to divide, for example during the prophase
+stage of meiosis. Each chromosome has two parts: the chromatid and the
+centromere. At prophase stage of meiosis cell division, each chromosome
+divides longitudinally into two equal parts, known as chromatid. The point
+where sister chromatids are joined is called centromere. During cell division, the
+spindle fibres are attached to centromere.
+Nucleic Acid
+Nucleic acids are of two types-namely DNA (deoxyribonucleic acid) and RNA
+(Ribonucleic acid). DNA is the main component of chromosome. DNA & RNA
+play vital role in transmission of hereditary traits.
+It is well known that the genes found in chromosomes control the traits of living
+things. It is proved from different experiments that, parts of DNA act as gene,
+i.e. DNA itself is gene. DNA is directly transmitted from the parents to the
+progeny.
+In case of some virus, DNA is absent (eg.TMV). But in place of it, there is RNA.
+In these cases, RNA is the hereditary material. A character of an organism may
+be controlled by more than one gene, again a single gene may control several
+characters. The eye colour, hair pattern, skin colour etc. of man are controlled by
+gene. Like man, characters of other animals and plants are also controlled by
+gene. A chromosome acts as a carrier and transmits genes from one generation to
+the next, maintaining the continuity of hereditary traits.
+The continuity of such hereditary trait is maintained through meiosis cell
+division. To maintain hereditary traits, chromosomes carry genes directly from
+parents to offspring during cell division. For this reason, chromosome is known
+as the physical basis of heredity.
+So, from the above discussion we understand that the hereditary trait is
+maintained by meiosis and through reduction of chromosome number, the
+individuality of every species is restored.
+In human body, each somatic cell bears 46 chromosomes. How many
+chromosomes do germ cell and embryo (embryonic) cells contain?

@@ -1,0 +1,28 @@
+Mathematics
+Activity :
+(a) Do the two triangles of the figures similar?
+Angles
+L-
+c
+171
+Sides
+LM-
+BC
+CA
+(b) Measure the angles of the two triangles and fill up the table. Is there any
+relation among the angles?
+(c) Measure the lengths of the sides of the two triangles and fill up the table.
+Is there any relation among the sides?
+From the filled chart it is noticed that
+ZC = ZN
+Z L, ZMand ZL are corresponding of Z A, ZB and ZC respectively.
+It is more noticeable that
+AB BC CA
+LN MN NL
+Sides LM, MN and NL are corresponding of sides
+AB, BC and CA
+If two triangles or polygons are similar,
+• the matching angles are equal
+• the matching sides are proportional.
+The ratio of matching sides of similar figure indicates the enlargement or
+reduction with in comparison to the original figure.

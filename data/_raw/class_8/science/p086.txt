@@ -1,0 +1,49 @@
+Chemical Reaction
+Forma-l I- Science,
+81
+In the above table S042-, C032-, N03-, NH 4 etc. group of atoms do not stay
+independently. They participate in compound formation like elemental atom. This
+group of atoms is called radical.
+To write the molecular formula, the following rules are to be mantioned.
+l.
+2.
+3.
+If the valency of the element or radical is same, it is not necessary to write valency
+in the formula. Only element and radical are to be written together. For example:
+Cao (calcium oxide), NH4Cl (ammonium chloride), NH4N03 (ammolilum nitrate) etc.
+If the valency of one element is multiple of valency of another element, the valency
+of both elements is divided by that multiple. Then the divided result is exchanged and is
+written as suffix. For example: carbon dioxide C204 -9 COY Here the valency of
+carbon and oxygen is respectively 4 and 2.
+Ifthe valency of both elements is different and not multiple like valency of A is x and
+the valency of B is y then the formula of compound formed- with A and B is Ay Bx. The
+valency of element A is written at the suffix on B and the valency
+of element B is written at the suffix of A. For example alluminium oxide ( Al O ).
+Lession 3-4 : Chemical Equation
+To describe the chemical reaction we need to know about chemical equation. A
+chemical reaction can be divided into two parts.
+One part contains the reactants and in the other part, the prodcuts or the newly
+formed substances. For example
+s
+Sulphur
+02
+Oxygen
+S02
+Sulphur dioxide
+Reactants represent the prior state of the reaction and products the resultant state
+of the chemical reaction. In any chemical reaction, atoms cannot be created or
+destroyed; but they are rearranged only. The total number of atoms present in the
+reactants before the reaction always equals the total number of atoms of the
+product after the reaction. So the reactants and their product have the same
+number of atoms of a specific element. In the light of the above discussion,
+chemical equation may be defined as follows:
+A chemical equation is a shortened expression of a chemical reaction. It uses
+some symbols, formulas and some mathematical signs to denote the reactants
+and the products. For example •
+Zn
+Zinc
+H2S04 ZnS04
+Sulphuric acid
+Class-8
+Zinc sulphate
+Hydrogen

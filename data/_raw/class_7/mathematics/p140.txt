@@ -1,0 +1,50 @@
+Mathematics
+Internal angles
+External angles
+Pairs of corresponding angles
+Pairs of internal alternate angles
+Pairs of external alternate angles
+135
+Z5 , Z6
+ZI
+Z3
+ZI
+and
+and
+and
+and
+Z4
+Z4
+and Z6
+and Z8
+and Z5
+and Z 7
+and Z6
+Pairs of internal angles on one side of the transversal Z 3 and
+Properties of corresponding angles:
+(a) have different angular points of the angles
+(b) are on the same side of the transversal
+Properties of alternate interior angles:
+(a) have different angular points of the angles
+(b) are on opposite sides of the transversal an
+(c) lie between the two lines.
+Activity
+l. (a) Name the pairs of angles in each figure.
+(b) Identify the corresponding angles of Z3 and Z6 .
+(c) Identify the vertical opposite angle of Z4 and the angle supplementary to
+5
+3
+4
+2
+6
+8.3 Pair of parallel straight lines
+We have already known that if two straight lines in a plane do not intersect each
+other, they are parallel. If we take segments of these two parallel straight lines,
+they are also parallel. The perpendicular distance of any point on any of these
+lines to the other is always the same. Conversely, if the perpendicular distances
+from any two points of a straight line to the other are equal, the straight lines
+are parallel. This perpendicular distance is known as the distance between the
+two parallel lines.
+1
+m
+Note that, through a point not on a line only a single parallel line can be drawn.

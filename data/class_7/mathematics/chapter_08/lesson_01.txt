@@ -1,0 +1,18 @@
+Class: 7
+Book: Mathematics (NCTB 2026, English version)
+Chapter 8: Parallel Straight Lines
+Lesson 1: Pair of parallel straight lines  (book: Section 8.3)
+Source PDF pages: 140-141
+------------------------------------------------------------
+
+We have already known that if two straight lines in a plane do not intersect each
+other, they are parallel. If we take segments of these two parallel straight lines,
+they are also parallel. The perpendicular distance of any point on any of these
+lines to the other is always the same. Conversely, if the perpendicular distances
+from any two points of a straight line to the other are equal, the straight lines
+are parallel. This perpendicular distance is known as the distance between the
+two parallel lines.
+1
+m
+Note that, through a point not on a line only a single parallel line can be drawn.
+Parallel Straight Lines

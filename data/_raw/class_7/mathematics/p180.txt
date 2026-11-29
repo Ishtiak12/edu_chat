@@ -1,0 +1,26 @@
+Mathematics
+Observe that of two similar quadrilaterals,
+• the matching angles are equal and
+• the matching sides are proportional.
+Two quadrilaterals are similar if their matching sides are proportional.
+175
+The matching angles of two similar quadrilaterals are equal and the matching
+sides are proportional.
+Activity :
+l. Identify the similar pairs from the following figures. Justify your answer.
+L
+K
+O
+x
+AD, BE and CF are the three medians of the equilateral triangle AABC.
+Example 1.
+Solution:
+(a)
+(a)
+(b)
+(c)
+Draw a right angled isosceles triangle.
+Show that, B = ZC
+Prove that, AD=BE CF
+AB=BC of the right angled isosceles triangle.
+c

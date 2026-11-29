@@ -1,0 +1,34 @@
+134
+Scalene Triangle
+Sides of a scalene triangle are
+unequal. The triangle ABC is a scalene
+triangle since measures of its sides
+AB, BC, CA are unequal.
+Activity:
+Mathematics
+1. On assumption, draw an equilateral, an isosceles and a scalene
+triangle. In each case measure the lengths of three sides of the triangle
+and note it down.
+2. Identify the following triangles by sides.
+5 cm
+(a)
+10 cm
+(d)
+8 cm
+(b)
+5.2 cm
+(e)
+7 cm
+(c)
+(f)
+Triangles are of three types in respect of angles: acute angle,
+angle and obtuse angle.
+Acute angled triangle
+A triangle having all the three angles
+acute is acute angled triangle. In the
+figure, the triangle ABC is acute angled.
+Measure the three angles with a protrac-
+tor to see that each of them is acute, i.e.
+less than 900 . Therefore, AABC is an
+acute angled triangle.
+right

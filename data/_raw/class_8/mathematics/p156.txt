@@ -1,0 +1,33 @@
+Quadrilateral
+3.
+4.
+5.
+What is the length of BD in c.m.?
+c. 10
+151
+D. 12
+What is the perimeter of the quadrilateral ABED in c.m.?
+A. 24
+B. 26
+c. 30
+D. 36
+Two adjacent sides of a parallelogram are 4 cm and 3cm and their included angle is 60
+(a) Express the above information in a figure.
+(b) Draw the parallelogram with the description of drawing.
+(c) Draw a square whose diagonal is equal in length to the sum of the two
+adjacent sides of the given figure.
+Creative Question:
+6. Two specific lines are a = 6 cm, b = 4.5 cm and two angles areZx = 75
+and Zy = 850.
+(a). Draw Lx with pencil and compass.
+(b). Consider two lines adjacent sides. Draw a rectangle (Labelling and
+description of construction is needed).
+(c). Draw a Trapezium considering a and b two parallel sides and two given
+angles on the side 'a' (Labelling and description of construction is needed).
+Short Answer Questions:
+7. (a) A quadrilateral has sides of lengths 2 cm, 3 cm, 3.5 cm, and 4.5 cm. Find
+its perimeter.
+(b) A trapezium has parallel sides of lengths 7 cm and 5 cm, and the
+perpendicular distance between them is 4 cm. Find its area.
+(c) A cube has edges of 3 cm. What is the total surface area?
+(d) If one angle of a rhombus is 750, find the adjacent angle.

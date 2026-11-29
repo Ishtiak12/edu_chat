@@ -1,0 +1,49 @@
+10
+3.
+4.
+5.
+6.
+The sum of the three odd integers is-
+i. square number
+ii. odd number
+iii. Prime number
+Which one of the following is correct?
+A. i and ii B. i and iii
+C. ii and iii
+Math
+D. i, ii and iii
+Find the difference between two consecutive numbers and also find the
+next two numbers in each of the following numerical patterns
+a) 7, 12, 17, 22, 27,...
+b) 6, 17, 28, 39, 50,...
+Is there any similarity in the following numerical patterns? Find the next
+number in each of the following numerical patterns.
+b) 4, 4, 5, 6, 8, 11,...
+a) 1, 1, 2, 3, 5, 8, 13,...
+5, 13, 21, 29,
+A. Express 29 and 37 as the sum of squares of two natural numbers.
+B. Find the next four number in the list.
+C. Find the sum of the first 50 numbers in the list.
+Sample Questions
+Multiple Choice Questions:
+1.
+2.
+3.
+In which algebraic expressions 9999 is the 100th term?
+A. 99A+1 B. 99A-1
+C. A2+l
+D. A2-1
+How many integers from 1 to 100 can be expressed as the sum of squares
+of two natural numbers.
+A. 10
+B. 20
+c. 35
+D. 50
+In the formation of magic square of order 3 using first nine natural numbers—
+i. The magic number will be 15
+ii. At the centre, the number in the small square will be 5
+iii. In the small squares the integers 1—15 are set. Which one of the following
+is correct?
+A. i and ii B. i and iii
+C. ii and iii
+D. i, ii and iii

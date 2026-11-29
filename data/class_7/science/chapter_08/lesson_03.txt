@@ -1,0 +1,48 @@
+Class: 7
+Book: Science (NCTB 2026, English version)
+Chapter 8: About Sound
+Lesson 3: Transmission of Sound  (book: Lesson 4)
+Source PDF pages: 95-96
+------------------------------------------------------------
+
+We know vibrating an object makes a sound. How does the sound reach to the
+listeners? Let us consider an example. The vibrating string of a musical
+instrument or the vibrating prongs of a tuning fork cause the surrounding air
+molecules to vibrate. . The vibration passes or transfers to next molecules of the
+air. The sound reaches to the listeners by turns from a source like wave. The
+movement created by the vibrating particles of any medium which is transmitted
+through a medium is called wave. Take a long spring, strike its one end and you
+will find as a result of its construction and expansion, it circulates energy. The
+wave of sound circulates in the same way. The movement of sound from one
+place to another is called the transmission of sound.
+Direction of wave
+Contraction
+Vibration
+Expansion
+Fig- 8.3 : Transmission of Sound
+About sound
+Transmission of sound needs a medium. The medium may be solid, liquid or
+gaseous. Sound Transmission very fast through solid medium, then liquid medium
+and then gaseous medium. We will prove it later through activities.
+Can sound be transmitted without medium? We will do an activity for the answer
+of this question.
+Activity : To know sound does not transmit without medium.
+Required equipment: A metallic musical
+instrument, a stick with small diameter, a wide
+mouthed bottle and a cork.
+Process: Tie up a musical instrument with
+thread at one end of the stick. Push the other
+end of the stick through the cork. Now the full
+arrangement is pushed into the bottle in such a
+way that the cork works as a stopper. Tie the
+rattle to one end of the stick with a thread.Make
+sure the rattle does not touch the side of the
+bottle.
+Fig-8.4 : Sound does not circulate
+without medium
+You will hear the sound of musical instrument from outside. Now open up the
+cork and keep it at a little height. Now heat the bottle with a burning candle. A
+lot of air will escape from the bottle for heating. Then tight up the cork of the
+bottle. Shake the bottle when it is cool. Can you hear a sound? You can hear a
+little sound. If all the air in the bottle was gone, no sound would be heard. What
+does it mean? It means sound that cannot be transmitted without medium.

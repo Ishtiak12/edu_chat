@@ -1,0 +1,19 @@
+168
+Mathematics
+(c) In the graph paper, two mutually perpendicular straight lines are
+drawn. We know, the horizontal line represents x-axis and the line
+perpendicular to x-axis is y-axis. They intersect at the point 0. The
+line diagram has been drawn where five units along the x-axis
+represent overs in a cricket match and two units along the y-axis
+represent runs scored.
+14
+13
+12
+11
+O
+Activity :
+I st 2nd 3rd 4th 5th 6th 7th
+Graph
+8th 9th 10th
+Over
+Make a problem similar to example 7 and solve it.

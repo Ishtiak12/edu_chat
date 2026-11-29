@@ -1,0 +1,34 @@
+Mathematics
+13
+7. Determine whether the greatest and the smallest numbers formed
+by the digits 3, 0, 5, 2, 7 are divisible by 4 and 5.
+1-8 Highest Common Factor (H.C.F.)
+We know that factors of 12 are 1, 2, 3, 4, 6 and 12
+and factors of 30 are 1, 2, 3, 5, 6, 10, 15 and 30
+Here, common factors of 12 and 30 are l, 2, 3 and 6
+Among those common factors, the highest common factor is 6.
+H.C.F. of 12 and 30 is 6.
+The greatest of the factors among the common factors of the
+given numbers is called the Highest Common Factor, shortly
+written as H.C.F.
+Again, we know, prime factors of 12 are 2, 2, 3 and prime factors of 30 are
+Common prime factors of 12 and 30 are 2, 3
+H.C.F. of 12 and 30=2 x
+The product of the common prime factors of the given
+numbers is the H.C.F.
+Example 1. Determine H.C.F. of 28, 48 and 72 by the help of
+factors and both prime factors.
+Solution : Determination of H.C.F. by the help of factors :
+Here, factors 0f28 are 1, 2, 4, 7, 14, 28
+factors 0f48 are 1, 2, 3, 4, 6, 8, 12, 16, 24, 48
+and factors of 72 are 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72
+Among common factors of 28, 48 and 72, the highest common
+factor is 4.
+H.C.F. 0f28, 48 and 72 is 4.
+Determination of H.C.F. by prime factors :
+Here, prime factors of 28 are 2, 2, 7
+prime factors of 48 are 2, 2, 2, 2, 3
+and
+prime factors of 72 are 2, 2, 2, 3, 3
+Common prime factors of 28, 48 and 72 are 2, 2
+H.C.F. 0f28, 48 and 72 = 2 x 2=4.

@@ -1,0 +1,42 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 11: Light
+Lesson 5: Optical Fibre and Magnifying Glass  (book: Lesson 8)
+Source PDF pages: 123-124
+------------------------------------------------------------
+
+Optical Fibre
+The optical fibre is a very thin fibre of glass. It is even thinner than human hair
+and is flexible and extremely transparent. It serves as the carrier of the light rays.
+When light rays enter in this fibre, they undergo repeated total internal reflection
+at the walls of the fibre. This process continues till the rays reach the other end
+of the fibre. Usually, doctors use a bundle of optical fibres in a flexible tube to
+guide light rays for examining different internal parts of the human body like the
+stomach or colon. Another application of optical fibre is in optical
+communication. Since light consists of high frequency electro-magnetic waves,
+it can carry much more information. Signal strength loss is minimal in optical
+fiber, facilitating the transmission of information over long distances and along
+curved paths.
+Light
+Magnifying Glass
+A magnifying glass is a type of convex lens that makes objects appear
+larger. When an object is placed within a certain distance of a convex lens
+and viewed from the opposite side, an upright, magnified, and virtual
+image of the object is seen. The closer this image
+is formed to the eye, the larger the eye's viewing
+angle will be, making the image appear larger.
+However, if the image is formed closer than a point
+known as the "near point" (the closest distance at
+which the eye can see clearly), it will no longer
+appear sharp. When the image forms at this near
+point, it becomes most clearly visible to the naked
+eye.
+When a beam of light that is parallel to the lens's axis Figl : Magnifying glass
+strikes a convex lens, the point where the light rays converge is called the
+focal point. The distance from this focal point to the lens along its axis is
+known as the focal length. To magnify objects or text that are difficult to see
+with the naked eye, a convex lens with a short focal length is used. This
+lens, enclosed in a suitable frame, is known as a magnifying glass, reading
+glass, or simple microscope. This device dose not provide a high degree of
+magnification.
+With the teacher's guidance, you can observe this type of magnifying glass.

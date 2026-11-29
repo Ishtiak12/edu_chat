@@ -1,0 +1,189 @@
+Class: 8
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 4: Use of Spreadsheet
+Lesson 2: The Technique of Using Spreadsheet Software  (book: Lesson 23-43)
+Source PDF pages: 59-66
+------------------------------------------------------------
+
+In the previous grade, you learnt how to open word processing software. The
+system of opening spreadsheet is the same. On a running computer, click the
+start button and go to All Programmes, and then click the icon of the
+spreadsheet programme.
+The system of opening spreadsheet software of Microsoft Excel is shown
+below:
+All
+J,' Leneve Suite
+O*fge OneNote
+Remove Wcrewft OH•ec
+The spreadsheet programme can also be opened from the desktop by
+double clicking on the icon of spreadsheet programme
+or on
+Use of Spreadsheet
+Microsoft Excel Window
+When Microsoft Excel programme is opened this is what we see:
+1.1.
+Title Bar
+Bookl - Microsoft Excel
+55
+The title of the workbook is written on the
+called 'title bar.'
+Office Button
+top of the Excel Window. This is
+The button at the left corner on the top of Excel Window is called the
+office button. New Excel workbook, and previous workbook can be opened,
+and workbooks can be preserved by clicking the button.
+Quick Access Toolbar
+The position of quick access toolbar is next to office button. The buttons used
+most are found here.
+Ribbon
+menu tab
+visual
+command
+uttons (icon)
+group command
+tabs
+Different commands are arranged in clusters in Microsoft Excel. Together
+these are called 'Ribbon' These commands are arranged with icons under every
+menu.
+Bar or Formula Bar to Show the Positioning of Cells and the Items of Cell
+A1
+Its position is below the ribbon. The positioning of cell or the reference to cell
+is shown along with the items and contents here.
+Status Bar
+The position of status bar is below the worksheet. The current status of
+different works is projected on this bar. Options for viewing worksheet in
+different ways are give to the right of the status bar.
+Sheet Tab
+The sheet tab shows the number of worksheets in any given workbook.
+used to switch between different sheets.
+It is
+Use of Spreadsheet
+The System of Opening New Worksheet
+The system of opening new worksheet when the excel is open is shown below:
+Recent
+l.
+2.
+Oose
+Click the office button
+Click 'new' button
+Opuoru X
+The new worksheet can be opened through keyboard too by pressing Crtl+n.
+The Technique of Using Spreadsheet software:
+We have already learnt that the grid of worksheet appears in spreadsheets as
+columns and rows. The title of every column and row is indicated with English
+alphabets and numerical figures respectively. So, the address of or the reference
+to every cell in the grid remains separate and specific as well. For example, by
+E 10 the cell positioned at the intersection of the column number E row
+number IO is indicated.
+Let us enter data on the spreadsheet software.
+In the figure the position of Cell EIO is shown.
+Take the cursor to any of the cells and type in letters or numbers with the
+keyboard. You have started to use the spreadsheet. We can take the cursor to
+any cell of the worksheet by moving the arrow key. The cursor can be taken to
+any cell by clicking the mouse too.
+2
+3
+5
+Name
+Wakim
+Bina
+Mahir
+c
+11
+7
+7
+Work
+Khokon scored 70 in Bangla first
+paper, 40 in the second paper, 70 in
+English first paper, 30 in second
+Communication Technology. Type
+this
+spreadsheet software.
+Use of Spreadsheet
+Arithmatical Functions in Spreadsheet Programme
+Different kinds of Mathematical calculations can successfully be done by using
+spreadsheet. We will learn how to do addition and subtraction by using
+Excel programme.
+Addition
+In Excel addition is done in two ways: automatically and manually. For both the
+calculations, taking the cursor to the cell of result, click E For manual
+summation, write —
+sign and the formula in the result cell. This has been
+shown in the image below:
+Besides, we can get summation by applying formula. By indicating cell range,
+which cells will be included for summation is shown: =Sum(Al:Dl) means that
+the summation of data in A 1, B l, C l, and D I will be made.
+Subtraction
+The subtraction process in Excel worksheet is similar to the summation
+process, but there is no way of auto-subtraction. So by inserting formula in the
+result cell, subtraction can be done. In the picture below the system of
+subtraction has been shown:
+To subtract the Data in Bl from that A1, the formula will be —
+- Sum(A1- Bl)
+Drawing Bar Diagram
+The following process should be followed to draw bar diagram:
+l. Enter data in worksheet;
+2. Select the data to be presented in chart.
+3. Click 'insert' on ribbon, then 'column' in chart option;
+You will learn more details in the Next grade.
+* Variations in the title and menu bar may be observed due to software version.
+l.
+2.
+Sample Questions:
+Which one is the first spreadsheet software invented?
+a. Microsoft Excel
+c. Open Office Calc
+The workbook cannot be used -
+b. VisiCalc
+d. KSpread
+a.
+b.
+c.
+d.
+to prepare the result sheet of school exam;
+to keep the accounts of business;
+to make medical diagnosis;
+to keep scores of a cricket match;
+Use of the Internet in Education and Daily Life
+3. In which cluster are the commands of Microsoft Excel arranged?
+a. Quick Toolbar
+c. Ribbon
+b Menu Bar
+d. Status Bar
+4. The invention of spreadsheet in ICT—
+i. has made keeping accounts easy;
+ii. has made new scope for worker-management;
+iii. has made it possible to do many works without learning;
+Which one is correct?
+c. ii & iii
+b. i & iii
+d. i ii & iii
+Read the text below, and answer the question nos. 5 & 6:
+The result of JSC
+10 students of Girabo Primary School have obtained GPA5;
+15 students of Dirai Primary School have obtained GPA5;
+• 5 students of Nolam Primary School have obtained GPA5;
+18 students of Palash Primary School have obtained GPA5;
+5.
+6.
+Which option of Excel is appropriate/convenient to make comparative study of
+results of these schools?
+a. Table
+c. Formula
+By using Microsoft Excel_
+b. Chart
+d. Filter
+i. the total number of students who got GPA5 can be calculated;
+ii. the percentage of students who got GPA5 can be calculated;
+iii. the total number of students can be calculated;
+Which one is correct?
+c. ii & iii
+Short Answer Questions
+b.
+d.
+i & iii
+i, ii & iii
+I. What is a spreadsheet? Mention one use of a spreadsheet.
+2.1--low do spreadsheets assist in ICT?
+3.Describe the process of addition and subtraction in Excel.
+4. Why is using spreadsheets convenient for preparing and Storing exam results?

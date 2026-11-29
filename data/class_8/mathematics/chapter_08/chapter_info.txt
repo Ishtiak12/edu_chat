@@ -1,0 +1,19 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 8: Quadrilateral
+Lessons: 6
+------------------------------------------------------------
+
+In previous grades, we have discussed triangles and quadrilaterals. In
+constructing a particular triangle, we have seen that three measures are required.
+So, naturally the question arises whether four measures are enough to draw a
+quadrilateral. In this chapter, we shall discuss this matter. Besides, different types
+of quadrilaterals, such as parallelograms, rectangles, squares and rhombuses
+have various properties. The properties of these quadrilaterals and their
+constructions have also been discussed in this chapter.
+At the end of the chapter, the students will be able to -
+verify and logically prove the properties of quadrilaterals;
+construct quadrilaterals from the given data;
+find the area of quadrilaterals by the formula of triangles;
+construct rectangular solids;
+find the area of surfaces of cubic and rectangular solids.

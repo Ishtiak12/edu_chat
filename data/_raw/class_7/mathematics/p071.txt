@@ -1,0 +1,57 @@
+66
+Multiplication and Division of Algebraic Expressions
+Example 11. Divide 10a5b7 by 5a2b3 .
+10a5b7
+7
+10 a
+Solution :
+5a2b3
+103
+= 2 xa x b 7 3 = 2a3b4
+5-2
+The required quotient is 2a3b4
+8 10 5
+Example 12. Divide 40x y z
+8 10 5
+40x y z
+Solution :
+— 8x4 y2z4
+40 x 8
+by — 8x4y2z4
+10
+5
+4
+8—4
+10-2
+5—4
+—5 xx xy xz
+—5x y z
+The required quotient is — 5x y z.
+13 9 4
+632
+Example 13. Divide — 45x y z by — 5x y z
+13 9 4
+—45x y z
+Solution :
+— 5x6y3z2
+—45 x13 y 9 z
+4
+2
+= 9 x 6 xy xz
+9—3
+= 9x7 y 6 z 2
+762
+The required quotient is 9x y z
+Activity : Divide the first expression by the second expression :
+(a) 12a3b5c , 3ab
+2
+(c) 35x5y7
+— 5x5y2
+(b) —28p3q2r5 , 7p2qr
+3
+10 5 9
+625
+(d) —40x y z
+—8x y z
+4.9 Division of a Polynomial by a Monomial
+We know, a + b + c is a polynomial expression.

@@ -1,0 +1,34 @@
+Chapter Six
+Algebraic Fractions
+Fraction is a numerical value that is a part of whole. In everyday life, we use a
+whole number along with its parts as well. So, fraction is an inevitable part of
+mathematics. Like arithmetic fraction, in algebraic fraction, the reduction of
+fraction to its lowest terms and making them with common denominator are also
+very important. Many complicated problems of arithmetic fraction can easily be
+solved by algebraic fraction. So, the students should have clear idea about the
+algebraic fraction. In this chapter, reducing fraction, making them with common
+denominator and addition, subtraction of fractions have been discussed.
+At the end of this chapter, the students will be able to
+Explain algebraic fraction ;
+Reduce and make the fractions with common denominator ;
+Add, subtract and simplify algebraic fractions.
+Fractions
+Abeer divided an apple into two equal parts and gave one part to his brother
+1
+Kabir. Then each of two brothers got half of the apple, that is,
+of the whole
+1
+apple. This
+is a fraction.
+2
+2
+Again, suppose that Tina coloured 3 parts out of four equal parts of a circle.
+Thus, we can say that she coloured —parts of the whole circle.
+4
+13
+are the arithmetic fractions, whose numerators
+Here,
+are l, 3 and denominators are 2, 4 respectively. If only the
+numerator or only the denominator or both numerator and
+denominator of any fraction are expressed by algebraic
+letter symbols or expressions, then it will be an algebraic

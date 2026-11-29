@@ -1,0 +1,46 @@
+Mathematics
+Again, am + am
+am
+am
+Corollary: a = l, a 0.
+4.7 Division of expressions with signs
+We know,
+Therefore,
+In the same way,
+Observe:
+ax
+— ab
+—ab :
+—ab
+—b
+— ab + (—b) a
+— ab
+a
+b
+a
+— ab
+—b
+The quotient of two expressions with same the
+sign will be preceded by (+) sign.
+The quotient of two expressions with opposite
+sign will be preceded by (—) sign.
+Division of a Monomial by a Monomial
+65
+a
+b
+a
+—b
+1
+1
+1
+1
+1
+-1
+1
+1
+1
+1
+For division of a monomial by a monomial, the division of numerical
+coefficient is done by arithmetic rule and division of algebraic symbol is done
+by division rule of exponents.
+Class-7, Mathematics, Forma-9

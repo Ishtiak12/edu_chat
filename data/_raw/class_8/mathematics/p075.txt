@@ -1,0 +1,31 @@
+70
+Math
+Common factor : The expression which is a factor of each of two or
+more expressions, is called common factor. For example x is the common
+factor of the expressions x y, xy, xy , 5x .
+Again, (a + b) is the common factor of the expressions (a2 -b2), (a+b)2, (c/ + b3).
+4.7.1 Highest Common Factor (H.C.F.)
+The product of common factors of two or more expressions is called the
+Highest Common Factor or in brief H.C.F. of those two or more expressions.
+322
+For example, the H.C.F. of three expressions a3b2c3, a5b3c4 and a4b3c2 isa b c .
+Again, the H.C.F. of three expressions (x + y)2, (x + and (x 2 — y2) is (x + y) .
+Rules of finding H.C.F.
+The H.C.F. of the numerical coefficients of given algebraic expressions
+should be determined first by applying the rules of Arithmetic. Then the
+prime factors of those algebraic expressions have to be found. After that,
+the successive product of the H.C.F. of numerical coefficients and the
+highest number of algebraic common factors of given expressions is the
+required H.C.F.
+Example 1. Find the H.C.F. of 9a3b2c2, 12a2bc, 15ab3c3 .
+Solution: H.C.F. of 9, 12, 15
+H.C.F. of a3,a
+H.C.F. of
+H.C.F. of
+the required H.C.F. is 3abc.
+Example 2. Find the H.C.F. of x3 -2x2,x2 -4,xy-2y .
+Solution : Here, the first expression = x —2x
+The second expression = x2 —4 = (x + — 2)
+The third expression = xy — 2y = y(x — 2)
+Here the common factor of the expressions is (x — 2).
+H.C.F. = (x-2)

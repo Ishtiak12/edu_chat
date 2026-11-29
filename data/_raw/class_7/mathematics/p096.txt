@@ -1,0 +1,62 @@
+Mathematics
+Find the factors:
+Exercise
+1.
+3.
+5.
+7.
+9.
+11.
+13.
+15.
+17.
+5.3
+x + xy+zx+yz
+ab(px+qy)+a2qx+b py
+9a2 —4b2
+16x4 —81 y 4
+(2x —3y + 5z)2
+2a +6a-80
+p2 -15p+56
+a2 +3a —40
+x + 30
+— (x — 2 y + 3z)2
+2.
+4.
+6.
+8.
+10.
+12.
+14.
+16.
+18.
+20.
+91
+a + bc + ca+ ab
+2
+a2b2 —49y
+2
+4
+4+8a +9 a
+y 2 -6y-91
+45a8 —5a x
+a —172 +2bc—c
+2
+4x2 +12xy+ 9 y 2 —16a
+2
+Dividend, Divisor, Factor and Multiple
+x, y and z are three expressions.
+Let, X
+z
+Dividend Divisor Quotient
+Here , the process of division has been shown. x is divided, so x is dividend
+divided by y, so y is divisor and z is quotient.
+For example, 10 + 2 = 5
+10 Dividend
+Here,
+2 Divisor
+5 Quotient
+Here, IO is a multiple of 2. Again, IO is also a multiple of 5. on the other hand,
+2 and 5 are both factors of IO.
+If an expression (Dividend) is divisible by another expression (Divisor), the
+dividend is a multiple of the divisor. The divisor is called a factor.

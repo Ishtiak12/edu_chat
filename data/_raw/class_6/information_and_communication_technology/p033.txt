@@ -1,0 +1,39 @@
+28
+Information and Communication Technology
+Lesson 4: Memory and Storage Device
+From the careful reading of the previous lessons,you might have understood by
+now that a very important part of a computer is the memory, where information
+and data are stored. The processor collects information and data from the
+memory and then works on it. So, if we want to perform any operation on the
+computer, we need to keep it in the memory. We cannot see the memory as it is
+inside the computer. So the picture of a memory has been given in your book.
+Information and data are serially arranged in the memory. If we access any
+information and data at anytime from anywhere in the device, it is called RAM
+(Random Access Memory). So you can easily understand that the data kept in
+the RAM is not permanent. New data can be stored anytime; then the old data
+gets erased.
+Picture of a RAM; a one giga RAM can keep
+information equivalent to one million words
+Perhaps you have become worried to know that one information erases another
+information in the memory. The reason of the worry is that you may have
+prepared a particular software after a lot of hard work and you may have kept
+that in the memory and you are doing many works by using this. Now if
+another person sets another software
+erased? Will your hard labour be
+fruitless? No, that cannot be allowed
+to happen.
+Actually, that does not happen.
+Information and data are kept in the
+RAM temporarily. If you need to keep
+them permanently, you need to keep
+them somewhere else. Those are
+called storage devices. At the time of
+use, the information and data are
+brought to memory from the storage
+device. The name of the most familiar
+storage device is hard disc drive. The
+information kept in the RAM is
+temporary; it vanishes when
+in the memory, will your software be
+The disc of the hard drive moves from 5400 to
+7200 times in a minute!

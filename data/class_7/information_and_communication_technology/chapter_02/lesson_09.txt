@@ -1,0 +1,118 @@
+Class: 7
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 2: Computer Oriented Devices
+Lesson 9: Output Device  (book: Lesson 18)
+Source PDF pages: 40-42
+------------------------------------------------------------
+
+Speaker: You all must love listening to
+music. What is connected to the music
+listening devices is called speaker. The
+speaker can make us listen all kinds of
+sounds. It is an output device. The
+speaker is an essential device of a
+multimedia computer. The speaker can
+be installed inside the computer or can
+be installed outside. To get good
+quality sound, we need to use good
+speakers. The speaker's job is to
+convert the electrical waves generated
+by the sound card or receiver into
+35
+Speakers
+audible sound waves.
+Headphone
+Headphones:
+Headphones are devices that are
+used to listen to sound close to the ears. Many
+people also call it an earphone or headset. It is
+also an output device. It is usually used with
+mobile phones, smartphones, CD/DVD players,
+MP3/MP4 players,
+laptops or personal
+computers. Since it is used alone, it is not likely
+to disturb others. However, excessive use of
+headphones, especially playing at high volumes,
+should be avoided. Otherwise, our hearing
+senses can be seriously damaged.
+Nowadays, many people use wireless
+headphones. They use Bluetooth or WiFi
+technology to transmit sound to us.
+Multimedia Projector: A multimedia projector is an electro-optical device. It
+converts data from a computer or other video source into an image. This image
+is magnified many times over through a lens system and projected onto a
+distant wall or screen to create a bright image. Modern projectors are also
+capable of creating three-dimensional images.
+Multimedia projectors are commonly used for presentations. They are modern
+versions of slide projectors and overhead projectors. They can project digital
+images onto any surface, such as a wall or desks.
+For use in a large meeting room, its brightness should be between 1,000
+and 4,000 lumens. It depends on the power of the lamp.
+The lamp of LCD projectors usually needs to be changed after four thousand
+hours of use. There is another type of projector that uses LED technology. Their
+lamps can work for twenty thousand hours. However, their price is relatively
+high. It takes an image from a computer or other source such as television,
+CD/DVD player, etc. and supplies it to the LCD. Then the image is projected onto
+a flat surface through a lens. This does not require any large substance. LCD or
+LED projectors are small in size and are very easily portable. Currently, pocket
+projectors are available that allow use from a computer, tab or mobile phone.
+Multimedia projector
+Group Activity
+In addition to the devices discussed, create and present a list of
+input and output devices based on your experience.
+New Learning: Sound Waves, Bluetooth, Wifi, Lumens, LCD, LED
+Computer Oriented Devices
+Sample Questions:
+1. You want to make a digital copy of a photograph. Which device will you
+use?
+a. Plotter
+b. Keyboard
+c. Printer
+d. scanner
+2. Processor is called the head of a computer because—
+i. it is connected to the motherboard;
+ii. it gives commands to the computer;
+iii. it processes the data;
+Which of the following is correct?
+a. i and ii
+b. i and iii c. ii and iii d. i, ii and iii
+3. Which device will you use to save a photograph taken on your digital camera?
+a. ROM
+b. RAM
+c. Processor
+d. Hard disc
+4. Which device is used to watch images and to talk together?
+a. Mobile phone & Webcam b. Webcam & Microphone
+c. Computer & Microphone
+d. Computer & Webcam
+Read the passage below, and answer the question nos. 4&5:
+Kona, the eldest granddaughter of Mr. Matin, is watching the cricket match
+between Bangladesh and South Africa. Noticing her watching the cricket match,
+Mr. Matin asked her, 'Have you taken satellite connection to your laptop?'
+Kona recorded the match.
+5. Kona can watch the match by...
+i. the Internet.
+ii. connecting TV card to laptop.
+iii. connecting television-laptop.
+Which one is correct?
+b. i & iii
+d. i, ii & iii
+a.i&ii
+c. ii & iii
+6. What's the convenient device to record the match?
+a. Hard disc drive b. Pen drive
+d. DVD
+c.CD
+Short Answer Questions
+1.
+2.
+3.
+4.
+5.
+6.
+Why is the keyboard called an input device?
+Why is the mouse called an input device?
+Give a brief introduction to two output devices.
+What is an external hard disk? Write one advantage of an external hard disk.
+Why is the processor called the most important part of a computer?
+Why is a touch screen called both an input and an output device?

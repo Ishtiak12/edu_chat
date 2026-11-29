@@ -1,0 +1,51 @@
+Mathematics
+The geometrical explanation of the formula
+ABCD is a square, where
+AB side = a b
+BC Side = I)
+The area of the square region
+(Length of the side)2 — (a+b)2
+According the figure, the square
+and S.
+ABCD
+A
+a
+b
+B
+a
+R
+a
+b
+Q
+s
+b
+79
+D
+a
+b
+c
+has been divided into four parts
+Here, Pand S are squares and Q and R are rectangles.
+We know, the area of square = (length)2 and
+the area of rectangle length x breadth
+2
+Therefore, area of P = axa = a
+Area of Q = ax b = ab
+Area of R = ax b = ab
+Area of S = b x b = 172
+Now, the area of square ABCD the area of (P + Q + R + S)
+Corollary 1. a + b
+We know, (a +
+= (a + — 2ab
+— 2ab
+— 2ab
+= a2 + 2ab + 172 — 2ab [subtracting 2ab from both sides]
+— 2ab.
+2
+Example 1.
+Determine the square of (m + n) .
+2
+Solution : The square of (m + n)
+= (m)2 +2 xmxn+ (n)2
+2
+= m +2mn+n

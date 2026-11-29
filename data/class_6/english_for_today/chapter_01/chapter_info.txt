@@ -1,0 +1,5 @@
+Class: 6
+Book: English for Today (NCTB 2026, English version)
+Chapter 1: English for Today
+Lessons: 33
+------------------------------------------------------------

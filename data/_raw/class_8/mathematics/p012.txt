@@ -1,0 +1,38 @@
+Patterns
+Activity:
+l. Construct a magic square of order 4 by a different technique.
+2. Try to construct a magic square of order 5 as a group work.
+1.5 Playing with numbers
+7
+1.
+2.
+3.
+Take any two-digit number. Interchange the digits of the number and add to
+the original number. Now divide the sum by 11. The remainder is 0.
+Interchange the digits of any two-digit number. Of the two numbers, subtract
+the smaller one from the larger one and divide the result by 9. The remainder
+is 0.
+Take any three-digit number. Write down the digits in reverse order. Now
+subtract the smaller number from the larger one and divide the result by 99.
+The remainder is again 0.
+1.6 Geometric pattern
+The numbers of the following figures are made of equal line segments. We
+see some figures of this type of numbers are:
+4
+6
+7
+7
+11
+12
+10
+13
+16
+21
+17
+22
+311+1
+511+1
+511+2
+We look at the pattern of the number of line segments required to construct the
+pictures. The number of line segments required to construct the n such numbers
+are shown at the end of each pattern by an algebraic expression.

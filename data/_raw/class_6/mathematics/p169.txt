@@ -1,0 +1,36 @@
+164
+Mathematics
+Hence, median will be the mean of 8 and 10. Here, the total number of
+numbers is IO which is an even number and the total number of numbers
+on the left and the right of 5th and 6th terms are equal.
+The sum of 5th and 6th terms
+Hence, median —
+Median —
+2
+Activity :
+2
+18
+2
+l. Form groups of II from your class. Find the median of the
+marks secured in Bangla in the class test by the members
+of respective groups.
+2. Form groups of 12 and find the median of the data obtained
+from measuring the heights of the members.
+8-5 Mode
+Secured marks in Mathematics of IO students of class VI of a school
+are 85, 80, 95, 90, 95, 87, 95, 90, 95, 100. The numbers, if arranged
+in ascending order are 80, 85, 87, 90, 90, 95, 95, 95, 95, 100.
+Here, 90 repeats twice, 95 repeats 4 times and the rest appears only
+once. Again, 95 appears frequently and repeats maximum 4 times.
+Hence 95 is the mode of the data. Thus, the mode of data under
+consideration will be the number or numbers which repeat frequently
+and appear maximum times. Again, among the numbers 3,6,8,1 and 9
+no number occurs more than once. So, there is no mode here.
+Example 4. The secured marks of 20 students of class VI in English
+of a school are as follows :
+75, 60, 71, 60, 80, 78, 90, 75, 80, 92, 80, 90, 95, 90, 85, 90, 78, 75,
+90, 85. Find the mode of them.
+Solution : The numbers arranged in
+75, 75, 75, 78, 78, 80, 80, 80, 85, 85, 90, 90, 90, 90, 90, 92, 95.
+ascending
+order are 60, 60, 71,

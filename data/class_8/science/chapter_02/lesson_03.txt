@@ -1,0 +1,70 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 2: Growth and Heredity of Living Organism
+Lesson 3: Pro-metaphase, Metaphase, Anaphase and Telophase
+Source PDF pages: 22-23
+------------------------------------------------------------
+
+Pro-metaphase: This phase is very short. In this phase-
+1. The nuclear membrane and nucleolus almost disappear.
+2. At the end of prophase, the spindle apparatus is formed by the accumulation of
+some protein fibres in the cell. The middle area of two poles of the spindle
+apparatus is known as the equator. The fibres of the spindle spread from one
+pole to another. These are known as spindle fibres. In animal cells, in
+addition to formation of spindle apparatus, centriole divides earlier and
+reaches the two poles from where aster fiber radiates. Each part of the spindle
+apparatus is called a spindle unit. The fibres that connect to the centromere of the
+chromosomes are called traction fibres or attraction fibres.
+Pole
+Spindle apparatus
+Chromosome
+Degenerating nucleolus
+Degenerating nuclear
+membrane
+Fig. 2.4: Pro-metaphase
+Centriole
+Chromosme
+Spindle fibre
+Aster
+Animal cell
+Plant cell
+Metaphase : In this step-
+l.
+2.
+All the chromosomes line up at the equator of the spindle apparatus and attach to
+the spindle fibres by their centromeres.
+At this stage the chromosomes are found shortest, quite thick and clear.
+Spindle fiber
+Centromere
+Equatorial region
+Chromosme
+Polar region
+Plant cell
+Fig. 2.5: Metaphase
+Anaphase : In this stage-
+Polar region
+Chromatids
+Equatoial region
+Spindle fibre
+Centromere
+Animal cell
+l.
+2.
+3.
+The centromere of the chromosome now splits so that two independent
+daughter chromosomes, each with its own centromere, are formed.
+The chromatids get separated from each other. At this stage each
+chromatid is called daughter chromosome.
+Then, the contraction of the traction fibres pulls half of the daughter chromosomes
+toward one pole and half toward the other pole. In this time, the chromosomes
+take the shape of English letter V, L, J or I according to the position of centromere.
+Plant cell
+Daughter chromosome
+Disappearing spindle fibre
+Polar region
+Fig. 2.6: Anaphase
+Polar region
+Centriole
+Disappearing Spindle fibre
+Daughter chromosome
+Animal cell

@@ -1,0 +1,42 @@
+22
+2>6+2
+5
+Mathematics
+12
+5
+Formula for Expressing a mixed fraction into a common fraction :
+Integer x Denominator + Numerator
+Mixed fraction =
+Denominator
+1•12 Comparison of fractions
+5 and are two common fractions.
+Here, the product of the numerator of the first fraction and the
+denominator of the second fraction = 5 4 = 20 Again, the product of the
+numerator of the second fraction and the denominator of the first fraction
+As 20 < 21, so, —<— or — >
+Again, L.C.M. of the denominators 7 and 4 of the fractions
+= 7 x 4 = 28
+5 20
+:.The first fraction
+7 - 7x4 - 28
+And the second fraction
+[ as 28 +7=4]
+21
+[ as 28 +4=7]
+28
+20
+21
+The denominators of the fractions
+are same i.e., they are
+and
+28
+28
+equal denominators. But, the numerator 20 of the first fraction is less than
+the numerator 21 of the second fraction.
+20 21
+or, — < — or — >
+28 28
+If the denominators of two fractions are equal, the fraction
+having a greater numerator is greater than the other.
+Again, the numerators of the fractions— and — are 5 and 3 respectively and
+the L.C.M. of 5 and 3 = 3 = 15

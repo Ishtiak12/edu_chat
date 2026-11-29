@@ -1,0 +1,43 @@
+Electric Circuits and Current Electricity
+(b) Alternating Current (AC)
+If the direction of current flow changes repeatedly
+over time, it is called alternating current (AC).
+When the time interval between changes of
+direction is constant, it is referred to as periodic
+alternating flow or simply periodic flow. AC is the
+95
+i
+time
+Fig. 9.3: Alternating current
+standard current flow in most countries worldwide because it is relatively easy
+and affordable to generate and distribute. The source of alternating current is
+typically a generator or dynamo, and it is produced in power-generating stations
+across the country. The rate of directional change in periodic flow, known as
+frequency, varies by country. For example, in Bangladesh, the frequency is fifty
+times per second (50 Hz), while in the United States, it is sixty times per second
+(60 Hz).
+Lesson 4-5 : Resistance
+The electric current is produced by the flow of electrons. When there is a differ-
+ence in the potential between two points of a conductor the free electrons are
+subjected to an electric force and electrons move from the low potential to high
+potential. However, during this journey the electrons come into collision with the
+ions in the metallic conductor. As a result, the movement of electrons is hampered
+and consequently the flow of current is also hampered. The property of creating
+obstacle by conductor is resistance. The property of creating obstacle to the flow
+of current is called resistance.
+Ohm's law: The flow of current through a conductor is determined by the
+difference in the voltage between its two ends. The magnitude of the current also
+depends on the dimensions and composition of the conductor and also its
+temperature. At a specific temperature the current flowing through a conductor
+depends only on the potential difference between its two ends. The resistance of
+a conductor is determined by the ratio of the current flowing through it to the
+potential difference between its two ends at a specific temperature. Additionally,
+in the case of some conductors a relationship exists maintains between the
+current flowing through a fixed size conductor and the potential difference
+between its two ends at a definite temperature. The relation between voltage and
+current for a conductor of definite composition was established by George
+Simon Ohm (1789-1854). This is known as Ohm's law. Conductors that follow
+Ohm's formula are called Ohmic Conductors.
+Ohm's law: At a fixed temperature the current flowing through a particular wire
+or conductor is proportional to the voltage difference between the
+two ends of the conductor.

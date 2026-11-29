@@ -1,0 +1,30 @@
+40
+Information and Communication Technology
+where it's received by a satellite. The satellite then beams the signal back down
+to its destination on the other side of the globe. This process enables the
+worldwide distribution of countless television channels. On May 12, 2018,
+Bangladesh launched its first satellite into space, making it the 57th country
+globally to possess its own satellite.
+Optical Fibre: There was a time when any infor-
+Optical fibre
+Optical fibre; it is possible to send
+unimaginable numbers of information
+through the fine fibre of glass.
+mation was sent anywhere in the world as electric
+signals through wires or as wireless signals. Now,
+a new technology has come up throughout the
+world for sending information and data, and that
+is "optical fibre technology". Actually optical
+fibre is a transparent fibre of glass; it is as thin as
+hair, and data can be transmitted through this in
+the form of light-signals. Laser light is used in the
+light-signals. You will be surprised to know that
+this light cannot be seen with our eyes. It is possi-
+ble to send as much information with an optical
+fibre as can be done with one crore telephone
+lines. So, optical fibre is now used throughout the world as a means of commu-
+nication.
+Activity
+Draw a picture of how information can be sent from one computer to another by using Optical
+fibre, Modem and Computer.
+New Learning: Modem, Satellite, Antenna, Optical Fiber, Laser

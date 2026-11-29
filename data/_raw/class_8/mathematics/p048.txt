@@ -1,0 +1,41 @@
+Measurement
+43
+And the volume ofthe two walls along the breadth = 3.5 x 3 x 0.15 x 2 cubic metres
+Total volume of walls
+= 3.15 cubic metres
+= (3.87 + 3.15) cubic metres
+= 7.02 cubic metres
+Required volume is 7.02 cubic metres.
+Example 15. There are 3 doors and 6 windows in a house. Each of the doors is
+2 metres long and 1.25 metres wide and each of the windows is 1.25 metre long
+and I metres wide. How many planks of 5 metres long and 0.60 metres wide
+are required to make the doors and windows?
+Solution : Areas of 3 doors
+= (2 x 1.25) x 3 sq. metres
+= 7.5 sq. metres
+Areas of 6 windows
+(1.25 x 1) x 6 sq. metres = 7.5 sq. metres
+Area of a plank
+= 0.6) sq. metres = 3 sq. metres
+Required numbers of planks = Total area of doors and windows + area of a plank
+= (7.5 + 7.5) +3
+= 15+3
+Example 16.
+A rectangular iron bar is 8.8 cm long, 6 cm wide and 2.5 cm high. The iron
+bar is kept in a pot measuring 15 cm, 6.5 cm, 4cm and the pot is filled with
+water. Iron is 7.5 times heavier than water.
+A. Find out the volume of the water pot.
+B. Find out the weight of the iron bar.
+C. The iron bar is taken out of the fully filled water pot. What will be
+the height of the water in the pot?
+Solution .
+A. Length of the water pot, I
+Width of the water pot, w
+Height of the water pot, h
+Volume of the water pot
+— 15 cm
+= 6.5 cm
+4 cm
+4 ) cubic cm [V
+— 390 cubic cm
+lxwxh]

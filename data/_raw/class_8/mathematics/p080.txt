@@ -1,0 +1,36 @@
+Algebraic Formulae and Applications
+20. 3x — 5y + 3z and 3x+ 5y —z are two algebraic expressions.
+A. Find out the square of the first expression.
+75
+B. Express the product of the two expressions in the form of difference of
+two squares.
+C. Ifthe second expressionis '0' (zero), prove that 27x3+125y +45xy = z
+3
+Sample Questions
+Multiple Choice Questions:
+l.
+2.
+3.
+4.
+5.
+Which one of the following is the square of (—5-y)?
+A. y2+10y+25 B. y2-10y+25
+C. 25-10y+y
+What is the H.C.F of x —2x—3 and x2+2x-3?
+D. y2-10y-25
+For the algebraic expressions x2— IOX + 21 and (x— 7)(x — 2)
+i) GCD (Greatest Common Divisor) = x — 7
+ii) LCM (Least Common Multiple) = ( x — 7)(x — 3)
+iii) Product = (x— (x— 3) (x — 2)
+Which of the following is correct?
+(a) i and ii (b) i and iii
+(c) ii and iii
+(d) i, ii and iii
+If x + y = 5 and x —y = 3 , then answer to the questions 4 & 5
+What is the value of xy ?
+(a) 10
+What is the value of x2
+(a) 13
+(b) 14
+(c) 15
+(d) 16

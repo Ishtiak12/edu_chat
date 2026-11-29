@@ -1,0 +1,36 @@
+2
+Math
+In the figure-2, some numbers are arranged in a triangular form. The numbers
+are chosen according to a certain rule. The rule is: Put I at the beginning and at
+the end of each row and the other numbers in a row is the sum of two consecutive
+numbers just above it. This rule of arrangement of sum creates another pattern.
+Again, the numbers 1,4,7,10,13, ... exhibit a pattern. If we closely look at the
+numbers, we find a rule. The rule is, begin with 1 and add 3 everytime to get the
+next number. Another example: 2, 4, 8, 16, 32 where each number is double
+the previous number.
+1.2 Patterns of Natural Numbers
+Determining Prime Numbers
+We know that the numbers those are greater than I and have no factor other
+than 1 are prime numbers. With the help of sieve of Eratosthenes we can easily
+check whether a number is prime or not. Let us write down the numbers I
+to 100 in a table. Pick out the lowest prime number 2 and cross out all the multiples
+of 2. Then cross out the multiples of 3, 5 and 7 etc. successively. The uncrossed
+numbers in the list are the prime numbers.
+02 3 X
+11 13 17 19
+X 23 29
+31 37
+41 43 47
+53 59
+61 67
+71 73 79
+83 89
+97
+Determining the Particular number from a list of numbers.
+Example 1. Find the next two consecutivenumbers from the following listof numbers:
+3, 10, 17, 24, 31,
+Solution: Given numbers in the list
+3, 10, 17, 24, 31, ...
+difference
+Note that each time the difference is 7. Hence the next two numbers are 3 1 +7=38
+and 38+7=45.

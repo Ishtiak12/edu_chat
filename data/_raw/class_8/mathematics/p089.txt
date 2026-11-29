@@ -1,0 +1,44 @@
+84
+a
+For example,
+b
+yz
+az
+xyz
+Math
+bx
+xyz
+az — bx
+xyz
+Example 6. Find the difference
+x
+(a)
+4a2bc2
+x
+(b)
+(c)
+9ab2c3
+2
+a — 3y
+x
+Solution : (a)
+4a2bc2
+9ab2c3
+Here, the L.C.M of 4a2bc2 and 9ab2c3 is 36a2b2c3
+x
+4a2bc2
+9ab2c3
+9xbc — 4ya
+36a2b2c3
+x
+(b)
+(x — x2 — Y2
+Here, the L.C.M of and x 2 —y
+x
+2
+x(x + y) — (x + y)(x
+2
+x + xy—x + y
+2
+xy+ y
+is (x

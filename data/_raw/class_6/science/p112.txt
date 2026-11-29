@@ -1,0 +1,33 @@
+Motion
+The distance cavered by an object in unit time is called speed.
+Speed in a particular direction is called velocity.
+107
+Acceleration is the rate of increase in velocity with time or increase in
+velocity per second.
+Retardation is negative acceleration.
+One of the main causes of road accident is the high speed.
+Sample Questions
+Multiple Choice Questions
+l. The rate of change of displacement with time is called
+(a) Speed
+(c) Distance
+(b) Velocity
+(d) Acceleration
+2. What type of motion is shown by the second hand of a clock?
+(a) Translational motion
+(c) Oscillatory motion
+(b) Rotational motion
+(d) Periodic motion
+Answer questions 3 and 4 based on the stimulus below:
+Rimi walked 8 meters straight in one direction from a certain point. Then she
+returned 6 meters in the opposite direction along the same path.
+3. What distance did Rimi cover?
+(a) 2 meters
+(c) 14 meters
+4. What was Rimi's displacement?
+(a) 2 meters
+(c) 8 meters
+(b) IO meters
+(d) 48 meters
+(b) 6 meters
+(d) 14 meters

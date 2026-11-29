@@ -1,0 +1,30 @@
+Chapter Ten
+Congruence and Similarity
+We see objects of different sizes and shapes around us. Some of them are
+exactly identical and some of them are similar in shape but not equal. The math
+textbooks of your class are same in shape, size and weight; they are equal
+or congruent in all respects. Again, the leaves of a tree are similar in shape but
+different in size and we call them similar. In a Photoshop when we ask for
+some copy of an original that may be smaller, equal or larger than the original
+one. If the copy is equal to the original, we say copies are identical. If the copies
+are smaller or larger, they are similar but not identical. In this chapter we shall
+discuss these two important geometrical concepts. We shall confine our discussion
+to congruence and similarty in a plane only.
+At the end of the chapter, the students will be able to
+Identify identical and similar geometrical figures from different shapes
+and sizes;
+Distinguish between congruence and similarity ;
+Prove congruence of triangles ;
+Explain the similarity of triangles as well as that of quadrilaterals;
+Solve mathematical and real life problems using congruence and similarity.
+10•1 Congruence
+The two figures below are of the same size and shape. To be sure about this,we
+can use the method of superposition. In this method make a trace copy of any
+one and place it on the second. If the figures exactly cover each other, then
+we call them congruent. The figures Fl and F2 are congruent and we express
+them as Fl 172
+(ii)
+When are two line segments congruent? In the figure two pairs of line segments
+have been drawn.By the method of superposition place a copy of AB on CD
+and find that CD covers AB, with ConA and D on B. Hence, the line segments
+Class-7, Mathematics, Forma-21

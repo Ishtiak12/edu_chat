@@ -1,0 +1,31 @@
+Mathematics
+A =-11 and B = 3
+Now, it means the value of A is less than B.
+. A<B (Shown)
+c. From(b) we get, A= -11 and B = 3
+Now, using the number line, let us find out (A+B).
++3
+(-11)
+-11
+-10 -9
+85
+Moving 11 steps to the left from 0 point on the number line we
+reach the point (-11). Then moving 3 steps to the right of the point
+(-11), we reach the point (-8). Therefore, the sum of-II and 3 will be
+-8. so, A+B = -8
+-11+(+3) —
+Exercise
+1.
+2.
+Find the difference:
+(a) 35-20
+(d) (-20) -13
+(b) 72-90
+(e) 23 - (-12)
+(c) (-15) - (-18)
+(f) (-32)
+Fill in the blank with >,< or = sign.
+(b) (-21)
+(c) 45 ¯ I) 57 +
+- (-42) (-42) - (-25)
+(d) (-25)

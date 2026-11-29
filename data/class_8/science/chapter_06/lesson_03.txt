@@ -1,0 +1,39 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 6: The Structure of Atoms
+Lesson 3: The Properties and Application of Isotopes  (book: Lesson 7 and 8)
+Source PDF pages: 67-68
+------------------------------------------------------------
+
+Since the number of protons and electrons in different isotopes of an element is
+the same, there is no difference in their electrical and chemical properties. This
+is because the distribution of electrons in the atom is responsible for its electrical
+and chemical properties. However, isotopes can be separated because of the
+differences in their masses.
+Usually, one particular isotope of an element is more abundant because it is more
+stable than the other isotopes. Unstable isotopes release radiation and particles
+due to radioactive decay. These are called radioactive isotopes. The properties of
+radioactive isotopes are used in different fields. Some of the uses of radioactive
+isotopes are described below:
+Medical uses of isotopes: Isotopes are used for diagnosing and treating
+diseases. If there is a defect in a narrow artery, it can be detected by passing a
+radioactive isotope through the blood. In the same way, the affected cells of a
+cancer patient can be located using radioactive isotopes. These isotopes can also
+be used to destroy cancer cells. Another use of radioactive materials is to
+sterilize medical instruments using their radiation.
+Application in agriculture: In agriculture, radiation from isotopes is used to
+control insects. It can be used to determine when, what type and what amount of
+fertilizer is needed for a specific crop.
+Fig. 6.3: The use of isotopes in agriculture
+Food preservation: Radiation from radioactive isotopes can kill germs and
+bacteria. Therefore, radioactive isotopes can be used to make food and fruits free
+from germs.
+The Structure of Atoms
+Gama ray
+Decaying of Bacteria
+Fig. 6.4: Use of rays from radioactive materials for bacteria free food.
+Use of Isotopes in geological research: You have often heard the news that
+fossils have been discovered which are millions of years old. How do scientists
+find out the age of these fossils? This can be determined from the decay of
+isotopes. By studying the ratio of stable to unstable isotopes, scientists can find
+out how old a fossil is.

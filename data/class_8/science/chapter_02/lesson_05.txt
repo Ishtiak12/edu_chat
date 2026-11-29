@@ -1,0 +1,70 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 2: Growth and Heredity of Living Organism
+Lesson 5: Meiosis  (book: Lesson 5 & 6)
+Source PDF pages: 24-26
+------------------------------------------------------------
+
+At the beginning of this chapter we have learnt what Meiosis is. Now the question is:
+why does meiosis occur?
+In mitosis, the mother cell divides and produces two daughter cells with the same
+number of chromosomes as the mother cell. Mitosis is essential for growth and asexual
+reproduction. In case of sexual reproduction two gamete (male & female) cells unite
+together to form a zygote. So, if the number of chromosomes in the gamete cells does
+not reduce to half, then the number of chromosomes will double when the two gametes
+unite. In case of meiosis mother cell divides and produces daughter cells bearing half
+the number of chromosomes of mother cell. The number of chromosomes remain same,
+as the mother cell, in the newly formed zygote resulted from the union of such two
+gamete cells. As a result of cell division by meiosis the number of chromosomes of a
+species remains constant generation after generation. This happens during the
+formation of gametes and at certain stages in the life cycle of lower plants. This stage
+of chromosomes are called haploid (n). When two haploid cells unite, the state of
+chromosomes is called diploid.
+Reproductive mother cell
+Meiosis
+Ovum
+Fertilization
+Meiosis
+Sperm
+zygote
+Diploid
+Haploid O
+Fig. 2.9 : Formation of zygote due to meiosis cell division.
+So, the characteristics of the organism are maintained in each new generation by meiosis.
+Features of Meiosis
+1.
+2.
+3.
+4.
+Meiosis takes place in the reproductive mother cell of diploid organism
+and in the zygote of haploid organisms (lower plants).
+Four haploid daughter cells are produced from a single cell.
+In this process the nucleus divides twice and chromosomes divide once.
+The four daughter cells thus formed contain half the number of chromosomes of
+the mother cells.
+Where does meiosis take place?
+Meiosis takes place in the diploid (2n) reproductive mother cells during formation of
+gametes. Meiosis occurs inside the pollinator and womb of flowering plants and in
+the testes and ovary of higher animals.Meiosis occurs in the zygote of haploid (n)
+organisms.
+Growth and Heredity of Living Organism
+Meiosis Cell Division
+During meiosis cell division, a primordial germ cell is divided into two successive
+phases. The first phase is called meiosis-I, and the second phase is called meiosis-II.
+During the first division, the chromosomes of the daughter cells become half of the
+mother cells. The second division is the same as mitosis. This means that each cell
+produced in the first division divides again to form two daughter cells. As a result, four
+daughter cells (n) are produced from a primordial germ cell (2n).
+Meiosis - I
+First division
+(reduction division)
+Second division
+(equational division)
+Reproductive mother cell (2n)
+(n)
+(n)
+(n)
+(n)
+(n)
+Meiosis - 2
+Fig. 2.10: Concept of meiosis cell division.

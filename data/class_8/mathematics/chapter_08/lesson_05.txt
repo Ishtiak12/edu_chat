@@ -1,0 +1,155 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 8: Quadrilateral
+Lesson 5: Solid  (book: Section 8.5)
+Source PDF pages: 144-148
+------------------------------------------------------------
+
+Book, Box, Brick, Football etc. are solid bodies. Solid bodies
+may be rectangular, square, spherical and also of any other
+form. A solid body has its length, breadth and height.
+O
+Figure- 1
+Math
+The solid of figure I is a rectangular solid. It has six rectangular faces or surfaces
+each of which is a rectangular region. The two mutual opposite faces are equal
+and parallel. So, the area of each pair of opposite faces are equal.
+The solid of figure 2 is a square solid. It has six mutually
+equal square faces or surfaces each of which is a square
+region.
+Figure-2
+Again, two opposite faces are parallel. The square solid is called a cube. The
+intersecting line segments of each of the two faces are called the edges or sides
+of the cube. All the edges or sides ofa cube are equal. So, the area of all faces are
+equal.
+Determination of area of the faces of a solid
+(a) Rectangular solid
+If the length, breadth and height of a
+rectangular solid are a unit, b unit
+and c unit respectively, Then
+according to the figure, area of the
+6
+3
+2
+4
+1
+5
+-b_
+a
+1
+a
+b
+6
+3
+a
+4
+b
+whole face of the solid = {(ab + ab) + (bc + bc) + (ac + ac)} sq. unit
+2(ab + bc + ac) sq. unit
+(b) Cube
+If the side of a cube is a unit, then area of each of the six faces of the
+cube=a x a sq. unit a2 sq. unit.
+Therefore, area of all the faces of the cube = 6a2 sq. unit.
+Example : The length, the breadth and the height of a rectangular solid are
+7.5 cm, 6 cm and 4 cm respectively. Find the area of the entire faces of the solid.
+Solution : We know, if the length, the breadth and the height of a solid are
+a unit, b unit and c unit respectively, then the area of the entire faces of the
+solid = 2(ab + bc + ac) sq. unit.
+Here, a 7.5 cm, b = 6 cm, c = 4.
+Quadrilateral
+. Area of the entire faces of the given solid.
+= 2 (7.5 6+6 x 4 + 7.5 x 4) sq. cm
+2(45 + 24 + 30) sq. cm
+—2 x 99 sq. cm
+= 198 sq. cm
+Exercise 8.1
+l. Which one of the following is true for a parallelogram?
+141
+(a) opposite sides are not parallel (b) if one angle is right angle, it is a rectangle
+(c) opposite sides are unequal (d) the diagonals are equal
+2. Which one of the following is a property of a rhombus?
+(a) the diagonals are equal
+(b) all angles are right angles
+(c) opposite angles are urequal (d) all sides are equal
+3. i. The sum of four angles ofa quadrilateral is four right angles.
+ij If the adjacent sides of a rectangle are equal, it is a square.
+iii All rhombuses are parallelograms.
+In view of the above information, which one of the following is correct?
+(a) i and ii
+(b) i and iii
+(c) ii and iii
+In the quadrilateral PAQC, PA = CQ
+and PA II CQ. Ifthe bisectors of ZA
+and ZC are AB and CD respectively,
+what is the name of the region ABCD?
+(d) i, ii, and iii
+4.
+c
+(a) parallelogram (b) rhombus
+(c) rectangle
+B
+(d) square
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+Math
+The median BO of AABC is produced up
+to D so that BO = OD. Prove that, ABCD
+is a parallelogram.
+Prove that a diagonal of a parallelogram divides it into two congruent
+triangles.
+Prove that, if the opposite sides of a quadrilateral are equal and parallel, it
+is a parallelogram.
+Prove that, if two diagonals of a parallelogram are equal, it is a rectangle.
+Prove that, if two diagonals of a quadrilateral are equal and bisect each other
+at right angles, it is a square.
+Prove that, the quadrilateral formed by joining the mid-points of adjacent
+sides of a rectangle is a rhombus.
+Prove that, the bisectors of any two opposite angles of a parallelogram are
+parallel to each other.
+Prove that, the bisectors of any two adjacent angles of a parallelogram are
+perpendicular to each other.
+In the figure, ABC is an equilateral triangle.
+D,E and F are the mid-points ofAB, BC and
+AC respectively. a) Prove that,
+ZBDF + ZDFE + ZEEB + ZEBD = 4 right angles.
+(b) Prove that, DF II B C and DF = -BC.
+In the parallelogram ABCD, AM and CN are
+both perpendiculars to DB. Prove that
+ANCM is also a parallelogram.
+In the figure, AB=CD and AB II CD.
+(a) Name the two triangles on base AB•
+(b) Prove that, AD and BC are equal and
+parallel to each other.
+(c) Show that, OA =OC and OB=OD.
+D
+D
+Quadrilateral
+16.
+17.
+18.
+19.
+ABCD is a parallelogram. The diagonals AC and BD bisect at O.
+A. Find out the value of ZABC if ZBAD = 700.
+B. If AC = BD, Prove that ABCD is a rectangle.
+C. If AB = AD, Prove that AC and BD bisect at the point '0' at right angle.
+The diagonals AC and BD of the quadrilateral BACD are unequal and the
+sum of any two adjacent angles is two right angles.
+A. Define 'Kite' with figure.
+B. Prove that AB = CD and AD = BC.
+C. If the perpendiculars BP and DQ are drawn from the points B and D on
+AC, prove that BPDQ is a parallelogram.
+The length, the breadth and the height of a rectangular solid are IO
+cm, 8 cm and 5 cm respectively. Find the area of the entire surface
+of the solid.
+If the edge ofa cubic box is 6.5 cm, find the area of the entire
+surface of the box.
+Constructions

@@ -1,0 +1,67 @@
+Mathematics
+31
+To divide a fraction by another fraction, we need to multiply the first
+fraction by the reciprocal of the second fraction.
+3
+5
+Example 3. 3
+-2
+12
+8
+3 41 .19
+5
+Solution : 3
+-2
+8 - 12 • 8
+12
+Activity :
+41
+12
+8
+19
+82
+57
+125
+57
+Find the value of the fractions 5 and I —
+using the sign addition,
+14
+subtraction, multiplication, division and 'of' between them.
+Example 4. A man gave — part of his property to his wife,— part to his son
+and— part to his daughter. The value of rest of his property is Tk. 60,000.
+Determine the value of his total property.
+Solution : The property the man gave to his wife, son and daughter from his
+1
+total property — + — +
+7
+part
+part
+S
+If his total property is 1 part, then the property that remains to him
+8-7
+7
+is (l—
+— ) part or
+part or — part
+8
+8
+According to the question, Value of — part of his property = Tk. 60,000
+1
+Value of total part = Tk. 60000 —
+or Tk. or Tk.
+8
+The value of total property is Tk. 4,80,000.
+1•16 Factors and Multiples of Fraction
+Let us consider two fractions whose quotient is an integer.
+4.2_4 9
+2
+We can say, — is exactly divisible by
+In this case the first fraction is
+9
+known as the multiple of the second fraction and the second fraction is the
+factor of the first. A fraction has an infinite number of factors.
+The denominators of
+are 5, 15, 3 respectively.
+The L.C.M. of 5, 15 and 3 is 15. The reciprocal fraction of the L.C.M. 15 is
+1
+15

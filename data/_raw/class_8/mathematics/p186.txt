@@ -1,0 +1,67 @@
+Information and Data
+181
+parts and their positions are in the middle. Here mid-terms are 6 and 7th terms.
+Therefore, the median will be average of the numbers of 6th and 7th terms. The
+13+15
+average of the numbers of 6 and terms is
+or 14 i.e. the median is 14.
+2
+From the above discussion, we can conclude that if there is n number of data
+and if n is add, the median of the data will be the value of
+th term. But
+2
+if n is even number, the median will be average of the numerical values of
+n
+n
+—th and
+—+1 th terms.
+2
+2
+If the data are arranged either in ascending or descending order, the value
+which divides the data into two equal parts is the median. If there are two data
+in the middle, median is the average of the two data.
+Example 6. Find the median of the following numbers : 23, II, 25, 15, 21,
+12, 17, 18, 22, 27, 29, 30, 16, 19.
+Solution : The numbers if arranged in ascending order will be
+11, 12, 15, 16, 17, 18, 19, 21, 22, 23, 25, 27, 29, 30
+Here the number of data is even, i.e. n = 14
+14
+Value of sum of
+th and
+2
+Median
+14
++1 th terms
+2
+value of sum of 7th and 8 terms
+2
+19+21 40
+Median
+= 20
+2
+2
+Therefore, median is 20.
+Activity : Form 3 groups of 19, 20 and 21 students studying in your class.
+Each group will find the median of their roll numbers.
+Example 7. The frequency distribution table of the marks obtained by 50
+students in Mathematics is given below. Find the median.
+Marks obtained
+Fre uenc
+3
+2
+60
+5
+65
+4
+70
+10
+75
+15
+80
+5
+90
+3
+95
+2
+IOO
+1

@@ -1,0 +1,38 @@
+52
+:. Given expression = x2+ 2xy +
+= (5a - 7b + 9b - 4a)2
+= a2 + + 4172
+Math
+[Substituting the value of x and y ]
+Example 12. Express (x + 6) (x + 4) as the difference of two squares.
+2
+2
+a—b
+Solution : We know, ab —
+2
+2
+2
+x+6—x—4
+2
+2
+2
+2
+u +10
+2
+-12
+2
+2
+2
+Example 13. If x = 4, y = — 8 and z = 5 , what is the value of
+Y) 2 — 20(x z) + 40" z) 2 ?
+Solution : Let, x + y = a and y+ z = b
+Given expression = 25a2— 20ab + 4b2
+= (5a)2-2 x 5a x 2b + (2b)2
+= (5a— 2b)2
+= {5(x+y) —2
+= (5x+ Sy — 2y— 2z)2
+= (5x+ 3y - 2z)2
+[Putting the value of a and b ]
+= (5 x 4 + 3 x (— 8) — 2 x [Putting the value of x, y and z]
+= (20 - 24 - 10)2
+= 196

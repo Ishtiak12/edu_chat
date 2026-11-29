@@ -1,0 +1,67 @@
+8
+We complete the table of patterns with the help of algebraic expressions:
+Math
+Serial Expression
+no.
+1
+2
+3
+4.
+2nd 3rd
+211+1
+3n+l
+411+3
+1st
+3
+4
+0
+7
+5
+7
+3
+11
+7
+10
+8
+15
+Figure
+4th
+9
+13
+15
+19
+Term
+5th
+11
+16
+23
+10th
+21
+31
+99
+43
+100th
+201
+301
+9999
+403
+The above geometric figures are formed with sticks of equal length.
+A. Form the 4th pattern and find out the number of sticks.
+B. Which algebraic expression is followed by the pattern? Present it with
+logic.
+C. Find, how many sticks will be required to form the first 50 pictures of
+the pattern.
+Solution:
+A.
+B.
+According to the stimulus, the pattern is as follow:
+Figure
+In the pattern no. of equal sticks 21
+In the figure l, number of sticks
+In the figure 2, number of sticks
+In the figure 3, number of sticks
+= 5+1
+= 11
+= 10+1
+= 16
+= 15+1

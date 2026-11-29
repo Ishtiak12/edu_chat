@@ -1,0 +1,23 @@
+74
+Multiplication and Division of Algebraic Expressions
+Example 23. Simplify : a — [b — {c — (d — e)} — f]
+Solution : a — [b — {c — (d — e)} — f]
+Example 24. Simplify : 3x — [5 y — {IOz — (5x — IO y + 3z)}].
+Solution : 3x — [5y — {IOz — (5x — 10y + 3z)}]
+= 3x —[5y — {1 Oz —5x + — 3z}]
+= 3x —[5y — {7 z —5x + IOy}]
+=3x-5x+5y+7z
+= -2x+5y+7z
+=5y-2x+7z.
+Example 25. Insert the third and fourth terms of 3X — 4)' — 8z + 5 within
+first bracket by putting (—) sign before the bracket. Then insert the second
+term and the expression inside the first bracket together within second bracket
+by putting (—) sign before it.
+Solution : The third and fourth terms of the expressions 3x — 4 y — 8z + 5
+are 8z and 5 respectively.
+According to the question, 3x — 4 y
+Again, 3x — {4y + (8z — 5)}.
+Activity : Simplify :
+l. x—{2x — (3 y —4x + 2 y)}
+2. — {5x— (4x —3x
+— (8z — 5)

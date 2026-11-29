@@ -1,0 +1,11 @@
+Class: 6
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 3: and Communication Technology
+Lessons: 3
+------------------------------------------------------------
+
+After completing this chapter, we will be able to—
+explain how some devices of ICT can be protected;
+explain safe use of ICT ;
+• describe whether there is any problem if too much time is spent
+in using computer.

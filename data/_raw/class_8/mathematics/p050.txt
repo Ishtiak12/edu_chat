@@ -1,0 +1,47 @@
+Measurement
+45
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+The area ofa rectangle is IO acres and its length is 4 times the breadth. What
+is the length of the rectangle in metres?
+The length of a rectangular house is one and a half time its breadth. If the
+area of the house is 216 sq. metres, what is its perimeter?
+The base of a triangular region is 24 metres and the height is 15 metres
+50 cm. Find its area.
+The length of a rectangle is 48 metres and its breadth is 32 metres 80 cm.
+there is a 3 metres wide road around outside. What is the area of the
+road?
+The length of one side ofa square is 300 metres and around its outside, there
+is a 4 metres roadwide. Find the area of the road.
+The area of a triangular land is 264 sq. metres. Find the height if the base is
+22 metres.
+A reservoir contains 19200 litres of water. Its depth is 2.56 metres and
+its breadth is 2.5 metres. What is its length ?
+Gold is 19.3 times heavier than water. The length of a rectangular gold bar
+is 7.8 cm, the breadth is 6.4 cm and the height is 2.5 cm. What is the weight
+of the gold bar?
+The length of a small box is 15 cm 2.4 mm, the breadth is 7 cm 6.2 mm
+and the height is 5 cm 8 mm. What is the volume of the box in cubic centimetres.
+The length of a rectangular reservoir is 5.5 metres, the breadth is 4 metres
+and the height is 2 metres. If the reservoir is full of water, what is the volume
+of water in litres and its weight in kg?
+The length of a rectangular field is 1.5 times its breadth. An amount of Tk.
+10260 is spent to plant grass at Tk. 1.90 per sq. metres. How much money
+will be spent at Tk. 2.50 per metre to erect a fence around that field?
+An amount of Tk. 7,200 is spent to cover the floor of a room by carpet. An
+amount of Tk. 576 would be saved if the breadth were 3 metres less. What
+is the breadth of the room?
+Around inside a rectangular garden of length 80 metres and breadth 60
+metres, there is a road of breadth 4 metres. How much money will be
+spent to construct that road at Tk. 7.25 per square metre?

@@ -1,0 +1,41 @@
+80
+Algebraic Formulae and Applications
+Example 2. Determine the square of (3x + 4)
+Solution : The square of +
+= (3x)2 +2 x 3x x 4+ (4)2
+= 9X2 -k 24X 16
+Example 3. Determine the square of
+Solution : The square of (2x+3y)
+is (2x + 3y)2
+Example 4. Determine the square of
+105 by applying the formula of square.
+Solution : (105)2
+= (100 + 5) 2
+= (100)2 +2 x + (5)2
+= 10000+1000+25
+= (2x)2 + 2 x 2 xx 3 y + (3 y
+= 11025
+= 4X2 + + 9
+2
+Activity : Determine the square of the expressions with the help of the formula :
+2. 3a+ 5b
+3.
+Formula 2. (a — = a —2ab + b2
+(a — means to multiply (a — b) by (a
+Proof :
+= (a — b)(a — b)
+= a(a — b) — b(a — b)
+= a —ab—ba+b2
+= a2 —ab —ab + 172
+:. (a —b)2 = a2 —2ab +172
+4. 15
+-b).
+5. 103
+Square of the difference of two quantities = square of first quantity — 2 x
+first quantity x second quantity + square of second quantity.
+Observe : The second formula can be obtained by using the first formula.
+We know, (a + b) 2 = a2 + + 172
+{(a + (—b)}2 = a2 + a x (¯b) + [substituting —b instead
+Now (a-b)2
+= a2 —2ab +b2
+of b]

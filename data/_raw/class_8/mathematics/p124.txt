@@ -1,0 +1,32 @@
+Simple Simultaneous Equations
+119
+16. If II is added to the numerator of a fraction, the value of the fraction
+becomes 2. Again, if 2 is subtracted from the denominator of that fraction,
+the value of the fraction becomes l.
+x
+A. Form the system of equation considering the fraction —.
+B. Find out the value of (x, y) by the method of elimination.
+C. Draw the graph and find out the abscissa and the ordinate of the intersect
+point.
+Sample Questions
+Multiple Choice Questions:
+l.
+2.
+3.
+Given that x+y = 5, x—y = 3
+Which one of the following will be the value of (x, y)?
+In which quadrant the point (—3, —5) will be?
+A. First
+B. Second
+C. Third
+The points on the graphs of the equation-
+i. (10, 10)
+ii. (0, 15)
+iii. (10, 20)
+Which one of the following is correct?
+A. i and ii
+B. i and iii
+C. ii and iii
+D. Fourth
+x+2y 30
+D. i, ii and iii

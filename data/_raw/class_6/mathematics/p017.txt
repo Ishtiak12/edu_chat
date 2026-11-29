@@ -1,0 +1,41 @@
+12
+Mathematics
+(b) The digits written by Jawad are : 2, 0, 3, 8, 7 and 4.
+Here,
+Therefore, the greatest number formed by 2, 0, 3, 8, 7 and 4 is
+874320 and the smallest number = 203478.
+Now, the subtraction of the greatest number and the smallest number
+formed 874320-203478 670842
+Again, the sum of the digits of the number 670842 = 6+7+0+8+4+2
+= 27, which is divisible by 9.
+So, the subtraction of the greatest and the smallest number formed is
+divisible by 9 (shown).
+(c) The sum of the digits used in 47502 is 4+7+5+2 = 18; which is
+l.
+2.
+3.
+4.
+5.
+6.
+divisible by 3. So, if 0 is placed in D the number will be divisible by
+3. If 3 is added to the sum of the digits, it becomes 18+3 = 21 which
+is divisible by 3. Therefore, if 3 is put in the number formed
+thereby will be divisible by 3. Similarly, 18+6 24 which is divisible
+by 3. So, if either of 6 or 9 is placed in D, the number formed will
+also be divisible by 3. Therefore, if any of the digits 0, 3, 6, 9 is put
+in D, the number formed will be divisible by 3 in each case.
+Exercise
+Write down the prime numbers between 30 to 70 :
+Determine which of the following pairs are co-prime :
+(a) 27,54 (b) 63, 91
+(c) 189, 210 (d) 52, 97
+Which of the following numbers are divisible by the numbers as
+indicated?
+(a) 545, 6774, 8535 by 3
+(b) 8542, 2184, 5274 by 4
+(c) 2184, 1074, 7832 by6 (d) 5075, 1737, 2193 by 9
+Which digits are to be put in the blanks so that each of the
+following numbers is divisible by 9 ?
+(a) 5 0 4723 (b) 074 (c) 0 41578 (d) 5742
+Determine the smallest number of 5 digits which is divisible by 3.
+Determine the greatest number of 7 digits which is divisible by 6.

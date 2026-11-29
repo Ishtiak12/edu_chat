@@ -1,0 +1,26 @@
+206
+TASK 2
+English Grammar and Composition
+Instruction: Suppose, there is an ICT Club in your school. You want to be a
+member of that club. Now, write an email to the Headmaster of your school
+for the membership.
+address of
+the recipient
+subject
+salutation
+body
+closing
+Example of a formal Email
+To: akramhossain@yahoo.com
+Subject: For the membership of ICT Club
+Dear Sir
+I am a student of class eight of your school. I feel that knowledge
+of ICT is very essential for us. For this reason, I want to be a
+member of our ICT Club. I am attaching here the prescribed form
+for the membership.
+I hope that you would be kind enough to enlist my name as a
+member of our ICT Club.
+Yours sincerely
+Monica Afsana
+Class VIII
+Roll no. 25

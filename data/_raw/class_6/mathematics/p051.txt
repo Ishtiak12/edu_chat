@@ -1,0 +1,39 @@
+46
+Mathematics
+Again, if we want to compare the areas of two squares, comparing by
+differences of area is not justified. Rather, we can make justified
+comparison of the areas of two squares by finding out how many times a
+square is greater or smaller than the other. We can make this comparison
+by dividing the area of a square by that of the other. This comparison
+with division is called ratio.
+2 cm.
+2 cm.
+is the mathematical symbol of ratio.
+3 cm.
+3 cm.
+In the above figures, we see that there are two squares of areas 4 sq. cm and
+4
+9
+9 sq. cm. The ratio of areas of the squares is —
+— 4 : 9 or —
+9
+4
+depending on which comes first. We see that ratio is a fraction.
+Let us observe the following examples :
+(a)
+(b)
+The rectangular region is divided into 7 equal parts, 2 parts are white
+and the remaining 5 parts are black. The ratio of white and black
+parts is 2 : 5 and here 2 and 5 are called antecedent and consequent
+respectively.
+Showkat's weight is 30 kg and that of his father is 60 kg. How many
+times is the weight of Showkats father greater than that of his?
+Ratio of the weights of father and Showkat is
+2
+60 kg
+[Dividing the numerator & denominator by 30]
+30 kg
+1
+Here, the weight of father is twice the weight of Showkat.
+(c) In a class, there are 50 boys and 40 girls
+Here, the ratio of the number of boys and girls is

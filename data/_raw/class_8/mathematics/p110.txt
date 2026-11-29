@@ -1,0 +1,54 @@
+Simple Simultaneous Equations
+Now, we get from (4) and (5)
+— 9 (1—2u) —
+-1
+or, 4u—9+ 18u
+-1
+or, 22u = 9— 1
+8
+4
+22
+11
+c:
+105
+1
+or,
+x
+4
+11
+11
+1
+4
+x
+Putting the value ofu in (5), we get
+4
+v=1-2.
+11
+11-8
+11
+3
+11
+1
+3
+or, —
+11
+11
+3
+1
+11
+Required solution is (x, y) = (
+4
+(2) Method of Elimination
+11
+3
+Applying this method, we can solve the equations by following the steps
+below :
+(a) Multiply both the equations by two such numbers separately so that
+the coefficients of one variable become equal.
+(b) Ifthe coefficients of a variable are of the same or opposite sign, subtract
+or add the equations. The equation after subtraction (or addition) will
+be reduced to an equation of one variable.
+(c) Find the value ofa variable by the methodofsolution to simple equation.
+(d) Put the obtained value of the variable in any one of the given equations
+and find the value of the other variable.
+Forma-14- Mathematics, Class-8

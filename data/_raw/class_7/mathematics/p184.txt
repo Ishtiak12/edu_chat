@@ -1,0 +1,47 @@
+Mathematics
+Sample Questions
+Multiple Choice Questions:
+If in AABC , ZA = 700, ZB = 200, what type of triangle is it?
+1.
+(a) right angled
+(c) acute angled
+(b) isosceles
+(d) equilateral
+Based on the adjacent figure, where in triangle
+ABC, AB AC and AD BC,
+answer questions 2 and 3:
+D
+179
+c
+2.
+3.
+B
+According to the figure
+i. LBAD = LCAD
+ii. AABC is an isosceles triangle
+Which of the following is correct?
+(a) i & ii
+(b) i & iii
+(c) ii & iii
+(d) i, ii & iii
+If LBAC = 800, what is the value of ZABD?
+(b) 450
+(c) 500
+iii. BD = CD
+(d) 600
+Creative Question:
+4. Of the isoscles triangle ABC, AB =AC and D is the mid-point of BC. DE
+and DF are perpendicular on AC and AB respectively.
+(a) Draw two similar right-angled triangles and show one pair of
+corresponding sides.
+(b) Show that, AD BC
+(c) Prove that, DE = DF
+Short Answer Questions:
+5.
+(a) If in triangles AABC and APQR, LA LP, LB LQ and LC
+Can the triangles be congruent? Explain with reason.
+(b) In an equilateral triangle AABC, if AD L BC, show that AABD
+- LR.
+= AACD.
+(c) In triangle AABC, if AB = AC and LBAC = 700. What is the
+measurement of LABC?

@@ -1,0 +1,67 @@
+Class: 6
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 3: and Communication Technology
+Lesson 2: Maintenance of ICT Instruments
+Source PDF pages: 51-53
+------------------------------------------------------------
+
+Those who drive cars need to change engine oil of their cars after some days.
+The car will not only be damaged within a short time but also be dangerous for
+the passengers if the maintenance of the car is not proper. Like cars, other
+instruments also have to be maintained properly; but we are lucky that we do not
+need to take that much care of a computer. Yet you can use your computer for a
+long time if you are a little bit careful about some small issues regarding the use
+of computer.
+Cleaning of the monitor: At
+of
+the
+present, most
+computer monitors are LCD or
+LED monitors and it is better if
+you do not attempt to clean
+them. Its surface is not made of
+glass; so there may be scratches
+if you try to clean them. Not
+only this, the pixels inside the
+monitor may be damaged if
+you rub during cleaning.
+However, you can clean the
+CRT monitor with a soft cotton
+cloth if it becomes dirty. If it
+stills remains dirty, then you
+can put a little glass cleaner on
+the cloth to clean it.
+You need to the clean monitor with a soft cotton cloth
+If the glass cleaner is not available, you can prepare an alternative glass-cleaner
+by mixing one spoon of vinegar with a glass of water.
+You must remember that the computer must be turned off by disconnecting
+electric connection at the time of cleaning any part of a computer.
+Water or Liquid: It is better not to keep water or any type of drinks near a
+computer while using it; because, if the water or any liquid suddenly falls on
+your computer, your computer may be damaged. Water or any other drink is
+conductive; if it enters into the computer, there may be a short-circuit. If such
+type of incident happens, switch off the computer immediately and keep it under
+a fan for a long time so that the water is evaporated.
+Dusts: There is a lot of dust in our country. The fan of a computer draws in air;
+there may be some dust in that air. The computer may become very hot if the
+airflow gets blocked with dusts. So, you should frequently check whether there
+are dusts over that passage. Clean the passage if it is dirty; but never try to open
+a computer for cleaning the inside.
+Cleaning Keyboard: It is good to clean the keyboard often because germs may
+spring up there as it is used with our fingers. Keys can be rubbed with a piece of
+dry soft cotton cloth and the surrounding of each key can be cleaned with a
+cotton bud. After this, you can make it upside down and give a few mild
+jerkings, and the keyboard will be fairly clean.
+You can clean the keyboard by putting some cotton on a stick, or by using
+a cotton bud. Later you need to wipe the keyboard with a soft cotton cloth
+Cleaning Mouse: At present almost all mouses are optical mouses; it functions
+when light is reflected. So if the lens of a mouse becomes dirty, it may not work
+properly. If dusts accumulate in the mouse, detach the mouse from the computer,
+turn it over and clean the dirty spots with a cotton bud and then rub with a soft
+cotton cloth.
+Dust of the mouse may be cleaned either with a stick with cotton or with a cotton bud.
+Activity
+l. Students of the class will check the computers of their lab or any other place and find out
+whether their monitor, keyboard and mouse need cleaning.
+2. They will also check whether the passage of the airflow is blocked due to dust.
+New Learning: Cotton bud, LCD Monitor, Pixel, Short-circuit, Vinegar

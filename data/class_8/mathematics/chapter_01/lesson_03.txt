@@ -1,0 +1,62 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 1: Patterns
+Lesson 3: Expression of a number as the sum of squares of two natural  (book: Section 1.3)
+Source PDF pages: 10-12
+------------------------------------------------------------
+
+numbers.
+There are some numbers which can be expressed as the sum of squares of
+two natural numbers. For example,
+12
+5 = 12 22
+8 ¯ 22 + 22
+12+32
+13 = 22 + 32 etc.
+There are 35 such natural numbers from I to 100 which can be expressed as a
+sum of squares of two natural numbers.
+Again, there are certain natural numbers which can be expressed as a sum of
+squares of two natural numbers in two or more than two ways. For example,
+50 = 12 + 72 = 52 + 52
+65 = 12 + 82 = 42 + 72
+Activity:
+l. Express 130, 170, 185 as the sum of squares of two natural numbers in
+two different ways.
+2. Express 325 as the sum of squares of two natural numbers in three different
+ways.
+(a) Magic square of order 3
+Math
+If we devide a square in three parts along its length and breadth, we get 9
+small squares. In this case, 15 is the magic number. If we arrange the numbers I
+to 9 horizontally, vertically and diagonally and add respectively, the sum will be
+the same that is 15 for the magic square of order 3. There are various ways to
+arrange the numbers. In one such arrangement put 5 in the central grid and place
+the even numbers in the corner grids so that the sum of the numbers of each
+diogonal will be 15. Fill the vacant grids with the remaining odd numbers so that
+the sum of the numbers in each of horizontal and vertical grid is 15. We see that
+the sum of the numbers in each of horizontal, vertical and diagonal grids is 15.
+(b) Magic square of order 4
+If we divide a square in four parts along its length and breadth, we get 16
+samll squares. If we arrange the numbers 1 to 16 horizontally, vertically and
+diagonally and add respectively, the sum will be the same, that is 34. In this case 34
+is the magic number for the magic square of order 4. There are various ways to
+arrange the numbers. In one such arrangement beginning from any corner, place
+the natural numbers horizontally and then vertically. Cross out the numbers
+which are placed diagonally. Fill the vacant grids with the crossed out numbers
+starting from the opposite corner. We see that the sum of the numbers in each
+horizontal, vertical and diagonal grid is 34.
+5
+8
+9 10 11 12
+13 14 15 16
+11 10
+14 15
+4
+1
+5 11 10 8
+9 7 6 12
+14 15 1
+Patterns
+Activity:
+l. Construct a magic square of order 4 by a different technique.
+2. Try to construct a magic square of order 5 as a group work.

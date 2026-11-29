@@ -1,0 +1,51 @@
+Mathematics
+Exercise 1.1
+Determine the square root of each by prime factorization:
+l.
+2.
+3.
+4.
+5.
+6.
+(a) 169
+(b) 529
+(c) 1521
+Determine the square root of each by division method:
+(a) 225
+(b) 961
+(c) 3969
+9
+(d) 11025
+(d) 10404
+What is the least number which is to be multiplied with the following
+numbers to get a perfect square number ?
+(a) 147
+(b) 384
+(c) 1470
+(d) 23805
+What is the least number which is to be divided by the following number
+so that the quotient would be a perfect square ?
+(a) 972
+(b) 4056
+(c) 21952
+What is the least number which is to be subtracted from 4639 so that
+the difference is a perfect square ?
+What is the least number to be added to 5605 so that the total sum is a
+perfect square ?
+1.4 Finding the square root of a decimal fraction
+The way in which the square root of the perfect square number or whole
+number is determined by long division, the square root of the decimal
+fraction is also determined in the same way. There are two parts of a decimal
+fraction. The part on the left side of decimal point is the whole or integral part
+and the part on the right side of decimal point is called decimal part.
+Rules for finding a square root
+In the whole number part, starting from the unit digit, a horizontal bar is
+placed over every pair of digits moving to the left.
+In the decimal part, horizontal bar is to be drawn over the digits in pairs
+from the right side of decimal point. If one digit remains at the end, a zero
+Class-7,
+is added after it, and the bar is placed over two digits.
+In the standard process of finding the square root, a decimal point must be
+placed in the square root result just before bringing down the first pair of
+digits after the decimal point.
+Mathematics, Forma-2

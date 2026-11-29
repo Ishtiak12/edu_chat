@@ -1,0 +1,31 @@
+Chapter Five
+Simple Equations
+In the fourth chapter, we learned about algebraic symbols and
+variables. We also learned how to make algebraic expressions using
+these symbols and variables. In this chapter, we shall learn how to
+form equations by using algebraic expressions. Equations play an
+important role in solving mathematical problems. For the students,
+gaining knowledge about forming and solving equations is essential
+for solving real life problems. In this chapter, topics related to
+equations have been presented.
+At the end of this chapter, students will be able to—
+explain what equation is.
+explain and solve the simple equations.
+form and solve equations based on real life problems.
+Equation
+A shopkeeper puts a weight of 5 kg on the
+left scale-pan of a balance scale and some
+potatoes on the right scale-pan. Have the
+weights on the two scale-pans become
+equal ?
+Now the shopkeeper puts a weight of 1 kg
+with the potatoes on the right scale-pan.
+Then the weights of the things on two
+scale-pans have become equal. If the
+unknown weight of potatoes is supposed to
+be x kg, the total weight of the things
+together with the weight of weighing metal
+on the right scale-pan will be (x+l) kg.
+Therefore, we can write, x+l = 5. This is an
+equation.
+I kg

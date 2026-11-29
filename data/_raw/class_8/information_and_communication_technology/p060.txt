@@ -1,0 +1,17 @@
+Use of Spreadsheet
+Microsoft Excel Window
+When Microsoft Excel programme is opened this is what we see:
+1.1.
+Title Bar
+Bookl - Microsoft Excel
+55
+The title of the workbook is written on the
+called 'title bar.'
+Office Button
+top of the Excel Window. This is
+The button at the left corner on the top of Excel Window is called the
+office button. New Excel workbook, and previous workbook can be opened,
+and workbooks can be preserved by clicking the button.
+Quick Access Toolbar
+The position of quick access toolbar is next to office button. The buttons used
+most are found here.

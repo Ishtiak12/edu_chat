@@ -1,0 +1,45 @@
+52
+Mathematics
+Such as, the mixed ratio of simple ratios 2 : 3 and 5 : 7 is
+= 10:21.
+Example 3. Determine the compound ratio of the given simple ratios 5 : 7, 4 : 9,
+Solution : The product of the antecedents of the given three ratios is
+and the product of the subsequents is 7 x 9 x 2 = 126
+Required compound ratio is 60 : 126 or IO : 21.
+Activity :
+(1)
+(2)
+(3)
+(4)
+(5)
+Express as the inverse ratio of the simple ratio 4 : 9
+Determine the antecedents and consequents of the following ratios
+(c) 19 : 21.
+Which one of the following is unit ratio ?
+(c) 11 :
+11
+Divide the followings into the ratio of less inequality and the ratio of
+greater inequality :
+(a) 13 : 19 (b) 7 : 12
+(c) 25 : 13
+(d) 27 : 7
+Determine the mixed ratio of the following ratios 2 : 3 and 3 : 4.
+Example 4. The sum of two numbers is 360. If the ratio of the numbers is
+4 : 5, find the two numbers.
+Solution : The ratio of numbers is 4 : 5.
+The sum of antecedent and subsequent is 4 + 5 = 9.
+The first number =
+The second number
+4
+of 360.
+9
+40
+4
+Mx — = 160.
+5
+5
+of 360.
+9
+40
+5
+= 200.

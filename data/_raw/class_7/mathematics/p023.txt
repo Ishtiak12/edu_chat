@@ -1,0 +1,60 @@
+18
+8.
+9.
+IO.
+II.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+Rational and Irrational Numbers
+the square root upto two decimal places:
+Determine
+Determine
+1
+(a)
+64
+Determine
+6
+(a)
+7
+(b) 23-24
+(c) 0-036
+the square root of the following fractions:
+49
+121
+97
+241
+(d) 32
+324
+the square root upto three decimal places:
+5
+6
+9
+13
+At least how many soldiers is to be removed or is to be added with
+56728 soldiers so that the soldiers can be arranged in the form ofa square?
+2704 students of a school are arranged in a square for display. Find the
+number of students in each row.
+Each member of a cooperative society subscribes 20 times the number
+of the members in Takas. The total amount raised being Tk. 20480, find
+the number of members of the society.
+In a garden 36 trees were left excess while planting 1800 trees in square.
+Find out the number of trees in each row.
+What is the least perfect square number which is divisible by 9, 15 and 25 ?
+Labours were employed to reap paddy from a paddy field. The daily
+wage of each labour is IO times of their numbers. If the total daily wage
+is Tk. 6250, find the number of the labours.
+Find two such least consective numbers so that the difference of squares
+of them is a perfect square number.
+A troops can be arranged in 6,7 and 8 rows, but not in a square formation.
+(a) Find out factors of 8.
+(b) What is the least number by which the number in troops is to
+multiplied so that the troops can be arranged in a square form?
+(c) At least how many troops should have to join to arrange troops
+obtained in a square form ?
+be
+so

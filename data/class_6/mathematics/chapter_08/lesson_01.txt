@@ -1,0 +1,800 @@
+Class: 6
+Book: Mathematics (NCTB 2026, English version)
+Chapter 8: The world we live in is full of information and data. Therefore, the present time
+Lesson 1: The world we live in is full of information and data. Therefore, the present time
+Source PDF pages: 163-182
+------------------------------------------------------------
+
+is called the age of information technology. Knowing how to use information
+and how to make decisions from information and data is important and essential
+for every human being living in the age of information technology. Considering
+these aspects, this chapter discusses various methods used to organize
+information, data and to make important decisions from them. At the same time,
+how to use information and data in real life situation. A proper understanding
+of the topics discussed in this chapter will make it easier to solve many
+practical problems.
+At the end of the chapter, the students will be able to—
+determine the mean, median and mode of unarranged data
+without classification.
+draw line diagram.
+describe the drawn line diagram.
+In this world of information, we often come across various types of
+information and witness its wide application. Teachers maintain
+attendance of the students everyday. They also maintain the records of the
+students' results at the end of each examination and based on which
+identify the weaknesses of the students and take necessary steps to remove
+those weaknesses. Besides, we get various types of information of
+weather, sports, market price etc. through mass media like newspaper,
+radio, television etc.
+In a school, the marks of IO students of class VI who have got more than 60
+marks and IO students who have got less than 60 marks in Math. are placed
+in the table below :
+Obtained
+number
+80
+75
+70
+Number of
+students
+1
+2
+4
+3
+Obtained
+number
+50
+45
+40
+35
+159
+Number of
+Students
+2
+3
+3
+2
+Table of students getting more than 60 marks Table of students getting less than 60 marks
+From these comparative tables, by analysing the reasons of getting lower
+marks necessary measures can be adopted. Hence, the students should
+have a clear idea how to collect and use the number based information.
+The numbers, highest and lowest which have been placed in the
+table, are the number based information.
+Each of the number based information placed in the table above
+is a statistics i.e. the marks 90, 80, 75, 70 obtained by the students are
+statistics.
+Similarly, the obtained marks 50, 45, 40, 35 also form another statistics.
+Data: In statistics, the numerical information such as the obtained higher
+marks is considered as data of statistics. These are the data of statistics.
+Similarly, the information of the lowest marks is also data of statistics. The
+numbers used in expressing and presenting the information of statistics are
+data of statistics. But only one number expressing the data is not statistics.
+For example, age of Roni is 45 years is not statistics.
+82 Organized and unorganized data
+Let us suppose that the weights of 20 students of some school in kgs
+are as follows : 50, 40, 45, 47, 50, 42, 44, 40, 50, 55, 44, 55, 50, 45,
+40, 45, 47, 52, 55, 56. Here, the numbers presented are unorganized.
+These data are called unorganized data. It is very difficult to draw a
+need based conclusion from such unorganized data. But if the data
+are arranged in ascending or descending order necessary
+conclusion can be drawn very easily. The collected data, if arranged
+in ascending order, will be 40, 40, 40, 42, 44, 44, 45, 45, 45, 47, 47,
+50, 50, 50, 50, 52, 55, 55, 55, 56. Such arranged data are called
+organized data.
+Example 1. Statistics of the tallest IO students in centimetres studying
+in class VI are 125, 135, 130, 138, 137, 142, 145, 152, 150, 140.
+(a) Organize the data described above
+(b) Put the described data in tabular form
+Solution : (a) The data organized in ascending order will be 125,
+130, 135, 137, 138, 140, 142, 145, 150, 152.
+(b) Table
+Serial number of
+Students
+1
+2
+3
+4
+5
+Activity :
+Height in
+cm.
+125
+130
+135
+137
+138
+Serial number of
+Students
+6
+7
+8
+9
+10
+Height in
+cm.
+140
+142
+145
+150
+152
+1.
+2.
+Form 2/3 groups consisting of 20 students studying in your class
+and collect their secured marks in mathematics and organize
+them.
+Put the organized data in tabular form.
+Example 2. The bowling statistics of 5 bowlers of a cricket team
+are shown below in tabular form.
+Sl. No.
+2
+3
+4
+5
+Name
+Over Maiden over Run iven Wicket taken
+5
+Shahadat Hossain
+Mustafizur Rahman 5
+Taskin Ahmed
+Towhid Hridoy
+Nahid Rana
+4
+3
+5
+2
+1
+0
+3
+35
+32
+40
+35
+30
+2
+3
+1
+0
+1
+Activity :
+1.
+2.
+Put the following information of two score boards of a cricket
+game in tabular form
+(a) The name of 5 bowlers, overs, maiden overs, run given, wicket
+taken
+(b) The name of 5 batsmen, run, ball faced, duration of batting.
+Collect the number based information of heights, weights
+and secured marks in mathematics of any 10 students of your
+class and organize them and put the organized data in tabular
+form.
+8-3 Mean
+The requirement of rice of a family in a year is 420 kgs. The
+requirement is not the same for all the months. The requirement
+varies from month to month. To know the exact requirements for all
+the months, it is kept in writing which is cumbersome. To avoid
+this, we want to know the average requirement of rice and ask
+how much rice is required on an average in a month. The answer is
+very simple, (420 + 12 = 35) and we can say the average requirement
+of rice in a month is 35 kgs. Here, the average requirement of rice is
+determined by dividing the quantity of rice by the number of months.
+Thus average is widely used in our day to day life. For example, the
+students of your class do not come to school everyday. The attendance
+increases on some days and decreases on some other days. That is
+why, we want to know the average attendance of the students. In answer
+we say, on average 80 students remain present.
+Mean : Mean is obtained from the sum of the collected data
+divided by the number of data i.e.
+The sum of the data
+Mean —
+The number of data
+Example 3. Out of 25, the marks secured by 10 contestants in a
+competitive examination in Mathematics are 20, 16, 24, 16, 16, 20, 15,
+12, 16, 15. Find the mean of the numbers secured by the contestants.
+Solution : Mean of secured marks
+20+16 + 24 +16+16 + +16+15
+10
+Required mean of secured marks is 17.
+170
+or 17
+10
+We use the mean of different statistics in many ways. For example, Risha,
+in 5 conseciltlve days, reads 3 hours, 4 hours, 5 hours, 2 hours and 6 hours.
+If she is asked by Shetu how long she reads in a day, in reply which
+time of what day will she say ? That is why, it will be justified to
+3+4+5+2 +6
+say that on an average she reads
+hours or 4 hours in
+5
+each of the 5 days. The average which we use, is arithmetic mean. That is
+why, the arithmetic mean of Risha's reading time is
+5
+20
+hours = 4 hours. Hence, arithmetic mean of reading time is 4 hours.
+hours =
+5
+Activity :
+15 books have been purchased at Tk. 1500 for your class from the
+1.
+book fair of 21 st Feb. What is the average price of each book ?
+2. Measure the height (in cm.) of IO students of your class and
+find the average height.
+8-4 Median
+Sometimes, decisions made based on the mathematical average (mean) of
+collected data do not match reality. For example, the marks secured by 5
+students are 40, 40, 50, 90, 100. The mean of these marks is 64. But these
+marks do not truly reflect the actual performance of most students. In such
+cases, median is used. Median is the value of the middle of the collected
+data. The median of the given data is 50. If the given data is arranged in
+order (in ascending or descending), the value which divides the data in two
+equal parts is called Median.
+Such as, what is the median of the numbers 10, 9, 12, 6, 15, 7, 8, 14, 13?
+If the number is arranged in order' we
+It is observed that there are in total 9 numbers here and their median
+is IO which is the 5th term in the ascending order.
+9+1
+Hence, median
+th or 5th term.
+2
+number of numbers + I
+Median —
+if the number of data is odd.
+2
+Hence, the term of the middle of arranged order will be median if
+the data is of an odd number.
+Now, what will be the median if the number of data is even? Let us
+observe the following example :
+The numbers 6,4,7,8,5,12,10,11,14,15, if arranged in order to find
+the median, will be 4 5 6 7 8 If the numbers are
+divided in two equal parts, we get,
+In this case, there are 5 numbers in each part. So, what is median ?
+We divide the numbers into two parts for finding the median in the
+following way :
+Hence, median will be the mean of 8 and 10. Here, the total number of
+numbers is IO which is an even number and the total number of numbers
+on the left and the right of 5th and 6th terms are equal.
+The sum of 5th and 6th terms
+Hence, median —
+Median —
+2
+Activity :
+2
+18
+2
+l. Form groups of II from your class. Find the median of the
+marks secured in Bangla in the class test by the members
+of respective groups.
+2. Form groups of 12 and find the median of the data obtained
+from measuring the heights of the members.
+8-5 Mode
+Secured marks in Mathematics of IO students of class VI of a school
+are 85, 80, 95, 90, 95, 87, 95, 90, 95, 100. The numbers, if arranged
+in ascending order are 80, 85, 87, 90, 90, 95, 95, 95, 95, 100.
+Here, 90 repeats twice, 95 repeats 4 times and the rest appears only
+once. Again, 95 appears frequently and repeats maximum 4 times.
+Hence 95 is the mode of the data. Thus, the mode of data under
+consideration will be the number or numbers which repeat frequently
+and appear maximum times. Again, among the numbers 3,6,8,1 and 9
+no number occurs more than once. So, there is no mode here.
+Example 4. The secured marks of 20 students of class VI in English
+of a school are as follows :
+75, 60, 71, 60, 80, 78, 90, 75, 80, 92, 80, 90, 95, 90, 85, 90, 78, 75,
+90, 85. Find the mode of them.
+Solution : The numbers arranged in
+75, 75, 75, 78, 78, 80, 80, 80, 85, 85, 90, 90, 90, 90, 90, 92, 95.
+ascending
+order are 60, 60, 71,
+Here, the frequency of repetitions of the numbers 60 is three times, 75
+three times, 78 two times, 80 three times, 85 two times, 90 five
+times, and appearance of the rest is one time. 90 repeats the maximum
+number of times. Hence, the mode of the number is 90.
+Activity :
+Measure the heights in centimetre of all the students of your class
+and arrange them in order and then find the mode.
+Line Diagram
+The importance and use of information and data in day to day
+life has been already discussed. To put the data in tabular form
+has also been discussed. Now, the line diagram of the data will be
+focused for discussion. Line diagrams are widely used to represent data. If
+the data are presented by graph, they become attractive and easy
+to understand. Such as, the runs secured in every over of a cricket
+game are presented in bar diagram for easy observation. Thus, the
+data are presented through different kinds of graphs. Here, only the
+line diagram will be placed for discussion.
+Example 5. The heights (in centimetres) of 6 students reading in class
+VI ofa school are 140, 145, 150, 160, 150, 165. Draw a line diagram
+of these data.
+Solution : Two mutually perpendicular lines are drawn in a graph
+paper. We know that the horizontal line is x-axis and the line
+perpendicular to x-axis is y-axis. They intersect at the point 0. The
+line diagram has been drawn where two units of graph paper along
+x-axis represent student and one unit of graph paper along y-axis
+represents the heights of the students. The heights along y-axis
+have started from 140. The broken line along y-axis represents the
+omitted heights from 0 to 140.
+Height
+155
+150
+145
+140
+x
+0
+2
+4
+6
+8
+10
+12 Student
+Graph
+Example 6. Tandra Chakma has been hospitalised. The following
+line diagram has shown the temperature of one day at an interval
+of 3 hours. What do we understand from the line diagram ?
+1040
+103
+102
+101
+100
+99 0
+98
+x
+ooo 12.00 3.00
+6.00
+9.00
+12.00 Time
+Graph
+Solution : In the graph paper, x-axis represents the time interval
+and y-axis represents the temperature. Five units of graph paper
+along x-axis have been taken to represent the time at an interval
+of 3 hours from 12 at noon to 12 at night and each unit of graph
+paper along y-axis has been taken to represent the temperature.
+The temperature as per time interval has been indicated in the
+graph paper by a dot. The data have been joined by line
+segments, to complete the line diagram. The normal temperature of
+human body is considered to be about 980 F. That is why the
+temperature below 980 along y-axis has been kept omitted.
+It is understood from the line diagram of the temperature that
+the temperature is maximum 1020 F at 3 pm. The temperatures
+remain the same at 9 pm and 12 at night which is 1000F.
+Example 7 : The data of runs of Bangladesh Cricket team in a match
+for each over are given in the following table:
+Over
+1st 2nd 3rd 4th 5th 6th 7th 8th 9th 10th
+Run 8
+10 6
+o
+8
+6
+4
+12
+5
+7
+a. Determine the difference between the highest and the lowest
+runs for each over.
+b. Determine the mean runs by arranging them per over in order
+of their values.
+c. Draw a line diagram of the given data.
+Solution :
+a. The highest run: 12
+and the lowest run: 0
+The difference between the highest and lowest run (12-0)
+b. Arranging the runs per over in ascending order,we get
+o, 4, 5, 6, 6, 7, 8, 8, 10, 12
+The sum of the runs 0+4+5+6+6+7+8+8+10+12
+= 12
+167
+Mean run per over
+= 66 runs
+Total run
+Total over
+= 6.6
+(c) In the graph paper, two mutually perpendicular straight lines are
+drawn. We know, the horizontal line represents x-axis and the line
+perpendicular to x-axis is y-axis. They intersect at the point 0. The
+line diagram has been drawn where five units along the x-axis
+represent overs in a cricket match and two units along the y-axis
+represent runs scored.
+14
+13
+12
+11
+O
+Activity :
+I st 2nd 3rd 4th 5th 6th 7th
+Graph
+8th 9th 10th
+Over
+Make a problem similar to example 7 and solve it.
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+Exercise 8
+What are data and information? Present with examples.
+The weight of Kalam is 50 kg. The average weight of students of
+class VI is 50 kg. Which one of these two information is statistics ?
+Explain.
+The secured marks in Mathematics of 20 students of your class
+are : 30, 40, 35, 50, 60, 70, 65, 75, 60, 70, 60, 30, 40, 80, 75, 90, 100,
+95, 90, 85.
+(a) Are these organized data ?
+(b) If the data are unorganized, organize it.
+(c) Arrange the data in ascending and descending orders.
+(d) Find the arithmetic mean.
+Measure and present the weights of 15 students of your class
+and find the mean.
+Find the median of the following data
+9, 12, 10, 6, 15, 8, 7, 14, 13.
+Find the median of the following data :
+1400, 2500, 1500, 700, 600, 900, 1050, 1100, 800, 1200.
+Find the median of the data 9, 16, 14, 22, 17, 20, 11, 7, 19, 12, 21.
+Find the median of the numbers 5, 7, 12, 10, 9, 19, 13, 15, 16,
+24, 21, 23, 25, 11, 14, 20.
+The numerical values of some data are 4 5 6 7 8 9 1 1, 12. Find their mode.
+IO.
+Find the mode of the data of the numerical values 3, 4, 6, 7, 8, 9, 10, 11.
+Followings are the weekly savings (in taka) of 38 labours :
+155, 165, 173, 143, 168, 146, 156, 162, 158, 148, 159, 147, 150,
+136, 132, 156, 140, 155, 145, 135, 151, 141, 169, 140, 125, 122,
+140, 137, 145, 150, 164, 142, 156, 152, 146, 148, 157 and167.
+(a) Arrange the data in order, put them in tabular form and
+find the mean.
+(b) Find the median and mode.
+Sample Question
+Multiple Choice Question
+l.
+2.
+Which one of the numbers 8, 9, IO, 12, 14, 16 is the median?
+(b) 11
+(c) 16
+(d) 14
+Which one of the numbers 8, 12, 11, 12, 14, 18 is the mode?
+(b) 11
+(c) 12
+(d) 18
+Answer questions 3-4 using the following information.
+The obtained results of 6 students out of 20 marks: 8, 16,20.
+3.
+4.
+What is the median?
+(c) 16
+(b) 15
+(d) 30
+What is the mean?
+(a) 13.6
+(c) 16
+(d) 16.8
+5. The actual information of the data is
+(i) the highest number is 16
+(ii) the difference between the highest and the lowest number
+is 12
+(iii) the lowest number scored in the examination is 40%
+Which one is correct?
+(a) i and ii
+(b) i and iii
+(c) ii and iii
+(d) i, ii and iii
+Creative Question
+A student was asked to write IO numbers between 20 and 40, and the
+numbers written are:
+35, 28, 36, 25, 20, 38, 31, 36, 26, 34
+(a) Find the mean of the given data.
+(b) Determine the median and mode of the data.
+(c) Draw a bar chart of the data and write a description of the chart
+based on the drawing.
+Short Answer Question
+1.
+2.
+3.
+4.
+In the annual exam of class six at a school, 10 students scored the
+following marks in Mathematics: 76, 82, 65, 88, 56, 49, 80, 75, 68,
+82. Find the average of the marks.
+Find the median of the following data: 12, IO, 9, 14, 7, II, 8, 13, 6, 8
+Find the mode of the following data: 10, 7, 13, 8, 9, 11, 8, 14, 12, 8, IO
+The heights (in cm) of 6 students of class six are: 145, 140, 155, 150,
+165, 160. Draw a bar graph for this data.
+Answer
+Exercise 1.1
+1 to 3. Do yourself 4. 999999999 ; 100000000
+5.(a) 9854321;
+1234589 (b) 9875430 ; 3045789 6. Fifty five thousand four
+hundred thirty seven.
+Exercise 1.2
+1. 31, 37, 41, 43, 47, 53, 59, 61, 67.
+2. (d) 3. (a) 6774, 8535 (b) 2184 (c) 2184, 1074 (d) 1737
+4. (a) 6 (b) 5 (c) 2 (d) O, 9 5. 10002
+6. 9999996
+7. divisible by 4 and 5
+Exercise 1.3
+1. (a) 12 (b) 15 (c) 1 2. (a) 15 (b) 11
+3. (a) 150 (b) 792 (c) 864
+4. (a) 480 (b) 3185 (c) 7920
+5. 12 6. 12 7.77 8. 3595
+9. 96 cm, iron-sheet 7 pieces, copper-sheet IO pieces.
+10. 1260
+12. 480 km 13. 260
+11. 99370
+Exercise 1.4
+(a) equivalent (b) not equivalent (c) equivalent
+1.
+2.
+4.
+16 28
+40 ' 40
+17 31
+24' 36
+763
+(a)
+8'7'4
+17
+9
+40
+53
+60
+5
+12
+(c) 20
+(d) 190 m
+26
+23
+(d) 8 kg2 gm
+25
+408 345 335
+16 7 50 6
+600' 600' 600
+21' 9' 63' 7
+65
+72
+51 17 23 67
+13
+6
+65' 25' 40' 130
+16
+7
+1
+13
+44
+(c) 10
+54 cm 6. (a)
+7. (a) 14
+30
+39
+3
+14. 1
+1. (a) 4 (b) 15
+17
+8.60
+quintals
+100
+Exercise 1.5
+117
+64
+34
+592
+2
+5
+1
+173
+29
+9. 8 m 10.195 — cm
+100
+IO
+4
+7
+3. (a) 3 (b) 13
+8
+9
+7
+20
+(b) 60
+7. 34
+3
+5. (a) 15
+6
+5
+60
+4
+2
+35
+portion
+(c) 14
+6.
+324
+5
+41
+2
+• 8. 1- kg 10.
+11.2- 12.1 13.1
+3
+54
+4
+Exercise 1.6
+1
+2
+1
+15.7
+2
+(a) 4-183 (b) 116.616 2. (a) 92-125 (b) 1-4742
+1.
+(c) 875-013
+3. (a) 0-654 (b) 0-001188 (c) 75-4 (d) 0-000000105 4. (a) 0-39
+(b) 7900 (c) 13-44 5. 14 6. Tk. 21-75 7. 28-55 8. 21-59 cm
+9. 7 hour 10.11
+11.20m 12. Tk. 14, 40, 000.00
+1.
+2.
+4.
+5.
+6.
+9.
+Exercise 2.1
+(a) 5 : 7, (b) 110 : 141, (c) 2 : 1, (d) 70 : 23, (e) 5 : 1
+(a) 3 : 4, (b) 5 : 7, (c) 5 : 4, (d) 5 •.2 3. (a) 12, (b) 30, (c) 9, (d) 7
+breadth of hall room (m) 10
+40
+160
+20
+80
+length of hall room (m) 2 5
+50
+100 200
+400
+12 : 18 ; 6 : 9 ; 2 : 3 are equivalent fractions
+6 : 18 ; 2 : 6 ; 1 : 3 are equivalent fractions
+15 : IO ; 3 : 2 ; 12 : 8 are equivalent fractions
+(a) : 3, (b) 3 : 1, 7. 16 : 9, 8. (c)
+Tk. 250 and Tk. 300 ; Again, Tk. 200 and Tk. 350
+12. The amount is of gold is 15 gm,
+11. Tk. 60
+IO. 12 years,
+and the amount of alloy is 5 gm 13. 7— km 14. TIC 30000 and
+I • I unit ratio
+Exercise 2.2
+1. (a) 75%, (b) 46-0/0, (c) 80%, (d) 224%, (e) 25%, (f) 65%, (g) 250%,
+9
+1
+3
+and 045, (b)
+, 0-125, (c)
+0-375
+20
+8
+8
+9
+1
+1
+9
+(b) 20
+(c) — kg., (d) 80 cm.
+0-1125
+4'
+80
+4
+25
+62-0/0, 5. 300 persons, 6. 66-0/0, 3 : 2, 7. 30%,
+4. (a) 25%, (b)
+8. 10%, 9. 190 persons, 10. Tk. 200
+Exercise 2.3
+1. Tk. 600 2. 30 day 3. Tk. 12000 4. 200 kg
+5. 22— day
+6. 36 persons 7. 9 days 8. 140 persons
+9. 20 days 10.
+60 km, 5 km /hour 11. IO days
+12. 12 hours 13. 7 days
+14. 14 days
+Exercise 3.1
+Do yourself
+Exercise 3.2
+3. (a) 102, (b) O, (c) 27, (d) 50 4. (a) 4, (b) -38
+Exercise 3.3
+15, (b) -18, (c) 3, (d) -33, (e) 35, (0 8
+10, (b) 10, (c) -105, (d) 92
+1.
+2.
+3.
+4.
+(a)
+(a)
+(a)
+(b)
+8,
+Exercise 4.1
+1. (i) 9 times of x
+(ii) addition of 3 with 5 times of x
+(iii) addition of 4 times of b with 3 times of a
+(iv) product of 3 times of a, 4 times of b and c
+(v) Half of the sum of 4 times of x and 5 times of y
+175
+(vi) One- fourth of the difference of 3 times of y times of 7
+times of x
+(vii) Subtraction of 2 divided by 5 from the sum of the quotients
+obtained by diving x by 3 and y by 2.
+(viii) Addition of 7 times z with the difference obtained by
+subtracting 5 times of y from twice of x .
+(ix) Two- third of the sum of x, y and z .
+(x) One-seventh of the subtraction of the product of b and x
+from the product of a and c
+(iii) 3x + 2 y, where the first number
+2. (i) 4x+5y (ii) 2a —b
+a—b
+is x and another is y (iv) 4x—3y (v)
+(vi) —+5
+253
+(vii) — +—+— (viii) _ +3 (ix) pq + r
+(x) xy—7
+3. Three times ; 2x, 3y +4x and 5x x 8y 4. (i) I (ii) 2
+(iv) 3 (v) 3
+(iii)7 (iv) 2 and 5 (v) 2 and 8
+5. (a) (i) 6 (ii) 1
+1
+(vi) 14 and —4 (vii) —
+2
+(b) (i) a (ii) a (iii) a (iv) py
+(iii) 3
+6. (i) Price of 3 books (ii) Price of 7 pens
+(iii) Price of 1 pen
+and 9 books together
+(iv) Price of 5 pens and 8 books together (v) Price of 6 books and
+3 pens together.
+7. (a) (i) Tk. (5x + 6y) (ii) Tk. (8y + 3z) (iii) Tk. lox + + 2z
+(b) (i) Tk.5x (ii) Tk.3x
+(ii) (a)
+(iii) (c)
+l. (i) (ii) a 9
+2. (i) 17 (ii) 28
+(ii)
+(iii)
+(iii)
+(c)
+Exercise
+x15 (iv) m n
+6 10
+(v) 360a2b2c
+(iii) (b) (iv) (c)
+Exercise
+(vi) 48x4y4z2
+1. 4a+7b
+4. x+3y+10Z
+2. +14b
+3. 3a+b
+5.
+9.
+15.
+18.
+6x2 + 6xy+2z 6. — 2 p2 +15q2 +6r
+2
+ax—2by—31cz IO. 5x 13. —2a —2b +3c 14. ab+10bc
+2a2 +2c2 16. ax—by—3cz 17. —x 2 +4x+9
+4x3y2 — 6x2y2 + 2xy
+19. 20. X4
+3.9
+2.4
+11 -11 12. -3
+Exercise 5
+5. 12 6.
+4
+4. 16
+13.4 14.16 15. 3
+Exercise 8
+— IOca
+22
+9.
+3
+1.9
+10. 3
+5.10
+16.
+5
+17. 12 18.5
+6. 1075 7. 16 8. 14-5 9.8 IO.none
+11. (a) Tk. 149-5
+(b) Median Tk. 149 and Mode Tk. 156
+The End
+2026 Academic Year
+Class Six : Mathematics
+VO, 'eee' I
+Sob (öÄ@s, R8 I
+For free distribution by the Government of the People's Republic of Bangladesh.

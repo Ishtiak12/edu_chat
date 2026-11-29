@@ -1,0 +1,36 @@
+Algebraic Fractions
+a2 +9y2 a—3y
+(c)
+a2 —9y2 a +3y
+Here, the L.C.M of a
+a2 +9y2 a —3 y
+a2 —9y2 a +3y
+85
+—9y2 and a+3y is a
+a2 + 9y2 — (a —3y)(a — 3y)
+2
+a2 — — 6CIY+ 9 Y 2)
+a2 —9y2
+a2 +9y2 —a2 +6ay —9 y
+2
+2
+6ay
+a2 —9y2
+Activity : Simplify:
+x
+1.
+xy
+3
+1
+2.
+201
+4
+Observation: While adding and subtracting the algebraic fraction,
+the given fractions are to be expressed in the lowest form, if necessary.
+a2bc ab c abc
+2
+For example,
+ab2c abc2 a2bc
+ax ca b x ab c x bc
+b x ca cxab ax bc
+[L.C.M. of the denominators b, c, a is abc]

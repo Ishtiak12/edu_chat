@@ -1,0 +1,47 @@
+Pythagoras Theorem
+Proof :
+Ste s
+2
+(l) The larger region is a square with area (a + b)
+(2) The inner smaller quadrilateral is also a square
+with area c2.
+(3) From the figure, the area of the larger square is
+equal to sum of the areas of four triangular regions
+and the area of smaller square
+2
+2
+2
+or, c 2 + 172 (Proved)
+Activity :
+155
+Justification
+[The length of each of the
+sides is a + b and the angles
+are right angles ]
+[The length of each side is c]
+2
+l. Prove the Pythagoras theorem by using the expansion of (a —b)
+Converse of Pythagoras theorem
+If the square of a side of any triangle is equal to the sum of the squares
+of other two sides, the angle between the latter two sides is a right angle.
+Proposition: Let in AABC, AB2 = AC2 + BC 2 A
+It is required to prove that ZC is a right angle.
+Construction:
+Draw a triangle DEF so that ZF = 1 right angle
+EF=BC and DF=AC.
+Proof:
+Steps
+(1) DE2 = EF2 + DF2
+BC2 + = AB2
+. DE = AB
+Now, in AABC and ADEF BC=EF, AC=DF
+and AB = DE .
+AABC=ADEF;
+:. ZC= 1 right angle
+[proved]
+Justification
+[Since in ADEF,ZF is a
+right angle]
+[supposition]
+[SSS theorem]
+[ ZF right angle]

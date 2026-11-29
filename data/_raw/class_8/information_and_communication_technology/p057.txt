@@ -1,0 +1,27 @@
+52
+Information and Communication Technology
+Lesson 22: Spreadsheet
+Human beings have been keeping accounts since the down of time. They
+would keep it by using symbols either on stones or on the bark of trees. The
+invention of abacus is the result of this attempt. Paper and ink were the only
+means of keeping the accounts 50 years ago. The invention of calculator gave
+human beings the advantage in calculating, but the problem of carrying out
+complicated and large calculation persisted. These problems were solved with
+the invention of computer.
+Abacus
+Concept of Spreadsheet
+Calculator
+Computer
+According to the dictionary, spreadsheet is a sheet of paper big in size. This
+kind of sheet is used to keep the accounts of business firms. The accounts were
+recorded in table format and gave an overview of the firms account, but now
+the software based spreadsheet programme has replaced paper-based
+spreadsheet. Thus, the use of spreadsheet became popular.
+In the late 70s, the Apple Company first invented the spreadsheet software
+called 'VisiCalc. After that software called Microsoft Excel, Open Office Calc,
+KSpread were devised. Now, the most popular and extensively used spreadsheet
+software is Microsoft Excel.
+The icons of different Spreadsheet software are as below:
+wsrc•uc"
+Excel
+Open Office Calc.

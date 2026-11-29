@@ -1,0 +1,35 @@
+Electric Circuits and Current Electricity
+Sample Questions
+Multiple Choice Questions
+101
+l.
+2.
+What is the unit of electric current?
+a. Coulomb
+c. Volt
+b. Ampere
+d. Ohm
+What is the source of alternating current?
+a. Battery
+c. Generator
+b. DC Generator
+d. Electric Cell
+After reading the following paragraph answer questions no. 3 and 4
+There are two bulbs and a fan which are connected in the study room of Mina.
+On the other hand in their dining room two tube lights, a fan and an electric
+kettle are connected to the circuit.
+3.
+4.
+Fuse of which ampere value is to use in the study room of Mina?
+c. 15
+b. 10
+d. 30
+Ifa fuse of 5 ampere is used in dining room of Mina's family -
+i. there will be saving of electricity.
+ii. there will accidents occurring quite often.
+iii. the fuse will melt, the moment the switch will be made on.
+Which of the following is correct?
+a. i & ii
+c. ii & iii
+b. i & iii
+d. i, ii & iii

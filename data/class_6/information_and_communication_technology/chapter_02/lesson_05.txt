@@ -1,0 +1,37 @@
+Class: 6
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 2: and Communication Technology
+Lesson 5: Processor and Motherboard
+Source PDF pages: 35-36
+------------------------------------------------------------
+
+Every part of a computer is very important. Computer cannot work in absence of
+any part. Even then, the most important part is the processor. We have already
+discussed that the processor of a computer takes information from the memory,
+processes them, and gives them back to the memory. Like memory, processor is
+inside the computer, so we cannot usually see it from the outside. But if we open
+a computer, the processor will clearly be noticed.
+If we open a computer, we will normally find a board with innumerable small
+electronic parts attached to it. The board is called the motherboard and it is the
+most significant part of a computer. This board holds and protects all the parts of
+the computer as a mother does to all her children. So this board has been named
+"Motherboard". We can find a fairly big device in all motherboards with a big
+fan attached to it. That is the processor. A large amount of electricity flows
+through a processor as it does millions of calculations every moment. So, the
+processor becomes so hot that it needs to be cooled down with a fan; otherwise
+the processor may be burnt down.
+Motherboard
+AMDÄ
+nv10W
+XILINX
+ARM
+Processor
+Processor manufacturing companies
+The processor is the biggest and the most important of all the electronic parts of
+a motherboard. Some large companies like Intel, AMD, NVDIA, Motorola, ARM
+Holdings, ALTERA, Qualcomm, etc. manufactuer processors.
+Activity
+A processor needs to be cooled down with a fan when it becomes too hot. There are
+thousands of processors in a super computer which cannot be cooled down only with
+fans. Give a solution of your own regarding how that can be kept cool.
+New Learning: Motherboard, Electricity Flow, Processor.

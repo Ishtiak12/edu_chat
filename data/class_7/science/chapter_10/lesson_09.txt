@@ -1,0 +1,117 @@
+Class: 7
+Book: Science (NCTB 2026, English version)
+Chapter 10: Phenomena of Electricity and Magnet
+Lesson 9: Transforming Magnetic Substance into Magnets  (book: Lesson 12 and 13)
+Source PDF pages: 123-126
+------------------------------------------------------------
+
+not
+Magnets can be prepared in many artificial ways. Rubbing and electrical method
+have been discussed below.
+Method of Rubbing
+A bar magnet and a steel bar are needed for this
+experiment. Rub the steel bar from one to
+another end with a pole of bar magnet. Do this
+for several times. Does the steel bar attract a
+pin? Thus, a steel bar converted into a magnet
+through rubbing. If it has been rubbed through
+north pole of the magnet, it will be seen that
+north pole will be created at the first portion of
+rubbed steel bar and south pole at the end.
+Electrical Method
+Take a long iron nail. Coil it with ordinary
+electrical wire available in the market. Connect its
+two ends with a battery's two ends. Now it is seen
+that any part of the nail can attract a pin. The nail
+does not attract a pin if the electric current flow is
+stopped. So it is understood that the nail has been
+converted into a temporary magnet. Strength of
+electro magnet depends on the flow of electric
+current through it.
+Fig- IO. 12: Method of Rubbing
+Fig-10.13
+Electrical Mathod
+Phenomena of electricity and magnet
+Terrestrial Magnetic Field
+If a bar magnet in hung by tying it with a thread at the middle, the magnet
+practically lies pointing north and south. It occurs because of terrestrial magnets.
+The behaviour of a bar magnet in a globe is similar to the behaviour of terrestrial
+magnets. The effect of terrestrial magnet exists everywhere. Two poles of
+hanging bar magnet indicates two poles of Earth's magnet. Here the north pole
+of bar magnet indicates the north side. But a north pole always attracts a south
+pole. Therefore the south pole of Earth's magnet works as north pole.
+New words have been learned from this chapter
+Charge, static electricity and current electricity, conductor, non-conductor and
+semi-conductor, simple circuit, magnetic substance, non-magnetic substance
+and Earth's magnet
+What we have learned from this chapter
+No charge is created because of rubbing rather charge in matter transforms
+from one substance to another.
+Charges of same nature repel each other and charges of opposite nature
+attract each other.
+In order to maintain supply of electricity, there should be a source, which
+can supply electricity continuously.
+Electricity flows in every part of simple circuit continuously.
+The attraction of magnet is highest near two poles.
+Like poles of magnets repel each other and unlike poles of magnets attract
+each other.
+Hanging magnets, without obstruction, always lie pointing towards north
+and south. It occurs because of Earth's magnet.
+Sample Question
+Multiple Choice Question
+l. The aim of using regulator in electric fan is to
+a. increase the longevity of fan
+c. control motion
+b. decrease sound
+d. decrease cost
+2.
+Based on the properties of magnets which of the following substances
+belong to same group?
+a. nickel, silver, copper
+b. cobalt, iron, nickel
+Fig: A
+b. gold, cobalt, silver
+d. iron, mercury, aluminum
+neutron
+p proton
+electron
+Fig: B
+3. The characteristics of figure A is: it is
+i. Charge neutral
+ii. Positively charged iii. Negetively charged
+Which one of the following is correct?
+b. ii
+c. iii
+d. ii and iii
+4. In case of figure A and B, which is convert
+a. A is negatively charged
+b. A and B have attraction
+Creative Question
+b. B is positively charged
+d. A and B have repulsion
+l. Samiha has a bar magnet. She prepared a magnet by rubbing method and
+another by electrical method.
+a. What is called magnetic substance?
+b. Explain that the earth is a huge magnet.
+c. Describe the method of preparing first magnet.
+d. "The second type of magnet is strong though
+quotation.
+temporary"- analyze the
+Phenomena of electricity and magnet
+2.
+Fig. 1
+a. What is called static electricity?
+121
+Metal sphere
+Fig. 2
+b. Why metals are conductor of electricity? Explain.
+c. Structure and function of the figure 1 ?
+d. There are two types of electricity in the second figure. Analyze it by
+mentioning the areas.
+Short Answered Question
+l.
+2.
+3.
+How is charge produced?
+How does electric bulb spread light?
+How can magnetic substance be transformed into magnet?

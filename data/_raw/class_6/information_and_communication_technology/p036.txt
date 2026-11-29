@@ -1,0 +1,26 @@
+Information and Communication Technology
+AMDÄ
+nv10W
+31
+XILINX
+ARM
+Processor
+Processor manufacturing companies
+The processor is the biggest and the most important of all the electronic parts of
+a motherboard. Some large companies like Intel, AMD, NVDIA, Motorola, ARM
+Holdings, ALTERA, Qualcomm, etc. manufactuer processors.
+Activity
+A processor needs to be cooled down with a fan when it becomes too hot. There are
+thousands of processors in a super computer which cannot be cooled down only with
+fans. Give a solution of your own regarding how that can be kept cool.
+New Learning: Motherboard, Electricity Flow, Processor.
+Lesson 6: Output Device
+By now you have learnt that information and data are entered into a computer
+using input devices. Computer works on those information and data by the help
+of the memory and the processor. After completing the task, computer sends out
+the result through output devices. From the previous lessons you have learnt that
+monitor and printer are output devices.
+Those of you who have either seen or used the computer or have seen the picture
+of a computer, can identify the monitor separately, as it looks very much like a
+television. What happens inside a computer appears on the monitor. So those
+who use the computer, always keep their eyes on the monitor while working on

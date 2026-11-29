@@ -1,0 +1,38 @@
+92
+Science
+along the path AC and BD and enter the eye. That is, the eye sees two rays AC and
+BD, which appear to come from point I. So the eye sees an image of O at point I.
+Reflection in Periscope: Periscope is made of a long tube and two small plane
+mirrors. Mirrors at both ends of the tube are placed at an angle of 450 to the tube
+wall at both ends, as shown in the figure. The
+mirrors are parallel to each other.
+As shown in the figure, A ray of light from point
+O of an object enters through the end A of the
+periscope and is incident on the first mirror M.
+Then the incident ray is reflected there is
+incident on the second mirror N according to the
+law of reflection. The second mirror re-reflects
+the ray and exits through the end B of the
+periscope. If this ray is incident on our eye there,
+the eye sees the light coming along NB, so an
+image of point O is seen by the eye along this
+line at point I.
+O
+1
+Fig. 9.10: Periscope
+If there is an obstacle in front of the eye (PQ in the picture), a periscope is often
+used to see objects or events on the other side of the obstacle. Periscope can be
+used to watch the game among the crowd in the stadium. It is also widely used to
+see what is on the surface of the sea from submarines.
+New words: mirror, plane mirror, reflection, absorption, regular reflection,
+scattered reflection, dispersion, image, prism, angle of incidence, angle of
+reflection
+Things we have learned in this chapter are:
+Nothing can be seen without light. When light falling on an object
+reflects or comes back from it to our eyes .Only then we can see that object.
+Light travels in straight lines.
+If the light falls on an object it is obstructed and comes back and it is called
+reflection.
+Ifthe light falls on an object and does not come back but absorbed, it is called
+absorption.
+The angle of incidence is equal to the angle of reflection.

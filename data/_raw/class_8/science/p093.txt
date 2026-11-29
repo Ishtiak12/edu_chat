@@ -1,0 +1,47 @@
+88
+Lesson 12-14 : Dry cells
+Science
+Dry cells are portable source of electrical energy. We use dry cells in torch light,
+remote controller, toy cars and in many electric machines. We will discuss how
+this cell is made and how it works.
+To make such a dry cell first of all, ammonium
+chloride (NH4Cl), charcoal powder and manganese
+dioxide (Mn02) to be mixed thoroughly with little
+water added to make a paste. This mixture is taken in
+a cylindrical shaped zinc container. A carbon rod is
+introduced at the centre of the container in such a way
+that it does not touch the zinc container. At the top of
+the carbon rod there is a metal cup. The upper part of
+the cell is covered by a layer of pitch. The surface of
+the zinc cylinder acts as the negative electrode or as
+the anode. The carbon rod with the metal cap acts as
+the positive electrode or cathode.
+Now let us see howdry cell works-
+Metal cap (+)
+Mixture of
+ammonium
+chloride,
+carbon dust,
+manganese
+dioxide
+Zinc container (—)
+Fig. 8.2: Dry cell
+Activity: To make a electric circuit using a dry cell and observe the energy
+transformation.
+Necessary components: An electric bulb, dry cell, two copper wires
+Methodology: Connect one end of a copper wire to the anode and the other
+copper wire with the cathode of the dry cell. Now connect the free ends of the
+copper wires through the bulb as shown in the figure. The bulb will light up.
+This is because an electric circuit is completed through the cell, bulb and the
+wires.
+Instruction: The activity will be completed with the help and guidance of the teacher.
+What type of energy transformation does take place
+here? The completion of the electric circuit causes the
+bulb to give light. This light is coming from the
+battery. The cell's energy sources are chemicals such
+as zinc, charcoal powder, ammonium chloride, and
+manganese dioxide. We can say chemical energy
+stored in the chemicals within the cell is the source of
+light energys. So here chemical energy transform
+Fig. 8.3: Dry cell circuit
+tolight energys.

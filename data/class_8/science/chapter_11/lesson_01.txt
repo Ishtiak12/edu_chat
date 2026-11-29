@@ -1,0 +1,41 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 11: Light
+Lesson 1: The Refraction of Light
+Source PDF pages: 119-120
+------------------------------------------------------------
+
+Have you seen your image in a window glass? You must have marked that your
+image in the window glass is rather indistinct. Do you find a difference between
+this image and the image you see in the mirror? Why the image in the window
+glass is dull? The reason is that glass is transparent and most of the light falling
+on it passes through. Only a small fraction of the incident light is reflected back
+which forms the dull image.
+Let us now see in detail how the direction of light changes when passes from one
+medium into another. First of all we begin with the following activity:
+Light
+Activity: The concept of refraction
+Necessary components: A long pencil, a drinking glass
+with water in it
+Methodology: Take a glass which is 3/4 filled with water.
+You now put the pencil in the partially filled glass of water
+in an inclined way like the figure 11.1. How does the part
+of the pencil look under the water?
+Observe the immersed part of the pencil. Write down the
+observed results. We know that we can see an object only
+when light reaches our eyes reflected from the object. You
+115
+surely have seen that apparently the immersed part of the pencil Fig. 11.1 : Refraction oflight
+look shorter, thicker and broken along the bottom of the glass.
+In the above experiment light from the bottom of the immersed part of the pencil
+reaches us after refraction. Before the light from the immersed part of the pencil
+reaches our eye it passes from the denser, transparent medium water to rarer
+medium air and is deflected on the surface. If light passes straight through two
+different medias, the pencil will appear straight. However, you observed that it
+seemed broken under water. The apparent bending of the pencil provides
+evidence that light is refracted at the surface between the two different media.
+This change in the direction of light is known as refraction of light. Light follows
+a straight path when the medium is constant and transparent. But light changes
+its direction as soon as it enters into another medium. This change will take place
+according to the density of the changes medium. It is to be noted that if light falls
+normally on the surface, there will be no change in the direction of light.

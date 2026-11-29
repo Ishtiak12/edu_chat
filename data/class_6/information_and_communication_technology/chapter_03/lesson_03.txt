@@ -1,0 +1,161 @@
+Class: 6
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 3: and Communication Technology
+Lesson 3: Software Maintenance
+Source PDF pages: 54-58
+------------------------------------------------------------
+
+We have learnt that a computer has two parts; one is hardware and the other is
+software. We have talked about the maintenance of hardwares in the previous
+two lessons. Now, you may ask whether there is any necessity for the
+maintenance of softwares.
+Certainly, there is a need for the proper maintenance of softwares. Those who
+use computer know it well that the improper maintenance of softwares creates
+greater problem than the improper maintenance of hardwares.
+The cause of this problem is the virus of the computer. You must have heard
+about viruses and germs of diseases. We sometimes fall sick due to the germs
+and the virus; computer virus is just like a computer programme of that type for
+which a computer cannot work properly. The germ of a disease or a virus can
+spread from one person to another and make him/her sick. The computer virus
+may also spread from one computer to another. When a real virus attacks a
+human body, it multiplies its number and gives birth to innumerable
+Computer virus may cause us
+many problems if we are not
+careful about the use of
+computer
+viruses; the virus of a computer is just like
+that. Ifa computer virus somehow enters into
+a computer, it turns into innumerable viruses.
+The real virus attacks a person without
+his/her knowledge; the computer virus also
+attacks a computer without every one's
+knowledge.
+The only difference between the real virus
+and the computer virus is that, one already
+exists in the nature and the other is made by
+dishonest people to harass others.
+Man-made computer virus is nothing but a little programme. It can easily
+spread from one computer to the other through computer network.
+When you make a copy of something from a computer in a pendrive,
+the virus may also be copied even without your knowledge. So, you should
+always remain very careful when you copy anything from any computer.
+Computer virus is not like a germ-carrying virus— it cannot make us sick. This
+virus cannot also go from one computer to the other on its own. This can go from
+one computer to the other only at the time of copying information and data or
+only through the network.
+Today, many types of anti-virus programmes are available to protect the
+computer from computer viruses. But, there are a lot of wicked people in this
+world who regularly develop new viruses and spread them. So, those who want
+to protect their computers from viruses need to purchase updated anti-virus
+programmes. That is quite expensive for general people.
+But virus is not created for the open source software; so one can remain safe
+from this problem if he/she uses operating systems run through open source
+software programmes.
+Activity
+Make a list of similarities and differences between real and the computer viruses.
+New Learning: Virus, Computer Virus, Anti-Virus.
+Lessons 4 & 5 : Health Hazards and Consciousness
+Regarding ICT Application
+Milk is a very nutritious food; it is good for children to drink milk regularly. But,
+if we throw a child into a milk drum, then there is a fear for the child to be
+drowned in the milk. That means, though a thing may be very good but it is
+dangerous when it is used excessively. It is also true in the case of computer.
+Computer has been made to help us in our daily life, and it should be used
+accordingly. But if we start using it excessively then it can cause a danger.
+Some amount of intelligence is required to use computer. For this reason, many
+parents allow their children to play on it as a toy. It is often seen that many
+children are addicted to computer games and they play computer games all day
+and night. It is harmful for children. They may fall sick sitting in front of the
+computer for hours at an age when they should play in the field with their
+friends. Mental sickness is more dangerous than physical sickness.
+Proper Sitting Posture at a computer
+Many physical problems may arise if someone sits in front of computer for a
+long time. In this regard it can commonly lead to back pain, finger pain and eye
+problems.
+A different type of problem has been noticed with the grown up youths using
+computer. A person can now make social contacts with others using a computer.
+Even though it is an easy way for collecting general information, often it is seen
+that many people take it to an extreme stage. Many people think that it is an
+actual social relationship. So, they forget about normal relationships with others.
+In most cases, these boys and girls grow up as unsocial human beings.
+Information and communication technology is comparatively a very new
+technology. That is why we have not understood its full capabilities yet. We are
+getting to know about some of its good capabilities, in one side. But we also need
+to be careful about its harm that may affect us subconsciously.
+For all of you, who will use information technology in your lives, always
+remember this—you should use the technology but never let the technology use
+you.
+Activity (Lesson-4)
+Doctors have discovered a back exercise for those who work a lot on computers. If you want you can
+also try it.
+•
+Stretch your arms to the front, and move them up and down several times. You can do this by
+standing or sitting down.
+Spreading and squeezing the fingers of both hands for 10 times.
+Entering the fingers of one hand through the others holding it strongly and moving them back and
+forth.
+Stand up, and lean your head to the right. Hold it for a few seconds, and bring it back to the
+straight position. Then lean your head to the left, and do the same as before. Do the same for the
+left shoulder. In this way practise several times.
+With shoulders leaned forward touch your chest with your chin, keep them for a few seconds and
+try to go leaning back as much as you can. Practice this several times.
+Activity (Lesson-5)
+Find out the mistakes in the use of ICT in the picture above.
+• Draw another picture including some more mistakes.
+• Learners will do this work during a whole period.
+New Learning: Safe use of Computer, Proper sitting posture
+Sample Questions
+1. What is the voltage of electricity flow in our country?
+b. 220
+d. 260
+a. 200
+c. 240
+2. While using computer, everybody should be careful about—
+53
+a. Time
+c. Mental fatigue
+b. Electric connection
+d. Inclement weather
+3. Which things should be used first to clean a CRT monitor?
+a. Soft cotton cloth
+c. Wet cotton cloth
+b. Thick cotton cloth
+d. Glass cleaner
+4. What do you understand by safe use of ICT instrument?
+i. Maintenance of ICT instrument
+ii. Safe use of ICT avoiding health risks
+iii. Taking preventive measures of ICT instruments
+Which one is correct?
+a. i and ii b. i and iii c. ii and iii d. i, ii and iii
+5. What needs to be done first during cleaning hardwares?
+a. Disconnect the electric connection of room
+b. Disconnect the electric connection of computer
+c. Ensure the presence of a fire extinguisher
+d. Switching off the computer
+Read the following passage and attempt questions No. 6 and 7:
+Salma went to Cox's Bazar with her parents keeping the window open by
+mistake. After returning home, she finds that the keyboard and the mouse of her
+computer are not functioning properly.
+6. The keyboard and the mouse of Salma's computer are not functioning
+properly because of—
+i. The access of a lot of dust in the room
+ii. No use of air-condition in the room
+iii. The careless maintenance of the computer
+Which one is correct?
+a. i and ii
+b. i and iii
+c. ii and iii
+d. i, ii and iii
+7. What can Salma use first to clean her mouse?
+a. Glass cleaner b. Soft wet cloth c. Cotton cloth d. Cotton bud
+Short Answer Questions
+1.
+2.
+3.
+4.
+5.
+Why is the location of computer installation important for long-term use?
+What is a computer virus? How does it spread?
+'Technology should never be able to use us.' - Explain the meaning of this statement.
+How does computer-based social communication make us unsocial people?
+How to clean a keyboard?

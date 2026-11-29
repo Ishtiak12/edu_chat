@@ -1,0 +1,34 @@
+34
+Lesson 7: Software
+Information and Communication Technology
+Input, output, memory and processor - all these are hardwares. These hardwares
+become active and meaningful in the computer by the help of softwares. We will
+make a brief discussion about these in this lesson.
+Generally softwares of a computer can be divided into two types. One type has
+already been discussed. We have already mentioned that we can write, draw
+pictures, listen to music, browse internet and do many such works and
+applications by the help of a computer. So this type of software is called
+application software.
+But this application software cannot be used directly in a computer. If we want
+to use these application softwares, we need to keep the computer active by the
+help of another type of software. The name of that software is "Operating system
+software", in short "Operating System", or OS. The moment a computer is turned
+on the operating system starts working. It examines all hardwares of the
+computer, connects one hardware with the other and activates the input and the
+output systems. It also manages how information is to be stored in the computer.
+So, the operating system keeps a computer active and makes it ready for work.
+Operating system makes a lot of things ready in the computer so that application
+softwares can use them.
+Super computers have their own operating systems. The names of the operating
+systems of our familiar PC or personal computer are WINDOWS, MAC OS,
+UNIX etc. We need to buy the operating system just like the hardware of a
+computer, and these are very costly. So, many computer scientists of the world
+have jointly prepared one type of open source operating system which is
+available free of cost. You should not think that as they are available free of cost,
+they are not effective. Those are very good operating systems. The name of such
+an operating system is "LINUX", which is a very popular operating system in
+the world.
+WINDOWS
+MAC
+Linux/t)
+LINUX

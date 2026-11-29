@@ -1,0 +1,43 @@
+Word Processing
+Escape Key
+Tab
+Caps
+Lock
+Backspace
+Funtion key
+57
+Number
+Pad
+Control
+Key
+Space bar
+Alter Key
+Shift
+Key
+Enter Key Arrow Key
+The special Keys of the Keyboard
+The importance of a specific keyboard has diminished due to the adoption of
+international standards. Meanwhile, after 2000, the number of internet users
+began to increase, leading to a demand for creating web pages in Bangla. The
+popularity of the internet necessitated software that would facilitate Bangla
+typing across various online platforms. In 2007, Mehedi Hasan Khan introduced
+Avro, a free unicode software. Its phonetic-based Bangla typing system
+made it quite popular among the youth. For his invention, he received the
+Ekushe Padak in Science and Technology in 2025.
+In the phonetic-based Bangla typing system, if you type 'ami
+banglay gan gait, it will be written as As a
+result, those who were hesitant to type in Bangla on
+computers or smartphones can now easily do so. Nowadays,
+smartphones, laptops, and computers with microphones
+have introduced the convenience of converting spoken words
+and sentences into text. Therefore, writing in Bangla, or any other
+Mehdi Hasan Khan
+language, is now much easier.
+Do you remember how to launch a word processing programme?
+After opening a word processing programme, you have to press Ctrl+Alt+B
+together for the Bijoy software and Fl 2 for Avro software to write in Bangla.
+The next step is selecting font. You have to select SutonnyMJ for Bijoy and NikoshBAN
+or any other unicode font for the Avro. After making all these commands,
+prepare the word processor for writing in Bangla. Press the keys to locate the
+letters. You can take the help of the picture of keyboard layout to know the
+Forma-8, ICT-7

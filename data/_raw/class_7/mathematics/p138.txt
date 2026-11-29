@@ -1,0 +1,33 @@
+Chapter Eight
+Parallel Straight Lines
+Some of the things we see or use in our everyday life are rectangular or
+circular shaped. The rooms we live in, doors and windows, chair, table, books
+etc. are of rectangular shape. If we consider the opposite edges of these objects
+as straight lines, they are parallel.
+At the end of this chapter, the students will be able to
+Explain the properties of the angles made by parallel straight lines and a
+transversal
+State the conditions of parallelism of two straight lines.
+Prove the conditions of parallelism of two straight lines.
+Geometrical argument method
+Proposition : The subjects discussed in Geometry is generally called a proposition.
+Construction: The proposition in which one has to draw geometrical figure
+and prove its validity by arguments is called Construction.
+Parts of a construction:
+a) Data: The given facts in the construction are data
+b) Steps of construction: The drawings which are made to solve the problem.
+c) Proof: Justification of the construction by arguments.
+Theorem: The proposition which is established for some geometrical statement
+by arguments is called a theorem.
+The theorem consists of the following parts:
+a) General enunciation: This is a preliminary statement describing in general
+terms the purpose of the proposition.
+b) Particular enunciation: This repeats in special terms the statement
+already made, and refers it to a diagram, which enables the reader to
+follow the reasoning more easily.
+c) Construction: The additional drawing made to prove the truth of a problem.
+d) Proof: The proof shows that the object proposed in a problem has been
+all accomplished, or that the property stated in a theorem is true.
+Corollary: This is a statement of the truth of which follows readily from
+an established proposition as an inference or deduction, which usually
+requires no further proof.

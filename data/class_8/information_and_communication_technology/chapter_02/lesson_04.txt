@@ -1,0 +1,72 @@
+Class: 8
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 2: Computer Network
+Lesson 4: Use of Network  (book: Lesson 11)
+Source PDF pages: 32-34
+------------------------------------------------------------
+
+Networking of ICT resources is a new concept in sharing information. Usually it
+is called 'Cloud Computing'. An organization has to purchase hardware, server,
+etc. to have services of information technology. Experts need to be appointed,
+and expensive and complicated software are bought for the skilled use of server.
+Thus, the organization can get proper service from information technology.
+Sometimes, an organization requires a temporary service, but this, too is an
+expensive process. The information technology devices are being upgraded so
+fast that its value falls within a few years after purchasing, and the organization
+suffers financial loss.
+To counter this problem, a
+new kind of service called
+'Cloud Computing' has
+come into being in the field
+The idea behind it is very
+simple. Either a user or an
+organization can receive
+any kind of service from
+computer-service
+-disseminating organization
+by using network. Here, the
+organization will arrange
+everything for he client . If
+the user's need is temporary,
+he will use it for a certain
+time and pay the charge
+only for the service used.
+Viewing image and listening to the speaker simultaneously is
+possible through the use of network.
+This concept has become popular and the world wide use of cloud computing is
+gradually increasing. The technology of sending email by hotmail, yahoo or
+gmail is a part of cloud computing.
+A new trend of communication through social network has begun by using
+network. Photos, videos, information, emails, etc. can be sent or exchanged
+through the network. Now Facebook and X (previously Twitter) are on the top of
+the list of social networking sites.
+Facebook
+x
+Youtube
+Instagram
+Dribbble
+Pinterest
+LinkedIn
+Snapchat
+0000
+Twitch
+TikTok
+WhatsApp
+Reddit
+Some types of Social Media
+You can make phone calls by using network. Now it is possible to also see the
+person on the other end of the telephone. In offices, the processing and
+exchanging of files are done faster and skillfully by using network.
+Network plays a very vital role in entertaining people. Once, either people
+had to go to the cinema hall or to purchase a CD for watching a movie, but
+now they can download the film directly from the network. The use of network
+has added a new dimension to the world of entertainment.
+Network is used in running the state, in ensuring security and conducting
+warfare. Information is an asset in this changed world. He, who is able to use
+information skillfully, will be the most powerful in this world and using
+information to fullest capacity requires powerful network. Certainly, we will be
+introduced to more new systems in the field of networking.
+Group Activity
+Make a list of facilities one can avail using network
+Vocabulary: Cloud computing, Hotmail, Yahoo, Gmail, Facebook, Twitter.
+Computer Network

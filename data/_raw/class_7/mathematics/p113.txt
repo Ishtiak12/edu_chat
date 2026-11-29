@@ -1,0 +1,48 @@
+108
+Algebraic Fractions
+Rules for addition and subtraction of algebraic fractions
+Make the fractions to their lowest common denominator.
+Denominator of the sum will be the lowest common denominator and
+the numerator will be the sum of the numerators of the reduced fractions.
+Denominator of the difference will be the lowest common denominator
+and numerator will be the difference of the numerators of the reduced
+fractions.
+Addition of algebraic fractions
+and
+x
+Example 7. Add •
+a
+a
+Solution : — + _ _
+a
+3a
+Example 8. Find the sum :
+3axy
+Solution .
+2x x y
+bxx
+[Taking L.C.M.
+3ay + bx
+2x,2y]
+2xy
+2xy
+of
+Subtraction of Algebraic Fractions
+b
+a
+Example 9. Subtract : — from
+x
+x
+a—b
+Solution :
+from
+2a
+Example 10. Subtract :
+b
+2axy bxx
+2a
+Solution : —
+3x 3y 3xy 3xy
+[ L.C.M. of 3x and 3y is 3xy]
+2ay — bx
+3xy

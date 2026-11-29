@@ -1,0 +1,117 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 1: Patterns
+Lesson 2: Patterns of Natural Numbers  (book: Section 1.2)
+Source PDF pages: 7-10
+------------------------------------------------------------
+
+Determining Prime Numbers
+We know that the numbers those are greater than I and have no factor other
+than 1 are prime numbers. With the help of sieve of Eratosthenes we can easily
+check whether a number is prime or not. Let us write down the numbers I
+to 100 in a table. Pick out the lowest prime number 2 and cross out all the multiples
+of 2. Then cross out the multiples of 3, 5 and 7 etc. successively. The uncrossed
+numbers in the list are the prime numbers.
+02 3 X
+11 13 17 19
+X 23 29
+31 37
+41 43 47
+53 59
+61 67
+71 73 79
+83 89
+97
+Determining the Particular number from a list of numbers.
+Example 1. Find the next two consecutivenumbers from the following listof numbers:
+3, 10, 17, 24, 31,
+Solution: Given numbers in the list
+3, 10, 17, 24, 31, ...
+difference
+Note that each time the difference is 7. Hence the next two numbers are 3 1 +7=38
+and 38+7=45.
+Patterns
+Example 2. Find the next number from the following list of numbers:
+1, 4, 9, 16, 25, ...
+Solution: Given numbers in the list :
+difference
+1 4, 9, 16, 25, .
+3
+Note that each time the difference increases by 2.
+Hence, the next number is 25 + II = 36.
+Example 3. Find the next number from the following listof numbers:
+1, 5, 6, 11, 17, 28, .
+Solution : Given numbers in the list
+Sum of consecutive two numbers
+1,
+5, 6, 11,
+17, 28, .
+6 11
+17 28 45
+The numbers in the list are written in a pattern. The sum of two consecutive
+numbers is the next number. Again, the difference between two consecutive
+numbers of the sum produces the original list except the first one. So, the next
+number of the list will be 17+28=45.
+Activity:
+l. 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, are Fibonacci numbers. Do you find any
+pattern in the list?
+Hints: The sum of any two consecutive numbers is the next number; for
+example, 2= 1 + 1, 3= I + 2, 21 =8+ 13 and so on. Find the next 10 Fibonacci
+numbers.
+Determining the Sum of Consecutive Natural Numbers
+There is a fine formula to find out the sum of consecutive natural numbers. We
+can find out the formula easily:
+Let S be the sum of first ten consecutive natural numbers.
+that is, S = 1 10
+Note that the sum of the first and last number is I + IO = 11. The sum of the
+numbers second from left and second from right is also 2+9= 11. By following
+this pattern we get five pairs of numbers having the same sum. So, the sum
+of the numbers will be 11 5 55. Thus we have got a technique for finding the
+sum of consecutive natural numbers.
+The technique is :
+write down the given numbers in reverse order and add •
+Math
+s
+s
+S
+That is,
+Sum
+10+9+8 +7+6+5 +4+3+2+1
+(1+10) + (2+9) + .
+. + (9+2) + (10+1)
+(1+10) x 10
+(1+10) x 10
+2
+= 55
+2
+(first number + last number ) x number of terms
+2
+Activity : Finding the sum of natural numbers from I to 15, establish the formula.
+Determining the sum of the first ten odd numbers
+What is the sum of the first ten odd numbers? Using our calculator, we get the
+sum that is 100.
+100
+In this way, it is not easy to find out the sum of the first fifty odd numbers. Rather
+to determine the sum of this type of numbers let us derive a useful mathematical
+formula. Ifthe odd numbers from I to 19 are noted, we find 1 + 19 = 20, 3 + 17
+= 20, 5 + 15 = 20. There are five pairs of such numbers whose sum of each pair
+is 20. Therefore, the sum of the numbers is 20 x 5 =100.
+We note,
+1+3 4,
+1+3+5=9,
+16,
+a perfect square
+a perfect square
+a perfect square etc.
+Each time the sum is a perfect square number. This can be explained as a
+geometric pattern. Let us observe the pattern of the sum by the help of small
+squares.
+Patterns
+We see that in the sum of first two consecutive odd numbers we find 2 small
+squares are placed in each side in the figure. In the sum of 3 consecutive odd
+numbers we find three small squares are placed in each of side the figure. Hence in
+the sum of ten consecutive odd numbers, there will be IO small squares in each
+side i.e. it will need 10 >< IO 10 or 100 squares. In general, we can say that
+the sum of first n consecutive odd numbers will be n .
+Activity:
+l. Find the sum: I +4+7+ 10+ 13 + 16 + 19 + 22 + 25 + 28 + 31

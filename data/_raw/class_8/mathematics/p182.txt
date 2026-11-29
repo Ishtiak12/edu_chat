@@ -1,0 +1,41 @@
+Information and Data
+11•5 Arithmetic Mean
+177
+We know that if the sum of the numerical values of data is divided by the number
+of data, we get Arithmetic mean. Let the number of data be n and their
+numerical values are x x x ... xn . If the arithmetic mean of the data is x,
+1
+n
+Here y(sigma) is a Greek letter. It denotes summation of the numerical values of
+given data.
+Example 4. Out of 50 in an examination, the marks obtained by 20 students are
+the
+arithmetic mean of the marks.
+Solution : Here n 20, x I = 40, x 2 = 41, x 3 = 45,...etc.
+sum of numbrs
+Ifthe arithmetic mean is i, —
+number of numbers
+40+41+45 + ...+19
+20
+715
+—=35-75
+20
+Arithmetic Mean is 35.75
+Arithmetic Mean of disorganized Data (short-cut method) :
+If the numbers of data are large, to find the arithmetic mean by the previous
+method is difficult and there is every possibility to make mistakes in finding the
+sum of such large numbers of the data. In this context, it is convenient to use
+a short-cut method.
+In the short-cut method, the possible arithmetic mean is estimated through proper
+and careful observation of central tendency. Through careful observation of
+central tendency of the above example, it is clear that the arithmetic mean is a
+number between 30 and 46. Let the mean be 30. Here the estimated arithmetic
+mean 30 has to be subtracted from each of the numbers to determine the
+subtracted value. If the number is larger than 30, the result will be positive and
+if the number is less than 30, the result will be negative. Then the algebraic sum
+of the differences has to be determined. The two successive differences are
+added to find the cumulative sum and the process continues. The sum of all
+differences is equal to the final cumulative frequency. Here the arithmetic mean of
+the data used in the above example can be determined by the short-cut method.
+Let, the data is (i = l, 2,..., n) and the estimated mean of the data is a, (a 30).
+Forma-23- Mathematics, Class-8

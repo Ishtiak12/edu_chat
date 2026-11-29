@@ -1,0 +1,226 @@
+Class: 6
+Book: Mathematics (NCTB 2026, English version)
+Chapter 6: Basic Concepts of Geometry
+Lesson 6: Quadrilateral  (book: Section 6.6)
+Source PDF pages: 141-147
+------------------------------------------------------------
+
+A quadrilateral is a figure enclosed by four line segments. The line segments
+are the sides of the quadrilateral.
+In the adjoining figure, ABCDis a quadrilateral. AB
+BC , CD and DA are four sides of the quadrilateral.
+The four vertices of the quadrilateral are A,B,C and
+D . The angles ZABC, ZBCD, ZCDA and ZDAB
+are four angles. The line segments AC and BD are two
+diagonals of the quadrilateral. We often denote the
+quadrilateral ABCD by O ABCD
+Activity:
+l. On assumption, draw a quadrilateral.
+(a) Measure and note down the lengths of its four sides.
+(b) Measure and note down its four angles. Find the sum of the
+four angles.
+Quadrilaterals are classified by different characteristics.
+Parallelogram
+A parallelogram is a quadrilateral with
+opposite sides being parallel. In the figure, ABCD
+is a parallelogram. Measure and notice that D
+lengths of any two opposite sides are equal:
+AB = CD and BC = AD . Also measure the
+four angles with a protractor to see that
+ZDAB = ZBCD and UBC = ZCDA .
+But the pairs ZDAB , ZBCD and ZABC ,
+ZCDA are vertically opposite angles. So
+the opposite sides and angles of a
+parallelogram are equal. We can construct a
+parallelogram by two identical set-squares,
+as shown in the figure.
+Now draw the diagonals of the
+parallelogram. They intersect at O.
+Measure the lengths of AO and OC and
+observe that they are equal. Similarly, the
+line segments BO and OD are also equal.
+Therefore, the diagonals of a parallelogram
+bisect each other.
+Rhombus
+A rhombus is a parallelogram with equal
+sides. So, the opposite sides of a rhombus
+are parallel and all the four sides are
+equal.
+2
+137
+6 7 8 9 10 II 12 13
+4
+11
+01
+6
+O
+D
+c
+In the figure, ABCD is a rhombus. Every rhombus is a parallelogram.
+All the sides of a rhombus are equal and the
+opposite angles are equal as well. The
+diagonals AC and BD bisect each other
+at O. Measure the angles ZAOB,
+ZBOC, ZCOD, ZDOAwith a protractor
+and see that each of them is a right angle.
+We can easily construct a rhombus by
+four identical set-squares as shown in
+the figure.
+Rectangle
+A rectangle is a parallelogram with one
+right angle. Also, a parallelogram with all
+right angles is a rectangle. In the
+adjoining figure, ABCD is a rectangle.
+Notice that if one of the angles of a
+parallelogram is a right angle, the others
+are right too. Thus, all the angles of a
+rectangle are right angles and the opposite
+sides are equal. The diagonals of a
+rectangle are equal and bisect each other.
+We can easily construct a rectangle by
+two identical set-squares as shown in the
+123
+figure.
+Square
+A square is a rectangle with equal sides. So, a
+square is a parallelogram with all sides equal and
+all angles right. In the adjoining figure, ABCD is
+a square. The opposite sides of a rectangle are
+equal. So, if any two adjacent sides of a rectangle
+are equal, it becomes a square. Therefore, a
+45 6
+8 9 10 11 12 13
+square is a rectangle with any two adjacent sides
+equal. Put in another way, a square is a
+parallelogram with two equal adjacent sides and
+one right angle. The sides of a square are all
+equal and all the angles are right angles. On the
+other hand, the square is a rhombus as well. The
+diagonals of a square are equal and they bisect
+perpendicularly. We can easily draw a square by
+two similar set-squares.
+Activity:
+l. On assumption, draw a parallelogram, a rhombus and a rectangle.
+(a) In each case, measure the lengths of opposite sides and see whether
+they are equal.
+(b) In each case, measure the lengths of the opposite angles and see
+whether they are equal.
+(c) In each case, measure and see whether the diagonals are bisected at
+the point of intersection.
+(d) In case of rhombus, also measure the angles at the point of
+intersection of the diagonals and see whether they intersect
+I.
+2.
+3.
+4.
+perpendicularly.
+Exercise 6.2
+Draw the following angles:
+(a) 300 (b) 450 (c) 600 (d) 750 (e) 850 (f) 1200 (g) 1350
+On assumption, draw acute, obtuse and right angled triangles.
+(a) In each case measure the lengths of their sides.
+(h) 1600
+(b) In each case measure the three angles and put it down in your
+notebook. Verify whether the sum of three angles is always the same.
+The meusurementof afew angles are given below. In each case, find
+the corresponding complementary angle and draw it.
+(b) 450
+(a) 600
+(c) 720
+(d) 250
+(e) 500
+The meusurement of a few angles are given below. In each case, find
+the corresponding supplementary angle and vertically opposite angle
+in the same figure. Also, mark the vertically opposite angle of the
+supplementary angle.
+(a) 450
+(b) 1200
+(c) 720
+(d) 1100
+(e) 850
+5.
+c
+O
+In the figureZAOB = 900
+(i) ZAOC+ZBOC= 900
+(ii) ZAOC+ zBOC = AOB
+(iii) ZAOC and ZBOC are supplementary angles
+Which one is correct?
+(a) i and ii
+(b) i and iii
+(c) ii and iii
+(d) i, ii and iii
+6.
+7.
+8.
+9.
+Draw a few right angled triangles. In each triangle, measure and add the
+angles other than the right angle. In each case, what is the sum of the
+three angles?
+Draw a quadrilateral and measure the lengths of its four sides and
+two diagonals. Also, measure the four angles of the quadrilateral and
+find their sum.
+On assumption, draw two quadrilaterals with sides of different lengths.
+(a) In each case, measure the lengths of its four sides and two diagonals
+and note it down.
+(b) Measure the four angles of each quadrilateral and see whether the
+sum of four angles is identical.
+On assumption, draw a square with sides of length 4 cm.
+(a) Measure the length of both diagonals and note it down.
+(b) Locate the mid-points of the sides and join successively. How
+does the quadrilateral look like? Measure the length of its sides and
+angles.
+IO. On assumption, draw a parallelogram with two adjacent sides of length
+4 cm and 3 cm. Measure the length of their opposite sides. Also, measure
+the pair of opposite angles. Draw the two diagonals of the parallelogram
+and find the length of the four segments at the point of intersection of
+the diagonals.
+Sample Question
+Multiple Choice Question
+l. In the figure which pair of angles represent the correct pair of alternate
+angles?
+a.
+b.
+ZAMP, ZCNP
+ZBMP, ZBMQ
+c.
+d.
+ZCNP, ZBMQ
+ZBMP, ZDNQ
+c
+In the figure, of A ABC, Z BAC = 1200 and AD L BC
+Answer question 2-3 in the light of the figure.
+2.
+3.
+4.
+(a) 300
+(b) 450
+(c) 600
+(d) 900
+What is the complementary angle of Z ABD?
+(a) LADB
+(b) zCAD
+A line-
+(i) has no definite length
+(iii) has no definite breadth
+Which one is correct?
+(a) i and ii
+(b) i and iii
+(c) ZBAD
+(d) ZACD
+(ii) has no end points
+(c) ii and iii
+(d) i, ii and iii
+Creative Question
+The lines AB and CD intersect at the point o.
+(a) In a right-angled triangle, if one acute angle is double the other
+acute angle, determine the smaller acute angle.
+(b) Prove that, the produced vertically opposite angles are equal
+to each other.
+(c) If Z AOC = (4x-16) and ZBOC = 2(x+20), determine the
+value of x.
+Short Question: Answer
+l. Write two characteristics each ofa line and a line segment.
+2. Draw a triangle based on estimation. Use a protractor to measure
+the three angles and verify that their sum is 1800.
+3. Find the complement of 400 and half of the supplement of 600

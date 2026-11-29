@@ -1,0 +1,38 @@
+20
+Information and Communication Technology
+Mouse: You must have used a device called mouse. It
+is a popular input device. Many people also call it a
+pointing device. Those who first invented it thought it
+looked like a rat, so it was named mouse.
+A mouse usually has two buttons and a scroll wheel.
+These buttons are used in various ways to provide
+input to the computer. There are many types of
+mouses in use in the world today. Common users use
+the standard mouse.
+Mouse
+The position of the mouse on the computer monitor screen is shown by a
+pointer like an arrowhead. When the mouse is moved, the pointer changes
+position. By clicking the mouse button, various commands are given to the
+computer. The mouse is widely used in image-based operating systems. Usually,
+a programme is selected by clicking the left button and clicking it twice in quick
+succession opens it. The touchpad of a laptop computer can be used to perform
+mouse functions.
+Microphone
+Microphone:
+This is also an input device. Our
+speech, music or any kind of sound
+can be entered the computer
+through it. Its popularity can be
+seen especially in the case of talking
+in internet-based communication.
+This device was invented quite a
+while ago as it was used in
+telephones. However, now it is
+regularly used as input to computers. In addition to speaking, microphones are
+also used for voice recognition.
+Group Activity
+1. List and present the names of several devices that have keyboards
+that are not mentioned here.
+2. Create a common list from each group's presentation.
+New Learning:
+Scroll Wheel, Icons, Voice Recognition, Microphone.

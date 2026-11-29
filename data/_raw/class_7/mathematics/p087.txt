@@ -1,0 +1,43 @@
+82
+Corollary 5. (a + b) 2 + (a — b) 2
+Algebraic Formulae and Applications
+= (a2 +2ab +172) + (a2 —2ab + 172)
+= -k 21)2
+= 2(a2
+= 2(a2 -k b2)
+Corollary 6. (a + — (a —
+= 4ab
+= (a2 + 1)2)
+— (a2 —2ab +172)
+= a +2ab+b2—a +2ab—b2
+= 4ab
+Example 8. If a + b = 7 and ab = 9,
+2
+Determine the value of a + b
+Solution:
+we Know, a2 +b2 = (a + - 2ab
+= 49 —18
+Solution : p +
+1
+Example 9. If a + b = 5 and ab = 6,
+2
+Determine the value of (a — b)
+Solution:
+= (a + —4ab
+= (5)2
+= 25
+— 24
+1
+Example 10. If p = 8 , prove that p + —j = 66
+2
+1
+-c
++2 x px
+= (a — b) 2 + 2ab
+= 64 + 2
+= 66 (proved)
+Alternative method:
+1
+Given that, p — —
+= (8)2
+[Squaring both sides]

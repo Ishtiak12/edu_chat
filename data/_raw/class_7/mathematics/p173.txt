@@ -1,0 +1,33 @@
+168
+Proof. In the AABD and AACD, ZBAD =ZCAD
+Congruence and Similarity
+[ •.•AD is the bisector of the ZBAC]
+ZADB Z ADC [ AD is perpendicular to BC]
+and AD is common side.
+Therefore,AABD ZAACD [ Angle-side-angle theorems]
+Hence, AB AC (proved)
+Theorem 5 (HS theorem)
+If the hypotenuse and one side of a right angled triangle are respectively
+equal to the hypotenuse and one side of another right angled triangle,
+the triangles are congruent.
+Particular Enunciation: Let ABC and DEF be two right angled triangles, in
+which the hypotenuse AC hypotenuse DF and AB DE.
+It is required to prove that AABC=ADEF.
+Proof :
+Ste s
+Justification
+(l) Place the AABCon the ADEF so that the point B falls
+on the point E, side BA falls on the side ED and the point C
+on the side of DE oppsite to F. Let G be the new position
+of the point C falls.
+[If two sides of
+(2) Since AB = DE, A falls on D. Thus ADEG represents a triangle are
+the AABC in its new position.
+That is, DG AC, ZG ZC.
+ZDEG ZB 1 right angle.
+(3) Since ZDEF +ZDEG 1 right angle
++ 1 right angle = 2 right angles = I straight
+equal, then the
+angles opposite
+to the equal sides
+are also equal.]

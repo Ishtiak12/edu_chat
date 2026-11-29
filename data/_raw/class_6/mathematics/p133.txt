@@ -1,0 +1,34 @@
+128
+Supplementary Angles :
+AB is a straight line. The ray OC meets AB
+at O. Thus two adjacent angles Z AOC and
+ZCOB are produced. The sum of the
+measurements of the two angles is equal to the
+measurement of the straight angle ZAOB, i.e.
+1800. The two angles are supplementary
+angles
+to each other,
+simply,
+or
+supplementary.
+If the sum of the measurements of two angles
+is 1800, the angles are supplementary to each
+other.
+Mathematics
+• Ifthe sum of two angles is 900, they are called complementary angles
+Ifthe sum of two angles is 1800, they are called supplementary angles
+• Two supplementary angles drawn as adjacent angles produce a straight
+angle.
+Vertically opposite angles:
+AB and CD are two straight lines. They intersect
+each other at the point O. Thus, the angles ZAOC, A
+ZCOB, ZBOD and ZDOA are formed. The
+vertex O is common to all the angles. Among
+these angles, ZAOC and ZBOD are vertically
+opposite angles. Similarly, ZBOC and ZDOA C
+are vertically opposite angles.
+The rays OA and 0B are opposite rays, since the three points A, O, B
+lie on the same straight line. Similarly, OC and OD are opposite rays.
+The angle ZBOD is produced by the rays 0B and OD. Its vertically
+opposite LAOC is produced by the two rays OA and OC- the rays
+opposite to 0B and OD.

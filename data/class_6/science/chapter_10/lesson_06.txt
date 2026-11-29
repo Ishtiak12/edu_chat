@@ -1,0 +1,23 @@
+Class: 6
+Book: Science (NCTB 2026, English version)
+Chapter 10: Motion
+Lesson 6: Periodic Motion  (book: Lesson 7)
+Source PDF pages: 106-106
+------------------------------------------------------------
+
+Observe the motion of the hand of a clock. The hand of second rotates round its centre
+once in a minute. The hand is rotating along the same path at a constant speed
+repeatedly, meaning its motion is periodic. This kind of motion is periodic motion.
+Remember the four round race of your school's annual athletic competition.
+Suppose you remain standing at one corner of the field. One sprinter of four
+round race will cross you four times from the same direction (after certain
+definite intervals of time). It is also periodic motion. The motion of clock hands,
+round race, electric fan, etc. are examples of periodic motion. Hence,
+Fig. 10.8: Periodic Motion
+Task: First, take a well-inflated football and throw it vertically downward toward
+the floor. When the ball bounces back up after hitting the floor, push it down again.
+Keep doing this again and again. In this case, the motion of the ball is periodic
+motion because part of its motion keeps repeating. When you repeatedly push the
+ball down ward with your hand. The motion of your hand's motion is also periodic.
+Now, give examples of such periodic motion from your daily life.
+experiences.

@@ -1,0 +1,44 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 8: Quadrilateral
+Lesson 2: Types of Quadrilaterals  (book: Section 8.2)
+Source PDF pages: 139-140
+------------------------------------------------------------
+
+Parallelogram:A parallelogram is a quadrilateral with
+opposite sides parallel. The region bounded by a
+parallelogram is also known as parallelogram.
+Rectangle:A rectangle is a parallelogram with a
+right angle. A rectangle has four right angles. The region
+bounded by a rectangle is a rectangular region.
+Rhombus:A rhombus is a parallelogram with equal
+adjacent sides, i.e., the opposite sides of a rhombus are
+parallel and the lengths of four sides are equal. The
+region bounded by a rhombus is also called rhombus.
+Square: A square is a rectangle with equal adjacent
+sides, i.e., a square is a parallelogram with all sides
+equal and all right angles. The area bounded by square
+is also called a square.
+Trapezium: A trapezium is a quadrilateral with a pair
+of parallel sides. The region bounded by trapezium is
+also called a trapezium.
+Math
+Parallelogram
+Rectangle
+Rhombus
+Square
+Trapezium
+Kite: A kite is a quadrilateral with exactly two distinct
+consecutive pairs of sides of equal lengths.
+Kite
+Quadrilateral
+Activity:
+1. Identify parallelograms, rectangles, squares and rhombuses from objects
+of your day to day life.
+2. State whether True or False :
+(a) A square is a rhombus and also a rectangle.
+(b) A trapezium is a parallelogram.
+(c) A parallelogram is a trapezium.
+(d) A rectangle or a rhombus is not a square.
+3. A square is defined as a rectangle with equal sides. Can you define a square
+by using a rhombus?

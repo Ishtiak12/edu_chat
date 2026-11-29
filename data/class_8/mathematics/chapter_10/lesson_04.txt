@@ -1,0 +1,54 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 10: Circle
+Lesson 4: Ratio of Circumference and Diameter of a Circle (IT)  (book: Section 10.5)
+Source PDF pages: 169-170
+------------------------------------------------------------
+
+Let us see if there is any relationship between the diameter and the
+circumference of circles. Work in groups and do the following activity.
+Circle
+Activity:
+1. Draw three circles of different radius of your choice and complete the table below
+by measuring diameter and circumference. Are the ratios of circumference and radius
+approximately the same?
+Circle Radius
+Circumference Diameter
+1
+3.5 cm
+22 cm
+7.0 cm
+Circumference/
+Diameter
+22/7 -3.142
+The ratio of the circumference and the diameter of a circle is constant. This
+ratio is denoted by the Greek letter IT (pi). Thus, if the circumference and the
+diameter are denoted by c and d respectively, we can say that the ratio is
+or c = nd .
+We know that diameter (d) of a circle is twice the radius i.e., d = 2r; Therefore, c=2 IT r.
+Since ancient times, mathematicians have tried to determine an approximate value
+62832
+of IT. Indian mathematician Arya Bhatta (476-550 AD)estimated IT as
+20000
+which is approximately 3.1416. Mathematician Sreenibash Ramanujan (1887-1920)
+estimated 7T correct to million places after decimal. Actually, IT is an irrational number.
+22
+In our day to day life we approximate IT by
+7
+Example 1. The diameter of a circle is IO cm. What is the circumference of
+the circle ? (use IT z 3•14)
+Solution:
+Diameter of the circle, d IO cm
+Circumference of the circle = nd
+z 3.14 >< 10 cm
+Therefore, the circumference of the circle with radius IO cm is 31 •4 cm.
+Example 2. What is the circumference of the circle with a radius of 14 cm ?
+22
+(use IT z — )
+7
+Solution: Radius of the circle, r =14 cm
+Circumference of the circle = 2m r
+22
+x 14 cm = 88 cm.
+7
+Therefore, circumference of the circle is 88 cm.

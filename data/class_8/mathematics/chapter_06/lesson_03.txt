@@ -1,0 +1,257 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 6: Simple Simultaneous Equations
+Lesson 3: Graphical solution to simple simultaneous equations  (book: Section 6.4)
+Source PDF pages: 119-125
+------------------------------------------------------------
+
+There are two equations in simple simultaneous equations in two variables.
+By drawing the graphs of two simple equations, we get two straight lines. The
+point of intersection of these lines lies on both the straight lines. The
+co-ordinates (x, y) of this point of intersection will be the solution of the given
+simple simultaneous equations. The two equations are satisfied simultaneously
+by the obtained values of x and y. Therefore, only solution to a pair of simple
+simultaneous equations is the abscissa and the ordinate of the point of intersection.
+Remark : If the graphs of given simultaneous equations are parallel there
+is no solution.
+Example 6 Solve with the help of graphs :
+x —y = l..................(ii)
+y 7 x................(iii)
+Solution :
+From the given equation (i) we get,
+Simple Simultaneous Equations
+We construct the table below by finding values of y
+for different values of x
+x
+-2
+9
+-1
+8
+0
+7
+Table - 1
+1
+6
+2
+5
+3
+4
+4
+3
+Again, from equation (ii) we get,
+y x l................(iv)
+We construct the table below by finding values of y
+-2
+for different values of x .
+x
+0
+3
+1
+2
+4
+-1
+Table - 2
+Let XOX' and YOY' are x-axis
+and y-axis respectively and O
+is the origin. Let the length of a
+side of the smallest square of both
+axes be considered a unit. We
+put the points of table-I (-2, 9),
+4) and (4, 3) on the graph
+paper. Joining the points and
+extending the line in both
+directions, we get the graph of
+the straight line represented by
+the equation (i).
+3
+x
+Graph
+Again, we put the points of table-2 (—2,—3), (—1 (0,—1), (l, 0), (2, l), (3, 2) and
+(4, 3), on the graph paper. Joining the points, we get the graph of the straight line
+which represents the equation (ii). This straight line intersects the previous one
+at the point A. A is the common point of both the straight lines. So, both equations
+are satisfied by co-ordinates of A. From the graph, we see that the abscissa of A is 4
+and the ordinate is 3.
+So, the required solution is (x, y) = (4, 3)
+Example 7. Solve with the help of graphs :
+x —y = 1.......... ......(ii)
+From equation (i) we get,
+4 y = IO—3x
+10-3x
+4
+-2
+-3
+Math
+We construct the table below from the values of y for different values of x :
+x
+-2
+4
+o
+5
+2
+2
+1
+4
+-1
+2
+Table - 1
+6
+-2
+From equation (ii) we get
+We again construct the table below from the values of y for the different
+values of x :
+x
+0
+-1
+2
+1
+Table - 2
+4
+3
+6
+5
+Let XOX' and YOY' be x-axis and y -axis respectively with O as the
+origin. Let the length of a side of the smallest square of both axes be chosen
+1
+as a unit. We put the points of table-I (-2, 4), (0, —), (2, l), (4,
+— ) and (6, —2)
+2
+on the graph paper. Adding the points and extending the line in both directions,
+we get the graph of the equation (i).
+Again, we put the points of table-2, (—2, —3), (0, —l), (2, 1), (4, 3) and
+(6, 5) on the graph paper. Joining the points, we get the graph of the
+straight line which represents the equation (ii).
+Simple Simultaneous Equations
+This straight line intersects the
+previous one at the point A. A is the
+common point of both the straight
+lines. Both the equations are
+satisfied by coordinates of A. From
+the graph, we see that the abscissa
+of A is 2 and the ordinate of A is 1.
+Therefore, the required solution is
+117
+x
+Y'
+Graph
+Exercise
+Which one of the following does not denote the equation for the straight
+l.
+2.
+3.
+4.
+5.
+6.
+line?
+A. 3x—3y 0
+1
+B. x+y 5 C. x—
+D. 4x+5y 9
+What would be the value of x in the system of equations x-2y = 8 and
+3x—2y = 4?
+How many variables are there in the equation-
+Which one is the co-ordinate of the main point?
+4X+5y 9'?
+If the sum and the difference of two numbers are 100 and 20
+respectively, find the two numbers.
+Ifthe sum of two numbers is 160 and one number is thrice the other, find the
+two numbers.
+Math
+7. Of two numbers the sum of thrice of the first and double of the second is 59.
+Again, the difference of the second number from double of the first is 9.
+Find the two numbers.
+8. 5 years ago the ratio of the ages of father and son was 3 : I and after 15 years
+that will be 2 : 1. Find the present age of father and son.
+9. If 5 is added to the numerator of a fraction, it will be 2. Again, if I is
+subtracted from the denominator, it will be l. Find the fraction.
+IO. If the sum and the difference of the numerator and the denominator of a
+proper fraction are 14 and 8 respectively, find the fraction.
+II. If the sum and the difference of two digits ofa two digit number are 10
+and 4 respectively, find the number.
+12. The length ofa rectangle is 25 metre more than the breadth. If the perimeter
+of the rectangle is 150 metre, find the length and the breadth of the rectangle.
+13. A boy bought 15 notebooks and IO pencils at Tk. 300. Again, another boy
+bought same type of 10 note-books and 15 pencils at Tk. 250. Find the
+price of each notebook and each pencil.
+14. A person has Tk. 5,000. He divides that amount between two persons in such
+a way that the first person's share is 4 times than the second one. Find
+the amount of each person.
+15. Solve with the help of graphs :
+a.
+c.
+e.
+b.
+d.
+3x+2y
+2x — 3 y = I
+x + 2 y = —15
+x-y=7
+4 x 4-3 y =
+3x-4y=2
+Simple Simultaneous Equations
+16. If II is added to the numerator of a fraction, the value of the fraction
+becomes 2. Again, if 2 is subtracted from the denominator of that fraction,
+the value of the fraction becomes l.
+x
+A. Form the system of equation considering the fraction —.
+B. Find out the value of (x, y) by the method of elimination.
+C. Draw the graph and find out the abscissa and the ordinate of the intersect
+point.
+Sample Questions
+Multiple Choice Questions:
+l.
+2.
+3.
+Given that x+y = 5, x—y = 3
+Which one of the following will be the value of (x, y)?
+In which quadrant the point (—3, —5) will be?
+A. First
+B. Second
+C. Third
+The points on the graphs of the equation-
+i. (10, 10)
+ii. (0, 15)
+iii. (10, 20)
+Which one of the following is correct?
+A. i and ii
+B. i and iii
+C. ii and iii
+D. Fourth
+x+2y 30
+D. i, ii and iii
+4.
+5.
+Math
+Answer to the questions 4 and 5 on the basis of the following statement:
+Half of the difference between the numbers x and y is 4. Three times of
+the smaller number is added to the greater number to get the sum 20. Here, x>y.
+Which one is the first condition?
+Which one is the value of (x, y)?
+A. (3, 11)
+C. y—x = 4
+c. (11, 7)
+D. (11, 3)
+Creative Questions:
+6.
+7.
+Two rectangular gardens have a perimeter of 200 meters each. The length of
+the first garden is one and a halftimes its width, and the length of the second
+garden is 10
+meters more than twice its width.
+(a) At which point does the line 2x-y=5 intersect the Y-axis?
+(b) Determine the length and width of the first garden.
+(c) Form a system of equations and, using a graph, determine the length and
+width of the second garden.
+7x—3y = 31 and 9x—5y = 41 are two equations.
+A. Find out which equation is satisfied by the co-ordinate (4,
+B. Find out (x, y) by substitution method.
+C. Solve the equation with the help of the graph.
+Short Answer Questions:
+(a) Ifthe sum of three times a number and twice the same number is 85,
+what is the number?
+(b) Solve the pair of equations: 2x+y=9 and x+2y=9.
+(c) Find the value of x by solving the system: 3x+2y=13 and 2x-y=4.
+(d) A father's age is four times his son's age. Four years ago, the sum of their
+ages was 52 years. Find the father's current age.
+(e) At which points does the straight line 3x+2y=12 intersect the X- and
+Y-axes?

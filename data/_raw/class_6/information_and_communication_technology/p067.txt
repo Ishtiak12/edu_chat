@@ -1,0 +1,37 @@
+62
+Information and Communication Technology
+You may write some other things in your file. Save it again when you finish
+writing.
+Congratulations once again. You have learnt the basics of using the word
+processor. You now have to practice only. You may also check the menu to find
+out what else can be done.
+Activity
+1. Open a file and write "The quick brown fox jumps over a lazy dog." Can you tell the
+specially of this sentence?
+2. Write the above sentence again and again and see how quickly you can write in how many
+times. Start a competition among yourselves and see who can write most quickly.
+The above sentence contains all the letters of English alphabet. So if any one can write this
+sentence, it means that he/she can write all letters.
+New Learning: Menu, Option, Cursor, File, Save, Icon
+Sample Questions
+1.
+2.
+3.
+Which software is used for writing on the computer?
+a. Graphics software
+b. Utility software
+c. Word processing software d. Spreadsheet software
+What is the function of "Enter" in the word processor?
+a. To delete selected parts
+b. To put the cursor in the following line
+c. To delete the letters in the left side of the cursor
+d. To cancel menu or dialog box.
+What is ribon?
+a.
+b.
+c.
+d.
+Direction of arranged title
+List of commands serialised by picture
+List of commands according to the task
+List of editing commands arranged by the picture

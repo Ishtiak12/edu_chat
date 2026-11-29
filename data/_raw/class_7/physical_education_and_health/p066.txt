@@ -1,0 +1,38 @@
+Sports for life
+61
+5.
+6.
+7.
+8.
+9.
+A team is formed with 12 players. Only 6 players take part in the game.
+Maximum six numbers of players can be substituted.
+The position of the players at the start of the game will be 3 in the front
+row and 3 in the back row.
+The team wining toss will decide to choose either service or court.
+A player in the service zone will lift the ball in air and hit it with one
+hand to send the ball to the opponent's court. This is called service. The
+server can enter the court just after serving the ball.
+When the receiving team will get the opportunity to serve, the players of that
+team will rotate anti-clockwise in their court. This is called rotation system.
+10. The team which wins 3 sets out of 5 will be declared as winners.
+11. During the course of the game, a ball can be touched 3 times at the maximum
+when sending it to the opponent's court. But if the ball is touched at the
+time of blocking, this will not be counted as one of the touches of 3 times.
+12. A player cannot touch the ball twice successively.
+13. The ball can be hit by any part of the body.
+14. Ifthe ball touches the net after the service and goes into the opponents court,
+it will be counted as a fair one.
+15. When the ball is in the area of the opponent's court, it cannot be hit over
+the net.
+16. The players of the back court cannot come forward to attack the ball over
+the net and they will not be allowed to participate in blocking.
+17. The team which commits a fault will lose the service and the opponent's
+team will win the service and a point will be added to their score.
+18. The team will win a set when it earns 25 points making a clear difference by 2
+points against the opponent. If both the team scores equal points of 24, it will be
+called deuce and until the difference by 2 points is attained by any team the
+game will be continued. In this way, the game will be continuing up to fourth
+set. But the final set will be won by a team when it will earn 15 points making
+a 2 points lead over the opponent. But if the score is level at 14 points each, the
+game will be continuing until 2-point lead is earned by a team.

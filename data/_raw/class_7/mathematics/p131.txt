@@ -1,0 +1,45 @@
+126
+Simple Equations
+15. The length of a rectangular land is thrice its breadth and the perimeter of
+the land is 40 metres. Determine the length and breadth of the land.
+Graphs
+74 Concepts of co-ordinates
+mathematician Rene Descartes
+Famous
+(1596—1650) of France gave first the idea of co-
+ordinates. He explained about the position of a point
+with respect to two mutually perpendicular lines.
+To know the position of a student in seating
+arrangement in a class-room, his position along a
+horizontal line as well as along a vertical line is to
+be known.
+Suppose we want to know the position of a student
+Liza (L) in her class-room. Liza's position may be
+7
+6
+5
+4
+3
+2
+1
+1 2 3 4 56 7 8 9 10
+x
+123
+considered as a point (.). We observe in the picture that
+Liza's position is at the point L which is at a distance of 3 units along the
+horizontal line OX from a fixed point O and from there it is at a distance of
+2 units up along a vertical line parallel to OY . This position of Liza is expressed
+by (3, 2),
+Plotting of points
+On a graph paper there are small equal squares made by
+horizontal and vertical parallel lines. To show the
+X'
+x
+position of a point or to plot a point in the graph paper
+is called plotting of points. For plotting of points, two
+mutually perpendicular straight lines are taken.
+Figure 3: on a graph
+paper, x-axis and y-axis
+In the figure, two mutual perpendicular lines XOX' and YOY' intersect each
+other at the point O. The point O is called the origin. Horizontal line XOX' is
+the x -axis and vertical line YOY' is the y -axis.

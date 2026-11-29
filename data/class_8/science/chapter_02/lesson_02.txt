@@ -1,0 +1,66 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 2: Growth and Heredity of Living Organism
+Lesson 2: The Process of Mitosis Cell Division
+Source PDF pages: 21-22
+------------------------------------------------------------
+
+The process of mitosis takes place in two phases. The nucleus divides in the first
+phase and the cytoplasm in the second phase. The division of the nucleus is
+known as caryokinesis, and the division of the cytoplasm is cytokinesis. Mitosis
+is a continuous process in which caryokinesis (division of nucleus) occurs first
+and then cytokinesis (division of cytoplasm) takes place. Before starting
+caryokinesis and cytokinesis, the nucleus of the dividing cell needs to take some
+preparations. This intermediary stage between the two consecutive cell
+divisions is known as interphase or the resting stages.
+Division of nucleus or caryokinesis
+The nucleus of the dividing cell passes through a continuous complex process
+and completes caryokinesis. As cell division is a non-separable, continuous
+process, it is not right to divide it into different stages. Still for the benefit of
+description, it is divided into five stages. These are (l) Prophase (2)
+Pro-metaphase (3) Metaphase (4) Anaphase and (5) Telophase.
+Prophase: This is the longest stage of mitosis cell division. At this stage the
+following events occur.
+Growth and Heredity of Living Organism
+Nucleolus
+Nuclear
+U Membrane
+Chromatin
+Cytoplasm
+(Mother cell)
+Centrosome
+Nucleolus
+Chromatin
+Nuclear
+ytoplas
+Membrane
+(Mother cell)
+Membrane
+Chromosome
+(Early Prophase)
+Plant cell
+Centriole
+Nucleus
+Chromosome
+(Early Prophase)
+Animal Cell
+Fig. 2.3: Prophase
+17
+Chromatid
+Generating
+Nucleolus
+Centromere
+(Late prophase)
+Astar ray
+Generating
+Nucleolus
+Chromatid
+Centromere
+(Late prophase)
+1.
+2.
+The nucleus becomes bigger in size.
+Due to continuous dehydration nuclear chromatin condenses to form
+visible thread like structures, known as chromosomes. Then each
+chromosome divides longitudinally into two chromatids. The sister
+chromatids are joined together at their centromere.

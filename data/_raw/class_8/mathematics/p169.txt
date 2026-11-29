@@ -1,0 +1,39 @@
+164
+Math
+Example 4. Prove that the diameter is the greatest chord of a circle.
+Proposition: Let O be the centre of the circle ABCD. Let AB be the
+diameter and CD be a chord other than diameter of the circle. It is required
+to prove that AB > CD.
+Construction: Join O, C and O,D.
+Proof: OA = 0B = OC = OD [radius of the same circle] A
+D
+c
+Now, in AOCD,
+OC + OD > CD
+or, OA+OB>CD
+Therefore, AB > CD.
+[ the sum of two sides is greater
+than the third side of a triangle.]
+Exercise 10.2
+1. If two equal chords of a circle intersect within the circle, prove that the
+segments of one chord are equal to corresponding segments of the other
+chord.
+2. Prove that the bisecting points of equal chords lie on a circle.
+3. Show that equal chords drawn from the end points on opposite sides of a
+diameter are parallel.
+4. Show that parallel chords drawn from the end points of a diameter are equal.
+5. Prove that between the two chords the larger one is nearer to the centre than
+the smaller one.
+6.
+In a circle with centre 'O', PQ and RS are two equal chords and their mid
+points are M and N respectively.
+A.
+B.
+c.
+Find out the radius of the circle with area 314 sq.cm.
+Prove that ON.
+If the chords PQ and RS bisect each other, prove that the two parts of
+one chord are equal to the two parts of the other.
+10.5 Ratio of Circumference and Diameter of a Circle (IT)
+Let us see if there is any relationship between the diameter and the
+circumference of circles. Work in groups and do the following activity.

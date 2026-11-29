@@ -1,0 +1,38 @@
+Mathematics
+3
+ajuts and 5 in thousands places are taken together to read as seventy
+five thousand.
+Similarly, digits in Lacs and Nijuts places are taken together and
+read as lacs. Such as, 8 in nijuts and 3 in lacs are taken together to
+read eighty three lac. The digit in place of crore is read as crore.
+The digit in the place of crore and the digits placed to the left
+of the place of crore are taken together and read as so many crores.
+Comma ( , ) can be used to read the numbers consisting of four or more
+digits easily and correctly. In this case, to read a number easily and
+correctly a comma (,) can be placed after three digits from the
+right and then after every two digits.
+Example 1. Write the following number in words using comma ( , )
+987547321
+Solution : Ifthe comma (,) is placed after three digits from the right
+of the number and then after every two digits, we get 98, 75, 47, 321.
+Now, 98 consisting of two digits are in the places of Crore, 75
+consisting of two digits are in the places of Nijut and Lac, 47 consisting
+of two digits are in the places of Ajut and Thousand, the digit 3 is in
+the place of Hundred, the digit 2 is in the place of Tens and the digit
+I is in the place Ones. Hence, the number expressed in words would
+be: Ninety eight crores seventy five Iac forty seven thousand three
+hundred twenty one.
+Example 2. Write down in digits: seven crore five lac ninety thousand and
+seven
+Solution : Crore Nijut Lac Ajut Thousands Hundreds Tens Ones
+0
+9
+0
+0
+0
+7
+5
+7
+It is noticed after enumeration of the number that there are no digits
+in the places of Nijut, Hundreds and Tens. By placing zeros in the
+blanks, the number is formed.

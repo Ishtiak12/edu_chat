@@ -1,0 +1,149 @@
+Class: 7
+Book: Science (NCTB 2026, English version)
+Chapter 9: Heat and Temperature
+Lesson 6: Transmission of Heat  (book: Lesson 9-10)
+Source PDF pages: 111-115
+------------------------------------------------------------
+
+Have you ever marked that a steel spoon gets hot when it is kept in a hot curry
+bowl ? How does heat flow away from curry to hand? Heat flows from places of
+higher temperature to places of lower temperature. The process of heat that
+transfers from one place to another is known as heat transmission. Heat flows by
+the processes-Conduction, Convection and Radiation.
+Heat conduction: Heat flows through the spoon from hot curry bowl by the
+process of conduction. Heat flows to solid substances by this process. You know
+the particles of solid substances cannot change their positions. They can vibrate
+from their own positions. Hot particles push adjacent cold particles and they are
+heated in tum and vibrate rapidly. In this way heat goes from one end to the
+other. Thus the heat flows from hot end to cold end without changing the
+position of the particles.
+Heat and temperature
+Among solid substances, metals such as; Iron, Copper, Brass, Aluminum, Zinc
+conduct away heat rapidly. So, the utensils made of metals are used to cook.
+Heat is conducted away to a minimum by non-metals such as; wood, cotton,
+cloth, soil etc. That's why, we use a cloth to hold the hot pots. For this reason,
+wooden stick is convenient for cooking purpose.
+Convection: Heat flows to liquid and gas by this process only. Take a pot and
+put some water and place it on the burner. Then the whole water gets heated. In
+this case, the particles of water absorb heat and get energy. After getting energy
+water particles become lightpr and goes up. The top particles of cold water goes
+down and absorb heat. Thus all the particles in turns,absorb heat and get heated.
+Then heat transfers from one place to another. Thus hot water from the bottom
+carries heat above the cold water which goes downward and gets itself heated
+and then goes up again. The process continues until all the water is equally
+heated and attains the same temperature. This process of heat transfer is called
+convection. Like the particles of liquid, particles of gases get heated and transmit
+heat so easily by changing its positions. Have you ever stood by the side ofa fire
+in winter? The villagers bask by burning woods or twigs during winter. We feel
+hot while standing by the side of fire. But if you put your hand over the fire
+carefully, you will feel warmer. Because by the process, of convection the parti-
+cles of air get heated and go up but do not go aside. So we feel hotter over the
+fire rather than standing aside.
+Heat radiation: The sun is the main source of heat. The distance between the
+earth and the sun is open place. There is no gaseous substance. Then how does
+the heat come to the earth from the sun? Heat comes from the sun through
+radiation. Heat transfers through radiation where there is no non-living body.
+You will know it in higher class that heat is a kind of wave which can be
+transformed from hot place to cold place. Heat transforms or flows in the form
+of wave duting radiation. In fact, whether it is surrounded by a medium or not, a
+heated object emits heat by radiation.
+Any substance that radiates heat is called a radiator. And any substance that
+absorbs heat is called an absorber. When a substance radiates or absorbs heat due
+to its temperature, it is called thermal radiation or thermal absorption. Scientists
+If that were not the case, a radiator would keep giving off more heat and get
+colder and colder, and an absorber would keep taking in more heat and get hotter
+and hotter. (or, Otherwise, an emitter would continuously radiate more heat and
+become progressively cooler, while an absorber would continuously absorb
+more heat and become progressively hotter). The hydrogen gas in the sun turns
+into helium gas, producing heat and light. This heat and electromagnetic waves
+travel through space to earth and keeps the earth warm to habitable temperature.
+During the day, any part of the earth radiates less
+heat energy than it absorbs. As a result, some part of the earth gets heated during
+the day. At night, that part of the earth becomes cool by radiating more heat
+energy. Some gases in the atmosphere such as carbon dioxide, methane, water
+vapor, etc. block the heat radiation, so the earth's atmosphere is slowly warming
+up. This is called global warming.
+What we learned from this chapter-
+Heat is a kind of energy by which we feel hot or cold. On the other hand
+how much cold and hot we feel can be expressed by temperature.
+Mercury is used to measure temperature in simple work. Temperature
+has two scales. Celsius Scale and Fahrenheit Scale.
+Generally matter expands by the application of heat. Solid or liquid
+expands a little. But the gas expands a great.
+Air pressure and humidity changes with the change of temperature which
+play a role for changing weather/ climate.
+Heat transmits in three processes- through conduction,
+radiation.
+Sample Question
+Multiple Choice Question
+1. Which acts as a well absorber of atmosphere?
+a. Nitrogen
+b. Water vapour
+c. Oxygen
+2. Characteristic of temperature is that it-
+a. Can be felt
+b. Can be measured
+c. Is a kind of energy d. Resists while force is applied
+Observe the picture below carefully and answer the questions
+convection and
+d. Dust
+number 3 and 4:
+Heat and temperature
+3. Thermometer as shown in figure 2:
+(i) Freezing point 320F
+(ii) Fundamental division 2000 F
+(iii) Melting point 2320 F
+Which one of the following is correct?
+ZS3Ce-;
+Fig. 1
+109
+Fig. 2
+c. i and ii
+b. ii
+d. i, ii and iii
+4. In figure I and Figure 2 what will happen to liquid with the thermal touch?
+a. The flow of heat will be from I to 2
+b. The flow of heat will be from 2 to 1
+c. The flow of heat will be continued
+d. Both temperatures will increase
+Creative Questions
+1. Sharmin reads in class seven. One evening she feels feverish. The temperature
+measured in Celsius Scale is 37 OC. Sharmin can understand Fahrenheit Scale
+temperature instead of Centigrade Scale. Being anxious she goes to a doctor to
+measure the temperature. The doctor measuring thermometer and finds no fever.
+a.
+b.
+c.
+d.
+What is temperature?
+Explain the advantage of mercury thermometer.
+What was the temperature in Fahrenheit Scale at Sharmin's body?
+Ifthe temperature increases by 500 on the celsius scale, how much will it
+increase on the Fahrenheit scale? Explain with reasoning.
+2. Anika observes daily activities that happen in his life very carefully. One day
+he saw that the lid of the cooking pot fell down due to heat. On the other hand she
+noticed some gaps in their door in winter season where he found no gap in
+the summer. Both the incidents made her thoughtful.
+a.
+b.
+c.
+d.
+Which matter expands more due to heat?
+Why is a gap kept between two consecutive rails of a rail line?
+Explain the cause of incidents which Anika observed whiE cooking was
+going on.
+Analyze the cause of the two behaviour of wooden door which Anika
+observed during winter and summer season.
+Short Answered Question
+l.
+2.
+3.
+4.
+5.
+What is the difference between heat and temperature?
+Why is a gap kept between two consecutive rails of a rail line?
+We feel warm by the side of a fire. We feel warmer or hot if we keep
+our hand over fire. Why does that happen?
+Why do we not hold cooking hot pot with bare hand? Why do we use a
+piece of cloth?
+Why does the pressure of atmosphere decrease when temperature increases?

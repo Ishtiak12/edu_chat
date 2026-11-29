@@ -1,0 +1,50 @@
+Mathematics
+l. Which one of the following is the value of ZBAC?
+151
+(a) 300
+(b) 450
+(c) 600
+(d) 1200
+2. Which one of the following is the value of ZACD?
+(a) 600
+(b) 900
+(c) 1200
+3. What type of triangle is ABC?
+(a) obtuse-angled (b) Isosceles
+(d) 1800
+(c) Equilateral
+(d)R ight-angled
+4. The lengths of two sides of a triangle are 5 cm. and 4 cm respectively
+Which one of the following is the possible measurement of the other side
+of the triangle?
+(a) I cm.
+(b) 4 cm.
+(c) 9 cm.
+(d) IO cm.
+5. If one of the two acute angles of a right angled triangle is 400,
+of the following is the value of the other acute angle?
+which
+400
+(b) 450
+(c) 600
+(d) 1400
+6. Ifthe sum of two angles is equal to the third angle ofa triangle, what type of
+triangle is it?
+(a) Equilateral
+(b) Acute-angled (c) Right-angled (d) Obtuse-angled
+In the AABC, AB > AC and the bisectors of the ZB and ZC intersect
+7.
+at the point P. Prove that PB > PC.
+ABC is an isosceles triangle and AB AC. The side BC is extended up to D.
+8.
+Prove that AD > AB.
+In the quadrilateral ABCD, AB = AD, BC = CD and CD > AD.
+9.
+Prove that ZDAB > ZBCD.
+10. In the AABC, UBC >ZACB. D is the mid point on BC.
+11. In the AABC, AB AC and D is a point on AC. Prove that AB>AD .
+12. In the ABC, AB -LAC and D is a point on AC. Prove that, BC>BD.
+13. Prove that the hypotenuse of a right angled triangle is the greatest side.
+(a) Draw the figure on the basis of the information.
+(b) Show that, AC>AB.
+(c) Prove that, AB+AC> 2AD.

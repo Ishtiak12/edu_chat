@@ -1,0 +1,30 @@
+Mathematics
+Example 23. Find the factors : ax — by + ax — by .
+Solution : ax—by + ax—by = ax + ax—by— by
+89
+= 2ax — 2by = 2(ax — by) (According to distributive law of multiplication)
+2
+Example 24. Find the factors : 2x — 6x
+2
+Solution : 2x — 6x
+= 2x(1-3x)
+Example 25. Find the factors : X + 4X + xy + 4y .
+Solution: x 4 y
+— x(x + 4) + y(x + 4) (According to distributive law of multiplication)
+Observe : To select two expressions in such a way that by applying the
+distributive law we can find a common factor between the two quantities.
+Activity : Find the factors :
+l. 28a+7b 2. 15y—9y2 3. 5a2b4 —9a4b2 4. 2a2 +3a+2ab+3b
+5. X 4-6X + 4X3 24X
+Find the factors with the help of algebraic formulae
+25 -9x2.
+Example 26. Find the factors :
+Solution : 25 — 9x2 = (5) 2
+- (3x)2 = (5 + - 3x)
+8x —2x a.
+Example 27. Find the factors :
+Solution : 8x — 2x a = 2 x (4 x —a ) [According to distributive law]
+= —(a)2} = 2x2 (2x + —a)
+Example 28. Find the factors : 25(a + 2b) 2
+Solution : Let, a + 2b = x and 2a —5b = y
+Class-7, Mathematics, Forma- 12

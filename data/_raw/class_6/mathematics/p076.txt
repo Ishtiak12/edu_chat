@@ -1,0 +1,41 @@
+Mathematics
+Activity :
+Write the succeeding number
+of the following :
+Number
+10
+8
+—3
+3
+Successor
+71
+Write the preceding number
+of the following :
+Number
+Predecessor
+10
+8
+3
+—3
+34 Use of Negative Numbers
+So far, we have got the idea of negative numbers. Their use in real life are
+stated here.
+Income
+Ex enditure
+Profit
+Loss
+Increase
+Decrease
+We are familiar with the pair of words in each of the above boxes.
+The meaning of the first word of each pair is opposite to that of the second.
+The words Income, Profit and Increase give us a notion of increase whereas
+the other words give us a notion of decrease.
+If the income of Tk. 5.00 is represented by +5, the spending of Tk. 7.00
+is represented by — 7. Similarly, if +6 means a profit of Tk. 6.00, — 4
+means a loss of Tk. 4.00.
+From the above discussion, it is clear that for two expressions of the same
+kind but of opposite meaning, if one of them is written with the (+) sign,
+the other is written with the (—) sign.
+An expression with (+) sign is called a positive expression and that with
+(—) sign is called a negative expression. So, (+) and (—) signs are
+called the positive and the negative signs respectively.

@@ -1,0 +1,20 @@
+Information and Communication Technology
+27
+computer games, sometimes use a joystick; they insert game-related information
+into the computer by this stick; therefore these are also input devices. Many of
+you have seen how circles are filled in examination scripts. The instruments that
+can read the filled circles of the scripts are also input devices, because these
+instruments insert the information of the exam scripts into the computer. Some
+pictures of input devices are shown below:
+OMR
+Joystick
+Barcode Reader
+Microphone
+Activity
+1. Think and write name of some input devices other than those have been
+discussed here.
+2. An input device only supplies information and data to the computer; no
+information can come out of an input device. Can you think of any input
+device that can simultaneously work as an output device?
+New Learning: Keyboard, Mouse, Digital Camera, Scanner, Video
+Camera, Webcam, Joystick, OMR, Barcode Reader

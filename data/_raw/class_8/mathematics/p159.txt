@@ -1,0 +1,56 @@
+154
+Alternative Proof of Pythagoras theorem
+( By using similar angle triangles)
+Proposition : Let in the triangle ABC, ZC —
+90 and hypotenuse AB = c, BC = a and AC
+= b. It is required to prove that
+AB2 = AC2 +BC2,
+2
+i.e. c =a +b .
+Construction: Drawa perpendicular CH
+from C on hypotenuse AB. The hypotenuse
+AB is divided at H into the parts of d and e.
+b
+Math
+a
+Proof :
+Steps
+In ABCH and AABC,
+ZBHC = ZACB and
+ZCBH = ZABC
+(l) :. ACBH and AABC are similar.
+BC _ BH
+(1)
+(2) Similary, AACH and AABC are similar
+(2)
+(3) From the above two ratios, we get
+2
+2
+=cxe, b
+a
+Therefore, a2 + 172
+=cxe+cxd
+¯ c(e+d)c x c=c2
+2
+= a2 + [ Proved]
+Justification
+[ Each right angle ]
+[ common angle ]
+[(i) Both triangles are right
+angled
+(ii) angle ZB is common ]
+Alternative Proof of Pythagoras theorem
+(Algebraic proof)
+Proposition: Let, in the right angled triangle,
+c be the hypotenuse and a , b be the two other
+sides.lt is required to prove that, c2=a2 +b .
+Construction : Draw four triangles congruent
+to AABC as shown in the figure.
+a
+b
+b
+a
+a
+b
+a
+b

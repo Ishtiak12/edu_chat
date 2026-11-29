@@ -1,0 +1,21 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 6: Simple Simultaneous Equations
+Lessons: 3
+------------------------------------------------------------
+
+The role of equations for solving mathematical problems is very important. In
+class VI and VII, we have learnt how to form and solve simple equations in
+one variable, and equations of real problems related to this. In class VII, we
+have learnt the laws of transposition, cancellation, cross multiplication and
+symmetric properties of equations. Besides, we have learnt how to solve
+equations with the help of graphs. In this chapter, various methods of solving
+simple simultaneous equations, both algebraic and graphical, have been
+discussed in detail.
+At
+the end of this chapter, the students will be able to —
+explain the method of substitution and elimination;
+solve simple simultaneous equations with two variables;
+form and solve simple simultaneous equations of mathematical problems;
+show the solution of simple simultaneous equation in graph;
+solve simple simultaneous equations with the help of graph.

@@ -1,0 +1,79 @@
+Class: 8
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 3: Communication Technology
+Lesson 3: Computer Virus  (book: Lesson 17)
+Source PDF pages: 46-48
+------------------------------------------------------------
+
+Computer virus is a kind of
+Malicious software or malware that
+can be multiplied and transmitted
+from one computer to another. It
+is a common misconception that
+virus includes all kinds of malware
+though spyware and adware do
+not have any power of replication.
+Computer virus damages the system
+in various ways. Reducing of
+speed, hanging or freezing and
+w.JtjC
+VIRUS
+ALERT!
+rebooting are come visible damages. Most of the viruses damage the system
+without the users becoming aware. Some viruses do not damage the system; they
+just draw the attention of the users. A virus called CIH used to become active on
+26 April every year and formatted the hard disk. Now it is inactive
+The History of Virus
+Before writing computer virus programme, in 1949 scientist John Von Newman
+shed light on it. The idea of virus programme came from his concept of
+self-replicating programme. Then it was not called virus. American computer
+scientist Fredrick B Cohen first named this type of programme 'Virus' for its
+replicating nature. A virus programme can make its own copy. In the 70s, at
+ARPANET, the elementary stage of the Internet, a virus called creeper virus was
+detected. Then a software named 'Reaper' was created to kill the creeper virus.
+At that time, viruses were stationary and unable to more from place to place.
+In 1982, a virus called Elk Cloner started spreading from one computer to
+another through floppy dlSk dilve globally. But the devastating
+nature of virus was first exposed by a virus named Brain in 1986. Two
+Pakistani brothers manufactured the programme in Lahore. Since then,
+every year many viruses are created all over the world. Of the harmful viruses
+and malicious software, the following are the most dangerous:
+Brain, Vienna, Jerusalem, Pingpong, Michael Angelo, Dark Avenger, CIH
+Anna Kurnikova, Code Red Worm, Nimda, Daprosy Worm, etc.
+Types of Virus
+Every programme should be able to execute the code and write on memory for
+reproduction. As no one will run any virus programme knowingly, it chooses
+an easy way to reach its goal. The virus successfully attaches its code to the
+programmes run by the users regularly (for example, word procesing software),
+and when the user runs the active file, the virus becomes active too.
+Based on its nature of working after becoming active, the virus can be divided
+into two types:
+Some viruses after becoming active look for the programmes that are vulnerable
+and after infecting them return the control to the main programme and become
+inactive. These are called non-resident virus. On the other hand, some viruses
+after becoming active take up permanent residence in the memory. When the
+users run any programme, it infects that one. This virus is called resident virus.
+The Way to Get Rid of Malware
+The users can get rid of malware by using a special kind of software. These are
+called anti-virus or anti-malware software. Although most of the anti-virus
+softwares have proved to be effective against different malware, they have been
+called anti-virus software since the very beginning. All the anti-virus softwares
+available in the market works effectively against all malware but not all viruses.
+All the virus-programmes have some specific patterns. Anti-virus software
+preserves a list of these patterns. The list is prepared after doing extensive
+research. When anti-virus software works, it finds out the patterns in the files of
+computer system and compares it with its own list of patterns. If it finds
+similarities, it confirms it as a virus. As most of the viruses infect the active files,
+taking measure is possible by examining the files. But the main drawback of this
+system is that if the list is not regularly upgraded, detection of virus becomes
+tough. So, many anti-virus software examining the nature of all computer
+programmes try to identify the virus. The problem with this proces is that the
+software unknown to the anti-virus software is identified as a virus, and this is
+detrimental. That is why all the anti-virus companies of the world adopt the first
+system. The popular anti-virus softwares are Norton, Avast, Panda, Kaspersky,
+Microsoft Security Essential etc.
+Group Work
+What should be done after virus infection? Discuss in groups and
+describe.
+Vocabulary: Reboot, Non-Resident Virus, Resident Virus.
+Safe and Ethical Use of Information and Communication Technology

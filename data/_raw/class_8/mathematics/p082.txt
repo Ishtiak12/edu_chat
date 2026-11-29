@@ -1,0 +1,40 @@
+Chapter Five
+Algebraic Fractions
+We use complete objects along with their different parts in our day to day life.
+Each of these different parts is a fraction. In class VII we have learnt the algebraic
+fraction, the reduction of algebraic fraction and the common denomination
+form. We have also learnt addition, subtraction and simplification of fractions in
+detail. In this chapter, we shall review addition and subtraction of fractions and
+also discuss multiplication, division and simplification of fractions in detail.
+At the end of this chapter, the students will be able to —
+add, subtract , multiply and divide the algebraic fractions, and also simplify
+and solve the problems related to fractions.
+Algebraic Fraction
+m
+If m and n are two algebraic expressions,
+is an algebraic fraction
+n
+where n 0 . Here, m is called numerator and n is called denominator of the
+2
+fraction
+• For example,
+etc. are algebraic fractions.
+n
+Lowest Form of Fraction
+If there are common factors of both numerator and denominator of any algebraic
+fraction, and if numerator and denominator are divided by H.C.F of the
+numerator and the denominator of the fraction, a new fraction is formed and the
+new fraction is called lowest form of the fraction.
+a3b2 —a2b3
+For example,
+a3b — ab3
+a2b2 (a — b)
+ab(a2 —b2)
+a2b2(a — b)
+ab((a + b)(a — b)
+ab
+Here, the smallest form of fraction is formed by dividing the numerator
+and the denominator by H.C.F ab(a —b) of the numerator and the denominator.
+Fractions with a common denominator
+If we want to convert two or more fractions in the form of having common
+denominator, we have to follow the steps below :

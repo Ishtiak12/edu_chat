@@ -1,0 +1,66 @@
+184
+2.
+Math
+A table is given below. Find the arithmetic mean. Draw the histogram of
+the data :
+Marks
+obtained
+Fre uenc
+6-10
+5
+11-15
+17
+16-20 21-25 26-30 31-35 36-40 41-45
+30
+38
+35
+10
+7
+3. Find the arithmetic mean from the following table :
+Dail Income in Tk. 2210 2215 2220 2225 2230 2235 2240 2245
+Frequency
+2
+3
+5
+7
+6
+5
+5
+4
+3
+2250
+3
+4. Weekly savings (in taka) of 40 house wives are as follows :
+155, 173, 166, 143, 168, 160, 156, 146, 162, 158, 159, 148, 150, 147, 132,
+156, 140, 155, 145, 135, 151, 141, 169, 140, 125, 122, 140, 137, 175, 145,
+150, 164, 142, 156, 152, 146, 148, 157, 167.
+Find the arithmetic mean, median and mode of weekly savings.
+5. Find the arithmetic mean and draw the histogram of the data :
+Age (in years)
+Frequency
+5-6
+25
+7-8
+27
+9-10 11-12 13-14 15-16
+28
+31
+29
+28
+17-18
+22
+6.
+The frequency distribution table of monthly wages of 100 labours of an
+industry is given below. What is the arithmetic mean of monthly wages of
+the labours ? Draw the histogram of the following data.
+Monthly wages 51-55 56-60 61-65 66-70 71-75 76-80 81-85 86-90
+(in 100 taka)
+Frequency
+6
+20
+30
+15
+11
+8
+6
+4

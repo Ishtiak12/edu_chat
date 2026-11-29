@@ -1,0 +1,19 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 10: Circle
+Lesson 2: Chord and Arc of a circle  (book: Section 10.2)
+Source PDF pages: 165-165
+------------------------------------------------------------
+
+In the adjacent figure, a circle is drawn with the centre at O.
+Taking any two points P, Q on the circle, draw their joining
+line segment PQ. The line segment PQ is called a chord of
+the circle . The chord divides a circle into two parts.
+Taking two points Y, Z on two sides of the chord we get
+two parts is P YQ and PZQ. Each part of the circle divided
+by the chord is called an arc of circle or in brief an arc. In
+the picture, two arcs, arc P YQ and arc PZQ are produced by the
+chord PQ.
+z
+The joining line segment at any two points of a circle is the chord of the circle. Each
+chord divides a circle into two arcs.

@@ -1,0 +1,33 @@
+150
+Particular Enunciation: Let BC to be the
+greatest side in the triangle AABC. It is
+required to prove that BC.
+Construction: BA is produced to D so that
+AD = AC. we join C and D.
+Proof:
+Steps
+(l) In the triangle AADC, AD
+Therefore, ZACD = ZADC.
+ZACD = ZBDC.
+(2) ZBCD > ZACD.
+ZBCD>ZBDC.
+= AC
+(3) In the triangle BCD, ZBCD > ZBDC
+. BD > BC
+(4) But, AB + AD AB + AC
+(AB + AC) > BC (Proved)
+Triangles
+c
+Justification
+[Base angles of an isosceles
+triangle are equal]
+[ Because ZACD is a part of
+ZBCD ]
+[Side opposite to greater angle
+is greater]
+[ Since AC=AD]
+Exercise
+Answer the questions 1-3 on the basis of the following information:
+60
+c
+In the figure,CE is the bisector of ZACD. AB II CEand ZECD = 600.

@@ -1,0 +1,55 @@
+86
+27.
+28.
+30.
+32.
+9x2 +30x+25, when x- 2
+81a2 +18ac+c , when a = 7 c
+Algebraic Formulae and Applications
+= -67.
+= 61.
+1
+31. If x +
+x
+33. If x+y
+1
+34. If m
+m
+29. If a —b = 7 and ab = 3 , show that, (a + b)
+2
+= 5 and ab = 12, show that, a + b
+2
+1
+2
+= 5, prove that, x —
+= 525
+2
+x
+= 8 and a—b = 4, ab = what ?
+= 7 and xy=10, what is the value of x + y +5xy
+1
+— 2, show that, m +
+-2.
+m
+2
+Formula 3. (a + — b) = a —b
+Proof : (a + b)(a —b) = a(a — b) + b(a —b)
+a2 —ab + ab — b2
+(a + b)(a — b) = a2 —b2
+Example 16. Using formula, multiply 3x + 2 y by 3x — 2 y
+Solution : (3x + 2y)(3x 2 y)
+= (3x)2 -(2y)2
+= 9x2 —4 y
+2
+Example 17. Using formula, multiply ax + b by ax
+—b.
+Solution : (ax 2 + — b)
+= (ax2)2 — (b)2
+2
+—ax —b
+Example 18. Using formula, multiply 3X + 2 y + I by 3X —
+Solution : (3x -k 2 y + — 2 Y -k l)
+- (2y)2
+= 9x2 + —4 y
+2
+= 9x2 —4 Y2 + 6 x +1

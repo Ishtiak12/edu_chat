@@ -1,0 +1,38 @@
+Measurement
+33
+Example 2. How much rice each of them will get if 1 metric ton rice is
+distributed among 64 labours ?
+Solution: 1 metric ton = 1000 kg
+64 labours get 1000 kg rice
+1 ooo
+kg rice
+64
+= 15 kg 625 gm rice
+Each labour will get 15 kg 625 gm rice.
+3.6 Measurement of Volume of Liquids
+The space of any container occupied by any liquid is its volume. A solid body
+has length, breadth and height. But no liquid material has definite length,
+breadth and height. Liquid takes the shape of the container where it is put in.
+That's why liquid is measured by a pot or a cup of definite volume. Usually, we
+use litre pots. But at present in the market we can have some cups, measuring
+cylinders, conically or cylindrically shaped mugs which are made of food grade
+plastic, transparent glass, aluminum or tin sheet. Besides, internationally gill,
+pint, quart, gallon, liquid ounce etc. pots are also being used for measuring
+volume of liquid materials. Usually, those pots are used to measure milk,
+alcohol, oil and others liquid materials. At present for the convenience of buyers
+and sellers edible oil, drinking water, soft drink, engine oil etc. are sold in
+millilitre or litre bottles.
+Metric Units for measurement of Volume of Liquids
+10 millilitres (ml)
+10 centilitres
+IO decilitres
+IO litres
+IO decalitres
+IO hectolitres
+Forma-5- Mathematics, Class-8
+= I centilitre (cl)
+I decilitre (dl)
+= I litre (l)
+I decalitre (decal)
+= I hectolitre (hl)
+I kilolitre (kl)

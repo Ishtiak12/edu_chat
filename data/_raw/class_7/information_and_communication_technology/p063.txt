@@ -1,0 +1,38 @@
+58
+Information and Communication Technology
+locations of the letters. Now start writing, and you will gradually be familiar
+with the keys. After finishing a document, you will save it by giving it a name.
+Group Activity
+After having some idea of the keys, let us type the first line of the National
+Anthem.
+Editing Documents:
+I think all of you are writing in Bangla. Making mistakes? It's not very unusual.
+How can you make the writings error free?
+The process that is followed to erase errors on a document is called 'editing'.
+It is described in brief below:
+Select: While editing a document, you need to select a letter, or a word, or a
+sentence, or a part. To select something, you have to take the cursor just
+before it and at first press the shift key, then the right arrow (Shift
+Cut: Sometimes you need to move words or pictures from one place to
+another in a computer document. To perform the action, at first
+select the words or the picture, then press Ctrl and x keys
+together (Ctrl + x).
+Copy: If you want to copy something on a computer screen, you
+have to move it from one area to another. Press Ctrl and c
+together (Ctrl + c) after selecting what you want to move.
+Paste: After copy or cut function, the next step is paste. To move a
+piece of text to a particular place in a computer document, take
+the cursor to that place and press Ctrl and v together (Ctrl + v).
+Delete: To erase a piece of text, press del or backspace key after selecting it.
+You should follow the commands given below to move the cursor to a particular
+place in a document by using the keyboard:
+Functions
+Taking the cursor before a line
+Taking the cursor after a line
+At the starting point of a document
+At the end of a document
+Command keys
+Home
+End
+Ctrl + Home
+Ctrl + End

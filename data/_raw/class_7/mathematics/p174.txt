@@ -1,0 +1,33 @@
+Mathematics
+angle, GEF is a straight line.
+Therefore, ADGF is an isoseeles triangle
+Whose DG = DF
+ZF ZG ZC
+(4) Now in the AABC and ADEF
+ZB = ZE [ Each is 1 right angle]
+ZC ZF and side AB corresponding side DE
+Therefore , AABC ADEF (Proved)
+Exercise 10•2
+169
+[angle-side-angle
+theorem]
+l. In the AABC, AB = AC and O is an interior point of the AABC such that
+0B OC. Prove that ZAOB= ZAOC.
+2. In the AABC, D and E are points on AB and AC respectively such that BD
+CE and BE CD. Prove that ZABC ZACB.
+3.
+4.
+5.
+6.
+In the figure AB = AC,BD = DC and
+BE = CF . Prove that ZEDB = ZFDC .
+In the figure, AB = AC and ZBAD= ZCAE.
+Prove that AD = AE.
+In the quadrilateral ABCD, AC is the bisector of the ZBAD and ZBCD.
+Prove that ZB LD.
+In the figure, the sides AB and CD of a
+quadrilateral ABCD are equal and parallel and
+the diagonals AC and BD intersect at the point
+O. Prove that AD = BC.
+D
+Class-7, Mathematics, Forma-22

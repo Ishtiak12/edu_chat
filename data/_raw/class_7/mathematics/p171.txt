@@ -1,0 +1,39 @@
+166
+Congruence and Similarity
+We now place the AABC on ADEF in such a way that the point B falls on
+the point E and the side BC falls along the side EF but the point A falls on the
+side of EF opposite the point D. Let the point G be the new position of the
+point A. Since BC= EF, the point C falls on the point F.
+So, AGEF is the new position of the AABC.
+That is, EG BA. FG CA and ZEGF= ZBAC.
+We join D and G
+Steps
+(1) Now, in the AEGD, EG = ED [since EG = BA
+ED].
+Therefore, ZEDG = ZEGD.
+(2) Again, in the AFGD, FG FD,
+Therefore, ZFDG ZFGD
+(3) so, ZEDG + ZFDC ZEGD + ZFGD
+or, ZEDF = ZEGF.
+that is, ZBAC = ZEDF
+so, in the AABC and ADEF, AB DE, AC and
+the included ZBAC the included ZEDF.
+Therefore, LABC ZZDEF (proved).
+Theorem 4 (ASA theorem)
+If two angles and the adjoining side of
+Justification
+[The angles oppsite
+to two equal sides
+of the triangle are
+equal]
+[Theorem-2]
+[SAS theorem]
+a triangle are equal to
+two corresponding angles and the adjoining side of another triangle, the
+triangles are congruent.
+Particular Enunciation: Let In the AABC and
+ADEF ZB = ZE, ZC ZF and the side
+BC = the corresponding side EF. It is
+required to prove that the AABC ADEF.
+c
+F

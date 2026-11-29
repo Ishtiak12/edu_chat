@@ -1,0 +1,34 @@
+116
+Lessons 10-11: Wheel-rod Axis
+Wheel-rod axis is one type of simple
+machine. It is originally different
+form of lever. Here, the wheel acts as
+the force-arm and rod-axis act as the
+load-arm. The load is fastened by one
+end ofa rope and the rope is rolled-up
+by rotating the rod-axis.
+Its
+mechanical advantage depends on the
+Force
+ratio of the radius of the wheel to the
+radius of the rod axis. That means, if
+the radius of
+Science
+weight
+Fig. 11.14: Wheel and axle
+the wheel is 6 times greater than the radius of the rod-axis, 6 kilogram-weight
+load can be lifted by applying I kilogram-weight force. So, one thing is clear that
+to increase the mechanical efficiency of wheel rod-axis, the radius of its wheels
+needs to be greater. The wheel of motor car, screw driver, etc. work like wheel
+rod-axis.
+Task: To determine the mechanical efficiency of screw driver
+Required instruments: Two screw drivers of
+different size, two screws of the same length, soft
+wood.
+Procedure: At first one of the student drive a screw
+with a narow-handle screw driver. In this case he will
+Fig 11.15 : Screw driver
+rotate the handle for five complete cycles. Similarly
+the relatively big. handled screw driver for five cycles. Have you noticed any
+differences? These differences will tell you what type of screw driver you
+should use to avail the mechanical efficiency of a screw driver.

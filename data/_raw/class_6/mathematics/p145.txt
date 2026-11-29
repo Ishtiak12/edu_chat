@@ -1,0 +1,34 @@
+140
+5.
+c
+O
+In the figureZAOB = 900
+(i) ZAOC+ZBOC= 900
+(ii) ZAOC+ zBOC = AOB
+(iii) ZAOC and ZBOC are supplementary angles
+Which one is correct?
+(a) i and ii
+(b) i and iii
+(c) ii and iii
+Mathematics
+(d) i, ii and iii
+6.
+7.
+8.
+9.
+Draw a few right angled triangles. In each triangle, measure and add the
+angles other than the right angle. In each case, what is the sum of the
+three angles?
+Draw a quadrilateral and measure the lengths of its four sides and
+two diagonals. Also, measure the four angles of the quadrilateral and
+find their sum.
+On assumption, draw two quadrilaterals with sides of different lengths.
+(a) In each case, measure the lengths of its four sides and two diagonals
+and note it down.
+(b) Measure the four angles of each quadrilateral and see whether the
+sum of four angles is identical.
+On assumption, draw a square with sides of length 4 cm.
+(a) Measure the length of both diagonals and note it down.
+(b) Locate the mid-points of the sides and join successively. How
+does the quadrilateral look like? Measure the length of its sides and
+angles.

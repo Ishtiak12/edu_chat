@@ -1,0 +1,219 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 7: Set
+Lesson 2: Set operations  (book: Section 7.6)
+Source PDF pages: 130-137
+------------------------------------------------------------
+
+Union of sets
+Let P={2, 3, 4} and {Q = 4, 5, 6} be two sets. Here, all the
+elements included in sets P and Q are 2, 3, 4, 5, 6.
+The set formed by all the elements of sets P and Q
+is {2, 3, 4, 5, 6}, which is the union set of P and Q.
+PuQ
+The set formed by all the elements of two or more sets is called a union set.
+Let, A and B be two sets. The set formed by all the elements of the sets A
+and B is expressed as A u B and read as ' A union B '
+In set builder method, Au B = {x : x e A or xe B }
+Example 7. C = {Razzaq, Sakib, Alok} and D = {Alok, Mushfiq}, then
+find C u D .
+Solution : Given that, C = {Razzaq, Sakib, Alok} and D = {Alok, Moshfiq}
+C u D = {Razzaq, Sakib, Alok} u {Alok, Mushfiq}
+= {Razzaq, Sakib, Alok, Mushfiq}
+Example 8. R = {x : x is factor of 6} and S = {x: x is factor of 8}, then
+find R u S .
+Solution : Given that, R = {x : x is factor of 6}
+Rus
+Math
+and
+Intersection of sets
+S = {x: x is factor of 8}
+Rus
+Suppose, Rina can read and write both Bangla and Arabic and Joya can read and write
+both Bangla and Hindi. The set of the languages that Rina can read and write is
+{Bangla, Arabic}, the set of the languages that Joya can read and write is
+{Bangla, Hindi}. We can see, that the language that both Rina and Joya can read
+and write is Bangla and the set of it is {Bangla}. Here, the set {Bangla} is the
+intersection of the two sets.
+The set formed by the common elements of two or more sets is called
+intersection of sets.
+Let, A and B are two sets. The intersection of the sets A and Bis denoted by
+A n B and read ' A intersection B '. In the set builder notation the set is
+and x e B}
+Example 9. If A = {1, 3, 5} and B = {5, 7} , find A n B .
+Solution : Given that, A = {1, 3, 5} and B = {5, 7}
+AnB = {1, 3, 5} n {5, 7} = {5}
+1
+3
+AnB
+7
+Example 10. If P = {x : x is the multiple of 2 and x < 8} and Q = {x : x is
+the multiple of 4 and x 12} , find P n Q .
+Solution : Given that, P = {x : x is the multiple of 2 and x 8}
+and Q = {x : x is the multiple of 4, x S 12}
+= {4, 8, 12}
+= {2, 4, 6, 8} {4, 8, 12} = {4, 8}
+pnQ
+Activity :
+show the sets U n A, C n A and Bu C in Venn diagram.
+Set
+Disjoint Set
+Let, there are two villages side-by-side in Bangladesh.
+The farmers of one village grow paddy and jute and the
+farmers of the other village grow potato and vegetables
+in their fields. If we consider two sets of the cultivated
+crops, we get {paddy, jute} and {potato, vegetables}.
+127
+There is no common crop between the two sets. That means, the farmers of two
+villages do not grow the same crops. Here, the two sets are disjoint sets to each
+other.
+If there is no common element between the elements of two sets, the sets
+are called disjoint sets.
+Let, , A and B are two sets, A and B will be disjoint sets to each other if
+AnB=Ø.
+If the intersection of two sets is an empty set, they are disjoint sets.
+Example 11. A = {x : x is odd natural number and 1 < x < 7} and
+B = {x : x is factor of 8}, then show that the sets A and B are disjoint.
+Solution : Given that, A = {x : x is odd natural number and I < x < 7}
+and B = {x, x is factor of 8}
+An B 5} n {1, 2, 4,8}
+Hence, A and B are disjoint sets.
+Example 12. If C = {3, 4, 5} and D = {4, 5, 6} , find C uD and C n D .
+Solution : Given that, C = {3, 4, 5} and D = {4, 5, 6}
+and CAD = {3, 4, 5} n{4, 5, 6} = {4, 5}
+c
+3
+4
+5
+D
+Activity :
+4, 5, 6,7} and Q = {4, 6, 8}
+l. FindPuQ and PnQ.
+2. Express P u Q and P n Q in set builder form.
+Math
+Example 13. Express the set E = {x : x is a prime number and x < 30} in
+tabular method.
+Solution : The required set will be the set of prime numbers less than 30.
+Here, the prime numbers less than 30 are 2, 3, 5, 7, I l, 13, 17, 19, 23, 29
+Required set is {2, 3, 5, 7, 11, 13, 17, 19, 23, 29}.
+Example 14. If A and Bare sets of all factors of 42 and 70 respectively,
+find A n B.
+Solution :
+Here 42
+Factors of 42 are 1, 2, 3, 6, 7, 14, 21, 42
+A = {1, 2, 3, 6, 7, 14, 21, 42}
+Again,
+Factors of 70 are l, 2, 5, 7, IO, 14, 35, 70
+B = {1, 2, 5, 7, 10, 14, 35, 70}
+An B = {1, 2, 7, 14}
+Set
+l.
+Exercise 7
+Which one of the following is the subset of any set?
+Answer the questions from 2 to 5 in respect
+of the adjoining Venn diagram.
+129
+8
+14
+1
+4
+2
+3
+2.
+3.
+4.
+5.
+6.
+7.
+Which one is universal set ?
+Which one is the set BC ?
+5
+7
+6
+Which one is the set A n B ?
+Which one is the set A u B ?
+Express the following sets in tabular form:
+(a) {x : x is odd number and 3 < x < 15}
+(b) {x : x is a prime factor of 48}
+(c) {x : x is a multiple of 3 and x < 36}
+(d) {x : x is an integer and x2 < 10}
+Express the following sets in set builder form.
+(a) (b) {4, (c) 17}
+8.
+9.
+10.
+11.
+Math
+If A = {1, 2, 3}, B = {2, a} and C = {a, b} , find the following sets :
+(a) Au B (b) B nC
+(c) An(BuC) (d) (AuB)uC
+If U = A = B = and C
+justify the correctness of the following relations :
+If P and Q are the sets of all the factors of 21 and 35 respectively,
+find P u Q.
+3
+4
+5
+6
+7
+9
+8
+10
+c
+Figure
+A. Write Set A in Set Builder Method.
+B. Express A, B and C in Tabular method and find AOC and AuB.
+C. Prove that (AuB)' = A'nB.'
+Set
+12. The sets of the natural integers by which the numbers 346 and 556 are
+divided with remainder 31 in each case are A and B.
+A. Express set A in Set Builders Form.
+B. Find AnB.
+C. Show AnB in Venn-diagram and write the subsets of AnB.
+Sample Questions
+Multiple Choice Questions:
+l.
+2.
+3.
+4.
+5.
+How many systems are there to express set?
+S = {x:x is even number and I x which one of the following is
+correct in Tabular set system?
+If, A = {2, 3, 5}
+i. A {X eN : I <x<6 and x is a prime number}
+ii. A {XeN : 2 x <7 and x is a prime number}
+iii. A = {XeN : 2 x and x is a prime number}
+Which one of the following is correct?
+A. i and ii
+B. i and iii
+C. ii and iii
+D. i, ii and iii
+Answer the questions
+Which one is AC?
+Which one is AAB
+4 & 5 in light of the information below :
+c.
+c.
+Creative Questions:
+Math
+6.
+7.
+In a hostel, 65% of the students like fish, 55% of the students like
+meat and 40% of the students like both dishes.
+(a) Write the subsets of A = { x: x is an even natural number and x 2 16 }.
+(b) Find out the percentage of students who dislike both dishes.
+(c) Find out the intersection set of the sets of factors of those
+students, who like only one dish.
+The universal set is U = {1,2,3,4,5,6,7). Consider three subsets:,
+B = {x: x is an odd number and 1 x 5 }
+C = {x: x is a prime number and 2 x 6 }
+a) Express P = {3,5,7,11 ) in set-builder notation.
+b) Write all the subsets of set A
+c) Find the complement of (B U C) c
+Short Answer Questions:
+a) If A = {x e N: x is even, 1 x 6}, write all proper subsets of A.
+8.
+b) If U = {1,2,3,4,5,6} and B = {2,4,6), find the complement of BC
+c) Express B = {x e N: x is a prime factor of 24 ) in tabuiar form.
+d) If P = {x: x , a multiple of 6 ) and Q = {x: x , a multiple of 8), find

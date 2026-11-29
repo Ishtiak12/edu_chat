@@ -1,0 +1,23 @@
+Class: 7
+Book: Science (NCTB 2026, English version)
+Chapter 10: Phenomena of Electricity and Magnet
+Lesson 2: Existence of Charge  (book: Lesson 3)
+Source PDF pages: 118-118
+------------------------------------------------------------
+
+Now, we will prove the existence of charge through an easy experiment.
+Activity : Proving the existence of charge.
+Necessary equipments: Aplastic comb, a piece ofnews
+paper.
+Method: Take a portion of newspaper and cut it into
+Fig-10.4 : Proving the existence
+pieces. Now spread the pieces over a table. Now could
+of charge
+you tell what will happen if a plastic comb is brought to
+those pieces of paper? Now bring the comb to those pieces of paper by
+rubbing it through woolen cloth (you can also rub the comb with your dry
+hair). Could you tell what will happen and why? You will see that the pieces
+of papers will jump to the comb.
+Here the plastic comb has become negatively charged by receiving electron
+from woolen cloth during rubbing which leads to the attraction towards the
+pieces of paper.

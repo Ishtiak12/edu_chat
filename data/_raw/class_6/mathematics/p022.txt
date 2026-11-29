@@ -1,0 +1,31 @@
+Mathematics
+17
+Example 7. What is the greatest number which divides 365 and 463
+with the remainders 5 and 7 respectively ?
+Solution: With the remainders 5 and 7 respectively, when 365 and
+463 are divided by the greatest number, the greatest number will
+be the H.C.F. of (365 - 5) or 360 and (463 - 7) or 456.
+Here, 360 ) 456 ( 1
+360
+288
+72) 96 (1
+72
+24) 72 (3
+72
+0
+H.C.F of 360 and 456 is 24.
+Required greatest number is 24.
+Example 8. What is the greatest number which divides 57, 98 and
+183 with no remainder ?
+Solution : Required greatest number will be the H.C.F. of 57, 98 and 183.
+Here, 57 = 3 x 19, 93 = 3 x 31 and 183 = 3 x 61
+H.C.F. of 57, 93 and 183 is 3.
+Required greatest number is 3.
+Example 9. Which is the smallest number when added by 5 the
+summation will be divided by 16, 24 and 32 ?
+Solution : The required number will be 5 less than L.C.M. of 16,
+24 and 32.
+2 16, 24, 32
+2 8, 12, 16
+1,32
+Forma-3, Mathematics, Class-6

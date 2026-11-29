@@ -1,0 +1,41 @@
+Mathematics
+55
+14. The price ratio of two computers is 5: 6. If the price of the first
+computer is Tk. 25,000/-, what is the price of the second computer ?
+Due to price hike if the price of the first computer is increased by Tk.
+5,000/-, what type of ratio of their prices will be?
+2.3 Relation between Ratio and Percentage
+a
+b
+1
+3:10
+c
+3
+and
+parts of c have
+10
+In the above figures,
+parts of a, — parts of b,
+4
+been gray coloured
+Here, we see that,
+in figure (a), the ratio of the gray coloured part and the whole part is
+1 25
+25
+1
+= 25%,
+4 4 x 25 100
+in figure (b), the ratio of the gray coloured part and the whole part is
+3
+20
+60
+= 60%,
+5
+5 20 100
+in figure (c), the ratio of the gray coloured part and the whole part is
+3
+10
+30
+3:10
+= 30%,
+10 10 x 10 100

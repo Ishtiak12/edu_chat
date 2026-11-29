@@ -1,0 +1,146 @@
+Class: 6
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 5: Introducing Internet
+Lesson 1: Internet
+Source PDF pages: 70-74
+------------------------------------------------------------
+
+In this book we have mentioned several times that the entire world is going
+through a change because of information and communication technology, and we
+are observing these changes which are happening in front of our eyes. Internet is
+the most important among the factors for which the revolution of ICT is
+happening. So, you have to know about the Internet. All of you will have to use
+internet at some point. Let us now imagine some incidents to understand this
+clearly.
+Incident 1: One day, while Rahat was
+coming back from school it began to rain
+cats and dogs. Rahat was very happy. 'Is
+there any country where rain is so
+beautiful like Bangladesh' ? —Rahat
+thought. He likes getting wet in the rain.
+So, he returned home getting wet. After a
+while he remembered that he had come
+home with the school bag. This bag must
+have got wet. He found that it was really
+so. His mother rebuked him a bit and kept
+the books under the fan to dry. But the
+Textbook can be downloaded from Internet
+Mathematics book was completely damaged. Rahat became so sad that he could
+not but cry. His mother said, "It's okay. Don't worry. After downloading your
+Mathematics book from NCTB's website, (www.nctb.gov.bd), I will get it
+printed and bond itfor you. You will get a new book . His mother really
+A detailed map of the National Monument can be
+viewed on the internet using Google Earth
+did that. Within an
+hour Rahat got a new
+book.
+Incident 2: Two
+friends need to go to a
+place for an important
+business. But the problem
+is that none of them
+went to the place before.
+They even do not know
+the route to go there. As
+they were thinking
+about it they remembered that they could find the map of that place on
+Internet. Within a short period, they found the ins and outs of the place. They
+found out that they could go there by the road next to a marshy land. Next day,
+they reached there.
+Incident 3: A wounded freedom fighter along with his two daughters was
+returning home by train. A foreigner was sitting in front of him. While travelling
+they began to talk. From the conversation the foreigner came to know about the
+liberation war of Bangladesh. He said "I am interested to know the history of
+your liberation war. Is there any book on this"? The freedom fighter replied, "Of
+course. There is an Internet link here. Please, try it. You will find everything".
+The foreigner sat with his laptop and logged on to the link. Within a minute, he
+could read the golden history of the liberation war of Bangladesh.
+Incident 4: In the school's annual cultural programme, Mily wants to dance on
+the song "Ami Tak dum tak dum bajai Bangladesher dhol". But the problem is
+that she does not have any record of this song. She was very sad and
+about to give up her hopes. Then her teacher Rawsan Ara said to her "Mily, don't
+worry, I will search in the net for the song and download the MP3.
+Accordingly, Rawsan Ara downloaded the song and in the prize giving
+ceremony, Mily danced on the song that impressed every one present there.
+Incident 5: Those who have written this book for the students of class six,
+suddenly, noticed that the name of the super computer has already been
+mentioned in this book but there is no picture of a super computer there. Will
+children get interested in reading this book without attractive pictures? Writers
+of this book did not worry about the picture because they knew that, they could
+find some pictures in the large encyclopedia named "Wikipedia". They actually
+got it - you have already seen it.
+Incident 6, Incident 7, Incident 8.... in this way we can tell thousand of incidents
+about the use of internet. But is there any need for this? You must have already
+understood that internet is a place where you can find any type of information of
+the world. You must be surprised to think that is behind the collection of
+enormous information in the internet? How has he done this? How can anybody
+The answer is very simple. Internet was not invented with a single computer of
+a person. Internet is the network of millions of computers of the world! Those
+who are connected with the internet can communicate with millions of
+computers if they wish; they can also download the information from any
+computer. Can you imagine how big the information storehouse will be, even if
+there is only a few information in the millions of computers?
+Activity
+Divide the whole class in some groups. One group makes a list of how we can use Internet in
+education. Another group makes a list of how we can use Internet in the health sector.
+Regarding games or recreation another group makes a list. After combining all the lists, you
+will see that the list has become very long!
+New Learning: Website, Download, MP3
+Lessons 2-3 : Internet Connection and Playing with Network
+In the previous chapter, we have learnt about the various functions of internet.
+You must be very interested to know how it works.
+We have already mentioned before that Internet is the worldwide computer's
+network. We need to discuss what we mean by network. Suppose, there are
+many computers in your school's computer lab and all computers are connected
+with a machine called 'switch'. Then one computer will be able to communicate
+with another, and we will say that, your school has a computer network.
+Le neighbouring
+neighbouüg
+Two networks connected with one another to setup a network's network.
+Suppose there is another school beside your school. They became surprised to
+see your computer network. Then they also requested their teachers to have a
+computer network. Their teachers also setup a computer network by using a lot
+of computers. Now the students of that school too can connect one computer
+with another computer within the network.
+Few days later, you may notice that you can communicate with the computers of
+your school network, but you cannot communicate with the computers of other
+schools. Sometimes, you would like to do so. If you want to do this, you will
+need to connect your school's computer network with the other school's
+computer network. For connecting the two networks, the device which is used is
+called a "Router". It has been drawn in the above picture how your school's
+computer network can be connected with your nearest school's computer
+network.
+If you connect your school network with your nearest school network, with your
+local college network, your medical college network, then it will be a network's
+network. It is the mystery of internet's invention. The word "internet" originated
+from "Interconnected Network". Inter from the first word interconnected and
+'Net' from the second word network together make the word internet! There
+were only four computers in the first internet in 1969. Now, there are billions of
+com uters.
+ctivity (lesson-2)
+Two networks are connected in the picture of your book. Suppose, there are
+two more networks; draw a picture connecting them all.
+Let us play the network game (Lesson 3)
+Router
+Blue
+Red
+witch
+The students should divide themselves in groups, and play the 'network'
+game
+For playing this game, one will be router, some will be switches and the rest of
+the class will be computers. Number will be given to each computer. Names of
+the switches will be- red, blue, green etc.
+Some computers along with the red switch will make the red network. Similarly,
+some computers along with the blue switch will make the blue network, and the
+green network will be made by the green switch.
+One switch will not communicate with the other switches directly. If it is needed
+it will be done through a router.
+Computers, now start communication with another computer. Write the name of
+the computer on a paper with which you would like to communicate (for
+example, green 13 or red 7). Send the paper to your network switch.
+If the switch sees that the paper is for a computer within the network, it will be
+sent immediately. If the switch sees that the paper is for another network, it will
+send it to the router. The router will send that paper to the appropriate network
+switch. Then the switch will send it to the specific computer.
+Find out how quickly you can communicate from one computer to another.
+New Learning: Network, Switch, Router

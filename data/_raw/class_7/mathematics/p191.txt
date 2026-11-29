@@ -1,0 +1,81 @@
+186
+Information and Data
+11. The weights (in kg) of 30 students of class VIII of your school are as follows:
+40, 55, 42, 42, 45, 50, 50, 56, 50, 45, 42, 40, 43, 47, 43, 50, 46,
+45, 42,
+43, 44, 52, 44, 45, 44, 45, 40, 44, 50, 40.
+(a) Arrange data in ascending order.
+(b) Make a frequency table of the data.
+12. The numbers of members of 35 families of an area are:
+6, 3, 4, 7, 10, 8, 5, 6, 4, 3, 2, 6, 8, 9, 5, 4, 3, 7, 6, 5, 3, 4, 8, 5, 9, 76
+9, 5, 8,4, 6, 9.
+Make a frequency distribution table with 2 as class interval.
+13. The wages per-hour (in taka) of 30 labours are as follows :
+20, 22, 30, 25, 28, 30, 35, 40, 25, 20, 28, 40, 45, 50, 40, 35, 40, 35, 25
+35, 35, 40, 25, 20, 30, 35, 50, 40, 45, 50.
+Make frequency distribution table with 5 as class interval.
+14. Draw the histogram from the following frequency
+mode approximately:
+Class interval 11-20 21-30 31-40 41-50 51-60 61-70
+table
+71-80
+8
+and find
+the
+81-90 91-100
+20
+35
+20
+Frequency
+10
+15
+10
+5
+3
+15. The statistics of collected runs and fall of wickets of a team in an
+international T-20 cricket game are as follows. Draw histogram :
+Over
+12345678
+Collected 6 8 10 8 12 8 6 12
+Runs
+Fallof 0 0 0 0 0 1 0 0
+Wickets
+9 IO
+7 15
+11
+10
+1
+12
+12
+o
+13
+14
+o
+14
+10
+1
+15
+8
+1
+16
+12
+1
+17
+8
+2
+18
+14
+O
+19
+8
+o
+20
+6
+O
+[Hints: Draw histogram taking the overs along the x-axis and the runs along
+y -axis. The fall of wickets may made understood by placing the sign
+'o' on the run of the corresponding over]
+16. The heights (in cm) of 30 students of any class are given below. Draw
+the histogram of the heights and find the mode from the histogram.
+145, 160, 150, 155, 148, 152, 160, 165, 170, 160, 175, 165, 180, 175, 160,
+165, 145, 155, 175, 170, 165, 175, 145, 170, 165, 160, 180, 170, 165, 150.

@@ -1,0 +1,27 @@
+Math
+x
+According to the 2nd condition,
+x = y—2
+From the equations (l) and (2) we get,
+x-2y=-7
+[by subtracting]
+Putting y = 5 in equation (2) we get
+--2
+3
+Required fraction is
+5
+6.4 Graphical solution to simple simultaneous equations
+There are two equations in simple simultaneous equations in two variables.
+By drawing the graphs of two simple equations, we get two straight lines. The
+point of intersection of these lines lies on both the straight lines. The
+co-ordinates (x, y) of this point of intersection will be the solution of the given
+simple simultaneous equations. The two equations are satisfied simultaneously
+by the obtained values of x and y. Therefore, only solution to a pair of simple
+simultaneous equations is the abscissa and the ordinate of the point of intersection.
+Remark : If the graphs of given simultaneous equations are parallel there
+is no solution.
+Example 6 Solve with the help of graphs :
+x —y = l..................(ii)
+y 7 x................(iii)
+Solution :
+From the given equation (i) we get,

@@ -1,0 +1,34 @@
+128
+Simple Equations
+Thus we get a point which is A. Similarly we plot the given points . Then
+we join the points successively in the direction A B —5 C —+ D + A . Thus
+we get the figure ABCD . We see that the figure ABCD is a rectangle.
+Activit
+From the graph, find the co-ordinates
+of the points Q, R, S, T.
+x
+7.6 Solution of equations by graphs
+Solution of equations can easily be found with the help of graphs. Suppose,
+the equation 2x — 5 = 0 is to be solved through graphs. If different values of
+x are put on left side 2x — 5 , we will get different values of the expression 2x — 5.
+In graphs, taking the values of x as abscissas and the corresponding values
+of 2x — 5 as ordinates we shall get different points. Joining the points, a straight
+line can be drawn. The abscissa of the point where the line intersects x -axis,
+will be the solution; because the expression 2x — 5 becomes 0 (zero) for that
+5
+value of x . Here the solution of the equation is x = — .
+2
+Example 2. Solve 3x — 6 = () and show the solution in graphs.
+Solution : 3x — 6 = O
+or, 3x = 6
+3x 6
+or,
+3
+3
+or, X = 2
+[by transposition]
+[dividing both sides by 3]
+Solution : X = 2
+Drawing of graphs : Given equation is 3x — 6 = 0. Taking some different values
+of x , we find the corresponding values of 3x —6 and make the adjoining table:
+Three points (2, 0), (5, 9) and (6, 12) are taken to draw the graph.

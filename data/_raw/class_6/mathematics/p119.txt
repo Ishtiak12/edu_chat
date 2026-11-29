@@ -1,0 +1,38 @@
+114
+Mathematics
+or, z — 5
+solution : z 5
+Solve: 5 —x = 7.
+Example 4.
+Solution: 5 —x —7
+or, 5 — x — 5 = 7 —5 [subtracting 5 from both sides]
+or, — x = 2
+or, (—x) x (—1) = 2 x (—1 ) [multiplying both sides by (—1)]
+or, x=-2
+solution: x = —2.
+Example 5. Find the root of the following equation and verify the
+correctness of the solution :
+5y-2=3y+8.
+10
+Solution :
+or,
+or,
+or,
+or,
+or,
+5y-2=3y+8
+5 y — 2 + 2 = 3 y + 8 +2 [adding 2 on both sides]
+5y=3y +10
+5 y — 3 y = 3 y + 10 — 3 y [subtracting 3y form both sides]
+2
+10
+[dividing both sides by 2]
+2
+The root of the given equation is 5.
+Verification of the solution :
+Putting y = 5 in given equation,
+left side 5 y —2=5 x 5—2 = 25 —2
+= 23
+right side = 3 y + 8 = 3 x 5 + 8 = 15 + 8
+= 23
+the solution to the equation is correct.

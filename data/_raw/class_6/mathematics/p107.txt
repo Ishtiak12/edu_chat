@@ -1,0 +1,43 @@
+102
+Example 12 (a). Add :
+211 + 4b + sc, 3a + 2b — 6c.
+Solution:
+Mathematics
+Example 12 (b). Add :
+Solution :
+= (361 + 561) -k (6b -k 2b) -k C + d
+[Here, by adding the similar
+terms that have been added with
+write
+the sum of dissimilar terms]
+signs,
+The required sum is
+The required sum is 5a + 6b — c.
+Observe : The algebraic sum of the numerical coefficients of
+the similar terms has been determined. Algebraic symbols are to
+be placed next to the obtained sum. Then the sum of all terms
+obtained is the required sum.
+2, — 3a +4b + 4c2, a
+Example 13. Add : 5a+3b—c
+Solution : Arranging the similar terms one below the other, we
+get,
+2
+5a+3b- c
+2
+a —8b + 2c2
+2
+3a—b+5c .
+The required sum is 3a —b + 5c .
+Example 14. Add :
+(i) 7x—5y+7z, 2x—3z+7y, 8x+2y—3z.
+(ii) 4x2 —3y + 7 z, 8x2 + 5 y —3z, y + 2z.
+= (261 + 361) -k (4b -k 2b) -k (SC
+— 6c)
+= 5a + 6b —c.
+The required sum is 5a + 6b
+Alternative method : First
+the similar terms with their
+one below the other,
+Now we get,
++ 3a + 2b —6c
+5a + 6b — c

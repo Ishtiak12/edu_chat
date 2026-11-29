@@ -1,0 +1,43 @@
+Phenomenon of Light
+91
+• Now move your right hand. Is the hand of the image moving? If it
+moves, which hand is moving -right hand or left hand?
+• The answer to these questions will help you know about some
+important properties of the images formed on the mirror.
+Task: The distance of image formed on a plane mirror.
+Required instruments: One large transparent glass
+and two candles
+Procedure: Place the glass sheet vertically on the table
+firmly so that it does not move. Light a candle and keep it
+in front of the glass on the table. You will see an image of
+the illuminating candle behind the glass. Place the second
+candle behind the glass in such a position that it coincides
+with the flame of the image. It appears that the second
+candle is illuminating. Now measure the distances of the
+first candles and the second candle from the glass. See
+whether both the distance is equal. The interesting matter
+is, if you place your finger at the position of the second
+candle, it appears that your finger is burning.
+k.
+Fig. 9.8: Formation of
+image
+The answers to the questions raised in this lesson are-
+a Your image formed by the plane mirror is equal to your actual size.
+It is true for all objects.
+b The distance of the image from the plane mirror is equal to the distance
+of you from the mirror.
+c The image that is laterally inverted, at the right and left side exchanges their
+positions. If you move your right hand, it appears that the left hands image
+is moving.
+Lesson 9-10: Some Optical Phenomena
+The Imag in the Mirror. When an object is placed in front ofa
+plane mirror MM' from a point O, two reflections are formed
+in our eye. One is formed at the actual position of the
+reflection point, the other is formed at I position behind the
+mirror. Let us see how this second image is formed. Among
+many rays reflected from O, two rays OA and 0B (in the
+figure) are shown. After reflection according to the law of
+reflection in a mirror, they proceed
+o
+M'
+Fig. 9.9: Optical Phenomena

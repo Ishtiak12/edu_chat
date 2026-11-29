@@ -1,0 +1,24 @@
+Class: 6
+Book: Mathematics (NCTB 2026, English version)
+Chapter 6: Basic Concepts of Geometry
+Lessons: 6
+------------------------------------------------------------
+
+The word 'Geometry' means 'the measurement of earth '. Geometry is the
+branch of mathematics that deals with the measurement of space. The
+Greek mathematician Euclid, in thirteen parts of his book 'Elements', in
+the third century B.C. systematically put down the definitions and
+principles of Geometry. The main theme of Euclidean geometry is the
+geometric constructions and logical proof of the correctness of
+constructions by a few axioms or postulates. Geometry has developed
+tremendously since then.
+At the end of the chapter students will be able to
+explain some basic concepts of geometry such as: space, plane, line,
+point etc.
+distinguish between straight lines, lengths and rays.
+explain the relationship between different types of angles.
+describe parallel straight lines.
+describe the angles formed by two parallel straight lines and an
+intersection.
+explain different types of triangles (in terms of sides and angles).
+identify different types of quadrilaterals (four-sided shapes).

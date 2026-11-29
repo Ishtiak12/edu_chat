@@ -1,0 +1,21 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 6: The Structure of Atoms
+Lessons: 5
+------------------------------------------------------------
+
+Everything you see around you is made of tiny particles called atoms. Atoms are
+far too small to be seen, yet scientists have developed ideas about their structure
+through various experiments and observations. Different particles have different
+chararacterestics because they are built by different types of atoms which have
+different numbers of electrons, protons and neutrons.
+At the end of this chapter, we will be able to —
+explain the structure of the atom;
+explain the atomic number and mass number;
+explain what is isotope ;
+explain the distribution of electrons in atoms ;
+explain how ions are formed ;
+distinguish between cation and anion;
+formulate the chemical formula by using anion and cation;
+describe the use of isotope;
+appreciate the importance of isotopes in our life.

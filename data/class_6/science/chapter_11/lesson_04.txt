@@ -1,0 +1,91 @@
+Class: 6
+Book: Science (NCTB 2026, English version)
+Chapter 11: Force and Simple Machines
+Lesson 4: Human Body and Simple Machine  (book: Lesson 12)
+Source PDF pages: 122-124
+------------------------------------------------------------
+
+Human body is a complex machine. Some of its
+organs work like a simple machine. You will be
+acquainted with such three organs below.
+You can understand from the figure that the jaw
+of mouth, the lower part of leg and the hand of
+human body work like simple machines. Now
+117
+Fig. 11.16: Organs of human
+think how these organs can be used to perform
+body and simple machine
+a task easily. Can you tell, at the time of
+chewing food, why we chew the food by molar tooth instead of the front tooth?
+Task: Place a stone (of about I kg) at different places of your body
+starting from the tip of your finger to the elbow and tell how you feel.
+You will know from this exercise how to use your hand to obtain
+mechanical efficiency.
+New words: The body at rest, the body in motion, mechanical efficiency,
+pivot (fulcrum), wheel, rod-axis, pulley
+Things you have learnt in this chapter are:
+The position, size, shape or motion of a body change or tend to change
+due to the application of force.
+A technique may be applied in a special way to all the simple machines
+by which mechanical advantage can be obtained from the machine.
+In the case of lever, mechanical advantage can be realized by
+increasing or decreasing the length of force-arm or load-arm.
+To raise a body over, the same height more the length of inclined
+plane, more the mechanical efficiency.
+Some of the organs of human body work following the principle of lever.
+Sample Questions
+Multiple Choice Questions
+l. Which of the following is a Class-II lever?
+(a) Scissors
+(c) Pincers
+(b) Forceps
+(d) Nut-crackers
+2. How can mechanical advantage be gained from an inclined plane?
+(a) By increasing the length
+(c) By increasing the height
+(b) By decreasing the length
+(d) By decreasing the height
+Answer questions 3 and 4 based on the stimulus below:
+50 cm
+Fig
+3. What is the mechanical advantage of the machine?
+(c) 60
+(b) 40
+(d) 500
+4. If the length of the load-arm is increased by 15 cm, the mechanical advantage
+will
+i. Decrease
+ii. Increase
+iii. Remain the same
+Which one is correct?
+(c) i and ii
+(b) ii
+(d) ii and iii
+Force and Simple Machines
+Creative Questions
+o
+119
+Height = 5 meter
+mechanical + 6
+I. Answer the questions based on the stimulus below:
+The man shown in the figure is facing difficulty to lift an oil drum. But there is
+no one around to help. He only has a long wooden board . In this situation, he
+must find a way to lift the drum on his own.
+(a) What is a (pivot) fulcrum?
+(b) How do simple machines make work easier? Explain.
+(c) Calculate the distance from point A to B.
+(d) How can the man use the wooden board as a simple machine to raise the
+drum to a certain height? Explain with reasoning.
+2. Moni and Shipli were stapling some papers. Moni was working by applying
+pressure on the front portion of the stapler, while Shipli pressed in the middle.
+(a) What is a lever?
+(b) How can the mechanical advantage of a Class-III lever be increased?
+Explain.
+(c) Explain the fundamental principle of the machine Moni and Shilpi were
+using.
+(d) Between Moni and Shipli, who could staple more easily? Write with
+analysis.
+Short Answer Questions
+1. How is the mechanical advantage gained from a pair of scissors? Explain.
+2. How does a jack screw make work easier? Explain.
+3. What kind of handle makes a screwdriver more effective? Explain.

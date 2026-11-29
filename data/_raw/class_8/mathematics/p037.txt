@@ -1,0 +1,35 @@
+32
+Math
+Example 1. A runner ran 24 rounds in a circular track of a length of 400 metres.
+How much distance did he run?
+Solution : 1 round is 400 metres.
+The distance of 24 rounds will be (400x24) metres or 9600 metres or 9 kilometres
+600 metres.
+Therefore, the runner ran 9 kilometres 600 metres.
+3.5 Measurement of Weights
+Objects around us have weights. Their weights are measured by using different
+units in different countries.
+Metric Units of Measurement of Weights
+IO milligrams (mg)
+IO centigrams (cgm)
+10 decigrams (deci gm)
+IO grams (gm)
+10 decagrams (deca gm)
+10 hectograms (hgm)
+Unit of weight : gm
+I centigram (cgm)
+I decigram (deci gm)
+I gram (gm)
+I decagram (deca gm)
+I hectogram (hgm)
+I kilogram (kg)
+I kilogram or I kg = 1000 grams
+There are two more units used for measurement in metric system. The units
+quintal and metric ton are used in order to measure large quantity of goods.
+100 kilograms
+1000 kilograms
+Activity :
+I quintal
+I metric ton
+l. Find the weight of your 5 books by the balance with a pointer.
+2. Find your weight by a digital balance.

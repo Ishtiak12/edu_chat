@@ -1,0 +1,34 @@
+Mathematics
+Step 2 With A as centre, using a
+pencil-compass, draw two arcs on both
+sides of AB. The radius of your circle should
+be more than half the length of AB.
+Step 3 With the same radius and with B as
+the centre, draw another two arcs on both sides
+of AB the compass. Let it cut the previous circle
+at C and D.
+Step 4 Join C, D. It cuts AB at O.The point
+O bisects the line segment AB.
+Activity
+147
+D
+c
+l. Draw a line segment of length 7 cm using a ruler. Use the ruler
+and the compass to bisect the line segment and verify whether the
+lengths of the two segments are really equal.
+2. Use the ruler to draw a line segment of length 8 cm. Also, use the ruler
+and the compass to divide the line segment into four equal parts.
+7.2 Perpendiculars
+You know that two lines (or rays or segments) are said to be a perpendicular
+if they intersect so as to angles formed between them are right angles.
+The corners of your textbook indicate lines meeting at the right angles.
+Do Yourself
+Take a piece of paper. Fold it along the middle and make the crease. Fold the
+paper once again down the middle in the other direction. Make the crease
+and open out the page. The two creases are perpendicular to each other.
+Construction 4
+Construct a perpendicular to a straight line from a point on it.
+Method 1. ( Using ruler and a set-square)
+Follow the following steps:
+Step 1 A line segment AB and a point P are
+given. Note that P is on the line segment.

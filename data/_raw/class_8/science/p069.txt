@@ -1,0 +1,52 @@
+64
+Science
+Now electron distribution of Sodium atom may be seen. There are eleven
+electrons in a sodium atom. How these electrons are distributed in different
+orbits? They must be in the order 2, 8, l. This means in the first orbit there will
+be 2 electrons, in the second orbit there will be 8 electrons and in the third orbit
+there will be I electron.
+Fig. 6.7: Sodium atom
+In the above diagram we have shown the distribution of electrons which is easy
+to visualize. But to write down the distribution of electrons in a sodium atom, we
+can express it as 2, 8, 1. We have shown below the distribution of electrons in the
+first 18 elements. Starting from the lowest atomic number
+Element
+Hydrogen
+Helium
+Lithium
+Beryllium
+Boron
+Carbon
+Nitrogen
+Ox en
+Fluorine
+Neon
+Sodium
+Magnesium
+Aluminium
+Silicon
+Phosphorus
+Sulphur
+Chlorine
+Argon
+Atomic Number
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+Symbol Electronic configaration
+Li

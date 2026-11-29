@@ -1,0 +1,40 @@
+10
+Divisible by 5
+Let us write some multiples of 5 :
+= 10,
+= 25, = 30,
+= 35,
+= 15,
+= 40,
+Mathematics
+= 20,
+= 45 etc.
+If we observe the process of products,we see that each of the product
+has O or 5 in its ones place. Therefore ,if any number has 0 or 5 in its
+ones place, that number will be divisible by 5.
+If any number has 0 or 5 in its ones place, the number
+will be divisible by 5.
+Divisible by 3
+147
+place value of 7= 7
+place value of 4 = 40 = 36 + 4 = (3 x 3 x 4) +4
+place value of 1
+= 100=99+1
+Here, numbers 3 x 3 x 4 and 3 x 3 x II are divisible by 3 and the sum of the
+digits in ones, tens and hundreds place is = 1 + 4 + 7 = 12 which is divisible
+by 3.
+The number 147 is divisible by 3.
+Again, let us consider a number 148:
+148
+place value of 8
+place value of 4 =
+40 36 + 4 (3 x x 4) —l—
+place value of I
+= 100 = 99 + 1 = + 1
+Here, numbers 3 x 3 x 4 and 3 x 3 x 11 are divisible by 3 but the sum of
+digits in ones, tens and hundreds place is —
+I + 4 + 8 = 13 which is
+not divisible by 3.
+The number 148 is not divisible by 3.
+If the sum of the digits of a number is divisible by 3, the number
+is also divisible b 3.

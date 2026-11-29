@@ -1,0 +1,29 @@
+40
+= 147 sq metres.
+i.e., the area of the room is 147 sq. metres.
+Let, the breadth = x metres
+the length = 3x metres
+Area = (length x breadth) sq. units
+= (3x x x) sq. units = 3x sq. units
+According to the condition
+3x2= 147
+147
+2
+or, x
+3
+or, x2 49
+X = 49 = 7
+Therefore, breadth = 7 metres
+and length = (3 x 7) metres or 21 metres.
+Math
+Example 10. Air is 0.00129 times heavier than water. How many kilograms of
+air are there in the house whose length, breadth and height are 16 metres, 12
+metres and 4 metres respectively?
+Solution : Volume of the house = length x breadth x height
+= 16 metres x 12 metres x 4 metres
+768 cubic metres
+= 768 x 1000000 cubic cm
+768000000 cubic cm
+Air is 0.00129 times heavier than water.
+The weight of 1 cubic cm of air = 0.00129 grams
+So, the quantity of air = 76800000 x 0.00129 gm

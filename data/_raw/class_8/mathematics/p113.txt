@@ -1,0 +1,24 @@
+108
+Putting the value of x in equation (l) we get
+Math
+or,
+or,
+or,
+15
+-3 y = 9-15
+Required solution is (x, y) = (3, 2).
+Example 8. Solve the equations
+Solution :
+Given equations
+(1)
+Multiplying equation (l) by 2 and then adding with equation (2), we get
+2x
+(4)
+2x
+or,
+4x + 5x
+or,
+10
+or,
+10
+80

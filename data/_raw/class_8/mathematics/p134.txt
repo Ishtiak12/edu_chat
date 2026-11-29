@@ -1,0 +1,34 @@
+Set
+l.
+Exercise 7
+Which one of the following is the subset of any set?
+Answer the questions from 2 to 5 in respect
+of the adjoining Venn diagram.
+129
+8
+14
+1
+4
+2
+3
+2.
+3.
+4.
+5.
+6.
+7.
+Which one is universal set ?
+Which one is the set BC ?
+5
+7
+6
+Which one is the set A n B ?
+Which one is the set A u B ?
+Express the following sets in tabular form:
+(a) {x : x is odd number and 3 < x < 15}
+(b) {x : x is a prime factor of 48}
+(c) {x : x is a multiple of 3 and x < 36}
+(d) {x : x is an integer and x2 < 10}
+Express the following sets in set builder form.
+(a) (b) {4, (c) 17}
+Forma-17- Mathematics, Class-8

@@ -1,0 +1,47 @@
+104
+Given equations
+Solution :
+(1)
+2y+5z=16....... ..
+Y—2z =
+-1...
+...(2)
+From equation (2 ) we get, y = 2z —I (3)
+Putting the value of y in equation (1) we get, 2 (2 z
+= 16
+or,
+or, 9 z =
+16 2
+or, 9 z = 18
+18
+or z =
+9
+Here, putting the value of z in (3) we get
+Required solution is (y, z)
+Example 4. Solve the equations
+211 + v 1................................. (3)
+Math
+2
+1
+x
+4
+9
+x
+-1
+Solution : Given equations
+2
+1
+x
+4
+x
+1
+Putting
+x
+9
+--1.
+— u and
+1
+— v, we get
+from (l) and (2)
+411 — 9v
+from (3), we get

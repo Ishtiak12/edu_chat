@@ -1,0 +1,88 @@
+Class: 7
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 2: Computer Oriented Devices
+Lesson 4: Storage Devices  (book: Lesson 11)
+Source PDF pages: 30-32
+------------------------------------------------------------
+
+Hard Disc: Those of you who have used
+computers must have heard of the hard
+disc. It is actually the main device for
+used hard discs to store data in
+mainframes and minicomputers in 1956.
+One of the features of ICT devices is their
+computers usually have hard discs with a
+data capacity of 500 GB to 4 terabytes.
+Even the data
+capacity of our
+25
+Hard disc drive
+smartphones is determined in gigabytes. But you will be surprised to hear that
+in 1980, a hard disc with a data capacity of 1 GB was the size of a large
+refrigerator or freezer. And its price was also very high. USD 15,000 or Tk
+had to be spent for each megabyte. It seems like a myth. But this was
+the reality. Today's hard discs can almost fit in the palm of your hand. Usually, a
+hard disc contains several discs called plotters. Plotters are made of aluminum
+alloy or glass or ceramic on which a electromagnetic coating is given. Data is
+stored on this magnetic material. When the hard disk is turned on, these
+plotters start spinning. When the hard disc runs, the plotters spin, and two
+heads, one on each side of the disc, read or write with the spinning. Hard discs
+are very popular due to their data storage capacity. They come in two types.
+One is permanently connected to the computer. The other is separate. This is
+called an external hard disc. It can be connected to any computer or laptop
+through a USB port. As a result, to transfer large amounts of data from one
+place to another, you no longer have to take the entire computer with you, but
+only the external hard disc.
+Solid State Drive (SSD): Those of you who have recently bought a computer or
+have used a computer in the past will know about the Solid-State Drive or SSD.
+SSD is a type of storage device used in computers and laptops. It is different
+from the traditional hard disc drive (HDD), it has no moving parts, making it
+faster and more durable. It uses flash memory to store data, which allows for
+faster access to files and applications. Flash memory is an electronic
+non-volatile storage that can be electrically erased and reprogrammed or
+stored.
+SSDs are generally used to improve
+computer startup time and increasing
+software loading speed. SSDs do not
+have spinning disks, so they do not
+produce any noise and generate less
+heat than hard discs. They are more
+resistant to external damage such as
+shock and drops. SSDs of various sizes
+and capacities are available in the
+market. Overall, SSDs are preferred for
+their speed, reliability, and efficiency.
+Fl ash Drive & Memory Card: For those who
+use computers, data and information has to
+be transferred from one computer to
+another. The easiest way to do this is by
+where there is no network, you have to use
+some kind of storage device. The storage
+device that is easiest to carry is called a pen
+drive or flash drive. As you can tell from the
+name, it is small like a pen and can be
+carried in your pocket.
+SSD
+Pendrive
+When they came into the market around 2000, they could hold 32 megabytes
+of information. Now 1 terabyte pen drives are easily available. The price is also
+more affordable than before. It also lasts longer than CD-DVDs. That is why its
+popularity among users is increasing. Pen drives of various beautiful designs are
+available in the market. In addition to flash drives or pen drives, a type of
+microchip-attached card is currently used to store information.These are called
+Group Activity
+can also be stored on memory cards.
+Which do you think is more suitable for
+However, it cannot be connected
+directly. For this, a designated slot is
+drive or memory card? Explain with
+required or a card reader has to be
+reasoning.
+used. Memory cards can be of
+various shapes and capacities. In addition to your very favorite MP3 or MP4
+players and gaming devices, they are widely used in all types of digital cameras,
+mobile phones or smartphones.
+Computer Oriented Devices
+Gigabyte, Terabyte, Aluminium alloy, Ceramic, Polycarbonate,
+New Learning:
+Laser beam.

@@ -1,0 +1,23 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 11: Light
+Lessons: 6
+------------------------------------------------------------
+
+When a ray of light crosses obliquely from one transparent medium into another
+transparent medium, it is bent at the interface. This is the refraction of light. In this
+chapter we will discuss various day to day phenomena where refraction of light
+is involved. These will include the total internal reflection and its application in
+the use of optical fibres. We will also discuss how a magnifying glass works and
+compare the function of our eyes with the function of a camera.
+4
+in daily life by drawing
+At the end of this chapter, we will be able to-
+discuss different phenomenon of refraction
+diagrams;
+explain total internal reflection ;
+explain how optical fibers work ;
+explain the function of a magnifying glass ;
+explain how spectacles work;
+explain the functions of camera and our eyes;
+appreciate the usefulness of light in performing the different activities in daily life.

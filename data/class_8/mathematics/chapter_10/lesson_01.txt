@@ -1,0 +1,26 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 10: Circle
+Lesson 1: Circle  (book: Section 10.1)
+Source PDF pages: 164-165
+------------------------------------------------------------
+
+Puta Bangladeshi one taka coin on a piece of paper and press it with the left
+thumb atthe middle. Now, move a pencil around the coin. Remove the coin and
+notice the closed curved line. The traced line is a circle.
+A pencil compass is used to draw a circle precisely.
+Put its pointed leg on a point on a sheet of paper.
+Open the other leg to some distance. Keeping the
+pointed leg fixed, rotate the other leg through one
+revolution. The closed figure traced by the pencil on
+paper as shown in the picture is a circle. So, we can
+draw circle at a fixed distance from a fixed point.
+The fixed point is called the centre of the circle and
+the distance between the centre and any point on
+the circumference is called radius.
+Activity
+Math
+1. Draw a circle of radius 4 cm with centre at O with the help of pencil
+compass. Take a few points A, B, C, D on the circle and draw the line
+segments from O to the points. Measure the lengths of the line segments.
+What do you see ?

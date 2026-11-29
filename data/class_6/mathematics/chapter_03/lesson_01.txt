@@ -1,0 +1,596 @@
+Class: 6
+Book: Mathematics (NCTB 2026, English version)
+Chapter 3: Integers
+Lesson 1: Integers
+Source PDF pages: 74-92
+------------------------------------------------------------
+
+The ancient people used stones, sticks etc. to nurture animals and keep
+track of food items. Since accounting with these materials was difficult,
+various symbols were needed to write the numbers counted. It was from
+there that the counting of numbers through symbols began and the present
+number system developed. All numbers can be written using the digits 0 to
+9. In this chapter we will get the concept of negative integers. At the same
+time, we will discuss the process of placing integers on a number line,
+comparing them, and adding and subtracting.
+At the end of the chapter, the students will be able to—
+explain the characteristics of integers.
+identify integers.
+show integers on number line and compare small integers with
+large ones.
+add and subtract signed numbers and represent those on number lines.
+Concept of Negative Integers
+Toma and Salma are playing a game using a number strip which is
+marked from 0 to 25 at equal intervals. As per the rule of the game.
+To begin with, each of them placed a token at the zero mark. Two
+coloured dice, one is red and the other is blue, are placed in a bag and
+are taken out by them one by one. Ifthe dice is red in colour, the token
+is moved rightward as per the number shown on throwing this dice. If
+it is leftward, the token is moved as per the number shown when this
+dice is thrown. The dice is put back into the bag after each move so
+that both of them have equal chance of getting either dice. Then what
+will happen to the token when the drawn dice is blue ?
+Toma and Salma then finish the game after placing a similar blue
+number strip to the left of the previous one in the opposite direction.
+The condition of finishing the game was that the one who reaches the
+25 mark first is the winner.
+0123456
+figure- 1
+22 23 24 25
+Another day, they could find no blue number strip. But they played
+the game after placing two similar number strips in the opposite direction.
+According to their decision, they used a sign attached to the numbers
+on the left of zero. The sign that was used was a minus sign
+. This
+indicates that numbers with a negative sign are less than zero. These are
+called negative numbers.
+figure-2
+Writing of Negative Numbers
+Suppose Shipon and Raju have started
+4
+walking from zero
+position to the opposite directions. Let the steps to the right of zero be
+represented by '+' sign and that to the left of zero by '—' sign. If Shipon
+moves 5 steps to the right of zero, it can be represented as +5 and if
+Raju moves 4 steps to the left of zero, it can be represented as — 4.
+Activity :
+Represent the following steps with '+' or
+(a) 4 steps to the left of zero
+(b) 7 steps to the right of zero
+11 steps to the right of zero
+(c)
+d 6 ste s to the left of zero.
+sign:
+Decreasing and Increasing of Number
+We have seen from the previous discussions that a number on the right is positive
+and that on the left is negative.
+So, if there is one step movement to the right, we get the successor of the number.
+Similarly, if there is one step movement to the left, we get the predecessor of the
+number.
+Activity :
+Write the succeeding number
+of the following :
+Number
+10
+8
+—3
+3
+Successor
+71
+Write the preceding number
+of the following :
+Number
+Predecessor
+10
+8
+3
+—3
+34 Use of Negative Numbers
+So far, we have got the idea of negative numbers. Their use in real life are
+stated here.
+Income
+Ex enditure
+Profit
+Loss
+Increase
+Decrease
+We are familiar with the pair of words in each of the above boxes.
+The meaning of the first word of each pair is opposite to that of the second.
+The words Income, Profit and Increase give us a notion of increase whereas
+the other words give us a notion of decrease.
+If the income of Tk. 5.00 is represented by +5, the spending of Tk. 7.00
+is represented by — 7. Similarly, if +6 means a profit of Tk. 6.00, — 4
+means a loss of Tk. 4.00.
+From the above discussion, it is clear that for two expressions of the same
+kind but of opposite meaning, if one of them is written with the (+) sign,
+the other is written with the (—) sign.
+An expression with (+) sign is called a positive expression and that with
+(—) sign is called a negative expression. So, (+) and (—) signs are
+called the positive and the negative signs respectively.
+Activity :
+Explain the pair of words given below :
+Deposit
+Ex enditure
+Integers
+Full
+Em t
+For the need of mankind, the numbers l, 2, 3,
+Cash
+Dues
+. were discovered.
+These are also called natural numbers or positive whole numbers. If we
+include zero to the collection of natural numbers, we get a new collection
+of numbers known as whole numbers i.e. 0, 1, 2, 3
+These are also
+called non-negative whole numbers. We also find that there are
+negative whole numbers too i.e.........
+If we put the non-negative whole numbers and the negative whole
+numbers together, the new collection of numbers will look like
+These numbers are known as Integers.
+Numbers can be expressed with the help of following figures :
+Natural numbers
+Non-negative
+integers
+figure — 3
+O
+Zero
+Negative
+integers
+Integers
+Representation of integers on a number line
+A straight line is drawn and a point 0 is taken on it. The point 0 divides
+the line into two segments. The segment on the right side and that on
+the left side are extended boundlessly. Generally, the right side is
+considered as the positive direction and the left side as the negative direction.
+Taking a definite length as unit, equal segments are marked on both
+sides starting from the point 0. The marks on the right side are
+denoted by +1, + 2, +3, +4....
+respectively and that on the
+left side are —l, — 2, —3, —4....
+. respectively. This line marked with
+numbers is known as number line.
+Now, in order to mark +2 on the number line, we move 2 units to the
+right of zero and arrive at the point marked with 2 and differentiate
+it with a small black circle from the others. Then this point represents
+the integer 2 (figure-4).
+figure — 4
+In order to mark — 6 on this line, we move 6 units to the left of zero and
+arrive at the point marked with — 6. Then this pointrepresents the integer
+—6.
+figure-5
+Ordering of Integers
+8
+Rama and Rani live in a village where there is a pond with 10 steps
+down to the bottom of the pond. One day they went to the pond and
+counted 5 steps down to water level. They decided to see how much
+water would come in the pond during the rains. They marked zero
+at the existing level of water and marked 1, 2, 3, 4, 5 above that level
+for each step. After the rains they noted that the water level rose upto
+the third step. After a few months of the rainy season, they noticed
+that the water level had fallen three steps below the zero mark. Now,
+they started thinking about marking the steps to note the fall of water
+level.
+Since the water level has gone below the initial level, they decided to
+mark them with numbers with minus sign. Accordingly, they marked
+the three steps below zero as
+1, —2, — 3, respectively. After a few
+days, the water level went down by I step and they marked it with
+— 4. Now you can see that, —4 < —3. Similarly, we can say that
+—5<—4.
+Let us again observe the integers which are represented on the number
+line.
+figure-6
+We know that, 7 > 4 and from the number line shown above, we observe
+that 7 is to the right of 4 (fig. 6). Similarly, 4 > 0 means 4 is to the
+right of 0. Now, since 0 is to the right of— 3, 0 > —3. Again, —3 is to
+the right of —8, so —3 > — 8.
+Thus, the number increases as we move to the right and decreases as
+we move to the left.
+, ... and so on.
+Therefore .
+5, 4, 3,-2, -1, o, 1, 2, 3, 4, 5
+Hence, integers can be written as
+successively.
+Activity :
+l. Write -5, 7, 8,
+— 3, — l, 2, 1, 9 according to the order.
+Exercise
+1. Write the opposite of the following in meaning:
+(a) Increase in weight (b) 30 km north
+(c) The market is 8 km to the east of the home
+(d) Loss of Tk. 700
+(e) 100 m above sea level
+2.
+3.
+4.
+(a)
+(b)
+5.
+Represent the numbers with appropriate signs in the following sentences.
+(a) An aeroplane is flying at a height of two thousand metres above the
+ground.
+(b) A submarine is moving at a depth of eight hundred metres below
+the sea level.
+(c) A deposit of two hundred Taka in the bank.
+(d) Withdrawal of seven hundred Taka from the bank.
+Place the following numbers on number line:
+(b) -10
+Following is the list of temperatures of four places of different countries
+on a particular day :
+Name of
+the lace
+Dhaka
+Kathmandu
+Moscow
+Ryad
+Temperature
+150C above OOC
+50C below OOC
+100 C below OOC
+200C above OOC
+Blank column
+Write the temperatures of these places in the form of integers in the
+blank column with appropriate signs.
+Following is the number line representing the temperature.
+-10
+-2
+0
+-5
+IO
+5
+figure- 7
+20
+25
+(i) Put the name of city against its temperature on the number line.
+(ii) Which is the coolest place ?
+(iii) Write the names of the places where temperatures are above IOOC.
+In each of the following pairs, which number is to the right of the
+other on the number line ?
+6.
+7.
+8.
+(d) -11, 10
+(f) 1, -10
+Write all the integers between the given pairs in ascending order.
+(a) 0 and —7
+(c) —4 and —15
+—4 and 4
+(d) -30 and -23
+(a) Write four negative integers greater than —20.
+(b) Write four negative integers less than —IO.
+(c) Write four negative integers between —10 and —5.
+For the following statements, write True (T) or False (F).
+If the statement is false, correct it.
+(a) —8 is to the right of —10 on a number line.
+(b) —70 is to the right of —60 on a number line.
+(c) Smallest negative integer is —l.
+(d) —26 is greater than —20.
+Addition of Integers
+In Shyama's house, there are stairs for getting on the roof of the
+house and for going down into the godown.
+Roof
+Ground floor
+Godown
+figure -8
+Let us consider the number of stairs getting on the roof as positive integer,
+the number of stairs going down into the godown as negative integer and
+the number representing ground level as zero.
+Read the following sentences and fill in the blank boxes with integers
+[two are worked out] :
+(a)
+(b)
+(c)
+(d)
+(e)
+(f)
+Going 6 stairs up from the ground
+Going 5 stairs down from the ground floor then going up 7 stairs
+Going 4 stairs down from the ground floor
+Going 2 stairs up from the ground floor and then from there going up
+another 3 stairs
+Going 4 stairs down from the ground floor and then going down from
+there another 2 stairs
+Going 5 stairs down from the grownd floor and then going up 3
+stairs form there •
+going 4 stairs up from the ground floor and then going 8 stairs down from
+there
+Activity
+Draw a number line in a group. Then prepare some questions similar to
+those above and write their answers.
+Exchange the works of one group with those of the other one according
+to your class teacher's advice and then evaluate them.
+Addition of integers with the help of a number line
+(i) Addition of 5 and 3 with the help of a number line (i.e. to find 5+3) :
+First we draw a number line
+-8-7 -6 -5 -4 -3 -2 -1 0 1 2 3 4 5 67 8
+figure-9
+On the number line, we first move 5 steps to the right from 0 reaching 5,
+then we move 3 steps to the right of 5 and reach 8. Thus, we get 5 + 3 = 8
+(figure 9).
+(ii) Suppose we wish to find the sum of (+5) and (—3) on the number line i.e to find
+5 + (—3): First, we move to the right of 0 by 5 steps reaching 5. Then we
+move 3 steps to the left of 5 reaching 2. Thus, (+5) + (—3) = 2 (figure IO)
+-8-7 -6 -5 -4-3 -2 -1 0 1 2 3 4 5 67 8
+figure- 10
+(iii) Let us find the sum of (—5) and (+3) on the number line.
+First, we move 5 steps to the left of 0 reaching —5 and
+then from this point we move 3 steps to the right. We
+reach the point —2. Thus, (—5) + (+3) = —2 (figure I l).
+-8-7 -6 -5 -4 -3 -2 -1 0 1 2 3 4 5 67 8
+figure-I I
+(iv) Let us add —5 and —3 on the number line.
+On the number line, we first move 5 steps to the left of 0 reaching
+—5, then we move 3 steps to the left of —3 and reach —8. Thus,
+—8 (figure 12).
+-8-7 -6 -5 -4 -3 -2 -1 0 1 2 3 4 5 67 8
+figure- 12
+From above discussion, we see that when a positive integer is
+added to an Integer, the resulting integer becomes greater than
+the given integer. When a negative integer is added to an integer,
+the resulting integer becomes less than the given integer.
+Now let us find the sum of 3 and —3. We first move from 0 to +3
+and then from +3, we move 3 points to the left. Where do
+we reach ultimately ?
+-8-7 -6 -5 -4 -3 -2 -1 0 1 2 3 4 5 67 8
+figure-13
+From the figure 13, we see that 3+(—3) = 0. That is, ultimately we
+have reached 0.
+Since (+3) +(—3) = 0, +3 and —3 are called additive inverses of each other.
+Activity :
+l. Write some positive and negative integers. Then write their
+additive inverses and represent them on the number line.
+2. Use number line to find the sum of (a) (—2) + 6 (b) (—6) + 2
+Form another two similar problems and solve it using number line.
+Example 1. Find the sum of (—9) + (+4) + (—6).
+Solution : We can arrange the numbers so that the negative integers
+are grouped together. We have,
+Example 2. Find the value of (+30) + (—23) + (—63) + (+55) .
+Solution : We can rearrange the numbers so that the positive integers
+and the negative integers are grouped together. We have
+(+30) + (—23) + (—63) + (+55)
+= (+30) + (+55) -k (—23) -k (—63)
+= (+85) + (-86) = 85-86
+Example 3. Find the sum of —10
+92 , 84 and
+: —IO + 92 -k 84 +
+-15
+Solution
+—10 + —15 + 92
++ 84
+-25 + 176 =176-25
+=151
+Activity :
+-15.
+Add the following without using number line :
+(a) (+7) + (—11)
+(b) (—13) + (+10)
+(d) (+10) + (—5). Form another five
+problems of this type and solve these yourself without using number line.
+1.
+2.
+3.
+4.
+Exercise
+Use number line and add the following :
+Add without using number line :
+(a) 11 + (b) (-13) + (+18)
+(C) (—10) + (+19)
+Add :
+(a) 137 and -35
+(c) —31, 39 and 19
+Find the sum :
+(a) + + 4 + 16
+(b) (—52) and 52
+(d) — 50, — 200 and 300
+(b) (37) + + (—65) +
+3•10 Subtraction of Integers with the help of a Number Line
+We have added integers on a number line. In that case we find
+that, to add a positive integer we move towards the right on a
+number line and for adding a negative integer we move towards the
+left. Now, we shall learn how to subtract an integer. from another integer
+(a) Subtraction of 2 from 6 using number line i.e. to find 6 — (+2).
+For subtracting 2 from 6, we would move 2 steps towards left from 6 on a
+number line and arrive at 4.
+Therefore, we get 6
+-8-7 -6 -5
+- (+2) = 6 - 2 = 4 (figure 14)
+figure-14
+5
+678
+(b) To subtract 2 from 6 i.e. to find 6 — (— 2).
+What would we do for 6 — (—2) ? Would we move towards the left
+on the number line or towards the right ?
+If we move 2 steps to the left, we reach 4. Then we have to say 6 —
+(—2) 4. This is not true because we know 6 — 2 = 4. Hence, 6 — 2
+So, we have to move 2 steps towards the right as we can move only
+to the left or right on a number line.
+Hence we get 6 — (—2) = 8. (figure 15)
+Observe that,
+- 8-7 -6 -5
+-4 -3 -2-1 0 1 2 3 4 5 67 8
+figure- 15
+We can consider this problem in another way. We know that
+additive inverse of (—2) is 2. Thus, it appears that adding the additive
+inverse of (—2) to 6 is the same as subtracting (—2) from 6.
+Hence, we can write that 6 — (—2) = 6 + (additive inverse of —2).
+To subtract an integer from another integer it is enough to add the
+additive inverse of the 2nd integer to the 1st integer.
+From the above example, it is clear that when we subtract a negative
+integer from any integer, we get an integer greater than the one
+from which the other one is subtracted.
+(c) Finding the value of using number line.
+-9- 8-7 -6 -5 -4 -3 -2 -1 0 1 2 3 4 5 67 8
+figure- 16
+We know that — 5 — (+4) —
+—5 + (—4), since the additive inverse of +4
+is —4. Now, to evaluate —5 + (—4) we move 4 steps to the left of —5
+— 9. (figure-16)
+and reach —9. So, we get —5 — (+4)
+(d) To evaluate —5—(—4) using number line.
+We know that —5— (—4)
+—5 +4 as the additive inverse of
+To evaluate —5 + 4, we move 4 steps to the right of—5 and reach —1.
+82
+—6
+—5
+—4
+Hence, we get,
+-9
+— 8—7
+= —1. (figure 17)
+-3 -2-1 0 1 2
+figure- 17
+3
+4
+5
+Example 1.
+Find the value of — 8 — (—10) .
+Solution : We know that the additive inverse of — 10
+678
+is 10.
+Therefore, (—8) — (—10) — —8 + (additive inverse of
+- -8+10=2
+-8 - (-10) = 2
+Hence,
+Example 2. Subtract (—4) from (—10).
+83
+-10)
+Solution : Therefore, we know that additive invese of— 4 is 4
+(—10) — (—4) = (—10) + (additive invese of —4) = —10 + 4
+Example 3. Subtract (+3) from (—3).
+Solution : Here (—3 — (+3)
+—3 + (additive inverse of +3)
+Example 4 : Raisa and Fariha, two students of class six moved 6 steps
+to the right and 5 steps to the left from the centre point (Zero point) of
+the playground of their school to reach the position A and B. The right
+side is considered as positive direction.
+(a) Write down the number with a sign that represents the position of A and B.
+(b) Show the position of Raisa and Fariha on the number line.
+(c) If Raisa and Fariha move one step ahead, do the addition of their
+position by using number line.
+Solution :
+a. Raisa moves 6 steps right from the zero position and Fariha moves 5 steps
+left from the zero position. Since the right side is positive, the left is negative.
+So, the position of A = +6
+b.
+the position of B = -5
+The position number of Raisa
+The position number of Fariha —
+Raisa's position is +6, which is obtained by moving 6 steps right from
+zero on the number line. Again, Farihas position is -5, which is obtained
+by moving 5 steps to the left on the number line.
+On the number line the round marked point on the right side of 0
+and the round marked point on the left side of 0 = -5
+(c) If Raisa moves one step further, the point obtained +6+1 +7
+If Fariha moves one step further, the point obtained = -5-1 — -6
+Now, the value of +7+(-6) has to be determined by using number line.
+Let us cross 7 steps to the right from the zero point on the number line
+and reach point +7. Afterwards, crossing 6 steps to the left from the
+point (+7), let us reach •the point (+1). It Will be the sum of +7 and -6.
+= +1 (figure)
+Example 5 :
+determine the value of B.
+(a)
+(b)
+show that A<B
+Placing the value of A and B on the number line determine
+(c)
+the value of (A+B).
+Solution :
+= 7-4
+'a', we get, B = 3
+b. From
+= +4+(-6)
+A
+— _9+4-6
+¯ -9-6+4
+— -15+4
+A =-11 and B = 3
+Now, it means the value of A is less than B.
+. A<B (Shown)
+c. From(b) we get, A= -11 and B = 3
+Now, using the number line, let us find out (A+B).
++3
+(-11)
+-11
+-10 -9
+85
+Moving 11 steps to the left from 0 point on the number line we
+reach the point (-11). Then moving 3 steps to the right of the point
+(-11), we reach the point (-8). Therefore, the sum of-II and 3 will be
+-8. so, A+B = -8
+-11+(+3) —
+Exercise
+1.
+2.
+Find the difference:
+(a) 35-20
+(d) (-20) -13
+(b) 72-90
+(e) 23 - (-12)
+(c) (-15) - (-18)
+(f) (-32)
+Fill in the blank with >,< or = sign.
+(b) (-21)
+(c) 45 ¯ I) 57 +
+- (-42) (-42) - (-25)
+(d) (-25)
+3.
+4.
+Fill in the blanks :
+(C) 12 + (—12)
+(e) —15
+-10
+Find the value of
+(a) -8- (-25)
+(b) 13+
+= 10
+= -12
+(b) (-13) +32-8-1
+(d) 50 — (—40)
+Sample Question
+Multiple Choice Question
+l.
+2.
+3.
+4.
+Ü- 15
+— -IO; what is the number in Ü
+(a) -25
+(d) 25
+Answer questions 2 and 3 using the information below.
+-7,- 8, -9 three integers
+The sum of the additive inverse of the second number with the first
+number is-
+(a) -15
+(d) 15
+Ifthe sum of the additive inverses of 1st and 3rd number is
+added to the 2nd number, it becomes A
+(a) A<-15 (b) A>-90 (c) A>97 (d) A<-97
+IfA = 45-(-11) and B = 57+(-4),
+(i) A = 56 (ii)B -53 (iii) A-B = 3;
+Which one is correct?
+(a) i and ii (b) i and iii (c) ii and iii(d) i, ii and iii
+5.
+01 2
+In the marked place below
+(i) Non negative integers (ii) all prime numbers
+87
+(iii) all even numbers
+Which one is correct?
+(a) i and ii
+(b) i and iii
+Creative Question
+Given the set of numbers:
+(c) ii and iii
+(d) i, ii and iii
+(a) Arrange the positive numbers in ascending order.
+(b) Subtract the sum of the negative integers from the sum of the
+non-negative integers.
+(c) Find the difference between the first two numbers and the
+difference between the last two numbers, then use a number line to
+find the sum of those two differences.
+Short Answer Question
+l. Using a number line, find the sum of—8 and 5.
+2. Using a number line, find the difference between 7 and 3.
+3. Evaluate: 47 - - (-65) + (-25)

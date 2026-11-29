@@ -1,0 +1,37 @@
+The Structure of Atoms
+65
+Lesson 12-13: The Electron Distribution and Properties of Elements
+The properties of elements are mainly determined by the distribution of
+electrons in their orbits. Generally, atoms become active, inactive, or charged
+due to differences in electron distribution.
+If the last orbit has the maximum number of electrons allowed in that energy
+level, then that orbit is completely filled. Atoms like this are inert. For example,
+a helium atom has two electrons. The first orbit can hold two electrons, so the
+helium atom is inert and stable. Every atom tends to reach such a stable state.
+Ifthe number of electrons in the last orbit is such that it can become complete by
+gaining or losing electrons, the atom will tend to do so. This is because, when the
+outermost orbit is complete, the negative charge of the electrons shield the equal
+number of protons in the nucleus. This reduces the energy of the system and the
+atom becomes more stable. This redistribution of outer electrons often happens
+by sharing the electron with the neighbouring atoms. For example consider the
+case of Sodium atom, it has 2 electrons in the first orbit, 8 electrons in the second
+orbit and I electron in the third orbit. Is this a fully stable state? Surely not. Ifthe
+sodium atom loses its single electron in the third orbit, its outermost second orbit
+becomes full, making the atom stable.
+The sodium atom will easily lose one electron from the third orbit if some
+neigh-bouring atom has the tendency to grab an electron to fill its outermost
+orbit. But when the sodium atom lose one electron, it is no longer electrically
+neutral. Normal sodium atom is charge neutral, because it has the same number
+of protons in the nucleus as the number of electrons in the orbits. By losing one
+electron, the sodium atom becomes positively charged. This charged atom is
+called an ion. Ifthe charge is positive, it is called a cation. Thus, a sodium atom
+losing an electron becomes a cation.
+Now let us take another example. A fluorine atom has electron distribution as
+2,7. Is this a fully stable state? Surely not. For stability it needs 8 electrons in the
+outermost orbit. It can either lose 7 electrons from the second orbit or gain one
+extra electron to complete the second orbit. From an energy perspective, it is
+much easier to gain one extra electron to complete the second orbit. Near sodium
+atoms, it can easily take one electron from a sodium atom. After gaining an extra
+electron, the fluorine atom becomes negatively charged. This makes it a
+negatively charged ion, called an anion.
+Forma-9- Science, Class-8

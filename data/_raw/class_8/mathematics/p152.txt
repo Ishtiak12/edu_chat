@@ -1,0 +1,54 @@
+Quadrilateral
+Construction 5
+Two adjacent sides and three angles are given, construct a
+147
+quadrilateral.
+a
+b
+Let a, b be the two adjacent sides of a quadrilateral
+and three angles be Zx, Zy and zz. The
+x
+quadrilateral is to be constructed.
+Construction:
+From any ray BE, take BC=a. Construct two angles
+ZCBF= Lx and ZBCG= Zy at B and C respectively.
+Cut BA=b from BF. Construct an angle ZBAH= Zz at
+A. AH and CG intersect at D. Then, ABCD is the
+required quadrilateral.
+Proof: According to construction,
+AB = b, BC = a, ZABC=Zx, ZDCB=Zy and
+ZBAD =zz.
+Therefore, ABCD is the required quadrilateral.
+Activity :
+b
+x
+a
+x
+a
+z
+c
+1. The lengths of two sides which are not adjacent and three angles are given. Can
+you construct the quadrilateral?
+2. A student attempted to draw a quadrilateral STOP where ST= 5 cm, TO 4 cm,
+ZS 200, Z T = 300, ZO 400 ; but could not draw it. What is the reason?
+Construction 6
+Two adjacent sides and the included angle are given, construct
+a parallelogram.
+Let a,b be the two adjacent sides of a
+parallelogram and Zx be the included angle
+between them. The parallelogram is to be constructed.
+Construction:
+From any ray BE, take BC=a. Construct an angle
+ZEBF= zx at B. Take BA=b from BF.
+With A and C as centre, draw two arcs of radius a and b
+respectively within ZABC. The arcs intersect at D.
+Join A and D, C and D. Then, ABCD is the required
+quadrilateral.
+a
+b
+F
+b
+x
+a
+c
+E

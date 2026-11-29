@@ -1,0 +1,50 @@
+116
+So, the required solution is (x, y) = (4, 3)
+Example 7. Solve with the help of graphs :
+x —y = 1.......... ......(ii)
+From equation (i) we get,
+4 y = IO—3x
+10-3x
+4
+-2
+-3
+Math
+We construct the table below from the values of y for different values of x :
+x
+-2
+4
+o
+5
+2
+2
+1
+4
+-1
+2
+Table - 1
+6
+-2
+From equation (ii) we get
+We again construct the table below from the values of y for the different
+values of x :
+x
+0
+-1
+2
+1
+Table - 2
+4
+3
+6
+5
+Let XOX' and YOY' be x-axis and y -axis respectively with O as the
+origin. Let the length of a side of the smallest square of both axes be chosen
+1
+as a unit. We put the points of table-I (-2, 4), (0, —), (2, l), (4,
+— ) and (6, —2)
+2
+on the graph paper. Adding the points and extending the line in both directions,
+we get the graph of the equation (i).
+Again, we put the points of table-2, (—2, —3), (0, —l), (2, 1), (4, 3) and
+(6, 5) on the graph paper. Joining the points, we get the graph of the
+straight line which represents the equation (ii).

@@ -1,0 +1,31 @@
+70
+Lesson 1 : Gravitation
+Science
+If we jump we cannot go up very much. We fall back to the surface of the
+earth. Fruits fall from trees to the earth. Why do all these happen? The
+reason is that the earth attracts these objects towards it. It is not only the
+earth that attracts us. In fact, all objects in the universe attract each other.
+This universal attractive force is called gravitation force.
+You might have heard the story of Newton and the fall of an apple from the
+tree on the ground. As the story goes, Newton was sitting in his garden and
+was engaged in thought. Suddenly he saw an apple fall to the ground. The
+question came to his mind, why did the apple fall towards the ground?
+Something must be attracting it towards the ground. After much
+speculation, he came to the conclusion that the earth attracts every object
+towards it. Later on, he reached a more specific conclusion: not only the
+earth, but all objects in the universe attract each other towards their centre.
+The attractive force that exists between any two particles in the universe is
+called gravitational force.
+Newton's Law of Gravitation and Gravitational Force
+Each particle in the universe attracts every other particle with a force
+which is proportional to the product of their masses and inversely
+proportional to the square of the distance between them. Newton
+developed an important theorem: the gravitational attraction between two
+uniform spheres is proportional to the product of their masses and
+inversely proportional to the square of the distance between their centres.
+This is because for spherical bodies, the whole mass of the sphere can be
+assumed to be at the centre ofthe sphere, provided the observer is outside
+the sphere and the sphere is homogeneous.
+If we assume that the two point objects or spherical bodies have masses ml and
+m2 and the distance between them is d. Then the gravitational force F acting
+between them is given by

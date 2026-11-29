@@ -1,0 +1,20 @@
+Use of Spreadsheet
+The System of Opening New Worksheet
+57
+The system of opening new worksheet when the excel is open is shown below:
+Recent
+l.
+2.
+Oose
+Click the office button
+Click 'new' button
+Opuoru X
+The new worksheet can be opened through keyboard too by pressing Crtl+n.
+The Technique of Using Spreadsheet software:
+We have already learnt that the grid of worksheet appears in spreadsheets as
+columns and rows. The title of every column and row is indicated with English
+alphabets and numerical figures respectively. So, the address of or the reference
+to every cell in the grid remains separate and specific as well. For example, by
+E 10 the cell positioned at the intersection of the column number E row
+number IO is indicated.
+Forma -8, ICT-8

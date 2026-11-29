@@ -1,0 +1,314 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 2: Profits
+Lesson 4: Compound Profit  (book: Section 2.4)
+Source PDF pages: 25-33
+------------------------------------------------------------
+
+In the case of compound profit, the profit of any amount of principal is added to
+the principal at the end of each year and the total sum is considered as the new
+principal. If a depositor deposits Tk. 1,000 in a bank and the bank gives him the
+profit at the rate of 12%, the depositor will get profit on Tk. 1,000 at the end of
+one year.
+12
+of Tk. 1,000 = Tk. 1,000 x
+100
+= Tk. 120.
+Then, for the 2nd year, his principal will be Tk. (1000 + 120) Tk. 1,120, which
+is his compound principal. Again, 12% profit will be given on Tk. 1,120 at the
+end of 2nd year.
+224
+2
+of Tk. 1120 =
+672 2-3
+= Tk.
+5
+5
+= Tk. 134.40.
+So, for the 3rd year the compound principal of the depositor will be Tk. ( 1120+
+134.40) Tk. 1254.40
+Profits
+In this way, the principal of the depositor at the end of each year will go on to be
+increased. This increased principal is called the compound principal and the
+profit which is given on the increased principal, is called the compound profit.
+Terms for giving profit may be for three months or six months or may be less
+than those periods.
+Formation of the formulae for compound principal and compound profit :
+Let the initial principal be P and the percentage of compound profit be r per
+annum. Then, at the end of I st year, compound principal = principal + profit
+—p-f-p xr
+Again, at the end of 2nd year, Compound principal = compound principal of the
+I st year + profit
+At the end of 3rd year, Compound principal = compound principal of the 2nd
+year + profit
+We observe : In the compound principal
+at the end of 1st year, index of (1+ r) is I
+at the end of 2nd year, index of (1+ r) is 2
+at the end of 3rd year, index of (1+ r) is 3
+at the end of nth year, index of (1+ r) will be n .
+if C be the compound principal at the end of n years, then P (1+ r!
+Again, compound profit = Compound principal - Initial principal= P (1+
+Math
+Formula : Compound principal C = P (1+
+Compound profit = C— P = P (1+ r)ll — P
+Now, we apply the formula for compound principal in case where the initial
+principal of Tk. 1,000 and profit of 12% were taken at the beginning of the
+discussion about compound principal :
+At the end of 1st year, compound principal = P (1+ r)
+12
+= Tk. 1,000 x 1+
+100
+= Tk. 1,000 x (1 +0.12)
+= Tk. 1,000 x 1.12
+= Tk. 1,120
+At the end of 2nd year, compound principal = P (1+
+12 2
+= Tk. 1,000 x 1+ 100
+= Tk. 1,000 x (1 + 0.12)2
+= Tk. 1,000 x (1.12)2
+= Tk. 1,000 x 1.2544
+= Tk. 1,254.40
+At the end of 3rd year, compound principal = P (1+
+12 3
+= Tk. 1,000 x 1+
+100
+= Tk. 1,000 (1 +0.12)3
+= Tk. 1,000 x (1.12)3
+Tk. 1, OOO x 1.404928
+= Tk. 1,404.93 (approx.)
+Profits
+Example 1. Find the compound principal of Tk. 62,500 in 3 years at the profit of
+Tk. 8 percent per annum.
+Solution : We know, compound principal. C = P (l+r)n.
+Given, initial principal P = Tk. 62,500
+percentage of profit r = 8%
+and time n = 3 years
+= 62,500 x Tk. 1+
+25
+-Tk. 62,500 x (1.08)3
+= Tk. 78,732
+3
+3
+27
+= TIC. 62,500 x
+25
+. Compound principal is Tk. 78,732
+Example 2. Find the compound profit of TK. 5000 at the profit of 10.50% per
+annum in 2 years.
+Solution : To find out the compound profit, at first we find the compound principal.
+We know,
+compound principal C = +r)n, where principal P = Tk. 5,000
+21
+percentage of profit r = 10.50% —
+200
+and time n = 2 years.
+2
+21
+Tk. 5,000 x 1 +
+200
+2
+221
+= Tk. 5, OOO x
+200
+1
+2S 221
+= T k. 5000-x
+Tk.
+or Tk. 6,105.13 (approx.)
+. Compound profit = C —P = P (l +r)2 —P
+= Tk. (6,105.13 - 5,000)
+= Tk. 1,105.13 (approx.)
+Math
+Example 3. A flat owners welfare association deposited the surplus money of
+Tk. 2,00,000 from its service charges in a bank in the fixed deposit scheme on the
+basis of compound profit for six months' interval. If the percentage of profit is
+Tk. 12, how much profit will be credited to the account of the association ? What
+will be the compound principal after one year ?
+Solution : Given, principal P = Tk. 2,00,000
+1
+rate of profit r = 12%, time n = 6 months =
+year
+2
+profit = Tk. I = Prn
+2,000 26 1
+= Tk. 2300;-000 x
+x
+-1-00
+= Tk. 12,000
+profit after 6 months will be Tk. 12,000
+After 6 months compound principal=Tk. (2, 00, 000+12,000) = Tk. 2, 12,000
+12
+1
+Again, profit-principal after 6 months = Tk. 2, 12,000 (1+ — x
+100 2
+= Tk.
+= Tk.
+• • Compound principal after I year will be Tk. 2,24,720.
+Profits
+Example 4. The present population of a city is 80 lac.What will be the population
+of the city after 3 years if the growth rate of population of that city is 30 per
+thousand ?
+Solution : present population of the city is P = 80,00,000
+30
+growth rate of population, r =
+x 100% =
+1 ooo
+time n = 3 years.
+Here, in the case of growth of population, formula for compound principal is
+applicable.
+103
+103
+x
+100
+100
+103 x 103 x 103
+= 87,41, 816
+103
+x
+100
+. After 3 years, population of the city will be 87,41,816.
+Example 5. To meet an urgent family need, Monowara Begum takes a loan
+of taka 'x' at the rate of 6% interest and taka 'y' at 4% interest. She takes
+in total taka 56,000 as a loan and pays Tk. 2,840 as interest.
+A. What will be annual interest if 5% interest is imposed on total loan?
+B. Find out the value of x and y.
+C. How much interest will be paid by Monowara Begum if 5% compound
+interest is imposed for 2 years ?
+Solution :
+A. Total amount of loan P = Tk 56,000
+Rate of interest, r = 5%
+Time, n = I year
+. Interest I
+= Pnr
+5
+= Tk.
+IOO
+Tk. 2800
+Math
+B. The annual Interest on Tk. x at 6% Tk (xxlx—)
+100
+= TICE
+100
+4
+Again, The annual Interest on Tk 'y' at 4% Tk (yx I x—)
+100
+100
+Now, according to the information of the stimulus,
+= Tk. 5,740
+x + y = 56,000 .
+And + -u
+100
+100
+Or, 6x+4y
+Or, 3x+2y
+= 2, 840
+2,84, ooo
+= 1,42, ooo
+. ...(ii)
+Now multiply equation (i) by 3 and subtract equation (ii)
+3X+3y
+= 168000
+3X+2y
+142000
+26000
+Now, putting the value of 'y' in equation (i)
+we get, x = 30,000
+. x = Tk. 30,000 and y = Tk. 26,000
+c
+. Total amount of loan P
+= Tk. 56,000
+Rate of Interest r 5%
+Time n = 2 years.
+Now, for compound rate of Interest, the amount of loan =
+After 2 years, the amount of loan
+:. The interest to be paid by Monowara
+56,000 (1+42
+Tk.
+100
+Tk. 56,000 x (1.05)2
+Tk. 61,740
+= Tk.
+Profits
+l.
+2.
+3.
+4.
+5.
+6.
+7.
+Exercise 2.2
+What is the simple profit of Tk. 1,200 in 4 years at the rate of simple profit
+of 10% per annum?
+a. Tk. 120
+b. Tk. 240
+c. Tk. 360
+d. Tk. 480
+If the rate of profit is 10% per annum, find the compound principal ofTk.
+8000 in 3 years.
+What will be the difference of simple profit and compound profit of Tk.
+5,000 in 3 years if the rate of profit is Tk. 10 percent per annum?
+What was the principal if the compound principal of any amount of
+principal at the end of one year is Tk. 6,500 and at the end of two years is
+Tk. 6,760 at the same rate of profit ?
+If the rate of compound profit is Tk. 8.50 percent per annum, find the
+compound principal and compound profit ofTk. 10000 in 2 years.
+Present population ofa city is 64 lac. What will be the population of the city
+after 2 years if growth rate of population of the city is 25 per thousand ?
+A person borrows Tk. 5,000 from a lending organization at the rate of 8%
+compound profit. At the end of every year he pays off Tk.2,000. How much
+more money will he have as loan after paying off the 2nd installment ?
+Sample Questions
+Multiple Choice Questions:
+l.
+2.
+Which one of the following is 8% of Tk. 1050 ?
+a. Tk. 80
+b. Tk. 82
+c. Tk. 84
+d. Tk. 86
+The cost price of something is 5 pieces at Tk. I and selling price is 4 pieces
+at Tk. 1. What will be the percentage of profit or loss?
+A. Profit B. Loss 25%
+C. Profit 20%
+D. Loss 20%
+Math
+3. At a 10% interest rate, a 3-year compound interest on Tk. 200 is Tk. 66.
+Which of the following is true?
+i. Simple interest = Tk. 60
+ii. Compound amount Tk. 266
+iii. Difference between compound and simple interest Tk. 6
+Which is correct?
+(a) i and ii
+(b) i and iii
+(c) ii and iii
+(d) i, ii, and iii
+Mr.Jamil deposited Tk. 2,000 in a bank at the rate of profit 10% per annum:
+Answer the following 4 & 5 using stem
+4. In simple profit, what will be the profit-principal at the end of 2nd year?
+a. Tk. 2,400
+b. Tk. 2,420
+c. Tk. 2,440
+d. Tk. 2,450
+5. What will be the compound principal at the end of 1st year ?
+a. Tk. 2,050
+b. Tk. 2,100
+Creative Question:
+c. Tk. 21,500
+d. Tk. 2,200
+6. At the same rate of compound profit a principal will amount to Tk. 19,500
+after I year and Tk. 20,280 after 2 years.
+A. Write down the formula for profit.
+B. Find out the principal.
+C. Find the difference between simple profit and compound profit after 3
+years at the same rate for the principal.
+Short Answer Questions:
+7. (a) At a 5% interest rate, in how many years will Tk. 500 yield Tk. 250 in
+interest?
+(b) If a product is sold at Tk. 1344 with a 12% profit, what is the cost
+price?
+(c) At what annual interest rate will Tk. 2500 earn Tk. 600 in 3 years?
+(d) If Tk. 1000 is deposited in a bank at 12% compound interest, what will
+be the compound amount in 2 years?
+(e) The current population of a city is 30 lakh, and the population is
+increasing at a rate of 30 per 1000 annually. What will the population be
+after I year?

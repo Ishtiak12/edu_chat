@@ -1,0 +1,37 @@
+Mathematics
+15
+Example 10. A scout team can be arranged in 9, 10 and 12 rows. Again, they
+can be arranged in a square form. Find the minimum number of scouts in that
+scout team.
+Solution : The scout team can be arranged in 9, 10 and 12 rows. Therefore,
+the number of scouts is divisible by 9, 10 and 12. This least number will be
+L.C.M. of 9, 10 and 12.
+Here,
+2 9, 10, 12
+L.C.M. 0f9, 10 and 12 x 3 x 5 = (2 x 2) x (3 x 3) x 5
+But obtained L.C.M. (2 x 2) x (3 x 3) x 5 can not be arranged in square
+form.
+To make a perfect square (2 x 2) x (3 x 3) x 5 is to be multiplied by at
+least 5.
+The number required to arrange in 9, IO and 12 rows and also in square
+form is (2 x 2) x (3 x 3) x (5 x 5) 900
+The required number of scouts is 900.
+Example 11. 21952 and 5605 are two numbers.
+(a) Check whether the square root of
+is a rational number.
+27
+(b) If the first number is not perfect square number, what is the least
+number by which it is divided to get a perfect square number?
+(c) What is the least number to be added to the second number so that total
+sum is a perfect square number?
+Solution :
+12
+(a) The square root of
+12
+27
+9
+3
+12
+The square root of
+is a rational number.
+27

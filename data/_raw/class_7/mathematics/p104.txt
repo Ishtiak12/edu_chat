@@ -1,0 +1,46 @@
+Mathematics
+Sample Questions
+Multiple Choice Questions:
+99
+a(a+b) ?
+1.
+2.
+Which one is the Least Common Multiple of a, a
+2
+If x = a + 7 and y = a— 7 then—
+(d) a2(a + b)
+= a2+ 14a+49
+(i) x —y = 14
+(ii) xy = a2 — 49
+Which of the following is correct?
+(iii) Y2
+(d) i, ii & iii
+(a) i & ii
+(b) i & iii
+(c) ii & iii
+(x3y —xy ) and (x — y)(x + 2 y) are two algebraic expressions.
+Answer to the qustion no. 3 & 4 based on the above information:
+3.
+4.
+Which one of the following is the factorization of first expression?
+(a) (x + y)(x — y)
+(c) y(x + y)(x — y)
+(b) x(x + y)(x — y)
+(d) xy(x + y)(x — y)
+Which one of the following is the L.C.M of the two algebraic expressions?
+(a) x(x + y)(x — y)
+(c) xy(x2¯ y2) (x +2y)
+Creative Question:
+(b) y(x + y) (x — y)
+(d) xy(x + y) (x +2y)
+5. x 4 — 625 and x +3x —IO are two algebraic expressions.
+(a) Using a formula, find the product of (m2 — 3) and (m2 + 3).
+(b) Determine the H.C.F. of the two expressions.
+(c) Determine the L.C.M. ofthe two expressions.
+Short Answer Questions:
+6. (a) Express 9x2 — 24x + 16 in the form (a —
+(b) Ifa — b = 5 and a2 + 172 = 37, find the value of ab.
+(c) Using a formula, find the square of (ab — bc + ca).
+1
+(d) If x2+
+= 7, find the value of .

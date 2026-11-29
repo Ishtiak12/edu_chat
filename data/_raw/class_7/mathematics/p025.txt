@@ -1,0 +1,33 @@
+Chapter Two
+Proportion, Profit and Loss
+We face many problems every day, which can be easily solved using the concept
+of ratio and proportion. So students need to acquire the concept of ratio and
+proportion and its application skills. Similarly, transactions and the associated
+profits and losses cover many areas of our daily lives. Because of this, students
+need to have a clear idea about profit and loss. Therefore, this chapter covers
+topics related to ratio and proportion, and profit and loss.
+At the end of the chapter, the students will be able to
+Explain the ratio of multiple expressions and the successive ratios;
+Explain the concept of proportion ;
+Solve problems related to proportions ;
+Explain what profit and loss is ;
+Solve problems related to profit and loss;
+Solve problems of daily life related to tax, VAT, commission and money
+exchange ;
+Solve problems related to time and work, pipe and cistern, time and distance
+and boat and tide using unitary method and ratio in real life.
+Ratio of multiple expressions and successive ratios
+Ratio of multiple expressions: Let us suppose the length, breadth and height
+of a box are 8 cm, 5 cm. and 6 cm. respectively.
+The ratio of length, breadth and height 8 : 5 : 6
+In brief, length : breadth : height = 8 : 5 : 6
+Here, the ratio of three quantities is presented. The ratio of three or more
+quantities of this type is called the ratio of multiple expressions.
+Continued ratio : Suppose the ratio of ages of son and father = 15 : 41
+(antecedent: subsequent) and the ratio of the ages of father and grandfather —
+41 : 65. When two ratios are put together, we get son's age : father's age :
+grandfather's age = 15 : 41 : 65.
+This type of ratio is called continued ratio. It is to be noted that the subsequent
+of first ratio which is the age of the father in this case is equal to antecedent of
+second ratio. If the subsequent of first ratio is not equal to the antecedent of
+second ratio, then they are made equal to find the continued ratio.

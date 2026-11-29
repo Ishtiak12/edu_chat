@@ -1,0 +1,43 @@
+Quadrilateral
+Activity:
+135
+1. Identify parallelograms, rectangles, squares and rhombuses from objects
+of your day to day life.
+2. State whether True or False :
+(a) A square is a rhombus and also a rectangle.
+(b) A trapezium is a parallelogram.
+(c) A parallelogram is a trapezium.
+(d) A rectangle or a rhombus is not a square.
+3. A square is defined as a rectangle with equal sides. Can you define a square
+by using a rhombus?
+8.3 Theorems related to Quadrilaterals
+Different types of quadrilaterals have some common properties.
+These properties are proved as theorems.
+Theorem 1
+The sum of four angles of a quadrilateral equals to four right
+angles.
+Proposition: Let ABCD be a quadrilateral.
+It is to be proved that LA + ZB+ ZC + ZD
+= 4 right angles.
+Construction: Join A and C. The diagonal AC divides the
+quadrilateral into two triangles AABC and AADC.
+Proof:
+Steps
+(1) In AABC
+ZBAC + ZACB + ZB 2 right angles.
+(2) Similarly, in ADAC
+ZDAC + ZACD + ZD 2 right angles.
+(3) Therefore, ZDAC + ZACD + ZD +
+ZBAC + LACB + ZB =(2+2) right angles.
+(4) ZDAC+ZBAC = ZA and ZACD+ZACB =ZC
+Therefore, ZA + ZB+ ZC + LD = 4 right angles.
+(Proved)
+Justification
+[The sum of three angles ofa
+triangle is 2 right angles]
+[The sum of three angles of a
+triangle is 2 right angles]
+[ From (1) and (2) ]
+[The sum of adjacent angles]
+[The sum of adjacent angles]
+[ from (3) ]

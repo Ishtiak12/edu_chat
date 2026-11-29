@@ -1,0 +1,58 @@
+Rational and Irrational Numbers
+Activity
+3
+l. Will it be a square number if any number has any of the digits 0,
+in its unit place?
+2. Which of the followings numbers are perfect square?
+2062, 1057, 23453, 33333, 1068, 3969, 14161.
+3. Write five numbers whose digits in the unit's place help draw the
+conclusion that they are not square numbers.
+Let us take square numbers having I in the unit place from the table :
+S uare number
+1
+81
+121
+361
+Similarly
+S uare number
+9
+49
+169
+and
+S uare number
+16
+36
+196
+256
+Number
+1
+9
+11
+19
+Number
+3
+7
+13
+Number
+4
+6
+14
+16
+Ifthe digit in units place is
+either I or 9, the digit in
+unit place of theæuare
+number will bel-?-J
+If the digit in units place
+is either 3 or 7, the digit
+in unit place of the
+square number will be
+Ifthe digit in units place
+is 4 or 6, the digit in unit
+place of the square
+number will be
+A number whose rightmost digit, that is, the digit at the units place, is 2,
+3, 7, or 8 is not a perfect square.
+If odd number of zeros are in the right of a number, it will not be a
+perfect square.
+A number may be a perfect square if the digit at its units place is 1, 4, 6,
+or 9. For example, 81, 64, 25, 36, 49 etc. are perfect squares.

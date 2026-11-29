@@ -1,0 +1,29 @@
+50
+Example 2. Find the square of 25 by applying the formula of square.
+Solution : (25)2
+= (20 + = (20)2+2 x 20 x 5 + (5)2
+= 400+ 200 + 25
+= 625
+Example 3. Find the square of4x — 7y.
+Solution : (4x — 7y)2 = (4x)2 — 2 x 4x x 7y + (7y)2
+= 16x2— 56xy + 49y2
+Example 4. If a + b = 8 and ab = 15 , find the value of a2 + 172 .
+Solution : a2 + (a + — 2ab
+= 15
+= 64 — 30
+= 34
+Example 5. Ifa — b = 7 and ab = 60, find the value of a2 + 172.
+Solution : a2 + (a — + 2ab
+= (7)2+2 x 60
+= 49 + 120
+= 169
+Example 6. If x —y = 3 and xy = 10, find the value of (x +
+Math
+Solution : (x + (x — + 4xy
+= (3)2+4 x IO
+= 9 + 40
+= 49
+Example 7. If a + b = 7 and ab = 10, find the value of (a — b)
+Solution : (a — (a + — 4ab
+= 49 — 40
+2

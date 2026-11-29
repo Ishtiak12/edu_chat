@@ -1,0 +1,36 @@
+98
+Science
+was standing on the road and a passenger sitting in a bus passed him with the
+motion of the bus. The bus and the passenger of the bus both are in motion
+relative to Arian. But the tree standing near the bus stop is at rest relative to him.
+But it seems to the passenger of the bus that the tree is moving backward relative
+to him. That is, the tree near the bus-stop is in motion relative to the passenger
+of the bus. If Arian were the passenger of that bus he would see that the
+passenger was at rest relative to him but the tree of the bus-stop was in motion,
+going backwards from the bus.
+The same tree was at rest relative to Arian when he was standing but was in motion
+relative to the passenger. From this, we may come to the decision that no object
+can be in absolute rest or absolute motion in this universe. The two words rest or
+motion are entirely relative and depend on the observer's perspective. Though any
+object is in motion relative to an observer, it may be at rest relative to another
+observer. Hence, before determining rest (position) or motion (speed) we must
+specify the relative factors that should be taken into account.
+Task: You three friends go to the field with a bi-cycle. Tell one friend to stand in a
+position at rest. You ride on the back-seat of the cycle and tell another friend to
+paddle the cycle in a straight direction. You and your friend riding on the cycle are
+changing position every moment relative to the friend at rest
+Are you in motion relative to Your friend at rest? Yes. you are in motion relative to
+the friend at rest. But is the friend who is paddling the cycle in motion relative to
+you? Certainly not. Hence, all motions are relative.
+Reference frame
+The observer relative to whom motion or rest is determined is called reference
+frame. Hence the reference frame is such a specified object or point, relative to
+which the rest or motion of an object is determined. The reference frame may be a
+person, an object or a place. However in all cases it must be specified. If you want
+to measure the motion of a rickshaw in resference to your house, in this case, your
+house is a reference frame. To know the distance of the sun from the earth then earth
+will be the reference frame.
+We know the whole universe is in motion. Suppose, you are lying on the bed. You
+will surely say that, you are at rest relative to the ground. But the earth itself moves
+round on its own axis.
+Hence, you are also in motion or moving with the earth.

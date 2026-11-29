@@ -1,0 +1,122 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 7: The Earth and Gravitation
+Lesson 6: The Variation of Weight in aLift and in Space: Weightlessness  (book: Lesson 7 - 8)
+Source PDF pages: 81-83
+------------------------------------------------------------
+
+The value of 'g' is constant at any fixed place on Earth. So, a person's actual weight is
+also constant at that place. However, a person can feel changes in weight, and in some
+cases, may even feel weightless. This happens because actual weight and felt (apparent)
+weight are not the same. A common example is what we feel inside an elevator.
+(1) Perceived weight inside a motionless lift: A rider inside a stationary elevator exerts a
+force on the floor equal to the actual weight (w = mg). The elevator floor, in turn, exerts an
+equal and opposite reaction force on the rider, which the rider perceives as his weight. In
+this situation, the perceived weight is equal to the actual weight.
+(2) Perceived weight in an elevator moving at constant
+velocity: A rider in an elevator moving up or down at
+constant speed moves with the elevator at the same speed.
+So, only the rider's actual weight (gravity) acts on him. The
+floor pushes back with an equal force. Therefore, the
+perceived weight is the same as the actual weight.
+(3) Weight in an upward-accelerating elevator: To start an
+elevator moving upward from a stationary position, an addition-
+al upward force-greater than the combined weight ofthe elevator
+Fig. 7.2 : Lift
+and the rider-must be exerted by the elevator's cable. This causes the floor ofthe elevator to exert
+a force on the rider that is greater than his actual weight, resulting in a perceived weight that is
+higher than his actual weight. This perceived weight can also be considered a reaction force.
+(4) Weight in a downward-accelerating elevator: To move a stationary elevator upward, the
+tension in the elevator cables must be reduced from the total weight of the elevator and the
+rider. When the elevator moves downward, the floor of the elevator exerts a force on the rider
+that is less than their actual weight. So, the rider's perceived weight is less than his actual
+weight.
+(5) Weight inside a free-falling elevator: Ifthe lift's supporting cable or wire breaks, the
+elevator will fall freely downward with the rider, ignoring air resistance and other friction.
+When the cable breaks, there is no tension to hold the elevator. The floor no longer pushes
+up on the rider. So, the rider feels weightless.
+The free fall of an elevator is similar to a spacecraft orbiting Earth or the Moon. Astronauts
+move in a circular path at a fixed height. The spacecraft's weight (W = mg) and the
+astronaut's weight (W = mg) cause this motion, and both have the same acceleration. So, the
+astronaut does not push on the walls or floor, and feels no reaction force. This is why the
+astronaut feels weightless. In this condition, if an object is released from the spacecraft, it
+will not fall; even if a glass of water is turned upside down, the water will not fall either.
+Everything will appear weightless. However, nothing is truly weightless. The astronaut still
+has mass, and there is still gravity acting. This feeling of weightlessness happens because
+the spacecraft is falling freely at the same acceleration, 'g'. If the spacecraft were not in
+orbit or free-falling, the astronaut would feel his weight again.
+The Earth and Gravitation
+New words: Gravity, gravitational constant, acceleration due to gravity, mass,
+weight, weightlessness, lift.
+What we have learned at the end of this chapter
+- The attractive force that exists between any two material particles in the universe due to
+their masses is called the gravitational force.
+- Every material particle in the universe attracts every other particle, and the value of this
+mutual force is proportional to the product of their masses and inversely proportional to
+the square of the distance between them. This force acts along the line joining the two
+masses.
+- The attractive force between the earth and any other material object is called the force of
+gravity.
+- The rate at which the velocity ofa freely falling body changes due to gravity is called the
+acceleration due to gravity.
+- The standard value of 'g' (acceleration due to gravity) is 9.8 meters per second squared
+(m/s2).
+- The amount of material present in an object is called its mass.
+- The force with which the earth pulls an object towards its centre is called the weight of
+the object.
+Sample Questions
+Multiple Choice Questions
+1. What is the unit of weight?
+b. kilogram
+a. gram
+d. newton
+c. quintal
+2. Which of the following comments is correct with reference to the mass of an object?
+a. The mass of an object changes
+with the change in its location.
+c. The net amount of material in
+an object is its mass.
+b. The attractive force on an object due
+to the earth is nothing but mass.
+d. The unit of mass is newton.
+From the figure given below, give answer to questions no. 3 and 4
+30 gram
+5 cm
+40 gram
+3. The attractive force between P and Q depends on—
+i. the masses of the object.
+ii. the distance between the objects.
+iii. the nature of the medium.
+Which one is correct?
+c. ii & iii
+b. i & iii
+d. i, ii & iii.
+4. If the product of the masses of the two objects becomes 3600 gram2, what
+will be the change in the force of attraction between them?
+a. Will be half
+c. Will be three times
+Creative Questions
+b. Will be double
+d. Will be four times
+I. Nuha went to the roof of their five-storied building, and dropped a stone of 50
+gram mass and a piece of paper at the same time. Her younger brother noticed
+that the stone hit the ground before the paper.
+a. What is gravity?
+b. What does gravitational acceleration 9.8 m/s2 mean? Explain.
+c. Calculate the weight of the stone.
+d. Analyze why the stone hit the ground before the piece of paper.
+2. The mass of an object is 120 kg. It was carried to the moon by a rocket. There
+it was observed that although the mass did not change, its weight did.
+a. What is mass?
+b. Why does an object's weight gradually decrease with height from Earth's
+surface, even though the mass remains the same? Explain.
+c. Calculate the weight of the object on the moon.
+d. If the object is dropped from the same height on Earth and the Moon, where
+will it hit the ground first? On Earth or on the Moon? Analyze.
+Short Answer Questions
+l. What happens to the gravitational force between two objects if the distance
+between them is tripled? Explain.
+2. Why does an object have the same mass on both Earth and the Moon when
+measured with a balance scale? Explain.
+3. Why does the weight of an object vary between the poles and the equator?
+Explain.

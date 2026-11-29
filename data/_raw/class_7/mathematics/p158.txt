@@ -1,0 +1,27 @@
+Mathematics
+(2) With centre at B and C and radii equal to c
+and b respectively, we draw two arcs on the
+same side of BC. The two arcs intersect each
+other at A.
+(3) We join A with B and A with C. Then,
+ABC is the required triangle.
+Proof: By construction, in the AABC, BC a,
+b and AB = c.
+ABC is the required triangle with the given
+sides.
+Activity :
+a
+c
+b
+C
+153
+D
+D
+1. Construct a triangle with side length of 8 cm, 5 cm. and 6 cm.
+2. Try to construct a triangle with side lenght of 12 cm, 5 cm, and 3 cm. Are
+you successful in drawing the triangle?
+Remark : The sum of any two sides of a triangle is always greater than the
+third side'. So the given sides should be such that the sum of the lengths of any
+two sides is greater than the length of the third side. Only then it is possible
+to construct the triangle.
+Class-7, Mathematics, Forma-20

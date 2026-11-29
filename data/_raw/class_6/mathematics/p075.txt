@@ -1,0 +1,37 @@
+70
+Mathematics
+The condition of finishing the game was that the one who reaches the
+25 mark first is the winner.
+0123456
+figure- 1
+22 23 24 25
+Another day, they could find no blue number strip. But they played
+the game after placing two similar number strips in the opposite direction.
+According to their decision, they used a sign attached to the numbers
+on the left of zero. The sign that was used was a minus sign
+. This
+indicates that numbers with a negative sign are less than zero. These are
+called negative numbers.
+figure-2
+Writing of Negative Numbers
+Suppose Shipon and Raju have started
+4
+walking from zero
+position to the opposite directions. Let the steps to the right of zero be
+represented by '+' sign and that to the left of zero by '—' sign. If Shipon
+moves 5 steps to the right of zero, it can be represented as +5 and if
+Raju moves 4 steps to the left of zero, it can be represented as — 4.
+Activity :
+Represent the following steps with '+' or
+(a) 4 steps to the left of zero
+(b) 7 steps to the right of zero
+11 steps to the right of zero
+(c)
+d 6 ste s to the left of zero.
+sign:
+Decreasing and Increasing of Number
+We have seen from the previous discussions that a number on the right is positive
+and that on the left is negative.
+So, if there is one step movement to the right, we get the successor of the number.
+Similarly, if there is one step movement to the left, we get the predecessor of the
+number.

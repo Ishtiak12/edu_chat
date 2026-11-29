@@ -1,0 +1,24 @@
+Information and Communication Technology
+71
+muktopaath.gov.bd
+www.teacher.gov.bd
+Activity
+CHAM IONS
+BCB (www.tigercricket.com.bd)
+gull-Streami
+NASA (www.nasa.gov)
+Suppose you want to make your school's website. What types of information do you
+want to preserve there?
+Form groups consisting of four or five students in each, make the list and present it to
+the class.
+New Learning: URL, Website
+Lessons 5-20 : Web Browser and Search Engine
+Web Browser: For finding websites in the internet two things are needed: (l)
+Internet connection with your computer, (2) A special application software which
+can search the web and bring information from that.
+You can think of, the internet as an imaginary world. Websites are the
+information stores of that imaginary world. If someone sees the websites, it may
+seem to him like visiting the imaginary world. It is called browsing . Browser
+is the name of the special application software used for browsing websites.
+At this moment, the largely used browsers are - Google Chrome, Mozilla
+Firefox, Microsoft Edge, Opera, Safari etc.

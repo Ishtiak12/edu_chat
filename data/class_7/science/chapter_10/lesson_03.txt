@@ -1,0 +1,17 @@
+Class: 7
+Book: Science (NCTB 2026, English version)
+Chapter 10: Phenomena of Electricity and Magnet
+Lesson 3: Conductor, Non-conductor and Semi-conductor  (book: Lesson 4)
+Source PDF pages: 119-119
+------------------------------------------------------------
+
+We are familiar with the words conductor and non-conductor. The electrons of
+conductors can move from one atom to another easily. For example, metals,
+especially, silver, copper, aluminum. A new form of carbon, graphite is
+conductor though carbon is a non metal.
+Electrons cannot move freely in atoms of non-conductor. But it can be charged
+by rubbing. Besides if electron is received or left, it can be charged. For exam-
+ple: plastic, glass and rubber.
+At low temperature the semi-conductor behaves like non-conductor. It behaves
+like conductors when the temperature increases. Germanium, Gallium etc are
+the examples of semi-conductors.

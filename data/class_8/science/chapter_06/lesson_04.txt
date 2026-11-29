@@ -1,0 +1,75 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 6: The Structure of Atoms
+Lesson 4: The Way the Electrons are Distributed in an Atom  (book: Lesson 9-11)
+Source PDF pages: 68-70
+------------------------------------------------------------
+
+You known that electrons revolve around the nucleus. The electron hasdefinite
+orbits. Now the question is: how many electrons can stay in an orbit? Look at the
+diagram 6.2, which shows a hydrogen atom. In the hydrogen atom there is one
+electron in its orbit. In helium atom (Fig. 6.1) two electrons revolve around the
+nucleus in a single orbit. The rule for finding the maximum number of electrons
+in each orbit is 2n2 (where n 1, 2, 3, .. are the orbit numbers). This is the rule
+for the allowed orbits. Some of these orbits can be filled and the rest can be
+empty. According to this, a lithium atom has three electrons: two in the first orbit
+and one in the second orbit. Similarly, a carbon atom has six electrons: two in the
+first orbit and the remaining four in the second orbit. According to the rule, the
+first orbit can hold a maximum of two electrons, the second orbit can hold eight,
+and the third orbit can hold eighteen. These orbits are called energy levels
+because each orbit corresponds to a definite energy for the electron in it.
+Although an orbit is a path, an energy level describes the energy state of the
+electron.
+6.5: Lithium atom
+Fig. 6.6: Carbon atom
+Now electron distribution of Sodium atom may be seen. There are eleven
+electrons in a sodium atom. How these electrons are distributed in different
+orbits? They must be in the order 2, 8, l. This means in the first orbit there will
+be 2 electrons, in the second orbit there will be 8 electrons and in the third orbit
+there will be I electron.
+Fig. 6.7: Sodium atom
+In the above diagram we have shown the distribution of electrons which is easy
+to visualize. But to write down the distribution of electrons in a sodium atom, we
+can express it as 2, 8, 1. We have shown below the distribution of electrons in the
+first 18 elements. Starting from the lowest atomic number
+Element
+Hydrogen
+Helium
+Lithium
+Beryllium
+Boron
+Carbon
+Nitrogen
+Ox en
+Fluorine
+Neon
+Sodium
+Magnesium
+Aluminium
+Silicon
+Phosphorus
+Sulphur
+Chlorine
+Argon
+Atomic Number
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+Symbol Electronic configaration
+Li
+The Structure of Atoms

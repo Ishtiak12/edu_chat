@@ -1,0 +1,36 @@
+142
+2.
+3.
+4.
+(a) 300
+(b) 450
+(c) 600
+Mathematics
+(d) 900
+What is the complementary angle of Z ABD?
+(a) LADB
+(b) zCAD
+A line-
+(i) has no definite length
+(iii) has no definite breadth
+Which one is correct?
+(a) i and ii
+(b) i and iii
+(c) ZBAD
+(d) ZACD
+(ii) has no end points
+(c) ii and iii
+(d) i, ii and iii
+Creative Question
+The lines AB and CD intersect at the point o.
+(a) In a right-angled triangle, if one acute angle is double the other
+acute angle, determine the smaller acute angle.
+(b) Prove that, the produced vertically opposite angles are equal
+to each other.
+(c) If Z AOC = (4x-16) and ZBOC = 2(x+20), determine the
+value of x.
+Short Question: Answer
+l. Write two characteristics each ofa line and a line segment.
+2. Draw a triangle based on estimation. Use a protractor to measure
+the three angles and verify that their sum is 1800.
+3. Find the complement of 400 and half of the supplement of 600

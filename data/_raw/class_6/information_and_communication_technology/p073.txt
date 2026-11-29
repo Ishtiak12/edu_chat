@@ -1,0 +1,32 @@
+68
+Information and Communication Technology
+Suppose there is another school beside your school. They became surprised to
+see your computer network. Then they also requested their teachers to have a
+computer network. Their teachers also setup a computer network by using a lot
+of computers. Now the students of that school too can connect one computer
+with another computer within the network.
+Few days later, you may notice that you can communicate with the computers of
+your school network, but you cannot communicate with the computers of other
+schools. Sometimes, you would like to do so. If you want to do this, you will
+need to connect your school's computer network with the other school's
+computer network. For connecting the two networks, the device which is used is
+called a "Router". It has been drawn in the above picture how your school's
+computer network can be connected with your nearest school's computer
+network.
+If you connect your school network with your nearest school network, with your
+local college network, your medical college network, then it will be a network's
+network. It is the mystery of internet's invention. The word "internet" originated
+from "Interconnected Network". Inter from the first word interconnected and
+'Net' from the second word network together make the word internet! There
+were only four computers in the first internet in 1969. Now, there are billions of
+com uters.
+ctivity (lesson-2)
+Two networks are connected in the picture of your book. Suppose, there are
+two more networks; draw a picture connecting them all.
+Let us play the network game (Lesson 3)
+Router
+Blue
+Red
+witch
+The students should divide themselves in groups, and play the 'network'
+game

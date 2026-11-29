@@ -1,0 +1,225 @@
+Class: 7
+Book: Mathematics (NCTB 2026, English version)
+Chapter 7: Simple Equations
+Lesson 1: Solution of equations by graphs  (book: Section 7.6)
+Source PDF pages: 133-137
+------------------------------------------------------------
+
+Solution of equations can easily be found with the help of graphs. Suppose,
+the equation 2x — 5 = 0 is to be solved through graphs. If different values of
+x are put on left side 2x — 5 , we will get different values of the expression 2x — 5.
+In graphs, taking the values of x as abscissas and the corresponding values
+of 2x — 5 as ordinates we shall get different points. Joining the points, a straight
+line can be drawn. The abscissa of the point where the line intersects x -axis,
+will be the solution; because the expression 2x — 5 becomes 0 (zero) for that
+5
+value of x . Here the solution of the equation is x = — .
+2
+Example 2. Solve 3x — 6 = () and show the solution in graphs.
+Solution : 3x — 6 = O
+or, 3x = 6
+3x 6
+or,
+3
+3
+or, X = 2
+[by transposition]
+[dividing both sides by 3]
+Solution : X = 2
+Drawing of graphs : Given equation is 3x — 6 = 0. Taking some different values
+of x , we find the corresponding values of 3x —6 and make the adjoining table:
+Three points (2, 0), (5, 9) and (6, 12) are taken to draw the graph.
+x
+6
+3x-6
+0
+9
+12
+(x,3x — 6)
+6, 12
+129
+x
+Let, two mutually perpendicular lines XOX and YOY' be x -axis and y-axis
+respectively and O be the origin.
+On graph paper, taking the length of one side of the smallest square on both
+axes as a unit, we plot the points (2,0), (5, 9), (6, 12). Then we join the points
+successively ; we get a straight line in the graph. The straight line intersects
+the x-axis at the point (2,0) whose abscissa is 2. Therefore, the solution of
+the given equation is x = 2 .
+Example 3. Solve by graphs : 3x — 4 = —x + 4 .
+Solution : Given equation is 3x — 4 = —x + 4 .
+Taking some different values of x , we find the
+corresponding values of 3x —4 and make the
+adjoining table l.
+:. Take three points (0, — 4), (2, 2), (4, 8) on the
+graph of 3x — 4.
+Again, taking some different values of x , we find
+the corresponding values of — x +4 and make
+the table -2 beside :
+:. Take three points (0, 4), (2, 2), (4, 0). on the
+graph of — x + 4
+Let two mutually perpendicular lines XOX' and
+x
+0
+2
+4
+x
+0
+2
+4
+3x — 4
+—4
+2
+8
+(x, 3x — 4)
+2,2
+Table-I
+4
+2
+0
+Table-2
+YOY be respectively x -axis and y axis and O be the origin.
+Now we plot the points (0, — 4), (2, 2), (4, 8) obtained in table-I
+them successively. We get a straight line in the graph.
+Again, we plot the points (0, 4), (2, 2), (4, 0) obtained in table-2
+them successively. We get a straight line in this case also.
+and join
+and join
+We observe that the two straight lines intersect each other at the point (2, 2).
+At this point, values of 3x —4 and — x + 4 are equal.
+Therefore, the solution of the given equation is the abscissa of the point (2, 2);
+that is, x = 2.
+x
+Activity : Draw the graphs of the solution of the following equations :
+l. 2x-1-o
+130
+-3
+Simple Equations
+Exercise
+Which one of the following is the root of the equation
+1.
+2.
+3.
+4.
+5.
+3
+3
+9
+What is the number of which one-fourth is equal to 4 ?
+(a) 16
+1
+(c)
+3
+16
+If which quadrant is the position of the point (2,—2)?
+(a) First
+(c) Third
+(b) Second
+(d) Fourth
+is the abscissa of the point along they-axis?
+The difference between two numbers is If
+the larger number is z, what is the smaller number?
+(c)
+¯Y¯z
+(d)
+6.
+7.
+8.
+9.
+Which of the following is the equivalant fraction of
+131
+ab
+xy
+(a)
+abc
+xyz
+(c)
+2ab
+2 xy
+(b) a2b
+2
+(d)
+ab2
+2
+xy
+What is the power of the equation 3x +1 = 0 '7
+1
+(a)
+3
+(c)
+1
+1
+(b)
+3
+(d)
+3
+With which number does addition of —5 equal to 15?
+(a)
+-20
+-10
+(c)
+(b)
+10
+20
+(d)
+What value of x satisfies the equation of 4x + I = 2x + 7 ?
+IO. By plotting the following points on graph paper join them successively
+as directed by arrow-heads and give the geometric name of the figures :
+11. Solve and show the solutions in graphs :
+(d) 2x + I = x — 3
+(b) 2x+4=o
+(e) 3x + 4 = 5x
+12. Himu and Sumon went to the market with 475 Taka and bought a notebook
+and a pen for 75 Taka. The price of a pen is —th of the price of a notebook.
+They divide the remaining money in the ratio 2 : 3.
+(a) Determine the number from whose double if 3 is subtracted, the result
+will be 5.
+(b) Determine the price of the pen.
+(c) Determine how much money Himu and Sumon each will get.
+Simple Equations
+Sample Questions
+Multiple Choice Questions:
+1.
+Length of three sides ofa triangle are (x +1) cm., (x + 2) cm. and
+(x + 3) cm. (x > O) . If the perimeter of the triangle is 15 cm., what is the
+value of X ?
+(a) 3 cm.
+(b) 6 cm.
+(c)8 cm.
+(d) 9 cm.
+Based on the information below, answer Questions 2 & 3:
+—x + 4 is an equation and (2, — l) is a point.
+2x-5
+2.
+3.
+What is the solution to the equation?
+(2, — l) is a point so that
+i. the x—coordinate of the point is 2
+ii. the point lies in the fourth quadrant
+iii. the point lies on the graph of2x — 5
+Which of the following is correct?
+(a) i & ii (b) i & iii
+(c) ii & iii
+(d) i, ii & iii
+4.
+Creative Question:
+3y—2 y +7 y +1
+5
+and 3x— 1 = x + I are two equations.
+4
+10
+(a) Ifthe sum of 2 added to any positive number is 9, find the number.
+(b) Solve the first equation to find the value of y.
+(c) Solve the second equation using a graph.
+Short Answer Questions:
+(a) If the sum of two consecutive positive integers is 21, find the larger
+5.
+number.
+(b) If
+— I then, find the value of x.
+5
+5
+(c) A daughter's age is one-third of her mother's age and their total age
+is 48 years. Find the mother's age.
+(d) The perimeter of a pond is 34 metres. If its width is 7 metres less than
+its length, find the width.

@@ -1,0 +1,41 @@
+Mathematics
+145
+We are going to draw geometrical figures using ruler and compass. We use
+ruler to draw lines and compass to draw arcs only. Be careful while
+doing these constructions. Here are some tips for you.
+• Draw thin lines and mark points lightly.
+• Maintain instruments with sharp tips and fine edges.
+• Have two pencils in the box, one to insert into the compass and
+the other to draw lines or curves and mark points.
+Construction 1
+Construction of a line segment of a given length
+Suppose we want to draw a line segment of length 4.7 cm. We can use our
+ruler to mark two points A and B which are 4.7 cm apart. Join A and B and
+get AB.
+Use of ruler and compass
+A better method would be to use compass to construct a line segment of a given
+length.
+Step 1 Draw a line segment and mark a
+point A on a line segment.
+Step 2 Place the compass pointer on the
+zero mark of the ruler. Open it to place the
+pencil point upto the 4.7 cm mark.
+Step 3 Take out the compass carefully
+so that the opening of the compass has
+not changed. Place the pointer on A and
+swing an arc to cut the line segment at B.
+Step 4 AB is a line segment of required
+length 4.7 cm.
+Construction 2
+0
+1
+2
+3 4475
+4.7
+Construction of a copy of a given line segment
+Suppose AB is a given line segment. You want to draw a line segment
+whose length is equal to the given line segment AB. A quick and natural
+approach is to use your ruler to measure the length of AB and then use the
+same length to draw another line segment CD. A better approach would be
+to use ruler and compass for making this construction.
+Forma-19, Mathematics, Class-6

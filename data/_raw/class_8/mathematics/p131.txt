@@ -1,0 +1,35 @@
+126
+Solution : Given that, R = {x : x is factor of 6}
+Rus
+Math
+and
+Intersection of sets
+S = {x: x is factor of 8}
+Rus
+Suppose, Rina can read and write both Bangla and Arabic and Joya can read and write
+both Bangla and Hindi. The set of the languages that Rina can read and write is
+{Bangla, Arabic}, the set of the languages that Joya can read and write is
+{Bangla, Hindi}. We can see, that the language that both Rina and Joya can read
+and write is Bangla and the set of it is {Bangla}. Here, the set {Bangla} is the
+intersection of the two sets.
+The set formed by the common elements of two or more sets is called
+intersection of sets.
+Let, A and B are two sets. The intersection of the sets A and Bis denoted by
+A n B and read ' A intersection B '. In the set builder notation the set is
+and x e B}
+Example 9. If A = {1, 3, 5} and B = {5, 7} , find A n B .
+Solution : Given that, A = {1, 3, 5} and B = {5, 7}
+AnB = {1, 3, 5} n {5, 7} = {5}
+1
+3
+AnB
+7
+Example 10. If P = {x : x is the multiple of 2 and x < 8} and Q = {x : x is
+the multiple of 4 and x 12} , find P n Q .
+Solution : Given that, P = {x : x is the multiple of 2 and x 8}
+and Q = {x : x is the multiple of 4, x S 12}
+= {4, 8, 12}
+= {2, 4, 6, 8} {4, 8, 12} = {4, 8}
+pnQ
+Activity :
+show the sets U n A, C n A and Bu C in Venn diagram.

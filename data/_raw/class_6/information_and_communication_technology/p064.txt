@@ -1,0 +1,36 @@
+Information and Communication Technology
+59
+Lessons 3-28: Open a New File and Write in It by
+Using Word Processor
+So far we have studied computer and ICT only in the book. Now, it is time to
+work practically with the computer. We will first use the word processor.
+It is not possible to tell which operating system and word processor are there in
+the computer of your school lab; so we cannot discuss the use of any particular
+word processor; but this will not be a problem for two reasons. The first reason
+is - all word processors are more or less of the same type. The second reason is -
+learners of your age have an excellent skill in using computer. Children of your
+age can easily do and understand what the older people cannot. Now, let's start:
+First of all, switch on the power of computer. Operating system will start
+functioning when the power is on if the electric connection is proper. After
+checking when you find that everything is okay, and the computer can be used,
+you will see some icons on the monitor. Icon means a small picture. The picture
+of icon appears with the writing, because it is easier to understand from a picture
+than from a writing. If you now move the mouse, you will find a sign moving in
+the monitor. Those who have not used a mouse before, will have to learn it. You
+should learn first in which direction the sign moves when the mouse is moved.
+Now, set the mouse on the word processor. You may take help from your teacher
+to identify which the icon of word processor is. If the mouse is properly set on
+the icon of the processor, its shape will be changed slightly.
+Now click the left button of the mouse twice. New learners may initially have
+some problems but don't worry about that. The word processor will start
+functioning if you can properly click the mouse twice without moving it. In
+computer language, it will be 'open'.
+Eile Edit
+pagel / I
+T it-nes New Rornan
+Default
+x
+English (USA)
+INSRT
+STO
+Open Office

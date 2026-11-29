@@ -1,0 +1,30 @@
+Set
+123
+Example 3. Express the set Q = {x : x are all the factors of 42} in
+Tabular method.
+Solution : Q is the set of factors of 42
+Here, 42
+1 2, 3, 6,7, 14, 21, 42 .
+The factors of 42 are ,
+Required set Q = {1, 2, 3, 6,7, 14, 21, 42}
+Activity :
+1. Express the set A = {3, 6, 9, 12, 15, 18} in set builder method.
+2. Express the set B = {x : x is a factor of 24} in tabular method.
+Classification of Sets
+Finite Set :
+Ifthe numberof elements of a set can be determined by counting, it is called
+a finite set. For example: A = {a,b, c, d}, B = {5, IO, 15,..., 100} etc. are finite sets.
+Here, there are 4 elements in set A and 20 elements in set B .
+Infinite Set :
+The set whose number of elements can not be determined by counting is called
+an infinite set. One example of infinite set is, a set of natural numbers, N = {1,
+2, 3, 4...}. Here, the number of elements of set N is innumberable, which can
+not be determined. In this chapter, only the finite sets will be discussed.
+Empty Set :
+The setwhich has no element is called an empty set. An empty set is expressed
+by the symbol Ø.
+74 Venn-diagram
+John Venn (1834-1883) introduced the method of expressing sets by diagrams.
+These diagrams are named after Venn and called Venn diagram. Generally, in
+Venn-diagram, rectangular and circular regions are used. Venn-diagrams of some
+sets are shown below :

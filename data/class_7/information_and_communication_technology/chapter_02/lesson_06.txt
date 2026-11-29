@@ -1,0 +1,74 @@
+Class: 7
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 2: Computer Oriented Devices
+Lesson 6: Processor  (book: Lesson 14)
+Source PDF pages: 34-36
+------------------------------------------------------------
+
+If you are asked which is the most important part of the body - almost everyone
+will say the brain. Because other organs work under the instructions of our
+brain. Similarly, the most important part of computers, smartphones or such
+ICT devices is the processor. It is also called Central Processing Unit (CPU).
+Nowadays, all kinds of high-tech equipment including cars, cameras,
+smartphones, game consoles, televisions are controlled by processors.
+The most modern technology in the world today is the processor. Since its
+discovery, its development has been very rapid. It can be said at an
+unimaginable speed. The interesting thing is that the processor itself is used to
+develop the processor. So, it can be said that the processor itself is constantly
+improving and developing itself. Processors are made up of numerous
+integrated circuits (ICs). ICs are made up of transistors.
+All of these are contained in a small chip. Although the number of ICs in a
+processor has increased significantly compared to the past, the size of the chip
+is gradually getting smaller. Although its size is small, its working capacity is
+increasing. The overall processing work of the computer is done by the CPU. Its
+job is to understand the instructions of the software and process the
+information accordingly. That is, the CPU or processor controls the exchange of
+information through input and output devices. In short, the processor
+coordinates the work of all computer-related equipment and software
+instructions. The processor is made up of three parts.
+1. Arithmetic and Logic Unit: This section organises mathematical and logical
+decision-making tasks.
+2. Control Unit: All tasks are controlled through this part. It is determined which
+instruction will be followed after which instruction.
+3. Register Memory: This is a small, very fast temporary memory. Information
+is retrieved from this memory and processed quickly.
+Intel invented the first microprocessor in 1971. It was named the 4004. Its
+inventors were Ted Hoff, Stan Major, Federico Faggin of the United States, and
+Masatoshi Shima of Japan.
+You already know that the power of processors has been increasing gradually
+since birth. An example will make this clear to you. The number of transistors in
+the 4004 microprocessor was 2300, and the number of transistors in the
+current Core i7 processor is Imagine the future!
+Computers follow all the commands and instructions given by people of
+different ethnic groups of the world. But how does a computer understand
+everyone's language or instructions? This question must be puzzling you to
+know the answer. The simple answer is that the
+computer or processor does not actually
+understand anyone's language. It only understands
+its own language. In the computer language, there
+are only two letters '0' and '1'. '0' means O to 2 volts
+of electricity and '1' means 3 to 5 volts of electricity.
+The name of this language is known as Machine
+Language. Suppose, you can speak Bengali and
+English but want to talk to a French gentleman who
+does not know Bengali and English - - in this case,
+you will have to talk with the help of an interpreter.
+Similarly, a translator program or software is
+needed to make the processor understand our
+language. There is a specific machine language code
+for every letter and symbol in our language and in every language in the world.
+The translator program converts our language into a code that the processor or
+machine can understand. There are various types of codes. For example, ASCII
+(American Standard Code for Information Interchange) code can be mentioned.
+ASCII code is an 8-bit code. According to this code etc.
+A = 01000001
+B = 01000010
+, 00101100
+Currently the most popular code is Unicode. When you become a programmer,
+you will learn many languages including Machine Language.
+Group Activity
+Point out the difference between processor language and human
+language.
+New Learning: IC, Transistor, Chip, Arithmetic and Logic Unit, Control Unit,
+Register Memory, ASCII code, Unicode.
+Computer Oriented Devices

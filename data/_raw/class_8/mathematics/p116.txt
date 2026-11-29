@@ -1,0 +1,44 @@
+Simple Simultaneous Equations
+Solution : Let the two numbers be x and y. Where X>Y.
+According to the 1st condition, x + y = 60.....
+...0)
+According to the 2nd condition , x — y = 20...........(2)
+Adding equations (l) and (2), we get
+2x = 80
+80
+= 40
+or x =
+2
+Again, subtracting equation (2) from equation (1) , we get
+2 y = 40
+40
+= 20
+2
+Required two numbers are 40 and 20.
+= - 20)
+111
+Example 2. Faiaj and Ayaj had some jujubes (apple kul). If Faiaj gives IO
+jujubes to Ayaj, the number of jujubes of Ayaj would be thrice the number of
+those of Faiaj. And if Ayaj gives 20 jujubes to Faiaj, the number of jujubes of
+Faiaj would be double the number of those of Ayaj. How many jujubes did each
+of them have?
+Solution : Let, the number of jujube of Faiaj be x and
+the number of jujube of Ayaj be y.
+According to the 1st condition, y + IO
+= 30-10)
+or, y+10=3x-30
+or, 3x-y=10+30
+or, 3x—y = 40...
+According to the 2nd condition, x + 20
+or, x+20=2y-40
+or, x-2y=-40-20
+or, x-2y=-60........ (2)
+Multiplying equation (l) by 2 and then subtracting equation (2) from it, we get
+6x-2y
+x-2y
+- 60
+5x = 140
+140
+= 28
+:.x=
+5

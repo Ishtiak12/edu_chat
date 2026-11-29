@@ -1,0 +1,622 @@
+Class: 7
+Book: Mathematics (NCTB 2026, English version)
+Chapter 7: Simple Equations
+Lessons: 1
+------------------------------------------------------------
+
+In class six, we came to know equation and simple equations. We also learnt how
+to form equations from real life problems and to solve it. In this chapter of class
+seven, we shall learn about some laws for the solution of equations and its
+applications. We shall also learn about the formation of equations from real life
+problems and their solution. Besides, elementary concepts about graphs have
+been discussed and the solutions of equations have been shown in graphs in this
+chapter.
+At the end of this chapter, the students will be able to —
+(1)
+(2)
+Explain the laws of transposition, cancellation, cross-multiplication
+and symmetry ;
+Solve equations by applying the laws ;
+Form simple equations and solve them ;
+Explain what a graph ,
+Plot the points by taking the axes of graphs and using suitable units ;
+Solve the equations through graphs.
+Revision of previous lessons
+Commutative law of addition and multiplication
+For any value of a, b; a + b = b + a and ab = ba.
+Distributive law for multiplication :
+For any value of a, b, c
+a(b + c) = ab + ac, (b + c)a = ba + ca.
+Let us observe the equation : x +3 = 7.
+(a) What is the unknown quantity or variable of the equation ?
+(b) What is the operational sign of the equation ?
+(c) Whether the equation is a simple equation or not ?
+(d) What is the root of the equation ?
+We know, the mathematical statement associated with variable, operational sign
+and equality sign is called an equation. Moreover, equations having degree one
+of the variables are called simple equations. Simple equation may have one
+or more variables. Such as, X +3 = 7, 2y — = y +3, 3z — 5 = O,
+4x+3 = x — l, x + 4y —l = 0, 2x — y +1 = x + y etc ; these are simple
+equations.
+In this chapter we shall discuss only about the simple equations having one
+variable. The value of the variable which is obtained by solving an equation is
+called the root of the equation. The equation is satisfied by its root ; that is,
+if the value of the variable is inserted in the equation, two sides of the equation
+will be equal.
+We know that there are four axioms for the solution of equations. These
+are as follows :
+(1)
+(2)
+(3)
+(4)
+If same quantity is added to each of equal quantities, their sum will
+also be equal to one another.
+If same quantity is subtracted from each of equal quantities, their
+difference will also be equal to one another.
+If each of equal quantities is multiplied by the same quantity, their
+product will also be equal to one another.
+If each of equal quantities is divided by the same non-zero quantity,
+their quotient will also be equal to one another.
+Activity :
+What is the degree of the equation 2X — 1 = 0 ? Write its operational sign.
+What is the root of the e uation?
+Laws of equations
+(1) Transposition law
+Next step
+Equation-I x — 5 = 3
+Next step
+[¯axiom
+(a) 4x — 3x = 3x + 7 — 3x [¯axiom (2)]
+Equation-2 4x = 3x + 7
+(b) 4x — 3x = 7
+In (b) in equation-I, 5 is transposed from left hand side to right hand side by
+changing its sign. In (b) in equation-2, 3x is transposed from one side to another
+side by changing its sign.
+If any term of any equation is transposed directly from one side to another side
+by changing its sign, this transpositon is called the transposition law.
+(2) Cancellation law
+(a) Cancellation law for addition :
+Next step
+(a) 2x+3-3
+Equation-1 2x + 3 = a + 3
+(b) 2x = a
+Next step
+(a) 7x-5+5
+Equation-2 7 x —5 = 2a —5
+116
+Example 1. Solve .
+Solution : X +3 = 9
+or, X = 9
+— 3 [by transposing]
+or, X = 6
+Solutonx : 6
+-2)
+-2
+Simple Equations
+— 3 [¯axiom (2)]
+= 2a — 5 475 [ axiom (l)]
+In (b) in equation-I, 3 has been cancelled from both sides.
+In (b) in equation-2, — 5 has been cancelled from both sides.
+Similar terms with same sign can directly be cancelled from both sides of
+an equation. This law is called the cancellation law of addition (or subtraction).
+Alternative method : x + 3 = 9
+or, x+3—3 = 9—3 [subtracting 3 from both sides]
+or, x =6
+Solution : X = 6
+(b) Cancellation law of multiplication
+[¯axiom (4)]
+Equation 4(2x + l)
+Next step
+4(2x + 1)
+(a)
+4
+(b) 2x + I = x
+In the (b) in the given equation, common factor can directly be cancelled from
+both sides
+Common factors can be cancelled directly from both sides of any equation.
+This is called cancellation law of multiplication.
+Example 2. Solve and verify the correctness : 4y — 5 = 2y — l.
+Solution :
+or,
+or,
+or,
+or,
+4)' — 2 y —l + 5 [by transposing]
+2y = 4
+y = 2 [ cancelling the common factor 2 from both sides]
+Solution : y = 2
+Verification of correctness :
+Putting the value 2 of y in the given equation,
+R.H.S.=
+L.H.S. = R.H.S.
+The solution of the equation is correct.
+(3) Law of cross-multiplication
+x
+Equation
+2
+(a)
+5
+3
+Next step
+5
+x
+_ X 6 [both sides have been
+multiplied by the
+2
+3
+L.C.M. 6 of 2
+denominators and 3]
+In case of (b) in åe equün, we can write,
+Numerator of L.H.S. x Denominator of R.H.S. = Denominator of L.H.S. x Numerator of
+R.H.S. This is called the law of cross-multiplication.
+2z
+Example 3. Solve : —
+2z z
+3
+Solution :
+4
+3
+z
+6
+Simple Equations
+3
+4
+or,
+or,
+or,
+or,
+or,
+or,
+or,
+or,
+6
+[In left hand side, L.C.M. of denominators 3 and 6 is 6]
+4
+3z
+6
+z
+2
+3
+4
+3
+4
+4 x z = 2 x (—3) [by cross-multiplication]
+2z =
+2z
+2
+z
+—3 [by cancelling the common factor tor 2 from both sides]
+3
+[dividing both sides by 2]
+2
+3
+2
+3
+. Solution : z
+2
+(4) Law of symmetry
+Equation : 2x + I = 5x — 8
+or, +1
+All terms of L.H.S. can be transposed to R.H.S. and all terms of R.H.S. can
+be transposed to L.H.S. simultaneously without changing the sign of any term
+of any side. This is called the law of symmety.
+2x = 6
+Applying the above mentioned axioms and laws, an equation can be
+transformed into an easy form and finally it takes the form x = a ; that is,
+the value of the variable x, is a determined.
+Example 4. Solve : 2(5 + x) = 16.
+Solution :
+or,
+or,
+or,
+or,
+or,
+or,
++ x) = 16
+= 16
+[by distributive law]
+= 16 —10 [by transposing]
+2x
+2
+6
+2
+[dividing both sides by 2]
+Solution x = 3
+3x+ 7 5x—4
+1
+Example 5. Solve :
+4
+7
+3x+ 7 5x—4
+1
+Solution :
+or,
+or,
+or,
+or,
+or,
+4
+7
+4
+7
+2
+7
+2
+2
+[by transposing ]
+7(3x + 7) — 4(5x — 4) — 28x
+28
+2 IX -k 49 + 20X —16 — 28X
+7 [In left hand side, L.C.M. of the
+denominators 4 and 7 is 28]
+2
+7
+[by distributive law]
+2
+28
+13x+33 7
+2
+28
+13x+33
+7
+28 X
+28
+[ multiplying both sides by 28]
+Simple Equations
+13x+33
+= 98
+or,
+13x=98-33
+or,
+nx = 65
+or,
+13x 65
+[dividing both sides by 13]
+or,
+13
+13
+or,
+Solution : x = 5
+5x-3=2x+3
+= 3 — 2z
+2y-1
+Activity :
+1. 2x-1
+Solve :
+Solve :
+=2x+7
+=7y-1
+x
+2
+3y-7
+3
+2.
+1.
+3.
+5.
+7.
+9.
+11.
+13.
+15.
+17.
+19.
+17
+x
+4
+x
+1
+3
+_+5
+3
+5x 4
+5
+20+3) = 10
+2
+= 34
+Exercise
+2.
+4.
+6.
+8.
+10.
+12.
+14.
+16.
+20.
+7y-5=y-1
+13z-5
+x
+2
+2z —1
+3
+4
+2
+y
+5
+3
+3
+1
+6
+1
+3
+5
+18. 50-2) =
+-2)
+Formation of simple equation and solution
+A customer wants to buy 3 kg of lump molasses. The shopkeeper measured
+half of a big lump molasses of x kg. But it weighted less than 3 kg. After
+adding I kg more, it weighted 3 kg. We want to find what was the weight of
+the whole lump(i.e. big lump) of molasses, that is, what is the value of X? For
+this purpose we need to form an equation. Here, the equation will be —+1 = 3.
+Ifthe equation is solved, value of X will be obtained ; that is, the weight of
+the whole lump molasses.
+Activi : Form the e uations b the iven information one is done for ou :
+1.
+2.
+3.
+If 25 is subtracted from five times of a number X ,
+the difference will be 190.
+Present age of a son is y years. His father's age is
+four times of his age and sum of their present ages
+is 45 ears
+Length of a rectangular pond is X metre, breadth is
+3 metres less than the length and perimeter of the
+ond is 26 metres.
+E uation
+y + 4 y = 45
+Example 7 . In an examination Ahona got total 176 marks in English and
+Mathematics and she got IO marks more in Mathematics than in English.
+What marks did she obtain in each of the subjects ?
+Solution : Suppose, Ahona has got x marks in English.
+Therefore, she has got (x + 10) marks in Mathematics
+By the question,
+x + x + = 176
+or, 2x+10=176
+2x = 176 — 10 [by transposing]
+or, 2x = 166
+2x 166
+or,
+or,
+2
+or, x = 83
+[dividing both sides by 2]
+Simple Equations
+Ahona has got 83 marks in English and 93 marks in Mathematics.
+Example 8. Jamil bought some pens from a shop. From those pens, he gave
+1
+of those to his brother. 5 more pens were left
+of the pens to his sister and
+with him. How many pens did he buy ?
+Solution : Let, Jamil bought x pens.
+1
+1
+x
+x
+of x or —
+pens to his sister and
+of x or
+pens to his
+He gave
+ä
+2
+brother.
+By the condition of the problem, x
+or, x—
+6x —3x — 2x
+3
+[In L.H.S., L.C.M. of denominators 2 and 3 is 6]
+or,
+6
+x
+or,
+6
+or, x = 5 x 6 [by cross-multiplication]
+or, x = 30
+Jamil bought 30 pens.
+Example 9. A bus started from Gabtoli with the speed of 25 km per hour
+reached Aricha. Again, started from Aricha with the speed of 30 km per
+hour returned to Gabtoli. It took 5— hours in total for its plying between the
+two places. What is the distance between Gabtoli and Aricha ?
+Solution : Suppose, distance between Gabtoli and Aricha is d km.
+. The time to ply from Gabtoli to Aricha is
+hours.
+25
+Again, the time to ply from Aricha to Gabtoli is
+hours.
+30
+The total time taken by the bus for its plying between
+the
+123
+two
+places
+hours.
+25 30
+According to the question,
+25 30
+6d+5d 11
+or,
+150
+2
+75 11
+or, lid =
+2
+or, d=75
+1
+2
+The distance between Gabtoli and Aricha is 75 km.
+Example IO . The difference between two positive integers is 4() and their ratio is I : 3 .
+(a) Form two equations considering the numbers x, y.
+(b) Determine the two numbers.
+(c) Assuming the two numbers as unit metre of length and breadth
+of rectangle, find perimeter and area of that rectangle.
+Solution :
+(a) Let, the two number be x and y, x > y
+As per question, x —y = 40
+And y:x = 1:3
+or,
+or,
+(b)
+1
+x
+Equations are, x-y
+x = 3y
+and x = 3y
+Getting from 'a '
+x = 40
+x = 3y
+(ii)
+= 40
+From (i) and (ii) we get,
+3y — y = 40
+or, 2y = 40
+40
+or, Y ¯
+. = 20
+Putting y = 20 in (ii) we get,
+Simple Equations
+(c)
+60
+x = 60
+The two numbers are 60 and 20
+Got from 'b'
+The two number are 60 and 20.
+Let, the length of the rectangle be 60 metres
+The breadth
+20
+Perimeter of rectangle = 2 (length + breadth )
+= 160 metres
+= 2 (60 + 20)
+The area of the rectangle = length x breadth
+= 60 m x 20m
+1200 sq.m
+Exercise
+Form equations from the following problems and solve:
+1. What is the number, if 5 is added to its twice, the sum will be 25 ?
+125
+2. What is the number, if 27 is subtracted from it, the difference will be — 21 ?
+3. Of what number one-third will be equal to 4 ?
+4. What is the number, if 5 is subtracted from it, 5 times the difference will be
+equal to 20 ?
+5. What is the number if one-third of it is subtracted from its half, the
+difference will be 6 ?
+6. Sum of three consecutive natural numbers is 63 ; find the numbers.
+7. Sum of two numbers is 55 and 5 times the larger number is equal to 6
+times of the smaller number. Determine the two numbers.
+8. Deena, Meena and Rina together have 180 taka. Deena has 6 taka less and
+Rina has 12 taka more than that of Meena. How much money does each of
+them have?
+9. Total price of an exercise book and a pen is 75 taka. If the price of the
+exercise book would be less by 5 taka and the price of the pen be more by 2
+taka, price of the exercise book would be twice the price of the pen. What
+are the prices of the exercise book and the pen ?
+IO.
+II.
+12.
+13.
+14.
+A fruit seller has some fruits of which L portion is apple,
+J portion is
+3
+orange and 40 mangoes. How many fruits are there in total ?
+The present age of a father is 6 timesof the present age of his son. After 5 years,
+sum of their ages Will be 45 years. What are the present ages of father and son ?
+Ratio of the ages of Sara and Saba is 2 : 3. If the sum of their ages
+is 30 years, what are their individual age ?
+In a cricket match the total number of runs scored by Imon and Sumon
+was 58. Number of Imon's run was 5 runs less than twice the number of
+Sumon's run. What was the number of runs scored by Imon in that game ?
+A train moving with the speed of 30 km per hour travelled from
+Kamalapur station to Narayangonj station. If the speed of the train was 25
+km per hour, it would take 10 minutes more for the journey. What is the
+distance between the two stations ?
+Simple Equations
+15. The length of a rectangular land is thrice its breadth and the perimeter of
+the land is 40 metres. Determine the length and breadth of the land.
+Graphs
+74 Concepts of co-ordinates
+mathematician Rene Descartes
+Famous
+(1596—1650) of France gave first the idea of co-
+ordinates. He explained about the position of a point
+with respect to two mutually perpendicular lines.
+To know the position of a student in seating
+arrangement in a class-room, his position along a
+horizontal line as well as along a vertical line is to
+be known.
+Suppose we want to know the position of a student
+Liza (L) in her class-room. Liza's position may be
+7
+6
+5
+4
+3
+2
+1
+1 2 3 4 56 7 8 9 10
+x
+123
+considered as a point (.). We observe in the picture that
+Liza's position is at the point L which is at a distance of 3 units along the
+horizontal line OX from a fixed point O and from there it is at a distance of
+2 units up along a vertical line parallel to OY . This position of Liza is expressed
+by (3, 2),
+Plotting of points
+On a graph paper there are small equal squares made by
+horizontal and vertical parallel lines. To show the
+X'
+x
+position of a point or to plot a point in the graph paper
+is called plotting of points. For plotting of points, two
+mutually perpendicular straight lines are taken.
+Figure 3: on a graph
+paper, x-axis and y-axis
+In the figure, two mutual perpendicular lines XOX' and YOY' intersect each
+other at the point O. The point O is called the origin. Horizontal line XOX' is
+the x -axis and vertical line YOY' is the y -axis.
+Mainly the length of the side of the smallest square in
+graph paper is considered as a unit. Generally, the co-
+ordinates of any point is written as (x, y). x is called
+ar t
+the x abscissa of the point and y is called the ordinate
+of the point. Obviously the co-ordinates of the origin O
+127
+are (0, 0).
+x
+X'
+From the origin, right side of x -axis is the positive side
+and its left side is negative side. Again, from the origin,
+upper side of y -axis is positive side and the lower side
+of it is negative side. As a result, the graph is divided
+into four parts (quadrants). In anticlockwise direction,
+these four parts are known as first, second, third and
+fourth quadrants respectively. In first quadrant, both x and y co-ordinates
+of any point are positive. In second quadrant, x of any point is negative and y
+is positive. In third quadrant both x and y of any point are negative. In fourth
+quadrant, x co- ordinate of any point is positive and y is negative.
+In the previous section, to find the position (3, 2) of Liza, first move 3
+units of distance from origin towards the right side (positive Gide) along x
+axis. Then from that point, move 2 units of distance towards the upper side
+vertically. Then the co- ordinates of L (position of Liza) will be (3, 2). Similarly
+in the graphs, co-ordinates of the point P are (—4, 2).
+Example 1. Plot the following first four points on a
+graph paper following the given direction.
+(3, 2) (6, 2) (6, 4) (3, 4). What will be the
+geometric shape of the figure ?
+Solution : Let the four points be A, B, C, D ;
+x
+respectively that is, A(3, 2), B(6, 2), C(6, 4) andD(3, 4) .
+In the graph paper we take the length of the side of the
+smallest square as unit. To plot the point A, we take 3
+units of length equal to sum of the lengths of three
+consecutive sides of the squares from the origin O
+along the right side of x -axis. Then from there we move vertically upwards
+by 2 units of length equal to the sum of two consecutive sides of the squares.
+Simple Equations
+Thus we get a point which is A. Similarly we plot the given points . Then
+we join the points successively in the direction A B —5 C —+ D + A . Thus
+we get the figure ABCD . We see that the figure ABCD is a rectangle.
+Activit
+From the graph, find the co-ordinates
+of the points Q, R, S, T.
+x

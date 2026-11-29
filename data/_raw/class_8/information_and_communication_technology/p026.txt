@@ -1,0 +1,31 @@
+Computer Network
+Lesson 8: The Idea of Network
+21
+If two or more computers can exchange data among themselves after being
+connected through any medium, it is called computer network. Perhaps you have
+guessed that connecting merely two or three computers is not considered a real
+network; a network involves a large number of computers. Nowadays, it seems
+as though a computer is not truly used until or unless it is connected to the
+network.A user of computer can then use many features of a network. He can
+use the resource that he does not have from the network.
+Printer
+Internet
+Router
+Server
+A Network
+client
+x
+Switch
+client
+client
+In order to get a better idea of what networking involves, we should learn about
+some devices related to it.
+Server: As the name indicates, its function is to serve-that is, a server is a
+powerful computer that provides services to other computers connected to the
+network. A computer network can have several server.
+Client: Ordinarily if anybody receives service from any person, he is called the
+client. The meaning of client is almost similar in computer networks. The com-
+puters that receive information from the server are called clients. Suppose you
+want to send an email from your computer by using the network; your computer
+will be the client. The computer of the network that provides you with the service
+of sending email for you is called the server-that is, email server.

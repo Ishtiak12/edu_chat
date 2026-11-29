@@ -1,0 +1,762 @@
+Class: 6
+Book: Mathematics (NCTB 2026, English version)
+Chapter 4: Algebraic Expressions
+Lesson 1: Algebraic Expressions
+Source PDF pages: 93-114
+------------------------------------------------------------
+
+In Arithmetic, knowing about numbers and their characteristics
+we have solved different kinds of arithmetical problems. We have
+also learnt about shapes and sizes of objects in Geometry. Now
+we shall learn about Algebra, one of the most important branches of
+Mathematics. The important characteristics of this branch of
+Mathematics is the symbolic applications of alphabet. We can use
+symbolic alphabet for any number instead of a particular number.
+Secondly, since the alphabet is used for any unknown quantity and
+number, we can construct algebraic expression following mathematical
+operations. Algebraic symbols, variables, coefficients, indices,
+algebraic expressions, addition and subtraction of algebraic
+expressions have been presented in this chapter.
+At the end of this chapter, the students will be able to —
+solve Mathematical problems using algebraic symbol,
+variables, coefficient, index.
+identify the similar and dissimilar terms of algebraic expression.
+describe algebraic expression of one or more than one terms.
+do addition and subtraction of algebraic expressions.
+Algebraic Symbols, Variables, Coefficients and
+Indices
+The numerals or digits in arithmetic are l, 2, 3, 4, 5, 6, 7, 8, 9,
+0. The numerals or digits used in algebra are 1, 2, 3, 4, 5, 6, 7,
+8, 9, 0. These numerals are used in writing any number. But the
+numerals as well as the alphabetical symbols are used in algebra.
+These are the fundamental characteristics of Algebra. The
+alphabet a, b, c,... p, q, r,...x,y,z etc. are used to express known or
+unknown numbers or expressions in algebra.
+Let us suppose that Moli has got some mangoes. It is not said
+here exactly how many mangoes are there with Moli. She may
+have any number of mangoes. But, this can be expressed in algebra
+that she has x number of mangoes. If the numerical values of x
+is 5, then she has 5 mangoes ; if x is IO, then she has 10 mangoes etc.
+Variable : The numerical values of letter x may be 5 or 10 or
+any number. These unknown expressions or alphabetléal symbols
+are called variables in algebra. So, x is an examples of variable. Here
+x has been used as a variable. Why is not y a symbol instead of
+x? The letter Y or any other symbol can be used instead of x .
+Observe : * Variable is such a symbol of which meanig is changeable.
+* The value of variable is not fixed.
+* The variable can take different values.
+Operational signs : Previously, in arithmetic we have learnt about
+addition, subtraction, multiplication and division. The signs used
+to express these operations are called operational signs.
+Operational
+signs of
+Arithmetic
+Operational
+signs of
+Algebra
+x
+Addition Subtraction Multiplication
+Plus
+Minus
+Multiplication
+or dot
+Division
+Division
+Let, x and y be two variables. Then
+x
+x
+x
+x
+plus y is written as x + y
+minus y is written as x — y
+multiplied by y is written as x x y, or x. y, or xy
+x
+division y is written as x + y, or
+x multiplied by 3 is written as, x x 3 or , x.3 or 3x; but it is not
+written as x3 .
+Usually, in case of a multiplication the numerical symbols are written
+first and then alphabetical symbols are written. Such as, 3x, Sy, I Oa
+etc.
+In Algebra a multiplication sign 'x' is to be considered between two
+symbols written next to each other. For example, a x b = ab, a.b = ab.
+Example 1. What is meant by the following algebraic expressions ?
+ax + by
+(i) 8x
+(iii) 3x -2
+(iv)
+4
+Solution :(i) 8x means 8 x x or, xx 8, that is the product of x and 8.
+(ii) a + 5b means 5 times of b is added with a.
+(iii) 3x — 2 means 2 is subtracted from the product of 3 and x .
+ax + by
+means sum of the product of a and x ; and
+(iv)
+4
+the product of b and y is divided by 4
+Example 2. Write down the following by using the symbols +,
+(i) Subtract three times of y from five times of x .
+(ii) Add two times of c with the product of a and b .
+(iii) Divide the sum of x and y by the difference of y from x.
+(iv) Subtract four times of a number from five times of another number.
+Solution : (i) 5 times of x is 5x and 3 times of y is 3y .
+=5x-3y.
+Required difference
+(ii) The product of a and b is ab and two times of c is 2c .
+Required addition = ab + 2c .
+(iii) The sum of x and y is x + y
+and the subtraction of y from x is x — y
+Required division
+(iv) Let a number be x, 5 times of x is 5x
+and another number is y, 4 times of y is 4 y
+Required difference = 5x — 4y
+Activity :
+l. What is meant by the following algebraic expressions?
+(ii) 5 — 4x
+(iii) 8x + 9
+2. Write down the following by using the symbols +, —, x, :
+(i) Subtract five times of y from two times of x .
+(ii) Add eight times of y with x .
+(iii) Subtract three times of y from two times of x .
+(iv) Subtract 4 from the product of x and 9.
+91
+(v) Add three times of a number with two times of another number.
+Algebraic Expressions and Terms
+5x, 2x+ 3y, 5x+3y —z, 3b x c —y, 5x+2y+9x—y, etc. are
+all algebraic expressions. The meaningful combination or arrangement
+of the numbers and the operational signs are called the algebraic
+expressions.
+Each part of the algebraic expressions linked with the addition (+)
+and the subtraction (—) sign is known as a term of the expression. For
+example,4x + 3 y is an expression. 4xand 3y are two terms in
+this expression. These are linked with addition sign. Again, 5x,
+3Y+C, 4b><2y are three terms in the expression 5x + 3Y+C + 4b x
+2 y . 4x is a one term, 2x +3 y is a binomial, a —2b + 4c is a
+trinomial expression.
+Activity: How many terms are there in the following expression
+and what are they ?
+3a + b + 8y -2x x 3c + 5z.
+Coefficient : When a number is attached with a variable in a single
+term expression as a multiplier, that multiplier is called the numerical
+coefficient or coefficient of the expression. For example, 3x, 5 y,
+8xy, 9a etc. are single term expressions and 9, 8, 5, 3 are the
+coefficient of x, y, xy and a respectively.
+The numberl is considered as coefficient of the expression, if there
+is no other number attached to a single term expression as a
+multiplier. As for example, a, b, x, y etc. are one term expressions
+and the coefficient of each of them is 1. Because, a = la or 1 x a;
+x = lx or lxx.
+When a letter-symbol is attached with variable as a multiplier, that
+multiplier is called the letter coefficient of the expression. For
+example, in the expressions ax, by, mz etc. where ax = a x x, by
+b x y, mz m x z; a, b and m respectively are called the letter
+coefficients of x, y and z. Again, in expression 3x + by, the
+coefficients of x is 3 and the coefficient of y is b.
+Example 3. Find the coefficient of :
+(i) 8x
+Solution :
+(ii) 7 xy (iii) — ab
+(iv) axy
+(v)
+— xyz
+(i)
+(ii)
+(iii)
+(iv)
+8x
+7xy
+3
+ab
+2
+axy
+—8 xx
+= 7 x xy
+3
+x ab
+2
+= I x axy
+the coefficient of x is 8 .
+the coefficient of xy is 7.
+3
+the coefficient of ab is —
+2
+the coefficient of axy is I .
+(v) —xyz
+—l x xyz
+the coefficient of xyz is
+-1.
+Example 4. Find the letter coefficient of x .
+(i) bx
+(ii) pqx
+Solution : (i) bx = bx x
+(ii) pqx = pq x x
+(iii) mx + c
+mxx+c
+(iv) ax — bz
+(iv) ax — bz.
+(iii) mx + c
+. the coefficient of x is b
+the coefficient of x is pq
+the coefficient of x is m
+the coefficient of x is a
+Example 5. If the price of a pen is Tk. x, the price of a notebook is Tk. y
+and the price of a clock is Tk. z; what is meant by each of the
+following expressions ?
+(i) 5x
+(ii) 7 y (iii) 2x + 5y (iv) x + y + z (v) 4x+ 3z
+Solution : (i) 5x means the price of 5 pens.
+(ii) 7 y means the price of 7 notebooks.
+(iii) 2x + 5y means the total price of 2 pens and 5 notebooks.
+(iv) x + y + z means the total price of a pen, a notebook and
+a clock.
+(v) 4x + 3z means the total price of 4 pens and 3 clocks.
+Example 6. If the price of a cow is Tk. x and the price of a goat is Tk.
+(i) What is the total price of four cows and six goats ?
+(ii) What is the total price of seven cows and five goats ?
+Solution : (i) Total price of four cows and six goats is Tk. (4x + 6y) .
+(ii) Total price of seven cows and five goats is Tk. (7x + 5y) .
+Example 7 : Plabon bought 6 pens and 3 notebooks and Srabon
+bought 4 pens and 5 notebooks. The price of a pen is x taka and the
+price of a notebook is y taka.
+a. Express the total cost of Plabon in algebraic terms.
+b. Determine the total cost of the two persons.
+c. If x = 15 and y = 25, determine the ratio of the cost of two persons.
+Solution :
+a. The price of I pen is x taka
+So, the price of 6 pens is 6x taka
+Again, the price of 1 notebook is y taka
+So, the price of 3 notebooks is 3y taka
+So, the algebraic expression of Plabon's total cost is 6x+3y
+b. From 'a' we get the algebraic expression of the total cost of Plabon
+6x+3y. The price of I pen is x taka
+So, the price of 4 pens is 4x taka.
+Again, the cost of I notebook is y taka
+So, the cost of 5 notebooks is 5y taka
+So, the algebraic expression of the total cost of Srabon is 4x+5y
+Placing similar terms one below another,
+We get,
+(+) 4x + 5y
+I Ox+8y
+The total cost of the two persons is (10x+8y) taka
+c. x = 15 taka and y = 25 taka
+The total cost of Plabon is 6x+3y
+(6.15+3.25) taka
+= (90+75) taka
+= 165 taka
+The total cost of Srabon is 4x+5y
+= (4.15+5.25) taka
+= (60+125) taka
+= 185 taka
+The ratio of the cost ofplabon and Srabon = 165: 185
+Activity :
+1. Find the coefficient of: (a) 6x (b) 5xy (c) xyz
+1.
+95
+= 33: 37
+2. If the price of a notebook is Tk. x, the price of a pencil is
+Tk. y and the price of a rubber is Tk. z,
+(a) What is the total price of three notebooks and five rubbers ?
+(b) What is the total price of four notebooks, two pencils and
+three rubbers ?
+(c) What is the total price of six notebooks and nine pencils ?
+3. Write down some algebraic expressions with numerical coefficients.
+Exercise
+What is meant by the following algebraic expressions :
+(i) 9x
+(v)
+2
+(vi)
+4
+(ix) — (x + y + z)
+(iii) + 4b
+(iv) 3a x b x 4c
+(Vii) — +
+(viii) 2x — 5y + 7z
+ac — bx
+(x)
+7
+2. Write down the following by using the symbols +, —, x and -z-
+(i) Add four times of x with five times of y .
+(ii) Subtract b from two times of a .
+(iii) Add three times of a number with two times of another number.
+(iv) Subtract three times of a number from four times of another number.
+(v) Divide the subtraction of b from a by the addition of a and b.
+(vi) Divide x by y and add 5 with the quotient.
+(vii) Divide 2 by x, 5 by y, 3 by z and add the quotients obtained.
+(viii) Divide a by b and add 3 with the quotient.
+(ix) Multiply p by q and add r with the product.
+(x) Multiply x by y and subtract 7 from the product.
+3.
+4.
+5.
+6.
+7.
+How many terms are there in the expression 2x + 3y + 4x — 5x x 8y
+and what are the terms ?
+Find out the number of terms in each of the following expressions:
+(ii) 2a + b
+(i) 7xy
+(iii) x — 3y + 5z
+(iv) 5a+7bxx-3c+Y
+(v) x + 5x x b — 3y + c
+(a) Find out the coefficient of every term :
+(i) 6b
+(ii) 7ab
+(iii) xy
+(v) 2x + 8y
+(vi) 14 y — 4z
+(vii) -
+(b) Find out the letter coefficient of x :
+(iii) ax + bz
+(i) ax
+(iv) 2x + 5ab
+— xyz
+(iv) pxy
+If the price of a pen is Tk. x and the price of a book is Tk. y,
+what is meant by each of the following expressions ?
+(i) 3y (ii) 7x (iii) x + 9y (iv) 5x + 8y
+(v) 6y + 3x
+(a) Ifthe price of a notebook is Tk. x, the price ofa pencil is Tk.
+y and the price ofa rubber is Tk. z,
+(i) What is the total price of five notebooks and six pencils ?
+(ii) What is the total price of eight pencils and three rubbers ?
+(iii) What is the total price of ten notebooks, five pencils and
+two rubbers ?
+(b) Ifthe price of a group of four bananas is Tk. x ,
+(i) What is the price of 5 group of four bananas ?
+(ii) What is the price of 12 bananas ?
+8. Write down the correct answers :
+(i) Which one of the following will be the result if 5 is subracted from two
+times of x?
+x
+(d) 5-2x
+(ii) Which one of the following will be the sum of 3 times ofa withy times of x ?
+(a) 3a + xy (b) 3x + ay
+(c) ax + 3y
+(d) ay + 3x
+(iii) Which one of the following will be the result if the product of b and x
+is subtracted from the product ofa and c ?
+(a) ac + bx
+(b) bc + ax
+(c) ac — bx
+Exponent
+The prime factors of 2, 4, 8, 16 etc. are
+2 = 2, 2 occurs one time
+4 = 2 x 2 multiplication of 2 occurs twice
+8 = 2 x 2 x 2 multiplication of 2 occurs 3 times
+16 = 2 x 2 x 2 x 2 multiplication of 2 occurs 4 times
+(d) bx — ac
+= 21
+= 22
+= 23
+= 24
+The number of times of factors occurring in a factor of any expression is
+called index and the factor is called base.
+It is to be noted that as the factor 2 occurs once in 2, the number I is called
+index and 2 is its base. The factor 2 in 4 occurs 2 times. Hence, the index is
+2 and its base is 2. Again, the factor 2 in 8 and 16 are 3 times and 4 times
+respectively. That is why, 3 is the index of 8 and its base is 2, and 4 is the
+index of 16 and its base is 2.
+3 •Index
+base
+Power : a is an algebraic expression. If a is multiplied once, twice, thrice
+by a, it will be :
+a x a = a , where a is the second power ofa and it is read as square ofa .
+a x axa = a , where a is the 3rd power of a and it is read as cube of a .
+a x a x a x a = a , where a is called the 4th power of a.
+Similarly, if a is multiplied n times by a, then it will be a x a x a x ...
+x a (n times) = an . Here, an is called the n th power ofa and n is the
+index and a is its base. So in the case of a , 2 is the index of power of
+a and its base is a ; in the case of a3, 3 is the index of power of
+a and its base is a etc.
+In the case of numbers, the exponents when simplified give a
+result free of indices. But in the case of alphabet, the result will
+be in the form of index.
+For example, 23 +
+32
++ 24
+ax ax ax a +2><2><2><2—
+C14 + 16.
+Example 8. Simplify :
+(i) a x a2 (ii) a3 x a
+2
+2
+(iii) a
+3
+Solution : (i) a x a
+—axaxa=a
+(ii) a3 x a2 = (a xa x a) x (a x a) = a
+(iii) a xa =(axaxaxa)x(axaxa)=a xa x
+3
+xaxaxaxa=a
+axaxaxaxa
+5
+7
+2
+2
+Observe :
+3
+a
+1+2
+2
+3
+5
+a
+7
+a
+3+2
+4+3
+etc.
+a
+m and n are integers. This process of
+So, we write a x a
+multiplication is called the multiplication rule of the indices.
+If the power of any number is l, the index I is usually omitted,
+For example, a=a , x = x etc.
+Example 9. Multiply :
+8
+9
+9
+11
+14
+Solution : (i)
+(ii)
+(iii)
+Example 10.
+Solution : (i)
+(ii) x3 x x
+(iii) x5
+4+5
+5
+3+8
+5+9
+x
+Simplify :
+x 15 x
+720 a3b5c.
+(ii) a x a x a
+= (ax ax
+a4b3c3.
+Example 11. If a = l, b
+expressions :
+(i) a2 -k 172 + c2
+Solution : (i) a2 + b2 + c
+2
+= 12 + 22 32 =
+= 1+4+9= 14.
+(i) 2a x 3b2 x 4c x 6a2 x 5173
+(ii) axaxaxbxcxbxcxaxcx b.
+2a x 3172 x 4c x 6a2 x 5173
+4) a3b5c
+xbxcxbxcxaxcxb
+axa)x(bxbxb)x(cxcxc)
+= 2, c = 3, find the value of the following
+(ii) a2 + 2ab —c.
+(ii) a2 + 2ab — c.
+= 12 2
+.. —3—1+4
+—3
+= 5-3=2.
+Activity : l. Simplify • (i) ax a
+(ii) a3 x as (iii) d xa
+2. If a = 2, find the value of 2a3 x 3a
+3. Write down the power, index and base of m times
+x (m is a natural number).
+Exercise
+l.
+Simplify :
+(ii) a3 x ax a
+(iv) m xm xn xm xn
+(vi) 2x2 x x 2z2 x 3y2 x 4x
+(iii) x 4 xx xx
+(v) 3a x 4b x 2a x 5c x 3b
+2. Ifa = 2, b = 3, c= l, find the value of each of the following
+expressions :
+(iii) a2 —b2 + c2
+(v) a2 — 2ac + c
+3.
+4.
+(ii) b3 + c3
+(iv) b2 — 2ab + a
+If x = 3, y = 5, z = 2, show that
+(i) y 2 —x 2 = (x + y)(y — x)
+(iii) (Y + z) 2 = Y 2 + 2 YZ + z
+Tick the correct answers :
+(i) Which one is the value of a
+(b) a15
+(ii) Which one is the value of a
+(iv) (x +
+(c) 15
+= (x + 4xy
+2
+(d) 56
+(iii) Which one is the value of 5x2 x 4x4 ?
+(b) 20x6
+(c) 20x8
+(iv) Which one is the index of x in x 5 x x 4 ?
+(a) x20
+(v) Which one is the index of a in 5a x as ?
+(c) 15
+Similar and dissimilar terms
+101
+(d) 9x6
+(d) 20
+7a2bx, 8a2bx are two algebraic expressions. The difference between
+two the terms of expressions is only in their numerical coefficients.
+These two terms are similar terms.
+Two terms are called similar, if they differ only in their numerical
+coefficients. Otherwise, the terms are called dissimilar. For Example,
+the numerical coefficient of two expressions 9axand 9ay is the same,
+but two terms are different, so they are dissimilar.
+Similar and dissimilar terms can be observed in the following examples :
+(i) 5a, 6a (ii) 3a2, 5a
+2
+Similar terms :
+(iii) 5abx, 8xab
+(iv) 2x2ab, —x2ab
+(v) 3x2yz, 5yx2z, 7yzx2
+Dissimilar terms: (i) 3xy2, 3x2y (ii) 5abx, 5aby
+(iii) ax2y2, bx2y2z, cxy2 (iv) ax3yz, bxy2z, cxyz
+Observe: Even if the algebraic symbols in more than one term are the
+same and their numerical coefficients are equal, they may be dissimi-
+lar. Such as, 3ax2 and 3x2a are similar terms, but 5ab2 and 5a2b are dis-
+similar terms. 2
+Addition of the algebraic expressions
+For addition of two or more algebraic expressions, the coefficients
+of the similar terms are to be added by the rule of addition of signed
+numbers, then the symbols are to be placed next to the coefficient
+obtained. Dissimilar terms with their signs are to be placed in the total.
+Example 12 (a). Add :
+211 + 4b + sc, 3a + 2b — 6c.
+Solution:
+Example 12 (b). Add :
+Solution :
+= (361 + 561) -k (6b -k 2b) -k C + d
+[Here, by adding the similar
+terms that have been added with
+write
+the sum of dissimilar terms]
+signs,
+The required sum is
+The required sum is 5a + 6b — c.
+Observe : The algebraic sum of the numerical coefficients of
+the similar terms has been determined. Algebraic symbols are to
+be placed next to the obtained sum. Then the sum of all terms
+obtained is the required sum.
+2, — 3a +4b + 4c2, a
+Example 13. Add : 5a+3b—c
+Solution : Arranging the similar terms one below the other, we
+get,
+2
+5a+3b- c
+2
+a —8b + 2c2
+2
+3a—b+5c .
+The required sum is 3a —b + 5c .
+Example 14. Add :
+(i) 7x—5y+7z, 2x—3z+7y, 8x+2y—3z.
+(ii) 4x2 —3y + 7 z, 8x2 + 5 y —3z, y + 2z.
+= (261 + 361) -k (4b -k 2b) -k (SC
+— 6c)
+= 5a + 6b —c.
+The required sum is 5a + 6b
+Alternative method : First
+the similar terms with their
+one below the other,
+Now we get,
++ 3a + 2b —6c
+5a + 6b — c
+(ii)
+Solution :
+(i)
+7x-5y+7z
+2x + 7 y — 3z
+8x + 2 y — 3z
+103
+4x2 —3y + 7 z
+8x2 + 5 y — 3z
+12x2 3 y + 6z
+The required sum is 17 x + 4y + z The required sum is 12x2 + 3y + 6z
+Observe : If there is no sign before any expressions, it is supposed
+that there is the plus (+) sign.
+Activity :
+l. Make some algebraic expressions of similar and dissimilar terms.
+2. Add •
+(ii) 3x+7y+4z, y+4z, 9x+3y+6z.
+(iii) 2x2 + y 2 + y 2 + z 2, 4x2 —y 2 +4z .
+2
+3. Make three similar and dissimilar algebraic expressions consisting
+of addition and subtraction sign and find out the sum of them.
+Subtraction of algebraic expressions
+a—b = a+(—b)
+For subtraction the expression obtained by changing the sign of each
+term of the subtraction is to be added to the first expression.
+Example 15. Subtract 3a — 4b — 6c from 5a + 4b — 5c .
+Solution : Changing the sign of each term of 3a — 4b — 6c ,
+the subtracting expression becomes — 3a + 4b + 6c .
+Now, we add the changed subtracting Alternative methods :
+expression to 5a + 4b — 5c . Then we get,
+5a + 4b — 5c
+each term of the
+Here,
+The required difference is 2a + 8b + c
+subtraction has been added
+after changing its sign.
+Example 16. Subtract — 3xy2 — 4x2y + 5x2 from 5x2 — 4x2y + 5xy
+2
+Solution : Changing the sign of each term of subtracting expression,
+we get
+3xy2 + 4x2y — 5x
+2
+Now, adding this changed subtracting expression to the first
+expression, we get,
+5x2 — 4x2y + 5xy
+2
+— 5X2 -k 4X2Y + 3XY
+2
+2
+o + o + 8xy
+2
+The required difference is 8xy
+Example 17. Subtract :
+(i) 3xy — yz + 2zx from 4xy + 2yz + 5zx
+(ii) 2ab — 2bc — 5ca —6 from 3ab + bc — 4ca — 5
+Solution : (i) 4xy + 2yz + 5zx
+3xy — yz+2zx
+xy + 3yz + 3zx
+(ii)
+3ab + bc —4ca —5
+2ab — 2bc — 5ca — 6
+3bC-l- I
+The required difference is xy+3yz+3zx.
+The required difference is
+Clb+3 I
+Observe : After writing the first expression, changing the sign of
+terms of the second expression, it is added by placing
+the similar terms one below the other.
+Example 18 : p,q,r are three algebraic expressions, in which,
+p = 7a+5b+6c, q = 3a-b+9c and r
+¯ -3c+6b+4a
+a. Ifa = 1, b = 2 and c = 3, find the value of q.
+b. determine 2p-3q-5r
+c. Prove that the sum of the given expressions is equal to twice
+the first expression.
+Solution :
+a. q = 3a-b+9c
+= 3.1-2+9.3 (putting the value)
+= 3-2+27
+= 30-2
+= 28
+b. 2p— 3q + 5r
+= 2(7a+5b+6c) — 3(3a-b+9c)+5(-3c+6b+4a) [putting value]
+= 14a+1 Ob+12c - 9a+3b-27c-15c+30b+20a
+= 14a+20a-9a+lOb+3b+12c-27c-15c
+= 25a+43b-30c
+c. Arranging the similar terms one below the other,
+we get,
+7a+5b+6c
+3 a-b+9c
+(+) 4a+6b-3c
+1411+1 Ob+12c
+The sum of the expression = 14a+10b+12c
+= 2 (7a+5b+6c) = 2>< the first expression
+The sum of the expressions is equal to twice the first expression
+(proved)
+Activity : Subtract :
+(i) —4b+3a—4c from 8a —4b+6c.
+(ii) x3 -4x2 +3x—2 from 2x3 —4x2 +3x+l.
+(iii) —2x2 +4x2y—3xy2 +2y2 from x 2 +3xy2 +3x2y+y .
+2. Make three algebraic expressions having similar and
+dissimilar terms by using plus (+) and minus (—) sign
+and subtract one from the other.
+Exercise
+Add (1-12)
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+4a — 3b, — 3a + b, 2a + 3b.
+x2 + xy+ z, 3x2 —2xy +3z, 2x2 +7 xy 2z.
+4 p2 + 7q2 +4r2,p2 +3r2, 8q2 —7 p2 —r .
+2
+2x3 —9x2 +1 lx + 5, —x 3 +7 x 2 —8x—3, —x3 + 2x2 —4x +1.
+5ax + 3by — 14cz, — I lby — 7ax — 9cz, 3ax + 6by — 8cz.
+x 2 —5x+ 6, x 2 +3x — 2, —x 2 + x +1, —x 2 +6x —5.
+Ifa = x + y —z + z —x , c
+= x + z —y , then
+show that, a2 +b2 -Fc2 = x 2 + y 2 + z
+If x = 5a + 7b + 9c, y = b—3a — 4c, z — 2b + a , then show
+that, x z = + 2b -k 2c).
+Subtract (13-23)
+5a + 4b —2c from 3a + 2b + c
+2ab — 4bc + 8ca from 3ab + 6bc — 2ca
+. —a2 +172 —c2 from a2 +172 +c
+2
+6by + 3ax + 9cz from 4ax + 5by + 6cz
+5x+9+8x2 from 7x2 +9x+ 18
+—x3y2 +x2y2 +5xy+2 from 3x3y2 —5x2y2 +7xy+2
+19. —2y2 +3x2 —z from 4x2 +3 y 2 + z
+x3 — 2x2 from X 4 + 2X3 X2 4
+107
+13.
+14.
+15
+16.
+17.
+18.
+20.
+21.
+22.
+23.
+Ifa = x2+ z2, b=y2+ z2,c = x2+y2, show that, a + b — c = 2z2.
+If x = a + b, y = b + c, z=c+a, show = 2a
+If x=a+b+ c, y = a —b —c, z=b—c+a, show that,
+Sample Question
+Multiple Choice Question
+1.
+2.
+Which of the following indicates a pair of similar terms?
+(b) —3xy, 7x2y
+(a) 2x, -7xy
+(c) 3x2,— 7 x 2
+(d) — 7x2y, 8xy
+2
+If you Subtract b— a from a—b, what is difference ?
+3.
+(i) Two terms 5ax2 and — 7x2a are similar.
+(ii) There are 4 terms in the algebraic expression 3x2 + 2x + y — 5x .
+(iii) If a = 2 and b =3, the value of4a — b will be 5.
+Which one is correct on the basis of above information ?
+(a) i & ii
+(c) i & iii
+(b) ii & iii
+(d) i, ii & iii
+4. 9x2 , 8x2 , 5 y 2 are three algebraic expressions. Then -
+(l) What is the sum of the numerical coefficients of three expressions ?
+(a) 13
+(c) 17
+(b) 14
+(d) 22
+(2) What is the index of the product of the first two expressions ?
+(a) 72
+Creative Question
+(b) 17
+Given three algebraic expressions:
+Oxy
+(a) How many terms are there in expression A?
+(b) Find the sum of A, B, and C.
+(c) Given x=2,y=l, calculate the value of 2A-B-C.
+Short Answer Question
+l. If A=3a2 + axa2 + B = a2 + 2b4 , find the value of A-B.
+2. Add the expressions 5x2 + 3xy -7y2 and 3x2 - 5xy + Y2 then find the
+coefficient xy of the sum.
+3. Ifthe price of one notebook is x taka, one pen is y taka, and one
+pencil is z taka, express in algebraic form the total cost of 3
+notebooks and 5 pens minus the cost of 2 pencils.

@@ -1,0 +1,14 @@
+Class: 7
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 5: Use of the Internet in Education
+Lessons: 3
+------------------------------------------------------------
+
+After completing this chapter, we will be able to—
+1.
+2.
+3.
+analyse the importance of the internet in education;
+use the internet in education;
+search education related information by using web-browsers.
+The Use of the Internet in Education

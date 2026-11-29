@@ -1,0 +1,32 @@
+Set
+131
+12. The sets of the natural integers by which the numbers 346 and 556 are
+divided with remainder 31 in each case are A and B.
+A. Express set A in Set Builders Form.
+B. Find AnB.
+C. Show AnB in Venn-diagram and write the subsets of AnB.
+Sample Questions
+Multiple Choice Questions:
+l.
+2.
+3.
+4.
+5.
+How many systems are there to express set?
+S = {x:x is even number and I x which one of the following is
+correct in Tabular set system?
+If, A = {2, 3, 5}
+i. A {X eN : I <x<6 and x is a prime number}
+ii. A {XeN : 2 x <7 and x is a prime number}
+iii. A = {XeN : 2 x and x is a prime number}
+Which one of the following is correct?
+A. i and ii
+B. i and iii
+C. ii and iii
+D. i, ii and iii
+Answer the questions
+Which one is AC?
+Which one is AAB
+4 & 5 in light of the information below :
+c.
+c.

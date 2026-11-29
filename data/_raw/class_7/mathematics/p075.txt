@@ -1,0 +1,30 @@
+70
+2
+Example 19. Divide2x + I IO — 48x by 4x + I I + x .
+Solution : By arranging both the dividend and the divisor in descending order
+of the powers of x , we get,
+- -22x2 -48x+110
+-q
+Multiplication and Division of Algebraic Expressions
+dividend
+2x4 +110 = 2x4 - +110
+2
+divisor = 4 x + 11 + x
+NOW, x2 + 4x + ) 2x4 — 48x 1 ( 2x2 — 8x -k O
+2x4 + + 22x2
+— 8x3 — 32x2
+1 ox2
+1 ox2
+The required quotient is 2X — 8X + I
+Example 20. Divide x —l by X +1.
+0
+Solution : Here, both the expressions are arranged in descending order
+of the powers of X .
+2
+—x2 —l
+0
+The required quotient is X — l.
+Activity : 1. Divide 2m — 5mn + 2112 by 2m — n.
+2. Divide a + a2b2 + b4 by a2 — ab + 172 .
+3. Divide 8 Ip 4 + q 4 — 22 p q by 9p2 + 2pq
+2

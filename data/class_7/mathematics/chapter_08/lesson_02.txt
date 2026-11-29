@@ -1,0 +1,231 @@
+Class: 7
+Book: Mathematics (NCTB 2026, English version)
+Chapter 8: Parallel Straight Lines
+Lesson 2: Angles made by bisect of parallel lines with a transversal  (book: Section 8.4)
+Source PDF pages: 141-146
+------------------------------------------------------------
+
+D
+78 Q
+In the figure above, the straight line EF intersects the lines AB and CD at P
+and Q respectively. The line EF is a transversal of the lines AB and CD. The
+transversal has made a total of eight angles ZI, Z 2, Z 3, Z4, Z 5, Z6 ,
+Z 7 , Z8 with the lines AB and CD. Among the angles
+(a) ZI and Z5 , Z 2 and Z6 , Z 3 and Z 7 , Z4 andZ8 are mutually corresponding
+angles.
+(b) Z 3 and Z6 , Z4 and Z 5 are mutually alternate angles.
+(c) Z 3 , Z4 , Z5 , Z6 are internal angles.
+These alternate angles related to each other; so are the corresponding angles.
+Do the following group activity to find out the relations.
+Activity :
+l. On a ruled sheet of paper draw two parallel lines and a transversal as
+like as the figure below. Identify two pairs of corresponding angles.
+Verify whether each pair of corresponding angles are equal. Are the
+really equal?
+2. Identify two pairs of alternate angles. Verify whether each pair of
+corresponding angles are equal. Are they really equal?
+3. Measure the pair of interior angles on the same side of the transversal.
+Find the sum of the two angles. Compare the sum with the sum done
+by your peers. Is your sum around 1800?
+m
+2
+m
+As a result of the group activity we reach the following conclusion:
+When a transversal cuts two parallel straight lines, the corresponding angles
+are equal.
+When a transversal cuts two parallel straight lines, the alternate angles are
+equal.
+When a transversal cuts two parallel straight lines, that pair of interior angles
+on the same side of the transversal are supplementary,
+These three properties of parallel lines cannot be proved separately. These are
+all variations of Euclid's 5th theorem. Considering either of these as definitions
+of parallel straight lines, the remaining two natures can be explained. That is, if
+any one of these three properties can be explained as true by the other two
+natures, then we can assume the first definition to be correct.
+A Nature of Parallel Lines: Another property of parallel lines is explained
+below, assuming that every pair of corresponding angles formed by an
+intersection of two parallel lines is equal.
+The ratio of the angles formed by an intersection of two parallel straight lines:
+Theorem 1
+If a straight line intersects two parallel straight lines, the alternate angles
+are equal.
+Particular Enunciation: Let AB II CD
+and the transversal PQ intersect them at
+E and F respectively. It is required to
+prove that ZAEF alternate ZEFD
+Proof:
+Steps
+Justification
+(l) ZPEB= Corresponding ZEFD [According to the definition of parallel
+(2) ZPEB Vertically opposite
+ZAEF
+Therefore, ZAEF=ZEFD
+lines, corresponding angles are equal.]
+[ Vertically opposite angles are equal]
+[From (1) and (2)]
+(proved)
+Activity :
+1. Prove that when a transversal cuts two parallel straight lines, the sum of
+interior angles on the same side of the transversal is two right angles.
+In the figure AB II CD and the transversal PQ
+intersects them at E and F respectively.
+Therefore,
+(a) Z AEF Corresponding ZEFD
+(b) ZPEB = alternate ZEFD
+(c) ZBEF + ZEFD= 2 right angles.
+Activity :
+Parallel Straight Lines
+D
+l. Take two points on a straight line. Draw two 600 angles at these points in
+the same direction. Verify whether the drawn sides of the angles are parallel.
+2.
+.40C
+IOO
+70D
+Find the value of angles made by the transversales.
+As a result of considering of the activity we reach at the following conclusion:
+When a transversal cuts two lines, such that the pairs of corresponding angles
+are equal, the lines have to be parallel.
+When a transversal cuts two lines, such that the pairs of alternate interior
+angles are equal, the Ilhes have to be parallel.
+When a transversal cuts two lines, such that the pairs of interior angles on
+the same side of the transversal are supplementary, the lines have to be parallel.
+In the figure the transversal PQ intersects the
+straight lines at E and F respectively and
+(a) ZAEF = alternate ZEFD
+or, (b) ZPEB = Corresponding ZEFD
+or, (c) ZBEF+ ZEFD= 2 right angles.
+Therefore, the straight lines AB and CD are parallel.
+(c) 55
+(c) 55
+1.
+2.
+3.
+(i)
+(ii)
+(iii)
+4.
+Exercise 8
+In the figure ZPQR= 550, ZLRN= 900
+and PQ II MR. Which one of the
+following is the value of Z MRN?
+Q
+(a) 350
+In the figure,
+and ZPRQ
+of ZLRS?
+(a) 800
+(b) 45
+if PQII SR, PQ=PR
+= 50,0 what is the value
+(b) 750
+In the figure, AB II CD II EF
+450
+c
+320
+Which one of the following is the value of zx?
+(a) 280
+(b) 320
+Which one of the following is the value of zz?
+(a) 580
+(b) 1030
+(c) 450
+(c) 1220
+Which one of the following is the value of y-z?
+139
+(d) 90
+s
+(d) 500
+(d) 580
+(d) 1480
+(d) 1220
+(a) 580
+What is meant by
+(a) Equal
+(c) Parallel
+(b) 770
+(b)
+(d)
+(c) 1030
+congruent
+Perpendicular
+Answer to the questions no. 5 & 6
+based on the following figure.
+5.
+6.
+7.
+(a) 750
+(a) 1600
+(b) 550
+(b) 1250
+1050
+550
+(c) 500
+(c) 1000
+-60
+Parallel Straight Lines
+(d) 450
+(d) 85 0
+Q
+In the figure, AB IICD, ZBPE—
+and PQ = PR.
+(a) Show that — ZAP E = 600
+(b) Determine the value of ZCQF
+(c) Prove that, PQR is an equilateral triangle.
+Sample Questions
+Multiple Choice Questions:
+1.
+2.
+If ZB+ ZC = 900, then in A ABC, ZA=?
+(a) 900
+(c) 1200
+(b) 1100
+(d) 1600
+In the adjacent figure, AB II CD, and line
+segment PQ intersects AB and CD at points
+R and S respectively. According to the figure
+c
+s
+D
+i. LPRB corresponds to LRSD
+ii. LARS is alternate to LRSD
+iii. LCSQ + LCSR = 1800
+Which of the following is correct?
+(a) i & ii (b) i & iii
+(c) ii & iii
+(d) i, ii & iii
+Answer to the questions no. 3 & 4 based on the following figure.
+F
+What is the measurement of Z PEA ?
+D
+3.
+4.
+(a) 400
+(b) 500
+(c) 900
+What is the measurement of ZEFD ?
+(a) 300
+(b) 400
+(c) 500
+Creative Question:
+In the figure, PQ II RS and
+5.
+AB is their transversal.
+(d) 1300
+(d) 900
+P
+E
+s
+(a) Ifthe complement of Lx is 250, find the value of Lx.
+(b) Prove that LPEF LEFS.
+(c) Show that LPEF + LEFR 1800.
+Short Answer Questions:
+(a) BC and DE are two parallel straight lines intersected by line segment
+6.
+PQ at points L and M respectively. Draw a figure and identify a pair of
+alternate interior angles formed at points L and M.
+(b) If line PQ intersects line segment AB at point B, draw a figure and
+identify the pair of adjacent angles formed at the point of intersection.
+(c) If AC and BD are two parallel straight lines intersected by line segment
+LM at points P and Q respectively, draw a figure and calculate the sum of
+the interior angles on the right side of the transversal LM.

@@ -1,0 +1,35 @@
+60
+Mathematics
+Due to 149% fall in the price, 10 more bananas are available at
+Tk. 420.
+(a) If 14—% of a number is IO, determine the number.
+(b) What is the price of per dozen of banana at present?
+(c) To make a profit of 33 what should be selling price of per
+dozen of banana ?
+24 Unitary Method
+Let the price of 10 ballpen is Tk. 50. Then, we can say easily that the price
+50
+of one ballpen is Tk.
+or Tk. 5. Now, the price of any number of
+10
+ballpens can be determined from that of one ballpen. Such as, the price of
+8 ballpen is Tk. (5 x 8) = Tk. 40.
+Therefore, in unitary method, we can determine the price, weight, quantity
+of the specific number of things from the price, weight, quantity of a single
+thing. Let us observe the following examples.
+Example 13. If the price of 7 dozens of pencils is Tk. 1442, then what is the
+price of a dozen of pencil ?
+The price of 7 dozens of pencil is Tk. 1442
+Solution :
+206
+1
+" Tk.
+or Tk. 206
+The price of one dozen of pencil is Tk. 206.
+We see that Tk. 1442 has been divided by 7 to find the price of I dozen
+of pencils.
+Example 14. IO persons can do a piece of work in 7 days. In how many days can
+5 persons do the same work ?
+Solution: IO persons can do the piece of work in 9 days
+1
+9 x IO days = 90 days.

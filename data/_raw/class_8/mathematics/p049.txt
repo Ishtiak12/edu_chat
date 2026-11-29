@@ -1,0 +1,49 @@
+44
+B. Length of the iron bar
+Width of the iron bar
+and height
+Volume of the iron bar
+Math
+8.8 cm
+— 6 cm
+— 2.5 cm
+= (8.8x6x2.5) cubic cm
+= 132 cubic cm
+Now, we know that the weight of I cubic c.m.water = I gm
+And given that iron is 7.5 times heavier than water.
+Weight of 1 cubic cm iron rod
+gm
+Weight of 132 cubic cm iron rod = gm
+990 gm
+The weight of the iron bar is 990 gm
+C. Volume of the water pot
+390 cubic cm
+Volume of the iron bar
+= 132 cubic cm
+Hence, the iron rod is taken out of the fully filled pot.
+The volume of the remaining water in the pot
+= (390-132) cubic cm
+258 cubic cm
+Let the height of the remaining water in the pot be x cm
+258
+258
+Or, x
+258
+97.5
+= 2.65 (approx)
+Height of the water remaining in the pot is 2.65 cm (approx).
+1.
+2.
+3.
+Exercise 3
+What is the area of a cube having the sides of 4 cm each?
+A. 16 sq.cm B. 24 sq.cm
+C. 64 sq.cm D. 96 sq.cm
+The circumference of the wheel of a cart is 5m.How many times will the
+wheel move to go a distance of Ikm 500m?
+A. 200
+B.250
+c.300
+D.350
+The length of a pond is 60 metres and the breadth is 40 metres. Ifthe breadth
+of its bank is 3 metres, find the area of the bank.

@@ -1,0 +1,43 @@
+138
+Theorem 5
+Math
+Two diagonals of a rhombus bisect each other at right angles.
+Proposition: Let the diagonals AC and BD of the rhombus
+ABCD intersect at O. It is required to prove that,
+I right angle
+(i) ZAOB = ZBOC = ZCOD = ZDOA -
+(ii) AO = CO, BC) = DO.
+Proof:
+Steps
+(l) A rhombus is a parallelogram. Therefore,
+AO =CO, DO.
+(2) Now, in A AOB and ABOC,
+AB = BC
+AO = CO
+and 0B = 0B .
+so AAOB ABOC .
+Therefore, ZAOB = ZBOC .
+Z AOB + ZBOC = 1 straight angle = 2 right angles.
+Z AOB = ZBOC =l right angle.
+Justification
+[Diagonals of a
+parallelogram bisect
+each other]
+[ sides of a rhombus
+are equal ]
+[ from (1) ]
+[ common side ]
+[ SSS theorem ]
+Similarly, it can be proved that, ZCOD = ZDOA = 1 right
+angle. (Proved)
+Activity
+l. Prove that the diagonals of a square are equal and bisect each other.
+2. A worker has made a rectangular concrete slab. In how many different
+ways can he be sure that the slab is really rectangular?
+8.4 Area of Quadrilaterals
+A quadrilateral region is divided into two triangular region by one of its
+diagonals. So, the area of the quadrilateral region is equal to the sum of area of
+the triangular regions. In previous grades, we have learnt how to find areas
+of square and rectangular regions. We have seen that rectangle and
+parallelogram with same base and height have equal areas. Here, the methods of
+finding the area of rhombus and trapezium have been discussed.

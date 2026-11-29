@@ -1,0 +1,16 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 8: Chemical Reaction
+Lessons: 6
+------------------------------------------------------------
+
+Different types of chemical reactions are going on around us. These chemical
+reactions are some times releasing energy, sometimes creating useful new
+materials and sometimes helping us cure diseases.
+At the end of this chapter we will be able to—
+• explain different types of chemical reactions ;
+• explain different types ofenergy transformations through chemical reactions;
+• explain the transformations of energy in dry cells;
+• explain electrolysis;
+• use properly the chemicals and different instruments in chemical experiments.
+• appreciate the contributions of chemical reactions in our life ;

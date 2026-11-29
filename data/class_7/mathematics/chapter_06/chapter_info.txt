@@ -1,0 +1,90 @@
+Class: 7
+Book: Mathematics (NCTB 2026, English version)
+Chapter 6: Algebraic Fractions
+Lessons: 1
+------------------------------------------------------------
+
+Fraction is a numerical value that is a part of whole. In everyday life, we use a
+whole number along with its parts as well. So, fraction is an inevitable part of
+mathematics. Like arithmetic fraction, in algebraic fraction, the reduction of
+fraction to its lowest terms and making them with common denominator are also
+very important. Many complicated problems of arithmetic fraction can easily be
+solved by algebraic fraction. So, the students should have clear idea about the
+algebraic fraction. In this chapter, reducing fraction, making them with common
+denominator and addition, subtraction of fractions have been discussed.
+At the end of this chapter, the students will be able to
+Explain algebraic fraction ;
+Reduce and make the fractions with common denominator ;
+Add, subtract and simplify algebraic fractions.
+Fractions
+Abeer divided an apple into two equal parts and gave one part to his brother
+1
+Kabir. Then each of two brothers got half of the apple, that is,
+of the whole
+1
+apple. This
+is a fraction.
+2
+2
+Again, suppose that Tina coloured 3 parts out of four equal parts of a circle.
+Thus, we can say that she coloured —parts of the whole circle.
+4
+13
+are the arithmetic fractions, whose numerators
+Here,
+are l, 3 and denominators are 2, 4 respectively. If only the
+numerator or only the denominator or both numerator and
+denominator of any fraction are expressed by algebraic
+letter symbols or expressions, then it will be an algebraic
+fraction ; such as
+2a
+, etc. are algebraic fractions.
+5x' x +1
+Equivalent Fractions
+Let us look at two equal square regions. In figure 1,
+one part out of two equal parts, i.e. —part has been
+2
+coloured black and in figure-2, two parts out of
+four equal parts have been coloured black. But we
+see that the total black coloured portions of the two fig. I
+1
+1
+figures are equal. So, we can write
+again
+fig. 2
+3
+6
+5
+In this way
+2 4 6 10
+a
+Similarly, in algebraic fraction,
+b
+denominator by c, c o ]
+2
+, are equivalent fractions.
+ax c ac
+[multiplying numerator and
+b x c bc
+ac + c
+Again, ac
+g [ dividing numerator. and denominator. by C , C O ]
+bc
+bc + c
+b
+ac
+a
+and
+are mutually equivalent fractions.
+bc
+b
+So, if the numerator and denominator of any fraction are multiplied or divided
+by the same non-zero quantity, there will be no change in the value of the
+fraction.
+Activity :
+2
+a
+Write down three equivalent fractions for each of the fractions
+and
+5
+x

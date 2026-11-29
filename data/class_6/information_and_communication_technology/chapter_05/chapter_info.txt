@@ -1,0 +1,12 @@
+Class: 6
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 5: Introducing Internet
+Lessons: 2
+------------------------------------------------------------
+
+After completing this chapter, we will be able to—
+describe internet ;
+describe website;
+visit websites using a browser;
+describe search engine;
+find out information searching internet by using a search engine.

@@ -1,0 +1,130 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 12: The Outer Space and Satellites
+Lesson 6: The Importance and Uses of Artificial Satellites  (book: Lesson 6-7)
+Source PDF pages: 134-138
+------------------------------------------------------------
+
+Artificial satellites are used for different purposes. They are named according to
+their uses. For example— Communication Satellite, Weather Satellite, Earth
+Observation Satellite, Military Satellite, Navigation Satellite and Astronomical
+Satellite.
+Communication Satellite
+We often communicate with the outside world over the telephone. When we use
+the telephone, a radio wave is sent through a dish antenna from our country to an
+artificial satellite. The satellite transmits the radio signal to the antenna in the
+receiving country. From there it reaches the telephone of the person with whom
+we are talking to.
+We also watch different cultural events, and sports like the World Cup or
+Olympic Games held in various countries using artificial satellites. It works in
+the same way where the signal is first sent to a satellite from a dish antenna
+which then sends it to our dish antenna. Finally, the information is shown in our
+television. Here, the satellite acts as a relay station. This satellite carries
+television programs and telephone news from one end of the earth to other end.
+For this reason the name of it is communication satellite. The 'Bangladesh
+Satellite-I ' launched by Bangladesh is a Communication Satellite.
+Weather Satellites
+We listen to the weather forecast on television and the radio, and read
+newspapers. Where do these media sources get their weather news? The Weather
+Satellite helps forecast teams inform us about the weather for that day or the
+upcoming days, including where clouds are forming and moving, or when and
+where it might rain. To make forecasts, the satellite observes air flow, cyclone
+formation, cloud condensation, and potential storm areas. That is why this
+satellite is called a weather satellite.
+Earth Observation Satellite
+These satellites can provide us with clear images of Earth's surface. By
+observing and taking photographs, they can determine the locations of ships at
+sea, detect potential oil leaks that cause pollution, and identify polluted and dirty
+cities. They can also monitor agricultural fields and send photographs to assess
+where crops are thriving and where insect invasions are happening. Earth
+observation satellites also help locate forest fires and identify icebergs in ships'
+paths. The satellites can also detect soil, water, and air pollution.
+Military Satellite
+To assist in military intelligence, the satellite is called a military satellite. They
+are used to locate enemy positions, assess if there are preparations for invasion
+by the enemy, and determine if there are any secret attacks.
+Navigation Satellite
+We travel by cars, trains, ships, and planes. It detects what the vessels are doing
+at specific locations, where the airplane is staying, and what it is doing. It also
+helps us move from one country to another. Navigation satellites are used to
+determine the exact positions of vehicles, marine vessels, and airplanes.
+The Outer Space and Satellites
+Astronomical Satellite
+The telescopes on the astronomical satellites are used to provide scientists with
+New words : Planets, Outer Space, Milky Way, Solar System, Artificial Satellite,
+Universe, Galaxy.
+What we have learned at the end of this Chapter-
+- Planets, Stars, and Milky Way existing in space are called the outer space.
+- The sun, moon, planets, stars, outer space, and the galaxy that we can see and
+cannot see all make up the universe.
+- Within the universe, the substances or objects that are collectively condensed
+are called a galaxy.
+- The galaxy we live in is called the Milky Way. Our solar system is part of this
+galaxy.
+- The sun is a star. It has eight planets: Mercury, Venus, Earth, Mars, Jupiter,
+Saturn, Uranus, and Neptune.
+- The astronomical objects that revolve around the stars are called planets. The
+objects that revolve around the planets are called satellites.
+The objects that are sent by men to the outer space to revolve round the earth is
+called artificial satellite.
+- Based on to the tasks carried out by the artificial satellites they are named as
+Communication Satellite, Weather Satellite, Earth Observation Satellite,
+Military Satellite, Navigation Satellite, Astronomical Satellite etc.
+Multiple Choice Questions
+Sample Questions
+l.
+2.
+How many satellites are there in Jupiter?
+a. 14
+c. 62
+galaxy is —
+b. 27
+d. 67
+i. a vast number of stars in the universe which are bound by the gravitational
+force.
+ii. the empty space between the planets and the stars.
+iii. the heavenly objects that revolve around a star.
+Which of the following is correct?
+c. i & iii
+b. ii
+d. ii & iii
+Answer the questions no. 3 and 4 according to the table given below:
+Artificial
+Satellite
+Function
+Determining the presence of ice-berg along the path of the ship.
+Determining the position of a plane in the sky.
+Exploring unknown information about the Universe.
+Gathering information about the insects attacking crops by photography.
+o
+3.
+4.
+Which is the satellite N?
+a. Communication Satellite
+c. Astronomical Satellite
+b. Navigation Satellite
+d. Earth Observation Satellite
+Based on the uses given in the table which two satellites are of the same type?
+The Outer Space and Satellites
+Creative Questions
+1. Mishu often talks over phone to her father in England. This makes her curious.
+One day she learnt from a meteorologist that when he speaks with his father, a
+radio signal is sent from a dish antenna in that country to an artificial satellite.
+The satellite then transmits the signal to a dish antenna in another country. In this
+way, Mishu's message reaches his father. (She also watches the World Cup live
+on TV through the same type of satellite.)
+a. What is an artificial satellite?
+b. Which satellite helps determine the position of ships at sea? Explain.
+c. Which satellite helps Mishu communicate with her father? Explain.
+d. "It is possible to watch various World Cup games through artificial satellites."
+Explain with justification.
+2. Answer the following questions based on the stem below:
+a. What is space?
+b. Why do artificial satellites revolve around the Earth? Explain.
+c. What type of astronomical body is P? Explain.
+d. Make a comparative analysis between Q and R.
+Short Answer Questions
+l. How did the origin of the universe happen? Explain.
+2. How was the natural satellite formed? Explain.
+3. "The Earth is a planet" — Explain.
+Project: Design a model of solar system with the help ofa teacher.

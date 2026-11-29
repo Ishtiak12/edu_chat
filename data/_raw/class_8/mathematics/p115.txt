@@ -1,0 +1,45 @@
+110
+(b) Solve the following by using the method of elimination (13-26):
+13. x —y = 4
+16. 3x-2y=5
+2x+3y=12
+19. — —
+22.
+25. —+
+14. 2x+3y=7
+6x-7y=5
+17. 4x-3y=-1
+3x —2y=0
+20. x ¯
+ax — by
+15. + y ¯ 15
+18. 3x-5y
+5x-3y=1
+Math
+—9
+21. — +
+3
+24. — + —
+23. — + —
+26.
+2
+1
+b
+a
+2
+1
+b
+a
+= a—b
+ax—by = a2 + 172
+Formation and solution to simultaneous equations of
+real life problems
+From the conception of simple simultaneous equations, we can solve many
+problems of real life. We use more than one variable in many problems. We can form
+the equations using a separate symbol for each variable. In this case, the number
+of symbols used to form the equations is equal to the number of variables. Then,
+by solving the equations simultaneously, we can determine the values of
+variables.
+If the sum and difference of two numbers are 60 and
+Example 1.
+20 respectively, find both the numbers.

@@ -1,0 +1,1174 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 5: Algebraic Fractions
+Lesson 1: Algebraic Fractions
+Source PDF pages: 82-105
+------------------------------------------------------------
+
+We use complete objects along with their different parts in our day to day life.
+Each of these different parts is a fraction. In class VII we have learnt the algebraic
+fraction, the reduction of algebraic fraction and the common denomination
+form. We have also learnt addition, subtraction and simplification of fractions in
+detail. In this chapter, we shall review addition and subtraction of fractions and
+also discuss multiplication, division and simplification of fractions in detail.
+At the end of this chapter, the students will be able to —
+add, subtract , multiply and divide the algebraic fractions, and also simplify
+and solve the problems related to fractions.
+Algebraic Fraction
+m
+If m and n are two algebraic expressions,
+is an algebraic fraction
+n
+where n 0 . Here, m is called numerator and n is called denominator of the
+2
+fraction
+• For example,
+etc. are algebraic fractions.
+n
+Lowest Form of Fraction
+If there are common factors of both numerator and denominator of any algebraic
+fraction, and if numerator and denominator are divided by H.C.F of the
+numerator and the denominator of the fraction, a new fraction is formed and the
+new fraction is called lowest form of the fraction.
+a3b2 —a2b3
+For example,
+a3b — ab3
+a2b2 (a — b)
+ab(a2 —b2)
+a2b2(a — b)
+ab((a + b)(a — b)
+ab
+Here, the smallest form of fraction is formed by dividing the numerator
+and the denominator by H.C.F ab(a —b) of the numerator and the denominator.
+Fractions with a common denominator
+If we want to convert two or more fractions in the form of having common
+denominator, we have to follow the steps below :
+1.
+2.
+3.
+Math
+The L.C.M of the denominators has to be determined.
+The L.C.M has to be divided by the denominator of the fractions.
+The numerator and the denominator of the respective fraction
+has to be multiplied by the obtained quotient.
+For example,
+are three fractions, we have to convert them into the
+fractions with common denominator.
+Here, the denominators of the fractions are y, b and n respectively.
+L.C.M of them is ybn.
+x
+y is the denominator of the first fraction
+If we divide the L.C.M ybn by
+y , the quotient will be bn. Now, we have to multiply both the numerator
+and the denominator of the fraction — by bn .
+x x x bn xbn
+Y Y bn ybn
+a
+Similarly, b is the denominator of the second fraction
+. If we divide
+b
+the L.C.M ybn by b, the quotient will be yn. Now, we have to multiply
+both numerator and denominator of the fraction — by yn.
+a a x yn _ ayn
+b b xyn ybn
+n is the denominator of the third fraction
+If we divide the L.C.M .ybn
+n
+by n , the quotient will be Yb . Now we have to multiply both the numerator
+and the denominator of the fraction — by Yb .
+n
+m m x Yb myb
+n x Yb ybn
+n
+xbn ayn
+myb
+Therefore,
+are respectively the fractions with common
+and
+ybn ' ybn
+Ybn
+denominator of the fractions
+and
+n
+Example 1. Express the following two fractions in the lowest form :
+16a2b3c4y
+(a)
+8a3b2c5x
+a(a2 + 2ab + —b3)
+(b)
+Solution : (a) Given fraction =
+16a2b3c4y
+8a3b2c5x
+Algebraic Fractions
+Here, H.C.F of 16 and 8 is 8
+a and a
+is
+173 and b 2
+is
+c 4 and c
+is
+is
+y and x
+79
+2
+a
+b2
+4
+c
+1
+H.C.F Of 16a2b3c4y and 8a3b2c5x is 8a2b2c4
+16a2b3c4y
+by 8a2b2c4 ,
+Dividing the numerator and the denominator of the fraction
+8a3b2c5x
+2by
+we get —
+acx
+16a2b3c4y . 2by
+The lowest form of
+(b) Given fraction =
+Here, the numerator
+and the denominator
+8a3b2c5x
+acx
+a(a2 + 2ab —b3)
+= a(a2 —103)
+= a(a + + ab + 172)
+= (a + —ab —b4)}
+= b(a + — ab + b2 )(a + b)(a — +1)2)
+= b(a + b) 2 (a —ab -kb2)
+. H.C.F of the numerator and the denominator = (a + —b)
+Dividing the numerator and the denominator of the given fraction by (a + —b) ,
+we get
+b(a2 —ab + 172)
+CI(a2
+The lowest form of the fraction is
+b(a2 — ab -Fb2)
+x
+Example 2. Express the fractions
+a
+m
+with a
+x y—xy xy(a2 —b2) ' m3n — mn
+3
+common denominator.
+x
+Solution : Here the fractions are
+a
+m
+x y—xy xy(a2 —b2) ' m3n — mn
+Here, the denominator of 1st fraction = x y — xy
+= xy(x2 — y2)
+The denominator of 2nd fraction = xy(a2 —172)
+The denominator of 3rd fraction = m n— mn
+= mn(m2 — n2)
+L.C.M of the denominators = xy(x2 — n2)mn
+x(a2 — — n2)mn
+Therefore,
+x3y — xy3 xy(x2 — — — n2)mn
+a(x2 — n2)mn
+xy(a2 — 172) xy(x2 — — n2)mn
+xym(x2 — —b2)
+and
+xy(x2 — —n2)mn
+m n — mn
+Required fractions are
+x(a2 — n2)mn
+a(x2 —n2)mn
+Math
+and
+xy(x2 —n2)mn ' xy(x2 — — n2)mn
+xym(x2 —b2)
+xy(x2 — — n2)mn
+Activity : Express the fractions with a common denominator :
+x — xy
+and
+xy
+and
+54 Addition of Fractions
+If we want to add two or more fractions, at first, we have to express all fractions
+with a common denominator. By adding all the numerators, we get a new
+fraction of which the numerator is the sum of the numerators of the given
+fractions and the denominator is the L.C.M of the denominators of the given
+fractions.
+For example,
+b
+z
+ayz
+xyz
+bxz
+xyz
+bxy
+xyz
+ayz + bxz + bxy
+xyz
+Algebraic Fractions
+Example 3. Add the following three fractions :
+x —y x 2 +xy+y2 x —y
+Here, the 1st fraction =
+The 2nd fraction =
+The 3rd fraction =
+x 3 — y 3 (x — + xy + y2)
+The L.C.M of denominators = (x — + xy+ y2)
+81
+Therefore, the sum of
+is
+x —y x + xy+Y
+and
+(x — + xy + y
+(x — y)(x
+2(x2 + y
+Required summation
+x
+— xy
+— xy + y
+2(x2 + y 2)
+Example 4. Find the sum
+a +3a—
+Solution : The given expression is
+Math
+a
+3a(a -k l) -k 2a(a -k 4) -k — l)
+6a2 +10a
+2a(3a + 5)
+Example 5. Find the sum
+a—b b—c c —a
+(a)
+bc
+ab
+ca
+1
+(b)
+1
+1
+a2 —5a+6 a2—9 a2 +4 a +3
+1
+(c)
+a—2
+a-2 +2a+4
+a—b b—c c —a
+Solution :
+(a)
+bc
+ab
+ca
+a2 —ab+b2 —bc+c
+abc
+a2 +172 -Fc2 —ab—bc
+1
+abc
+1
+—ca
+—ca
+1
+(b)
+a
+a
+—5a+6 a2—9 a
+1
+1
+1
+—2a —3a+6 (a + — 3)
+Algebraic Fractions
+83
+1
+1
+(a +3) +1(a+3)
+1
+1
+3a2 -21+7
+(a + l)(a — — 9)
+1
+(c)
+(a — 211-4-4)
+Cl + 4 2 — 4
+2a(a + l)
+Activity : Add the expressions :
+2
+3
+1
+1.
+3x2y ' 2xy2' xy
+2.
+x y—xy2 ' xy(x2 —y ) x y
+2' 22
+Subtraction of fractions
+For the subtraction of two fractions, at first, we have to form all fractions having
+a common denominator. By subtracting one numerator from the other
+numerator, we get a new fraction of which the numerator is the subtraction of the
+two numerators of given fractions and the denominator is the L.C.M of the
+denominators of the given fractions.
+a
+For example,
+b
+yz
+az
+xyz
+Math
+bx
+xyz
+az — bx
+xyz
+Example 6. Find the difference
+x
+(a)
+4a2bc2
+x
+(b)
+(c)
+9ab2c3
+2
+a — 3y
+x
+Solution : (a)
+4a2bc2
+9ab2c3
+Here, the L.C.M of 4a2bc2 and 9ab2c3 is 36a2b2c3
+x
+4a2bc2
+9ab2c3
+9xbc — 4ya
+36a2b2c3
+x
+(b)
+(x — x2 — Y2
+Here, the L.C.M of and x 2 —y
+x
+2
+x(x + y) — (x + y)(x
+2
+x + xy—x + y
+2
+xy+ y
+is (x
+Algebraic Fractions
+a2 +9y2 a—3y
+(c)
+a2 —9y2 a +3y
+Here, the L.C.M of a
+a2 +9y2 a —3 y
+a2 —9y2 a +3y
+85
+—9y2 and a+3y is a
+a2 + 9y2 — (a —3y)(a — 3y)
+2
+a2 — — 6CIY+ 9 Y 2)
+a2 —9y2
+a2 +9y2 —a2 +6ay —9 y
+2
+2
+6ay
+a2 —9y2
+Activity : Simplify:
+x
+1.
+xy
+3
+1
+2.
+201
+4
+Observation: While adding and subtracting the algebraic fraction,
+the given fractions are to be expressed in the lowest form, if necessary.
+a2bc ab c abc
+2
+For example,
+ab2c abc2 a2bc
+ax ca b x ab c x bc
+b x ca cxab ax bc
+[L.C.M. of the denominators b, c, a is abc]
+bc2
+ca ab
+abc abc abc
+ca + ab2 + bc
+2
+abc
+Solution 7. Simplify :
+Math
+(a)
+Y¯z
+(y + z)(z + x) (x + y)(z + x) (x + y)(y + z)
+1
+(b)
+1
+(c)
+1
+4
+1
+2
+Solution : (a)
+4
+Y¯z
+(y + z)(z + x) (x + y)(z + x) (x + y)(y + z)
+Here, the L.C.M of (y+ z)(z+x), (x + and (x + is
+2
+(x + y)(y + z)(z + x)
+1
+1
+x
+x
+4
++4
+4
++4
+Algebraic Fractions
+x 4 —16
+2a
+(c)
+Here, 1 + a 2 -ka4 = 1+ 2a2 + a —a
+= (1+a2)2 —a2
+The L.C.M of the denominators I—a+a2, 1+a+a2, I +a2 +a4 is
+(l — 112) (I 112) -z I -k
+—2a
+l.
+2.
+Math
+Exercise 5.1
+Express the following fractions in the lowest form.
+(a)
+(c)
+(g)
+235
+523
+9x y z
+3
+xy + xy
+x2 -25
+(x 3 —xy+y2)
+(x 2 +y3)
+(3y)5
+(b)
+(a — b)(a + b)
+(d)
+a 3 —173
+-7x+12
+X ¯ 9X 20
+a2 —b2 —2bc—c
+2
+(h)
+Express the following fractions in the form of a common denominator.
+2
+2
+2
+(a)
+xy yz zx
+x
+(c)
+a
+1
+(f)
+x 2 —5x+6 x
+x —y y—z
+(h)
+3. Find the sum :
+(b)
+(d)
+x —y y—z z —x
+zx
+z
+x(x + y)
+' a3 —b3
+z
+2
+1
+-7x+12' x2
+z—x
+c
+1
+— -k 20
+a—b
+b—c c —a
+(a)
+(c)
+22' 22' 22
+ab bc c a
+c
+bc ca ab
+a—b a + b
+b
+a
+x —y y—z
+x
+1
+x —3X+2 x
+z
+1
+—4X+3 x
+(d)
+1
+— 5x + 4
+Algebraic Fractions
+—l
+(h)
+x
+(b)
+x
+4.
+(f)
+(g)
+Find the difference
+(a)
+(c)
+5. Simplify :
+-1
+x(x + y)
+a — 4b
+I—x+x
+y(x — Y)
+(d)
+a2 —16b2
+x
+x —y y—z
+(a)
+xy
+YZ
+(b)
+(x + y)(y + z)
+(c)
+(x — y)(y — z)
+(y + z)(z + x) (z + x)(x + y)
+(z — x)(x — y) (y — z)(z — x)
+2x
+(d)
+x +3 y x—3y x 2
+(f)
+(h)
+(i)
+a—b—c
+6x
+Y¯z
+x— y 2x+ y x + y 2x
+(g)
+(y — z)(z — x) (z — x)(x — y) (x — y)(y — z)
+a—b+c
+a2 +172 —c 2 + 2ab
+a +172 —c —2ab
+-FC2 — + 2bC
+— b 2 2ca
+Multiplication of fractions
+By multiplying two or more fractions, we can also get a fraction. Its numerator is
+equal to the product of the numerators of two or more fractions and the
+denominator is equal to the product of their denominators. If we convert this
+type of fractions into the lowest form, both the numerators and the denominators
+are changed.
+a
+For example, — and
+are two fractions.
+b
+The product of this two fractions is
+x a x xa
+xa
+Yb
+Math
+Here, xa is the numerator of the fraction which is the product of the numerators
+of two fractions and Yb is the denominator of the fraction which is the product of
+the denominators of two fractions.
+x ya
+Again, the product of three fractions
+and — is
+by' z
+x
+x ya z xyza
+by zer xyzb
+a
+[By reducing]
+b
+Here the numerator and the denominator were changed by reducing
+the product of the fractions.
+Example 8 : Multiply :
+a2b2
+ab
+by
+(a)
+cd
+(b)
+by 3
+2
+xy
+ay
+10x5b4z3
+15y5b2z2
+by
+(c)
+3x2b2z
+2y2a2x
+2
+2
+x — xy+Y
+(d)
+by
+3
+3
+3
+x 2 —5x+6
+by
+Solution :
+a2b2
+ab
+(a)
+x
+c2d2
+cd
+a2b2 x ab
+cd x c d
+a3b3
+Required product
+c3d3
+Algebraic Fractions
+(b)
+Required product
+(c)
+Required product
+(d)
+Required product
+(e)
+Required product
+91
+x3b
+x
+2
+3
+xy
+ay
+xy xx3b
+3
+xy x ay
+x 5 y 3b
+5
+xy a
+x 4b
+2
+10x5b4z3
+15y5b2z2
+x
+3x2b2z
+2y2a2x
+10 x 5 b4 b2z2
+3x2b2z x 2y2a2x
+25x5y5z6
+32322
+4 23 4
+25b x y z
+2
+2
+a
+2
+x
+x
+3
+2
+— xy + y
+3
+(x + y)(x — y) (x 2 — xy+ y 2)
+(x + + xy— y 2 — -F xy+ y 2)
+1
+2
+x
+x
+x
+-9X+20 x-3
+x
+x 2 — 4x —5x+20 x —3
+x(x — 2)
+x(x — 4)
+-30-2) x
+— 5(x —4) x
+-3
+(x — 4)(x
+(x — 2)(x
+(x — 4)(x
+Activity : Multiply :
+7a2b
+24ab2
+by
+36a3b2
+35a4b5
+X
+x
+Math
+by
+x 2 —16
+-7x+12
+Division of fractions
+Division ofone fraction by another fraction means multiplication of the first
+fraction by the inverse of the second fraction.
+For example, to divide — by
+then
+x — [Here
+is the inverse fraction of
+Example 9.
+a3b2
+(a)
+c2d
+12a x y
+(b)
+IOX y z
+(c)
+Divide :
+a2b3
+cd3
+6a3b2c
+5x y z
+x3 -27
+(d)
+by
+x — 7 x + 6 x 2 —36
+(e)
+Solution :
+a3b2
+(a) The 1st fraction =
+c2d
+a2b3
+The 2nd fraction =
+cd3
+Algebraic Fractions
+cd3
+The multiplicative inverse of 2nd fraction is
+a3b2
+c2d
+a3b2
+a2b3
+a2b3
+3
+cd
+cd3
+x
+c2d a2b3
+a3b2cd3 ad 2
+Required quotient
+(b)
+Required quotient
+(c)
+Required quotient
+(d)
+Required quotient
+a2b3c2d
+12a4x3y2
+IOX y z
+12a4x3y2
+axy
+192 c
+a2 -k 172
+bc
+6a3b2c
+222
+5x y z
+5x2y2z2
+6a3b2c
+(a2 1)2)
+= (a — b)(a — b)
+x3 -27
+x
+x 3 —33
+x
+— 36
+x
+x
+x —6x—x+6 x —3
+(X — -k 3X 32)
+(x — 6)(x — 1)
+—62
+2
+(x + 6)(x — 6)
+(x + 3)(x
+-3)
+(x + + y2) (x + y) (x — y)
+Required quotient
+Activity : Divide :
+16a2b2
+28ab4
+1.
+by
+21z2
+35xyz
+Example 10. Simplify :
+-1-
+Math
+2
+4
+2
+— 2xy + Y
+x
+3
+2.
+x
+by
+1
+x
+x
+1
+1-
+2
+x
+x
+(b)
+— 3ab a + b
+(c)
+(d)
+x
+(e)
+(a -b)2 +3ab
+a3 —173
+x
+a—b
++3x—4 . x2 —16 (x —4)2
+-7x+12 x2-9 (x-1)2
++ y 3 + 3xy(x + y)
+(x + y) 2 —4xy
+1
+x 3 —y 3 —3xy(x — y)
+1
+2
+x
+Solution : (a) 1 + —
+x
+x
+x
+x
+x
+x
+(b)
+2
+x
+2
+x
+x
+Algebraic Fractions
+x 2 + xy—xy+ y
+x —xy+xy+y
+(x + y)(x — y)
+(x — y)(x + y)
+(x-1)2
+(c)
+(a — + 3ab
+a
+a2 —2ab+b2 +3ab
+—3ab a +b
+—b3
+a—b
+a2 — 3ab
+(a — + ab + 172)
+(a2 —ab +172)
+95
+a—b
+x + 3x—4 x
+—16
+(d)
+x 2 —7 x +12 x 2 —9
+x 2 —3x— 4x +12 x2 —42
+(x + 4)(x —l) (x + 3)(x —3) (x —
+(x — 3)(x —4) (x + 4)(x
+x3 + y 3 + 3xy(x + y)
+(e)
+= (x + y)(x
+x 3 —y 3 — 3xy(x — y)
+— 4xy
+-y)
+Math
+Exercise 5.2
+abc p
+are reduced to the common denominator?
+l. Which one is correct if
+ayzq
+(a)
+xyzq
+a
+(c)
+xyzq
+bxzq
+xyzq
+b
+axy byzczx pxy
+cxyq pxyz
+xyzq xyzq
+xyzq xyzq xyzq xyzq
+xyzq xyzq xyzq
+axyzq bxyzqcxyzq pxyzq
+(d)
+xyzq xyzq.ryzq xyzq
+c3d2
+2.
+3.
+4.
+5.
+6.
+7.
+(a)
+(c)
+Which one of the following is the product of
+and
+ab
+2232
+x y cd
+(a)
+abx3y2
+c3d2
+(b)
+abx3y
+223
+x yc
+(c)
+p-f-x (P+x)2
+xyd2
+(d)
+ab
+Which one of the following is the value of— -2
+P-x • p2-x2
+C. p-f-X
+Which one of the following expressions will be correct if Y-Y and
+x+y
+are turned into fractions with common denominator?
+(x-y)2
+(x+y)2 (x-y)2
+(x+y)2
+B.
+x2¯y2
+x—y x+y
+c.
+D.
+2+ 2 ' x2+y2
+x2+2x-3
+x2+x—6
+Which one of the following is the quotient of
+and
+1
+What is the simplified value of—
+x-2
+1
+8
+x2—4
+Multiply :
+2x
+B.
+x2—4
+9x2y2
+yz zx
+2
+5b2c2
+7c a
+and
+3z2x2
+xy
+and
+2
+(b)
+(d)
+x2+x—2
+x2—4
+4
+x2—4
+16a2b2
+28z4
+3y7z
+and
+9x3y4
+I Ox
+2
+x
+and
+Algebraic Fractions
+(e)
+x 2 —2xy+y
+I —b 2 1—x2
+(f)
+x 2 —3x+2 x
+x 2 —4x+3' x
+97
+and
+and 1+
+— 5x + 6
+x
+and
+-7x+12
+and
+-16
+ab
+(h)
+8.
+(a)
+(c)
+(e)
+a2b+ab2 +173' x —xy+y
+x 3 + y 3 + 3xy(x + y) a3 +173 + 3ab(a + b)
+and
+Divide (l expression by 2nd expression)
+3x2 4y
+2a ' 15zx
+21a4b4c4
+7a2b2c2
+33 3
+12xyz
+9a2b2 16a3b
+(b)
+(d)
+(f)
+(h)
+x
+Y
+y
+a +1)3 a
+(g)
+x 2 —x—30
+x 2 —36
+Simplify
+— ab + b2
+x 2 —7 x + 12 x 2 —16
+x 2 —3x+2
+(a)
+(b)
+2x
+x
+x
+x
+(j)
+10.
+(c)
+(d)
+(e)
+2x—y 2X+Y
+(f)
+(g)
+a + b a—b
+(h)
+2ab
+— 4xy
+— 4ab
+-2
+Math
+3y2
+-3ab
+— 3xy(x
+-y)
+173 — 3ab(a — b)
+Simplify :
+172 b
+x2 -25
+x +2x—15
+(a)
+x + x —12
+(b)
+x 2 + 2x
+(c)
+x
+20
+x2 —5x+6
+x¯Y
+Algebraic Fractions
+(d)
+x
+a2 +172 —2ab
+a4—b4
+a—b
+a-kb
+11.
+are three algebraic expressions.
+a2—2ab+b2 a3+b
+3
+A. Express the first expression into the lowest form.
+2
+B. Show that, the product of the three expressions is
+(a2—ab+b2)
+3
+a3 -F a2b+ab + b
+2
+a
+C. Divide the first expression by
+. Add
+to the quotient
+a+b
+you get.
+Sample Questions
+Multiple Choice Questions:
+1.
+2.
+3.
+Which one of the following is the simple value of— — g-±2?
+2
+a2 —2ab—b
+ab
+2
+a2—2ab+b
+B.
+ab
+X
+a
+c.
+ab
+is divided by
+(c)
+b
+2
+ab
+What is the quotient if
+a—I
+(a)
+a—I
+For the fractions
+a
+a
+a + b a—b
+i. Product of denominators a2 — b2
+2
+a
+ii. Product
+a2—b2
+1
+iii. Quotient
+a2_b2
+Which of the following is correct?
+(a) i and ii
+(b) i and iii
+(c) ii and iii
+(d) i, ii and iii
+Math
+Answer questions 4-5 in the light of the following information of the stimulus :
+4.
+5.
+is an algebraic fraction.
+x2+5x—14
+Which one is the factorized form of the numerator ?
+A. (x+7) (x-3) B. (x-1) 0+21) C. (x-3) (x-7) D. (x+3) (x-7)
+Which one of the following is the lowest value of the fraction ?
+Creative Questions:
+x-2
+1
+x-2
+1
+2 and C =
+1
+6.
+7.
+Given three algebraic expressions A =
+2
+a) Find the value of (E +2 + 1) : g—
+1
+b) Prove that — —
+c
+c) Express the three fractions A, B, C with a common denominator
+Given three algebraic expressions A =
+x2+7x+12
+, B = — and C =
+X2 + 12 X +35
++4x-5
+a) Simplify
+a2 —2ab+b2
+b) Simplify A + B
+c) Show that B x C + —2 =
+Short Answer Questions:
+8. a) Simplify
+1
+x—3
+3
+b) Find the simplified result of—E— + — — —L
+x2 +5x
+c) Divide
+— by —
++ -25
+d) Multiply (1 + —L ) with (1 —
+x
+2
+2
+e) Simplify x3+y3
+x
+3
+x+2

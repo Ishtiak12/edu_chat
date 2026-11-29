@@ -1,0 +1,35 @@
+162
+Congruence and Similarity
+are congruent. Repeat this activity for the other pair of line segments. The line
+segments do not coincide when placed one over other. They are not congruent.
+Note that the first pair of line segments has equal lengths.
+c
+Q
+s
+(i)
+(ii)
+If two line segments have the same length, they are congruent. Conversely, if
+two line se ments are con ent, the are of same len th.
+When are two angles congruent? In the figure two angles of measure 400
+have been drawn. Bu the method of superpositon, make a trace-copy of the first
+angle and try to superpose it on the second. For this, first place B on Q and
+BA along QP . Note that since the measurement of these two angles are same ,
+BC falls on QR. We write ZABC =ZPQR.
+c
+400
+Q
+400
+(ii)
+If the measures of two angles are equal, the angles are congruent. Conversely,
+if two angles are congruent, their measures are the same.
+10•2 Congruence of triangles
+If a triangle when placed on another, exactly covers the other, the triangles
+are congruent. The corresponding sides and angles of two congruent triangles
+are equal. AABC and ADEF of the following are congruent.
+c
+Ifthe triangles AABC and ADEF are congruent and the vertices A, B,
+D, E, F respectively, AB = DE, AC = DF, BC = EF•, also
+ZA LD, ZB ZE, ZC =ZF.
+To mean the congruence of AABC and ADEF, it is written as AABC
+C fall on
+= ADEF.

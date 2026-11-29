@@ -1,0 +1,30 @@
+Chapter Nine
+Triangles
+We have already known that the figure bounded by three line segments is a
+triangle and the line segments are known as the sides of the triangle. The point
+common to any two sides is known as vertex. The angle formed at the vertex
+is an angle of the triangle. Thus, the triangle has three sides and three angles.
+Depending on the lengths of the sides, the triangles are of three types:
+equilateral, isosceles and scalene. Again, on the basis of the angles, the triangles
+are also of three types: acute angled, obtuse angled and right angled. The sum
+of the lengths of the sides is called perimeter of the triangle. In this chapter
+the basic theorems and constructions related to triangle are discussed.
+At the end of this chapter, the students will be able to
+Discribe the interior and exterior angles ofa triangle;
+Prove the fundamental theorems related to triangles;
+Construct triangles from given conditions;
+Solve real life problems using the relations of the sides and the angles;
+Measure the area by measuring the base and height of the region of the
+triangles.
+Medians of a triangle
+In the figure beside ABC is a triangle with
+vertices A,B,C and angles Z A, Z B, ZC . AB,
+BC CA are the three sides of the triangle.
+Consider any one of its sides, say, BC and
+locate the mid-point D of BC . Join AD.
+The line segment AD, joining the mid-point
+of BC to its opposite vertex A is a median of
+the triangle.
+A median connects a vertex ofa trian le to the mid oint of the o
+c
+osite side.

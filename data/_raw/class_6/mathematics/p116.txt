@@ -1,0 +1,30 @@
+Mathematics
+111
+x + 1 = 5 is a mathematical open sentence as well as an equality. A
+mathematical open sentence associated with equality sign is called an
+equation. Here the unknown or unspecified quantity x is called a
+variable.
+Therefore, we can say that a mathematical sentence containing an
+unknown quantity or variable, operational sign and equal sign (=) is called
+an equation.
+An equation has two sides. The expression on the left side of the equal sign
+(=) is called the left hand side (LHS) and the expression on the right side
+is called the right hand side (RHS).
+Activity :
+Each of you write down five equations involving y and five equations
+involving z.
+Simple Equations
+Equations having variables of degree 1 is called a simple equation.
+x+l=5, u -1=3, 2y+3=y-5, 2-1=0, all these are
+equations having one variable of degree l, or simple equations.
+x + y = 3, 2x = y — 5, are simple equations with two variables. In this
+chapter, we shall discuss the simple equations with one variable only.
+Solution to simple equations
+The process of determining the value of the variable from an equation is
+called the solution to the equation. The value of the variable is called the
+root of the equation. This means when the root is substituted into the
+equation, the left hand side (LHS) becomes equal to the right hand side
+(RHS).
+Following axioms are used in solving equations. The letters a, b, c used
+in the following examples of the axioms may be any positive or negative
+integer or any fraction.

@@ -1,0 +1,952 @@
+Class: 7
+Book: Mathematics (NCTB 2026, English version)
+Chapter 2: Proportion, Profit and Loss
+Lesson 1: Proportion, Profit and Loss
+Source PDF pages: 25-47
+------------------------------------------------------------
+
+We face many problems every day, which can be easily solved using the concept
+of ratio and proportion. So students need to acquire the concept of ratio and
+proportion and its application skills. Similarly, transactions and the associated
+profits and losses cover many areas of our daily lives. Because of this, students
+need to have a clear idea about profit and loss. Therefore, this chapter covers
+topics related to ratio and proportion, and profit and loss.
+At the end of the chapter, the students will be able to
+Explain the ratio of multiple expressions and the successive ratios;
+Explain the concept of proportion ;
+Solve problems related to proportions ;
+Explain what profit and loss is ;
+Solve problems related to profit and loss;
+Solve problems of daily life related to tax, VAT, commission and money
+exchange ;
+Solve problems related to time and work, pipe and cistern, time and distance
+and boat and tide using unitary method and ratio in real life.
+Ratio of multiple expressions and successive ratios
+Ratio of multiple expressions: Let us suppose the length, breadth and height
+of a box are 8 cm, 5 cm. and 6 cm. respectively.
+The ratio of length, breadth and height 8 : 5 : 6
+In brief, length : breadth : height = 8 : 5 : 6
+Here, the ratio of three quantities is presented. The ratio of three or more
+quantities of this type is called the ratio of multiple expressions.
+Continued ratio : Suppose the ratio of ages of son and father = 15 : 41
+(antecedent: subsequent) and the ratio of the ages of father and grandfather —
+41 : 65. When two ratios are put together, we get son's age : father's age :
+grandfather's age = 15 : 41 : 65.
+This type of ratio is called continued ratio. It is to be noted that the subsequent
+of first ratio which is the age of the father in this case is equal to antecedent of
+second ratio. If the subsequent of first ratio is not equal to the antecedent of
+second ratio, then they are made equal to find the continued ratio.
+To convert two ratios into continued ratio, both the antecedent and the subsequent
+of second ratio are to be multiplied by the subsequent of first ratio and both
+antecedent and subsequent of first ratio are to be multiplied by antecedent of
+second ratio.
+Example 1. 7 : 5 and 8 : 9
+Solution : First ratio = 7 :
+7
+5
+5
+are two ratios. Express them as continued ratio.
+5
+- 56
+40
+40
+45
+Alternative solution :
+first ratio = 7 : 5 = 7 5
+= 56 : 40
+second ratio 8 : 9 8 9
+40 : 45
+Second ratio
+= 56 : 40
+8
+9
+40 : 45
+Successive ratio of two ratios is 56 : 40 : 45
+Activity : Express the following ratios as continued ratio .
+1.
+2.
+3.
+4.
+12:17 and 5:12
+23 : 11 and 7: 13
+19:25 and 9:17
+5: 8 and 12:17
+Proportion
+Suppose Shohag bought a packet of chips for IO taka and I kilogram of salt
+for 25 taka a shop. Here the ratio of the prices of salt and chips = 25 : IO or
+Again, there are 70 students in the class of Shohag. Among them, there are 50
+boys and 20 girls. Here the ratio of the number of boys and girls 50 : 20 or
+5 : 2. In both the cases, the ratios are equal.
+Proportion, Profit and Loss
+Therefore, we can say, 25 : IO = 50 : 20. There are 4 quantities in this ratio.
+These 4 quantities have made one proportion. Among them if we consider first
+quantity as 25, second quantity as IO, third quantity as 50 and fourth quantity as
+20, then we can write:
+first quantity: second quantity third quantity : fourth quantity.
+Of the four quantities, if the ratio of first and second quantity and the ratio
+of third and fourth quantity are equal to each other, then the four quantities
+form a proportion. Each quantity of proportion is called proportional.
+The first and second quantities of a proportion will be of the same kind and the
+third and fourth quantities will be of the same kind. Hence it is not necessary
+that the four quantities should be of same kind. If two quantities of each ratio
+are of same kind, a proportion will be formed. The first and fourth quantities
+of proportion are called marginal quantities and second and third quantities
+are called mid-quantities. In proportion the symbol '
+is used instead of the
+symbol
+So, we can write 25 : 10 : : 50 : 20.
+marginal quantities
+mid quantities
+Again, first quantity : second quantity third quantity : fourth quantity
+third quantity
+first quantity
+or
+fourth quantity
+second quantity
+or first quantity x fourth quantity
+second quantity x third quantity
+The rule of three
+We know, first quantity x fourth quantity = second quantity x third quantity
+Suppose first, second and third quantities are 9, 18 and 20 respectively.
+Then, 9 x fourth quantity = 18 x 20
+fourth quantity
+2
+- X x 20
+1
+40
+The fourth quantity is 40
+In this way, if the three quantities are known, fourth quantity can be
+determined. The method of finding the fourth quantity is called rule of three.
+Observe,
+• first and fourth quantities of proportion are called marginal quantities.
+• second and third quantities of proportion are called mid-quantities.
+Example 2. Determine the fourth proportional of 3, 6, 7.
+Solution : Here, the first quantity is 3, the second quantity is 6 and the third quantity
+is 7
+We know that,
+first quantity x fourth quantity second quantity x third quantity
+3 x fourth quantity = 6 x 7
+2
+or fourth quantity
+or, 14
+1
+The required fourth proportional number is 14
+Example 3. Determine the third quantity of 8, 7 and 14.
+Solution : Here, the first quantity is 8, the second quantity is 7 and the fourth quantity
+is 14.
+We know that, first quantity x fourth quantity second quantity x third quantity
+8 x 14 = 7 x third quantity
+or,
+2
+third quantity
+= 16
+1
+The required third quantity is 16
+Activity : Fill in the gaps of the following :
+(b) 9: 18 25
+Continued Proportion
+Proportion, Profit and Loss
+Suppose we have three quantities: Tk. 5, Tk. 10, and Tk. 20. We can form two
+ratios— 5:10 and 10:20 — with these quantities. Here, we can write 5:10: : 10:20.
+This type of proportion is called continued proportion. Tk. 5, Tk. 10 and Tk. 20
+are said to be in continued proportional.
+Out of three quantities if the ratio of first and second quantities and the ratio of
+second and third quantities are mutually equal, the proportion is called continued
+proportion. The three quantities are said to be continued proportion.
+If three quantities a, b, c are proportionals of the proportion a : b
+— or, ax c = 172 TPt is, multiplication of first and third quantities
+then —
+Secön qua
+is equal to the square of second quantity.
+Observe :
+ntity is called mid-proportional or mid-quantity of first
+and third qüåntltles.
+• The three quantities of continued proportion are of same kind.
+Example 4. If first and third quantities of a continued proportion are 4
+and 16, determine mid-proportional and continued proportion.
+Solution : We know that, first quantity x third quantity = (second quantity)2
+Here, first quantity = 4 and third quantity = 16.
+4 x 16 = (mid-quantity)2
+or, (mid-quantity)2 = 64
+mid-quantity 64 = 8
+The required continued proportion is 4 : 8 :: 8 : 16 and mid-proportional is 8.
+Example 5. If the price of 5 notebooks is Tk. 200. What is the price of 7
+notebooks?
+Solution : Here, if the number of notebooks is increased, the price of
+notebooks will be increased.
+That is, the ratio of the number of notebooks the ratio of the prices of notebooks
+5 : 7 Tk. 200 : the price of 7 notebooks
+5
+or,
+Tk. 200
+7 the price of 7 notebooks
+7 A-k-200
+or, the price of 7 notebooks
+25
+= Tk. 280.
+Example 6. 12 persons can complete a task in 9 days. Ifthe work is done at
+the same rate in how many days can 18 persons complete to complete the same
+task?
+Solution : It is to be noted that, if the number of persons is increased, then
+the period of time will be reduced. Again, if the period of time is to be
+reduced, the number of persons will have to be increased.
+Here, the simple ratio of the number of persons is equal to the inverse ratio of
+time
+12:18
+2
+or,
+18
+The required time : 9 days
+Required time
+9 days
+3
+2 xy days 6 days
+or, The required time —
+1
+Proportional division
+Suppose Tk. 500 is to be distributed in the ratio of 3 : 2.
+Here, the sum of antecedent and subsequent of the ratio 3 : 2 —
+The first portion
+and the second portion
+3
+parts of Tk. 500 Tk. 300
+5
+2
+parts of Tk. 500 Tk. 200
+5
+propotional number of that part
+So, quantity of one part = given quantity x
+sum of the antecedent and subsequent quantities
+In the this way a quantity may be divided into various parts.
+To divide a given quantity into various parts of fixed ratio is called
+proportional division.
+Example 7. 20 metres of cloth is to be divided in the ratio 5 : 3 : 2 among
+three siblings Amit, Sumit and Chaitee. What is the quantity of cloth for each ?
+Solution : Quantity of cloth 20 m.
+Given ratio 5 : 3 : 2
+Proportion, Profit and Loss
+Sum of the numbers of ratio = 5 + 3 + 2 = IO
+Amit's share
+Sumit's share
+5
+parts of 20 m. 10 m.
+10
+3
+parts of 20 m. 6 m.
+10
+2
+and the part of Chaitee's share
+parts of 20 m. 4 m.
+10
+The shares of Amit, Suimt and Chaffee aie 10m, 6m and 4m respectively.
+Activity :
+1.
+2.
+3.
+Ifa : b = 4 : 5, b : c = 7 : 9, determine, a: b : c.
+If Tk. 4800 is divided in the ratio 4 : 3 : 1 among Aisha, Feroja and
+Khadija, how much will each of them get?
+Tk. 570 are to be divided among three students in the ratio of their ages.
+If their ages are IO, 13 and 15 years respectively, how much will each
+of them get?
+Example 8. The ratio of income of Hasan and Masud is 4 : 3, and that of Masud
+and Sajid is 5 : 4. If the income of Hasan is Tk. 120, what is the income of
+Sajid?
+_ 4 _ _ 20
+Solution: The ratio of income of Masud and Sajid is 4 : 3 —
+5
+The ratio of income of Masud and Sajid is 5 : 4
+Hasan's income : Masud's income : Sajid's income = 20 : 15 :
+:. Hasan's income : Sajid's income = 20 : 12
+Hasan's income 20
+or,
+Sajid's income 12
+Hasan's income x 12
+15
+15
+= 15:12
+12
+12
+or, Sajid's income —
+20
+6
+Tk.
+1
+. Sajid's income is Tk. 72
+Tk. 72
+Exercise
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+Write down proportion using the following quantities
+(a) 3 kg, Tk. 5, 6 kg. and Tk. 10
+(b) 9 years, 10 days, 18 years and 20 days
+(c) 7 cm. 15 seconds, 28 cm. and 1 minute
+(d) 12 notebooks, 15 pencils, Tk. 20 and Tk. 25
+(e) 125 boys and 25 teachers, Tk. 2500 and Tk. 500
+Two marginal quantities of the continued proportion are given below.
+Form the proportion:
+(a) 6, 24
+(b) 25, 81
+Fill in the gaps :
+(c) 16, 49
+(d)
+(e) 1-5, 13-5.
+7
+5
+(a) (c) 2-5 : 5-0
+1
+1
+(e) 5 : 25
+(d)
+10
+Determine the fourth proportional of the following quantities:
+(a) 5, 7, 10
+(b) 15, 25, 33
+(e) 5, 4-5, 7
+(c) 16, 24, 32
+Ifthe price of 15 kg of rice is Tk. 600, what is the price of 25 kg of rice?
+550 shirts are made daily in a garments factory. How many shirts are
+made at the same rate in a week?
+Ages of three sons of Mr. Kabir are 5 years, 7 years and 9 years
+respectively. He gave Tk. 4200 in the ratio of their ages. How much will
+each of them get ?
+If Tk. 2160 is divided among Rumi, Jesmin and Kakali in the ratio of
+I : 2 : 3, how much will each of them get ?
+9.
+IO.
+11.
+12.
+13.
+14.
+15.
+16.
+Proportion, Profit and Loss
+Some amount of money are divided among Labib, Sami and Siam in
+the ratio of 5 : 4 : 2. If Siam gets Tk. 180, determine how much will
+Labib and Sami get ?
+Sabuj, Dalim and Linkon are three brothers. Their father has divided Tk.
+3
+of what Dalim recieves and
+6300 among them. Thus Sabuj gets —
+5
+Dalim gets twice as much as Linkon. Find how much each of them have got .
+A piece of ornament is made by mixing bronze, zinc and silver. In that
+piece of ornament, the ratio of bronze and zinc is I : 2 and the ratio
+of Zinc and silver is 3 : 5. Find how many grams of silver there are
+in an ornament weighing 19 grams.
+Two equal size glasses are filled with sweet drink. In that sweet drink,
+the ratio of water and syrup in the first glass is 3 : 2 and in the second
+glass it is 5 : 4 respectively. If the sweet drink of two glasses are mixed
+together, find the ratio of water and syrup.
+find
+If Tk. 9600 is divided among Sara, Mimuna and Raisa in the ratio
+of 4 : 3 : l, how much taka will each of them get?
+Tk. 4200 is divided among three students in the ratio of their classes. If they
+are the students of Class VI, VII and VIII, how much taka will each of
+them get ?
+The ratio of income of Solaiman and Salman is 5 : 7. The ratio of income
+of Salman and Yousuf is 4 : 5. If the income of Solaiman is Tk. 120,
+what is the income of Yousuf ?
+Profit-Loss
+A shopkeeper bought one dozen ball pen at Tk. 60 and sold at Tk. 72.
+Here the shopkeeper bought 12 ball pen at Tk. 60. As a result the cost price of
+60
+I ball pen is Tk.
+or Tk. 5. Again, he sold 12 ball pens at Tk. 72. As a result
+12
+72
+the selling price of I ball pen is Tk.
+or Tk. 6.
+12
+The cost price of I ball pen is Tk. 5. The selling price of 1 ball pen is Tk. 6.
+The purchasing price of any thing is called cost price and the selling price
+of that thing is called selling price.
+Ifthe selling price is more than the cost price, then it is profitable.
+Profit = Selling price — Cost price
+Here, the shopkeeper gains a profit Tk. I for each ballpen.
+Again, suppose, a banana seller bought a bunch of four bananas at Tk. 20 and
+sold at Tk. 18. Ifthe selling price is less than the cost price, there is a loss.
+Loss = Cost price — Selling price
+Tk. (20-18) = Tk. 2.
+Here the banana seller has a loss of Tk. 2 for each bunch of bananas.
+Suppose , a cloth merchant rented a shop and appointed 5 employees. He
+bears the rent of shop, employees' salaries, electric bill of the shop and
+miscellaneous expenses. All these costs are added to the cost price of the
+cloth. The sum of these is called total expenditure. If that merchant investing Tk.
+2,00,000 sold cloth at Tk. 2,50,000 in a month, he gained (Tk. 2,50,000
+Tk. = Tk. 50,000 as profit. Again, if he sold cloth at Tk.
+he would have a loss of Tk. - = Tk. 20,000.
+Observe :
+• Profit Selling price — Cost price • Loss Cost price — Selling price
+or, Selling price Cost price + Profit or, Cost price Selling price + Loss
+or, Cost price Selling price — Profit or, Selling price = Cost price — Loss
+We can express profit or loss in percentage. For example, in the discussion above
+we see that when a ballpen is bought at Tk. 5 and is sold at Tk. 6, there is a profit of
+Tk. 1.
+That is, for Tk. 5 there is profit of Tk. I
+Tk. 100
+29
+Tk. 1
+1
+Tk.
+5
+20
+Tk.
+Tk. 20
+The required profit is 20%.
+Proportion, Profit and Loss
+Similarly the banana seller buying bananas at Tk. 20 sells at Tk. 18, then his loss
+is Tk. 2. That is,
+for Tk. 20 there is loss of Tk. 2
+Tk. 1
+Tk. 100
+2
+Tk.
+20
+5
+Tk.
+Tk. 10
+20
+1
+The required loss is 10%.
+Example 9. An orange seller bought 100 oranges at Tk. 1000 and sold them
+at Tk. 1200. What is his profit ?
+Solution : The cost price of 100 oranges is Tk. 1000
+The selling price of 100 oranges is Tk. 1200
+Since the selling price being more than the cost price, it is profitable.
+That is, Profit = selling price — cost price
+= Tk. 1200 - Tk. 1000
+= Tk. 200.
+The required profit is Tk. 200.
+Example 10. A shopkeeper bought one sack of 50 kg of rice at Tk. 1600.
+Due to reduction of the price of rice, he sold it at Tk. 1500. What is his loss ?
+Solution : Here,
+The cost price of one sack of rice is
+and the selling price of one sack of rice is
+Tk. 1600
+Tk. 1500.
+The selling price being less than the cost price, the shopkeeper bears a loss.
+Loss = cost price — selling price
+= Tk. 1600 - Tk. 1500
+Tk. 100
+The required loss is Tk. 100
+Example 11. If 15 ball pens are bought at Tk. 75 and are sold at Tk. 90, what
+is the percentage of profit ?
+Solution : Here,
+the cost price of 15 ball pens is Tk. 75
+and the selling price of 15 ball pens is Tk. 90
+As the selling price is more than the cost price, it is profitable.
+Profit = selling price — cost price
+Tk. 90 - Tk. 75
+Tk. 15
+In Tk. 75 the profit is Tk. 15
+Tk. 1
+Tk. 100 „
+15
+Tk.
+75
+1 20
+13K 100
+Tk.
+or Tk. 20
+1
+The required profit is 20%.
+Example 12. A fish seller bought four hilsha fishes at Tk. 1600 and sold each
+hilsha at Tk. 350. What is the percentage of his profit or loss ?
+Solution : The buying price of 4 hilsha fishe Tk. 1600
+The price of
+1
+400
+Tk.
+Tk. 400
+Again, the selling price of I hilsha is Tk. 350
+Since the selling price being less than the cost price, there is a loss.
+Loss cost price — selling price
+= Tk. 400 - Tk. 350
+= Tk. 50
+Proportion, Profit and Loss
+For Tk. 400 there is a loss of Tk. 50
+Tk. 1
+Tk. 100
+. Loss is 12—0/0
+2
+50
+, Tk.
+400
+25 1
+25
+1
+= Tk. 12
+Tk.
+= Tk.
+2
+2
+2
+Example 13. When a person sells a box of grapes for Tk. 2750, there is a
+loss of Tk. 450. If it is sold for Tk. 3600, what is the profit or loss ?
+Solution :
+Selling price of grapes
+Again,
+Profit is Tk. 400.
+loss
+cost price
+selling price
+cost price
+profit
+Tk.
+Tk.
+Tk.
+Tk.
+Tk.
+2750
+(Adding)
+3200
+3600
+3200
+(Subtracting)
+400
+Example 14. A tea seller bought one box of tea-leaves at the rate of Tk. 80
+per kg. Selling the whole tea-leaves at the rate Tk. 75 per kg, he lost Tk. 500.
+How many kgs of tea-leaves did he buy ?
+Solution : Cost price of per kg of tea-leaves Tk. 80
+Selling price of per kg of tea-leaves Tk. 75
+Selling I kg of tea-leaves there is a loss of Tk. 5
+There is a loss of Tk. 5 for 1 kg
+1
+Tk. 1
+5
+100
+Tk. 500 „
+1
+= 100 kgs
+100 kgs of tea-leaves was bought.
+Example 15. An egg seller buys 5 dozen of eggs at the rate of Tk. 101 per
+dozen and 6 dozen at the rate of Tk. 90 per dozen. What should be the selling
+price if he wants to profit Tk. 3 per dozen?
+T k. 450
+33
+Solution :
+Cost price of I dozen of eggs is Tk. 101
+5
+Tk. = Tk. 505
+Again, Cost price of I dozen of eggs is Tk. 90
+6
+Tk. 6 = Tk. 540
+The cost price of (5+6) dozen or II dozen of eggs is Tk. (505 + 540)
+1045
+The cost price of I dozen of eggs = Tk.
+Tk. 95
+11
+On an average the cost price of 1 dozen of eggs is Tk. 95
+= Tk. 1045
+For profit of Tk. 3 for each dozen of eggs , the selling price is or Tk. (95 + 3) or Tk. 98
+If one dozen is sold at Tk. 98, the egg seller gets Tk. 3 as profit.
+Example 16. A goat is sold at a loss of 10%. If the selling price is Tk. 450
+more, then it is 5% profitable. What is the cost price ?
+Solution : Suppose, the cost price of the goat is Tk. 100.
+With a 0% loss, the selling price is Tk. (100 - 10) = Tk. 90
+With a 5% profit, the selling price Tk. (100 + 5) Tk. 105
+The selling price at 5% profit — the selling price at 10% loss
+= Tk. (105 - 90) or, Tk. 15
+If the selling price is Tk. 15 more, the cost price is Tk. 100
+Tk. 1
+100
+„ Tk.
+15
+30
+„ Tk.
+1.6
+1
+Tk. 3,000
+The cost price of the goat is Tk.
+3000.
+Proportion, Profit and Loss
+Example 17. Nabil bought 2 kgs of Sandesh at the rate of Tk. 250 per kg
+from a sweetshop. If the rate of VAT is Tk. 4 per Tk.100, how much did
+he pay to the shopkeeper ?
+Solution : The price of I kg Sandesh is Tk. 250
+2 kg
+VAT for Tk. 100 is Tk. 4
+Tk. (250 x 2)
+Tk. 500
+4
+Tk. 1
+Tk.
+100
+5
+Tk. 500 ,
+Tk.
+= Tk. 20
+1
+Nabil paid Tk. (500+20)
+= Tk. 520 to shopkeeper.
+Observation : Tax given at a fixed rate with the cost price of a thing is
+called VAT (Value Added Tax).
+Activity :
+I. Going to a saree shop Kona bought a silk saree at Tk. 1,200 and a three
+piece at Tk. 1,800. If the rate of VAT is 4 percent, how many taka will
+she pay to the shopkeeper ?
+2. Ishraq bought one dozen pencil at Tk. 250 from a stationery shop. If the rate
+of VAT is 4 percent, what is the price of each pencil ?
+Example 18. Monthly basic pay of Mr. Nasir is Tk. 27, 650. The tax on
+annual income of Tk. 2,50,000 under the first slab is Tk. 0. If the tax on the
+next slab of income is at the rate of Tk. IO per Tk. 100, how much taka
+does Mr. Nasir pay as income tax?
+Solution : Monthly basic pay per month is Tk. 27,650
+for 12 months Tk. (27,650 x 12)
+= Tk.
+The annual income tax payable for Tk. (3,31,800 —2,50,000), or Tk. 81 ,800
+The tax for Tk. 100 is Tk. 10
+Tk. 1
+Tk.
+100
+818
+Tk. 81,800
+1
+Mr. Nasir pays Tk. 8,180 as tax.
+Tk. 8180
+Example 19. If I US Dollar = Tk. 81 •50 how much Bangladeshi currency
+does it need to be equal to 7,000 US Dollar?
+Solution: 1 US Dollar= Tk. 81-50
+7000 ,
+Tk. 81-50 x 7000
+Tk.
+The required amount of Bangladeshi currency is Tk. 5, 70,500.
+Exercise
+1. If a shopkeeper bought 5 metres of cloth at the rate of Tk. 200 per metre and
+sold it at the rate of Tk. 225 per metre, how much did he gain as profit ?
+2. If an orange seller bought 5 dozen oranges at the rate of Tk. 60 per four and
+sold them at the rate of Tk. 50 per four, how much did he lose ?
+3. Rabi bought 50 kg rice at the rate of Tk. 40 per kg and sold it at the rate of
+Tk. 44 per kg. What is the amount of profit or loss ?
+4. The buying rate of Milk vita milk is Tk 52 per litre and the selling rate is
+Tk. 55 per litre, what is the percentage of profit ?
+5. Some chocolates were bought at Tk. 8 per piece, and sold them at Tk.
+8-50 per piece and then the profit was Tk. 25. How many chocolates were
+bought ?
+6.
+7.
+8.
+9.
+Proportion, Profit and Loss
+A Shopkeeper bought cloth at the rate of is Tk. 125 per metre. and sold it
+at the rate of Tk. 150 per metre. Then he gained Tk. 2000 as profit. How
+many metres of Cloth did the shopkeeper buy?
+An item is bought at Tk. 190 and is sold at Tk. 175. What is the percentage
+of profit or loss ?
+The cost price of 25 metres of cloth is equal to the selling price of 20
+metres of cloth. What is the percentage of profit or loss ?
+The buying price of 8 Lemon is Tk. 5, If 6 Lemon is sold at Tk. 5, what is
+the percentage of profit or loss ?
+10. If the selling price of a car is portion of cost price, what is the percentage
+5
+of profit or loss ?
+I l. Ifan object is sold for Tk. 400, the loss is equal to the amount of profit that
+would be made if were sold for Tk. 480. What is the cost price of that
+object?
+12. If the selling price of a watch is Tk. 625, the loss is 10%. What would
+be the price of the watch if a profit of 10% is to be gained by selling it ?
+13. Maisha bought 15 metres of red ribbon at the rate of Tk. 20 per metre. The
+rate of VAT is Tk. 4 percent, and she gave Tk. 500 to the shopkeeper. How
+much taka will the shopkeeper return to her?
+14. Mr. Roy is a government officer. He will go to India to visit religious
+places. If I Bangladeshi Tk. is equal to 0.85 Indian Rupee, how much
+Bangladeshi taka would he need for Indian 42,500 Rupees ?
+15. Nilim is a service holder. His monthly basic pay is Tk. 22,250. The
+income tax of two lac fifty thousand taka of first slab of annual income is
+Tk. 0. The rate of income tax on the next annual income slab is Tk. IO.
+How many taka does he has to pay as tax?
+24 Speed related problems
+The speed ofa boat in still water and in a streamy river will not be the same. In
+the case of a boat running downstream (with the current), the speed of the
+stream sohuld be added to the actual speed of the boat. In the case of a boat
+running against upstream (against the current), the speed of stream should be
+subtracted from the actual speed of the boat. The speed with which the boat
+travels along with the current or against the current is determined as the effective
+speed of boat.
+So, effective speed of a boat along with the current (downstream) Actual
+speed of the boat + Speed of the stream.
+Effective speed of a boat against the current (upstream) = Actual speed of the
+boat — Speed of the stream.
+Example 20. A boat can travel 6 km per hour in still water. Against the
+current, the boat needs thrice that time to travel 6 km. How long does the boat
+need to travel 50 km. along with the current ?
+Solution : The boat can travel 6 km in I hour in still water.
+Actual speed ofboad is 6 km per hour.
+Against the current, the boat can travel 6 km. in (l x3) hours or 3 hours
+According to the question, in 3 hours the boat travels 6 km.
+1
+6
+or 2 km
+3
+Effective speed of the boat against current is 2 km per hour.
+We know,
+Effective speed of the boat against the current (opposite direction)= Actual speed
+of boat — speed of stream
+Speed of stream = Actual speed of boat —Effective speed of boat.
+(6 — 2) km or 4 km per hour
+Effective speed of the boat along with the current (same direction)
+speed of boat +Speed of stream.
+(6 + 4) IO km per hour
+Along with the current, the boat travels IO km in 1 hour
+Actual
+5 Okm
+The time for travelling 50 km is 5 hours.
+1
+10
+5
+20
+or 5 hours
+Proportion, Profit and Loss
+Example 21. There are there pipes in a cistern. The empty cistern can be filled
+with water by the first and the second pipe in 30 minutes and 20 minutes
+respectivily. The filled cistern can be completely emptied by the third pipe in
+60 minutes.
+(a ) What part of the cistern can be vacated by the third pipe in 1 minute?
+(b) In how many minutes will the cistern be filled if all three pipes are opened?
+(c) When will the first pipe need to be closed so that the cistern is completely
+filled by the first and the second pipe in 18 minutes?
+Solution : (a) The third pipe in 60 minutes can vacate I cistern
+1
+1
+60
+1
+cistern
+Ans : —
+60
+(b) The first pipe in 30 minutes can fill I part
+1
+1
+30
+By the 2nd pipe in 20 minutes, I part is filled
+1
+1
+20
+And, by the 3rd pipe in 60 minutes, I part is vacated
+1
+1
+60
+1
+By opening all there pipes in I minute the part filled ( —+— —
+30 20
+2+3-1
+part
+60
+4
+1
+part
+part
+15
+part is filled in 1 minute
+1
+) part
+60
+Therefore ,
+1
+Ans :
+15
+1
+= (lx
+15
+1
+15 minutes
+minutes
+(c) By the 2nd
+pipe in 20 minutes,
+1
+18
+9
+1 part
+is filled
+1
+20
+20
+9
+part
+10
+10-9
+Therefore, the remaining I
+1
+By 1st pipe in I minute,
+1
+To fill —
+part time needed = I minute
+30
+part
+part
+10
+part is filled.
+1
+3 minutes
+1
+¯ 10 part
+1
+1
+10
+Therefore, if the first pipe is closed after 3 minutes, the cistern will be filled with
+water by the first and second pipes in 18 minutes.
+Example 22. The speed of a 60 m. long train is 48 km per hour. How long will
+the train take to cross a nearby pillar of the rail line ?
+Solution : To cross the pillar, the train has to pass the distance equal to its length.
+48 km = 48 x 1000 m = 48000 m.
+The train crosses 48000 metre in 1 hour
+1
+60
+1
+hour or
+seconds
+48000
+48000
+seconds
+seconds —
+2
+4— seconds
+2
+The train will cross the pillar in 4— seconds.
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+IO.
+Proportion, Profit and Loss
+Exercise
+Which is the twice divided ratio of 4:9?
+If A: B and B.
+What is the value of second quantity is successive ratio of 4:3 and 5:6?
+(a)
+(c)
+(a)
+(c)
+(d)
+16:81
+• 10 : 7, what is the value of C : B : A?
+(a) 20
+(b) 18
+(c) 16
+What is the continued ratio of 5 : 3 and 2 : 5?
+(a)
+(b)
+(c)
+Which one is the fourth proporational of 3, 5, 15?
+(a) 20
+(b) 25
+(c)
+30
+(d) 15
+(d)
+(d)
+35
+A banana seller bought bananas at the rate of Tk. 25 per four bananas and
+sold at the rate of Tk. 27. 1--1e gained Tk. 50 as profit. How many
+bunches of four bananas did he buy ?
+(a) 25 bunch of four bananas
+(c) 50 bunch of four bananas
+(b) 20 bunch of four bananas
+(d) 27 bunch of four bananas
+5 workers can reap crops of the land of 8 bighas in 6 days. How many
+days Will 25 Workers need to reap the land of 20 bighas?
+Swapon can do a work in 24 days. Ratan can do that work in 16 days.
+How many days will it take for Swapon and Ratan to complete that work together ?
+Habiba and Halima together can do a work in 20 days. They were
+working together, but after 8 days Habia went away. Halima finished
+the rest of the work in 21 days. How many days would Halima need to
+complete the entire work ?
+30 workers can build a house in 20 days. 10 days after beginning the work,
+it was stopped for 6 days due to bad weather. How many extra workers
+will be needed to finish the work on time ?
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+A and B together can do awork in 16 days, B and C together can do it
+in 12 days and A and C togther can do in 20 days. In how many days can
+A, B and C together do that of work?
+A cistern has two pipes. The first and second pipes can fill the empty
+cistern in 12 hours and 18 hours respectively. If both pipes are opened
+together, how much time will the empty cistern need in order to be filled?
+A boat can cross 36 km in 4 hours along with current. If the speed of
+current is 3 km/hour, what is the speed of boat in still water?
+A ship can travel 77 km of waterway in II hours against the current. If
+the speed of the ship is 9 km/hour in still water, what is the speed of the
+current per hour?
+A boat can travel with the help of an oar 3 km in 15 minutes along with
+current and against the current it travels I km in 15 minutes. Determine
+the speed of the boat in still water and the speed of the current.
+Lily can do a work in IO hours alone. Mily can do that work in 8 hours.
+How many hours will Lily and Mily take to complete the work together?
+Two pipes separately can fill an empty cistern with water in 20 minutes
+and 30 minutes respectively. The cistern is completely empty and both
+the pipes are opened together to fill the cistern. When will the first pipe
+need to be closed so that the cistern would be completely filled in 18
+minutes?
+The speed of a 100 metre long train is 48 km/hour. That train can
+cross a bridge in 30 seconds. What is the length of the bridge?
+A 120 metre long train will cross 330 metre long bridge. If the speed
+of the train is 30 km per hour, how much time will the train need to cross
+the bridge ?
+A piece of ornament is made by mixing bronze, zinc and silver. In that
+piece of ornament, the ratio of bronze and zinc is 1:2 and the ratio of zinc
+and silver is 3:5. The weight of the ornament is 190 grams.
+(a ) Determine the ratio of bronze, zinc and silver.
+(b ) Determine the weights of bronze, zinc and silver in the ornament
+separately.
+(c) What weight of zinc can be mixed in the ornament so that the ratio of
+bronze and zinc will be 1:3?
+Proportion, Profit and Loss
+Sample Questions
+Multiple Choice Questions:
+I.
+2.
+A shopkeeper bought a match box at Tk. 1.50 and sold at Tk. 2.00. What is the
+percentage of profit?
+(d) 3310/0
+If two ratios are 2:3 and 8:12, then
+(i) The antecedent (first term) of the second ratio is 8
+(ii) The continued proportion of the two ratios is 16:24:36
+(iii) The four terms of the two ratios form a proportion
+Which of the following is correct?
+(a) i & ii
+(b) i & iii
+(c) ii & iii
+(d) i, ii & iii
+Answer the question no. 3 & 4 based on following informatton:
+30 metre cloth are distributed amon Maisa, Maria and Tania in the ratio 5
+3. How many metre of cloth did Maisa get?
+(a) 15
+4. How Many metre of cloth did Maria get more than Tania?
+Creative Question:
+5. A businessman sells a calculator for 1600 taka with a 25% profit and sells a
+watch for 800 Taka at a loss. If the watch had been sold for 1200 taka, he
+would have made a profit three times the amount of the loss.
+(a) Write the numbers 5 cm, 7 cm, 14 cm, and IO cm in proportion.
+(b) Determine how much profit the businessman made from selling the
+calculator.
+(c) Determine the percentage loss the businessman incurred by selling the
+watch for 800 taka.
+Short Answer Questions:
+6.
+(a) A total of 60 Taka was distributed between Omi and Sumi. If Omi received
+12 Taka more than Sumi, find the ratio of the amounts they received.
+(b) If the ages of three out of four people in continuous proportion are 11
+years, 16 years, and 22 years, find the age of the fourth person.
+(c) If an item is bought for 120 taka and sold for a profit of 20 taka, find the
+ratio of the cost price to the selling price.
+(d) A tank has two pipes: the first pipe fills 1/4 of the tank in 5 minutes, and
+the second pipe fills half of the tank in 15 minutes. Determine which pipe can
+fill the tank in less time.

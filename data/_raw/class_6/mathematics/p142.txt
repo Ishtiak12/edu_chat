@@ -1,0 +1,38 @@
+Mathematics
+the opposite sides and angles of a
+parallelogram are equal. We can construct a
+parallelogram by two identical set-squares,
+as shown in the figure.
+Now draw the diagonals of the
+parallelogram. They intersect at O.
+Measure the lengths of AO and OC and
+observe that they are equal. Similarly, the
+line segments BO and OD are also equal.
+Therefore, the diagonals of a parallelogram
+bisect each other.
+Rhombus
+A rhombus is a parallelogram with equal
+sides. So, the opposite sides of a rhombus
+are parallel and all the four sides are
+equal.
+2
+137
+6 7 8 9 10 II 12 13
+4
+11
+01
+6
+O
+D
+c
+In the figure, ABCD is a rhombus. Every rhombus is a parallelogram.
+All the sides of a rhombus are equal and the
+opposite angles are equal as well. The
+diagonals AC and BD bisect each other
+at O. Measure the angles ZAOB,
+ZBOC, ZCOD, ZDOAwith a protractor
+and see that each of them is a right angle.
+We can easily construct a rhombus by
+four identical set-squares as shown in
+the figure.
+Forma-18, Mathematics, Class-6

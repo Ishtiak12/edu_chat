@@ -1,0 +1,43 @@
+Mathematics
+Altitudes of a triangle
+In the adjointed figure, ABC is a triangle. The
+height is the distance from vertex A to the base
+BC. The height is given by the line segment that
+starts from A, goes straight down to BC, and is
+perpendicular to BC. This line segment AM is an
+altitude of the triangle. Thus an altitude can be
+determined through each vertex of the triangle, this
+way.
+Exterior and interior angles of a triangle
+interior opposite angles A
+If any side of a triangle is extended, the angle
+formed is an exterior angle. The two angles other
+than the adjacent interior angle are known as the
+interior opposite angles.
+interior adjacent angle
+143
+c
+cxtcrior angle
+D
+In the adjoint figure, the side BC of AABC is produced to D. Observe the
+angle Z ACD formed at the point C. This angle lies in the exterior of Z ABC. We
+call it an exterior angle of the Z ABC formed at vertex C. Clearly Z ACB is an
+adjacent angle to ZACD. The remaining two angles of the triangle namely Z ABC
+and ZBAC are called the two interior opposite angles or the two remote interior
+angles of ZACD.
+Activity :
+I. How many medians does a triangle have? How many altitudes?
+2. Do a median and an altitude lie entirely in the interior of the triangle?
+3. Draw a triangle whose altitude and median are on the same line segment.
+Sum of three angles of a triangle
+There is a remarkable property connecting the three angles of a triangle. We are
+going to see this through the three following activities.
+Activity :
+l. Draw a triangle. Cut on the three angles. Rearrange them as shown in Fig
+(ii). The three angles now constitute one angle. This angle is a straight angle and
+measures 1800. Thus, the sum of the measures of the three angles ofa triangle
+is 1800.
+3
+2
+3
+(ii)

@@ -1,0 +1,43 @@
+104
+Science
+For I minute, the distance traversed by Robin= 1600/20= 80 meter
+For I minute, the distance traversed by Robin= 2000/40= 50 meter
+Hence, Robin went to school with more speed. Because, he traversed
+more distance in one minute. Hence, the speed of an object in motion is
+the distance travelled by it in unit time. It may be mentioned in this way,
+Speed = Distance/ required time to cross the distance.
+Distance is measured in meter in short and it is m. Time is measured in second in short
+and it is s.
+Example : A car travelled a distance of 60 meters in 3 seconds. What is its speed?
+distance
+Speed
+time
+Solve the problem-2
+60m
+= 20 —
+s
+20 ms-
+Nahian traversed 5000 meters in 25 minutes in a four-round race at the annual
+athletic competition of his college. What is his speed?
+Velocity
+Speed in a particular direction is called velocity.
+Suppose Lubaba travels 15 meters in 10 seconds towards north. What will be her
+velocity?
+displacement distance in a particular direction
+velocity
+time
+time
+15 meter (towards - north)
+10 second
+1.5 — (towards north) = 1.5 ms-l (towards north)
+s
+Direction of velocity should be mentioned with the magnitude of velocity.
+Because velocity has both magnitude and direction. But the speed has only magnitude.
+The example of speed in the round-race of athletic competition where the
+distance travelled per second is the speed. It has no particular direction but has
+only magnitude. The distance travelled per second in a particular direction in the
+100 meter sprint is the example of velocity.
+Remember
+• The displacement of an object from a fixed point is equal to the distance
+in a particular direction from that fixed point.
+• The rate of change of an objects displacement with time is called velocity.

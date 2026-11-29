@@ -1,0 +1,64 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 7: The Earth and Gravitation
+Lesson 2: Gravity and the Acceleration due to Gravity  (book: Lesson 2-3)
+Source PDF pages: 76-78
+------------------------------------------------------------
+
+Gravity: We know that every material or particle in the universe attracts each
+other. When this mutual attraction involves any two objects in the universe, we
+call it gravitation. If one of the objects is the earth and the attraction on the object
+is due to the earth, we call it gravity. When a cricket ball is thrown upward, it
+falls back to the earth, because the earth attracts it.
+Just as the earth attracts the cricket ball towards it with a downward force, the
+cricket ball attracts the earth with the same upward force. But since the earth is
+very heavy compared to the cricket ball, it moves very little towards the cricket
+ball. On the other hand, the cricket ball, having little mass compared to the earth,
+accelerates toward the earth. The accelerating force due to the earth on any object
+near to it is called gravity. Thus the attractive force between sun and the moon is
+called gravitation. But the attractive force that acts between you and the earth or
+between your science book and the earth will be called gravity.
+Acceleration due to gravity: We know that when a force is applied on an object
+its velocity increases. The rate at which velocity increases with time is called
+acceleration. Gravity also causes acceleration. This is called acceleration due to
+gravity. The acceleration due to gravity is indicated by 'g'. Since 'g' is a form of
+acceleration, its unit is that of acceleration, that is meter/second2.
+Let us assume that M = the mass of the earth, m = the mass of an object near
+the earth, d the distance between the object and the centre of the earth
+Mm
+From the formula of gravitation, the gravitation force, F = G
+Again we get from the relation between force and acceleration, the force of
+gravity mass x acceleration due to gravity. That is F mg.
+From the above relation we get,
+GMm
+mg —
+or, g =
+In this equation 'm' is absent on the right side. This means that the acceleration due
+to gravity does not depend on the mass of the body subjected to gravity. Since G
+and the mass of earth'M'is constant, so the value of 'g' depends on the distance of
+matter 'd'from the centre of earth. Thus the value of 'g' is independent of the mass
+of the object but is not independent of its position. It means that if the distance of
+different places 'd 'is different from the center of the earth, the value of 'g' will also
+be different at different places.
+Variation of the acceleration due to gravity: The distance of the surface from
+the center of the earth, that means if the earth is considered round, its radius will
+be = R, then g = —
+Since the earth is not a perfect sphere, R is not really constant. So the value of
+'g' is not equal everywhere at the surface of the earth. As we move from the pole
+to the equator, the value of R increases and the value of 'g' decreases. At the
+equator the value of 'g' is minimum. It is 9.78 meter/sec2. The value of 'g' in the
+polar region is 9.832 meter/sec2 at the surface of the earth. For the convenience
+of calculation the value of 'g' is taken as 9.8 meter/sec2. At the surface of the
+earth, the value of 'g' is 9.8 meter/sec2. This means that for a freely falling body
+near the earth's surface, its velocity increases by 9.8 meters per second every
+second.
+If a body is allowed to fall from a height, it reaches the earth's surface due to
+gravity. If we drop a stone and a piece of paper from the same height, will they
+reach the ground at the same time? Since the acceleration due to gravity does not
+depend on mass, the same acceleration acts on both the stone and the paper. As
+a result both of them should be expected to reach the surface of the earth at the
+same time. But in reality the stone will reach the surface of the earth before the
+paper. This is because of the air resistance. Air obstruction is relatively high on
+a piece of paper. So, it falls slowly downwards. The stone and the paper would
+have reached the ground at the same time if there were no wind obstruction.
+The Earth and Gravitation

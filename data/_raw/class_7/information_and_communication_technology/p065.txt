@@ -1,0 +1,39 @@
+60
+Information and Communication Technology
+Besides, formatting has so many works such as determining line space, making
+table, bullet symbols and numbers, and changing colour of fonts etc. You will
+master all the techniques by working in word processing software.
+Printing:
+Now we can write document in Bangla by using Bangla word
+processor. Let's learn how to print the document.
+To print a document, we need—
+•a printer connected rightly to the computer;
+•software to install the printer;
+.papers of perfect size .
+After making everything ready and taking the permission of your teacher click
+the button of the mouse on the icon
+of the printer. You can get the job
+done by pressing Ctrl + p together. Then press enter key, and the printing work
+will be started instantly.
+Document Management:
+It's very easy to make a Bangla document in
+word processor. What is next? The next step is to save the document so that
+you can find it easily again when necessary. It is called document
+management.
+Usually every document is saved in My Document folder, but your document
+will stay with a lot of documents. So you should follow the steps given below
+to find out the document easily:
+a. Open another folder in My Document folder;
+b. Initially the name of the folder will be New Folder. You may give it a new
+name as per your choice (after your name or according to dates);
+c. To save your document, press Ctrl and s together (Ctrl+s) , or click the left
+button of the mouse on the 'save' icon on the toolbar. A dialogue box will
+appear, write the name in the file name box and save it;
+d. Name the file according to the nature of the document so that you can find
+it quickly when required;
+Group Activity
+Make a statement about the necessity of the document management and
+represent in the classroom.
+Keyboard layout, Document formatting, Cut, Copy, Paste,
+New Learning:
+Keyboard shortcut, Printing

@@ -1,0 +1,30 @@
+Mathematics
+(iii) The sum of x and y is x + y
+and the subtraction of y from x is x — y
+Required division
+(iv) Let a number be x, 5 times of x is 5x
+and another number is y, 4 times of y is 4 y
+Required difference = 5x — 4y
+Activity :
+l. What is meant by the following algebraic expressions?
+(ii) 5 — 4x
+(iii) 8x + 9
+2. Write down the following by using the symbols +, —, x, :
+(i) Subtract five times of y from two times of x .
+(ii) Add eight times of y with x .
+(iii) Subtract three times of y from two times of x .
+(iv) Subtract 4 from the product of x and 9.
+91
+(v) Add three times of a number with two times of another number.
+Algebraic Expressions and Terms
+5x, 2x+ 3y, 5x+3y —z, 3b x c —y, 5x+2y+9x—y, etc. are
+all algebraic expressions. The meaningful combination or arrangement
+of the numbers and the operational signs are called the algebraic
+expressions.
+Each part of the algebraic expressions linked with the addition (+)
+and the subtraction (—) sign is known as a term of the expression. For
+example,4x + 3 y is an expression. 4xand 3y are two terms in
+this expression. These are linked with addition sign. Again, 5x,
+3Y+C, 4b><2y are three terms in the expression 5x + 3Y+C + 4b x
+2 y . 4x is a one term, 2x +3 y is a binomial, a —2b + 4c is a
+trinomial expression.

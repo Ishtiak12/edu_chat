@@ -1,0 +1,29 @@
+Mathematics
+6.5 Triangles
+133
+A triangle is a figure enclosed by three line segments. The line
+segments are known as sides of the triangle. The point common to any
+pair of sides is a vertex. Any two sides of a triangle form an angle at
+the vertex where they meet. A triangle has three sides and three
+angles. The sum of the the lengths of the three sides of the triangle is
+the perimeter. By a triangle we also denote the region enclosed by the
+sides.
+In the figure ABC is a triangle. A, B, C
+are three vertices. AB, BC, CA are three
+sides and ZBAC, ZABC, ZBCA are
+three angles of the triangle. The sum of
+the measurements of AB, BC and CA is
+the perimeter of the triangle.
+In respect of sides, the triangles are of three types : equilateral,
+isosceles, scalene.
+Equilateral Triangle
+An equilateral triangle is a triangle of
+equal sides. The triangle ABC is an
+equilateral triangle, because, side AB
+side BC = side CA.
+Isosceles Triangle
+Only two sides of an isosceles triangle
+are equal. The triangle ABC is an isosceles
+triangle, because side AB = side
+CA side BC.
+c

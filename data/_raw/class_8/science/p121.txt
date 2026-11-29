@@ -1,0 +1,41 @@
+116
+Science
+line CD through the points marked by the pins R and S. Draw the refracted ray BC, the
+normals MM/ and NN/ as in the figure. Using a protractor draw the incident angle ABN, the
+refracting angle CBN/ , and the emergent angle DCM'
+What observations can you make from the above
+experiment? Here light is entering from rarer
+medium air to the denser medium of glass. From
+the measurement of angles, it is observed that the
+angle of incidence 'i' is greater than the angle of
+refraction 'r' and is equal to the emerging angle 'e'.
+Then you can decide.
+Fig. 11.3: Refraction of light from
+dense medium to rarer medium.
+When a ray of light enters from a rarer medium to a denser medium then it
+bends towards the normal. In this case, the angle of incidence is greater than
+the angle of refraction.
+o When light rays are reflected from one medium (like air) into another
+medium (like glass) and finally emerge out of the original medium, the angle
+of incidence is equal to the angle of emergence.
+The incident ray, the refracted ray and the normal drawn at the incident point
+on the surface separating the two media, all lie in the same plane.
+In addition to this, it is observed from the above experiment that light rays when
+passing from a denser medium to a rarer medium, bend away from the normal.
+In this case, the angle of incidence is smaller than the angle of refraction.
+o When the ray of light is incident along the normal, then the angle of
+incidence, the angle of refraction and the angle of emergence are all zero. In
+this case there is no change in direction of the incident ray.
+Lesson 4-5: Practical Application of Refraction
+You will find the application of refraction in the following cases
+l) When a straight rod is submerged obliquely in water and
+viewed at from above, how the part of the rod that is under
+water will appear? If you observe carefully, you will see
+that the rod appears smaller, thicker and raised upwards. In
+fact it appears so because of refraction. As you see in the
+figure, light is refracted from the denser medium of water
+into the rarer medium of air and enters your eyes. Every
+part of the emerged rod is raised upwards. As a result, the
+rod appears to be lifted upwards, reduced in lengths and
+increased in diameter.
+Fig. 1 1.4: Refraction of light

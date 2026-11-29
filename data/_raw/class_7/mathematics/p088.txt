@@ -1,0 +1,39 @@
+Mathematics
+p
+83
+2
+1
+—2xpx—+
+1
+= 64
+1
+= 64 + 2
+2
+1
+= 64
+= 66 (proved)
+Activity : l. If a + b = 4 and ab = 2 , find the value of (a — b)
+2
+1
+1
+= 5 , show that, a +
+a
+a
+Example 11. Determine the square of a + b + c .
+- 27.
+Solution : Let, a + b = p
+2
+= p +2 pc+c
+= (a + + 2 x (a + b) x c + c 2 [substituting
+2 the value of p]
+= + + + + 21)c + c
+= a -k -k C + + 2bC -k 2 ca
+Alternative Solution :
+2
+2
++ + + 2ac + 21)c c
++ + c2 + 2aI) + 21)c +
+Activity: l. Determine the square of a + b + c , where (b + c)
+2. Determine the square of a + b + c , where (a + c)
+Example 12. Determine the square of (x + y — z).
+Solution : Let, x + y = m

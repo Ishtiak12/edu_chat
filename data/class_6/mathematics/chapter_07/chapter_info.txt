@@ -1,0 +1,12 @@
+Class: 6
+Book: Mathematics (NCTB 2026, English version)
+Chapter 7: Practical Geometry
+Lessons: 3
+------------------------------------------------------------
+
+We see many objects of different shapes and sizes around us. Some of
+them are square, some are rectangular and some are circular. In this
+chapter we shall learn to draw these shapes.
+The students, at the end of the chapter, will be able to—
+measure a line segment.
+draw figures of different measurement.

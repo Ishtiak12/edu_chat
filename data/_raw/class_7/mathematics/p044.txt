@@ -1,0 +1,55 @@
+Mathematics
+(c) By the 2nd
+39
+pipe in 20 minutes,
+1
+18
+9
+1 part
+is filled
+1
+20
+20
+9
+part
+10
+10-9
+Therefore, the remaining I
+1
+By 1st pipe in I minute,
+1
+To fill —
+part time needed = I minute
+30
+part
+part
+10
+part is filled.
+1
+3 minutes
+1
+¯ 10 part
+1
+1
+10
+Therefore, if the first pipe is closed after 3 minutes, the cistern will be filled with
+water by the first and second pipes in 18 minutes.
+Example 22. The speed of a 60 m. long train is 48 km per hour. How long will
+the train take to cross a nearby pillar of the rail line ?
+Solution : To cross the pillar, the train has to pass the distance equal to its length.
+48 km = 48 x 1000 m = 48000 m.
+The train crosses 48000 metre in 1 hour
+1
+60
+1
+hour or
+seconds
+48000
+48000
+seconds
+seconds —
+2
+4— seconds
+2
+The train will cross the pillar in 4— seconds.
+2

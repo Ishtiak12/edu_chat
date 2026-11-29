@@ -1,0 +1,21 @@
+Class: 7
+Book: Science (NCTB 2026, English version)
+Chapter 10: Phenomena of Electricity and Magnet
+Lesson 4: Producing Current Electricity from Static  (book: Lesson 5)
+Source PDF pages: 119-119
+------------------------------------------------------------
+
+Electricity
+From the previous experiments, we have seen that plastic combs attract small
+pieces of paper after being rubbed through woolen cloth. It will not attract the
+small pieces of paper if it is touched by hand. What can be understood from this?
+It has been understood that there is no static electricity in the comb. Where has
+that static electricity gone? This electricity has gone to the ground through hand
+from the comb. The electricity, which flows through a body from one place to
+another or one matter to another, is called current electricity.
+Here it is important to remember that a specific and little amount of charge is
+produced because of rubbing. This charge moves to the ground just after being
+touched with hand or metals. The flow of electricity stops when the charge is
+finished. Thus the flow of electricity is created for a while. To continue this flow
+the continuous supply of electricity from any source should be ensured. We will
+have more idea of it later on.

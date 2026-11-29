@@ -1,0 +1,39 @@
+Class: 6
+Book: Science (NCTB 2026, English version)
+Chapter 9: Phenomenon of Light
+Lesson 1: Reflection and Absorption of Light  (book: Lesson 4-5)
+Source PDF pages: 93-94
+------------------------------------------------------------
+
+When light falls on an object, gets obstructed and returns back, it is called
+reflection of light. When light falls on an object and does not come back, then it
+is called absorption of light.
+Observe these two pictures below; the first picture is of smooth a surface (mirror
+or steel plate) and the second one is of rough surface (steel plate used for a
+long time or a page of paper). What are the two pictures about?
+In the first picture, the regular reflection from the mirror is seen. Here the light
+falls on the surface at an angle and returns back exactly to the same angle. This
+fall of light on a surface is called incidence and obstruction of light by the
+surface and its returning back is called the reflection. The incident rays are
+parallel to each other as well as the reflected rays are parallel to each other. In the
+second picture, incident rays are parallel to each other but the reflected rays are
+not parallel to each other. This type of reflection is called irregular or scattered
+or diffused reflection.
+Fig. 9.4 Reflection of light
+Task: The differences in reflection of light on different objects or surfaces.
+Required instrument: A reflector or mirror, a piece of wood, one page of
+paper, one steel plate, one plastic plate and one torch light
+Procedure: At first hold a mirror vertically opposite to a white wall.
+Now throw light on the mirror from the torch light. The reflected light from the
+mirror will fall on the wall. Observe whether the light falls on the wall is bright
+or faded. Now throw the light on the page of paper, piece of wood, steel plate,
+plastic plate from the torch light in the similar way and see the reflection of
+light on the wall each time. What can you see? Which or the reflected rays is
+brighter? You will see that the reflection of light from the mirror and steel plate
+is maximum and brighter. The reflection of light from the pieces of wood,
+paper and plastic plate is the least and the reflected light is less bright or faded.
+Phenomenon of Light
+Therefore, the surfaces which are smoother or shinier reflect more light.
+On the contrary, the surfaces which are rougher or less glittering reflect less light.
+The reflection of light on rough or less glittering surfaces leads to some other
+observations which you will learn in higher classes.

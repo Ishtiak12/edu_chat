@@ -1,0 +1,117 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 6: The Structure of Atoms
+Lesson 5: The Electron Distribution and Properties of Elements  (book: Lesson 12-13)
+Source PDF pages: 70-73
+------------------------------------------------------------
+
+The properties of elements are mainly determined by the distribution of
+electrons in their orbits. Generally, atoms become active, inactive, or charged
+due to differences in electron distribution.
+If the last orbit has the maximum number of electrons allowed in that energy
+level, then that orbit is completely filled. Atoms like this are inert. For example,
+a helium atom has two electrons. The first orbit can hold two electrons, so the
+helium atom is inert and stable. Every atom tends to reach such a stable state.
+Ifthe number of electrons in the last orbit is such that it can become complete by
+gaining or losing electrons, the atom will tend to do so. This is because, when the
+outermost orbit is complete, the negative charge of the electrons shield the equal
+number of protons in the nucleus. This reduces the energy of the system and the
+atom becomes more stable. This redistribution of outer electrons often happens
+by sharing the electron with the neighbouring atoms. For example consider the
+case of Sodium atom, it has 2 electrons in the first orbit, 8 electrons in the second
+orbit and I electron in the third orbit. Is this a fully stable state? Surely not. Ifthe
+sodium atom loses its single electron in the third orbit, its outermost second orbit
+becomes full, making the atom stable.
+The sodium atom will easily lose one electron from the third orbit if some
+neigh-bouring atom has the tendency to grab an electron to fill its outermost
+orbit. But when the sodium atom lose one electron, it is no longer electrically
+neutral. Normal sodium atom is charge neutral, because it has the same number
+of protons in the nucleus as the number of electrons in the orbits. By losing one
+electron, the sodium atom becomes positively charged. This charged atom is
+called an ion. Ifthe charge is positive, it is called a cation. Thus, a sodium atom
+losing an electron becomes a cation.
+Now let us take another example. A fluorine atom has electron distribution as
+2,7. Is this a fully stable state? Surely not. For stability it needs 8 electrons in the
+outermost orbit. It can either lose 7 electrons from the second orbit or gain one
+extra electron to complete the second orbit. From an energy perspective, it is
+much easier to gain one extra electron to complete the second orbit. Near sodium
+atoms, it can easily take one electron from a sodium atom. After gaining an extra
+electron, the fluorine atom becomes negatively charged. This makes it a
+negatively charged ion, called an anion.
+Thus by receiving or losing electron, atoms become ionized. Of the two atoms,
+the one which lose electron becomes cation. The atom which grabs electron
+becomes anion or negatively charged ion. As a result an attractive force works
+between these oppositely charged ions. If two opositely charged ions come
+closer to each other, they form a bond. In this way atoms of elements form
+molecules of compounds. You will know more about in higher classes.
+Na + F Na F - or NaF
+What we have learned at the end of this chapter-
+Atoms are not indivisible. Atoms are made up of electrons, protons, and
+neutrons.
+At the center of an atom is the nucleus. The nucleus contains positively
+charged protons and neutral (uncharged) neutrons. Most of the mass of an
+atom is in the nucleus.
+Negatively charged electrons revolve in definite orbits or shells around the
+nucleus at the center. The space between the electrons and the nucleus is
+mostly empty. In fact, most of the space in an atom is empty.
+The first orbit can hold a maximum of 2 electrons, the second orbit can hold
+up to 8 electrons, and the third orbit can hold up to 18 electrons. These orbits
+are also called energy levels.
+If the outermost orbit has the maximum number of electrons allowed, then
+the orbit is completely full and the atom is inert.
+Atoms become more stable and can become ions by gaining or losing
+electrons.
+Sample Questions
+Multiple Choice Questions
+l. How many electrons can stay in the second orbit of an atom ?
+c. 18
+d. 32
+The Structure of Atoms
+2. It can be concluded from the experiment of Rutherford that—
+i. atoms are indivisible.
+ii. electnons move in certain orbits
+iii. most of the space in an atom is empty.
+Which of the following is correct?
+67
+a. ii
+c. i & iii
+b. iii
+d. ii & iii
+After reading the sentence below, give answers to questions no. 3 and 4.
+In an atom of an element there are IO proton and 8 neutrons .
+3.
+4.
+What is the mass number of the atom?
+a. 10
+c. 18
+Which element is this ?
+a. Oxygen
+c. Sodium
+b.
+d.
+b.
+d.
+16
+26
+Sulphur
+Neon
+Creative Questions
+l. The atomic number of atom X is I l. On the other hand, atom Y has an
+atomic number of 17 and neutron number of 18.
+a. What is an isotope?
+b. Explain why Na is a cation.
+c. What is the mass number of atom Y?
+d. Show the electronic configuration of atoms X and Y and explain their
+ability to form bond between them.
+2. Answer the questions based on the stem below:
+(Figure l)
+a. What is mass number?
+(Figure 2)
+b. What does it mean if oxygen's atomic number is 8? Explain.
+c. Describe the atomic structure shown in Figure 1.
+d. Make a comparative discussion of the reactivity of the atoms in Figures I
+and 2.
+Short Answer Questions
+l. Why does a Na atom turn into a positively charged ion? Explain.
+2. Why is a helium atom inert? Explain.
+3.1nto which ion does a Cl atom turn? Explain.

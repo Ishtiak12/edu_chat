@@ -1,0 +1,61 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 10: Circle
+Lesson 5: Area of a Circle  (book: Section 10.6)
+Source PDF pages: 170-172
+------------------------------------------------------------
+
+The area of the region in a plane bounded by a circleis known as the circular
+region. Let us do the following activity to find the area of a circular region.
+Activity:
+Math
+I .(a) Draw a circle and colour one half of the circle. Now, fold the circle three times successively
+along the middle and cut along the folds. The circle is divided into eight equal pieces. what do
+you get arranging the pieces as shown in figure ? Is it not roughly a parallelogram?
+(ii)
+(b) Divide the circle into 16 equal parts and arrange the pieces in the same way.
+What do you get?
+12
+7
+8
+11
+10 9
+(c) Divide the circle into 32 equal sectors as done above and arrange these sectors. What
+do you get ? Is it not roughly a rectangle ?
+32
+(d) What is the length and the breadth of this rectangle? What is its area?
+Area of the circle = Area of rectangle = length breadth
+= (Half of circumference) x radius
+1
+x 2nrxr = m" sq. unit
+2
+So, the area of the circle = sq. unit
+Circle
+Activity:
+1. (a) Draw a circle of radius 5 cm on a graph paper. Count the small
+squares within the circle region and estimate its area.
+(b) Find the area of the same circle by using the formula. Then find the
+difference between the calculated and estimated area of the circle.
+Example 3. What is the area of a circular garden of diameter 9.8 m ?
+Solution: The diameter of the circular garden, d = m.
+9-8
+The radius of the circular garden r —
+2
+2
+The area of the circular garden =
+z 3•14 x 4•92 sq. m = 75.39 square metre.
+Example 4. The adjoining figure shows two circles
+with the same centre. The radius of the larger circle is 9
+cm and the radius of the smaller circle is 4 cm. What is
+the area of the shaded region between the two circles ?
+Solution :
+The radius of the larger circle 9 cm
+So, the area of the larger circle = IT R sq. cm
+z 3.14 sq. cm = 254.34 sq. cm
+The radius of the smaller circle r = 4 cm
+. The area of the smaller circle = nr2 sq. cm
+z 3.14 x 42 sq. cm = 50.24 sq. cm (approx.)
+9 cm
+8 cm
+The area of the shaded region = (254.34 — 50.24) sq. cm (approx.)
+= 204.10 sq. cm (approx.)

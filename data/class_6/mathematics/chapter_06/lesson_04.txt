@@ -1,0 +1,58 @@
+Class: 6
+Book: Mathematics (NCTB 2026, English version)
+Chapter 6: Basic Concepts of Geometry
+Lesson 4: Parallel lines  (book: Section 6.4)
+Source PDF pages: 135-137
+------------------------------------------------------------
+
+D
+Two straight lines in a plane are parallel if they do not meet or intersect.
+If the perpendicular distances from any two points on one line to the other
+are equal, the lines are parallel. Two parallel lines will never intersect each other.
+Explaining parallel lines using perpendicular distances
+c IVI Q N 1)
+In the figure above, two straight lines AB and CD are parallel to each other.
+The perpendiculars LM, PQ, RN are drawn from the points L, P, R on the
+line AB to the line CD. The lengths of LM, PQ, RN, if measured with a
+ruler, will be equal. The length of any other perpendicular will also be
+of the same measure. This is a characteristic property of parallel lines.
+By perpendicular distance between two parallel lines we mean the
+perpendicular distance from a point on one of the lines to the other.
+Note that only one straight line can be drawn parallel to a given straight
+line through a point not on the line.
+Parallel lines and transversals
+In the figure, two straight lines AB and CD are dissected by a straight line EF
+at points P and Q. The straight line EF is called a transversal of AB and CD.
+The transversal has made eight angles ZI , Z 2 , Z 3 , Z4 , Z5 , Z6 , Z 7 , Z8
+with the lines AB and CD. Among the angles
+(a) ZI and Z5 ,Z2 andZ6 , Z 3 and Z 7 ,Z4 andZ8 are corresponding
+angles,
+(b) Z 3 and Z6 , Z4 andZ5 are alternate angles,
+(c) Z4 , Z6 are interior angles on the right
+(d) Z 3 , Z 5 are interior angles on the left.
+By measuring the corresponding angles with a protractor, we find that they
+are equal. Further measurement show that the alternate interior angles are
+also equal. These are special properties of parallel lines.
+Activity:
+1. Two straight lines AB and CD are parallel. Find the measure
+of the angles a, b, c, d
+b
+I. Answer the following questions:
+Exercise 6.1
+B
+(a) How many line segments can be drawn by the three points? Write
+down their names.
+(b) How many lines can be drawn by the three points? Write down
+their names.
+(c) How many rays can be drawn by the three points? Write down
+their names.
+(d) State a relation among the line segments AB, BC and AC
+2. In the adjoining figure a = ?
+a
+3. Prove that the bisectors of the vertically opposite angles lie on the same
+straight line.
+4. Prove from the adjoining
+figure that
+= 900 .
+x
+x

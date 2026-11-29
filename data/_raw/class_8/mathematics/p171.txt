@@ -1,0 +1,24 @@
+166
+Activity:
+Math
+I .(a) Draw a circle and colour one half of the circle. Now, fold the circle three times successively
+along the middle and cut along the folds. The circle is divided into eight equal pieces. what do
+you get arranging the pieces as shown in figure ? Is it not roughly a parallelogram?
+(ii)
+(b) Divide the circle into 16 equal parts and arrange the pieces in the same way.
+What do you get?
+12
+7
+8
+11
+10 9
+(c) Divide the circle into 32 equal sectors as done above and arrange these sectors. What
+do you get ? Is it not roughly a rectangle ?
+32
+(d) What is the length and the breadth of this rectangle? What is its area?
+Area of the circle = Area of rectangle = length breadth
+= (Half of circumference) x radius
+1
+x 2nrxr = m" sq. unit
+2
+So, the area of the circle = sq. unit

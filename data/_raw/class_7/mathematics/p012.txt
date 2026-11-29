@@ -1,0 +1,32 @@
+Rational and Irrational Numbers
+Example 3. Find the square root of 3 1684 by division method.
+31684 = 178
+7
+Solution :
+31684 178
+1
+27 216
+189
+348 2784
+2784
+0
+Square root of 31684
+The required square root is 178.
+Activity :
+1. Determine the square root of 1444 and 10404 by division method.
+2. Determine the digits at units place of the square root of the numbers
+529, 3925, 5041 and 4489.
+Some important points on square number and square root
+• If a dot is placed on every alternate digit of a number, starting from the
+unit digit and moving left, the number of dots will be equal to the number
+of digits in its square root.
+For example,
+81 9 (consists of one digit, here number of dot over
+the number is one since 81 = 81)
+100 IO (consists of two digits, here number of dots over
+the number are two since 100 100 )
+47089 217 (consists of three digits, here number of dots over
+the number are three since 47089 = 47 089)
+Activity :
+Determine how many digits are in the square roots of the numbers:
+3136, 1234321, and 52900.

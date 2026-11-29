@@ -1,0 +1,44 @@
+Use of the Internet in Education and Daily Life
+3. In which cluster are the commands of Microsoft Excel arranged?
+61
+a. Quick Toolbar
+c. Ribbon
+b Menu Bar
+d. Status Bar
+4. The invention of spreadsheet in ICT—
+i. has made keeping accounts easy;
+ii. has made new scope for worker-management;
+iii. has made it possible to do many works without learning;
+Which one is correct?
+c. ii & iii
+b. i & iii
+d. i ii & iii
+Read the text below, and answer the question nos. 5 & 6:
+The result of JSC
+10 students of Girabo Primary School have obtained GPA5;
+15 students of Dirai Primary School have obtained GPA5;
+• 5 students of Nolam Primary School have obtained GPA5;
+18 students of Palash Primary School have obtained GPA5;
+5.
+6.
+Which option of Excel is appropriate/convenient to make comparative study of
+results of these schools?
+a. Table
+c. Formula
+By using Microsoft Excel_
+b. Chart
+d. Filter
+i. the total number of students who got GPA5 can be calculated;
+ii. the percentage of students who got GPA5 can be calculated;
+iii. the total number of students can be calculated;
+Which one is correct?
+c. ii & iii
+Short Answer Questions
+b.
+d.
+i & iii
+i, ii & iii
+I. What is a spreadsheet? Mention one use of a spreadsheet.
+2.1--low do spreadsheets assist in ICT?
+3.Describe the process of addition and subtraction in Excel.
+4. Why is using spreadsheets convenient for preparing and Storing exam results?

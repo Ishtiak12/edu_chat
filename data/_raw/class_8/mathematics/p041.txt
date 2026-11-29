@@ -1,0 +1,46 @@
+36
+Math
+Relation between Metric, British and National Units in Measuring Area
+I sq. arm
+I sq. yard or 4 ganda
+1 Katha
+1 Bigha
+1 Acre
+1 decimal
+I sq. mile
+I sq. metre
+I are
+Activity :
+324 sq. inches
+9 sq. feet = 0.836 sq. metres (approx.)
+720 sq. feet -
+80 sq. yard = 66.89 sq. metres (approx.)
+1600 sq. yards
+1337.8 sq. metres (approx.)
+3 Bigha 8 chatak = 4046.86 sq. metres (approx.)
+435.6 sq. feet
+= 1000 sq. kari ( 100 kari = 66 feet )
+1936 Bigha
+4.78 ganda (approx.) = 0.239 chatak (approx.)
+23.9 chatak (approx.)
+1. Measure the length and the breadth of a book and table in inches and
+centimetres by a scale and find their areas in both units. From this find
+the relation between I sq. inch and I sq. centimetre.
+2. Measure the length and the breadth ofa bench, table, door, window etc. in a
+group in inches and centimetres by scale and find their areas.
+Example 4. I inch = 2.54 centimetres and I acre = 4840 sq. yards. How many
+square metres are there in I acre ?
+Solution : I inch 2.54 centimtres
+36 inches or I yard = 2.54 x 36 centimetres
+I yard x I yard
+or, lsq. yard
+4840 sq. yard
+1 acre
+— 91.44 centimetres
+100 metres = 0.9144 metres
+= 0.9144 metres x 0.9144 metres
+- 0.83612736 sq. metres
+= 0.83612736 x 4840 sq. metres
+= 4046.85642240
+4046.86 sq. metres (app.)
+= 4046.86 sq. metres (app.)

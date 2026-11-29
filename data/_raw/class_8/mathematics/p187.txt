@@ -1,0 +1,65 @@
+182
+Math
+Solution : Frequency table for finding median
+Marks
+obtained
+45
+50
+60
+65
+70
+75
+80
+90
+95
+100
+Frequency
+3
+2
+5
+4
+10
+15
+5
+3
+2
+1
+Here, n = 50 which is an even number.
+Cumulative
+frequency
+3
+5
+10
+14
+24
+39
+44
+47
+49
+50
+50
+50
+Median —
+Sum of numerical values of
+thand —+1 th
+2
+2
+2
+Sum of numerical values of 25 and 26th terms
+2
+75+75
+or 75
+2
+Median of marks obtained is 75
+Observe : The numerical value of the terms from 25th to 29th is 75.
+Activity: Form 2 groups by all the students of your class.
+(a) Make a frequency distribution table of time taken to solve a problem by each
+of the students
+(b) From the frequency distribution table, find the median.
+11-7 Mode
+Suppose 11, 9, IO, 12, II, 12, 14, 11, IO, 20, 21, 11, 9 and 18 are the data. If the
+data are arranged in ascending order, it will be
+9, 9, 10, 10, 11, 11, 11, 11, 12, 12, 14, 18, 20, 21.
+It is to be noted that in arranged data, II appears 4 times which is maximum
+times of repetition. Since 11 appears maximum times, 11 is the mode of the data.
+The number which a ears maximum time is the mode of the data.

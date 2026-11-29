@@ -1,0 +1,379 @@
+Class: 6
+Book: Science (NCTB 2026, English version)
+Chapter 8: Mixture
+Lesson 1: Satureated and Unsaturated Solutions  (book: Lesson 5-7)
+Source PDF pages: 79-89
+------------------------------------------------------------
+
+Task: To make saturated and unsaturated solutions.
+Required accessories: One beaker, measuring flask, stirrer, salt and water
+Procedure: Clean the beaker by washing it well. Use the measuring flask to
+take 100 milliliters of water in the beaker. Keep adding small amounts of salt
+to the water and stir continuously. In this way, continue adding salt and stir
+until the added salt does not dissolve anymore despite rigorous stirring until no
+more salt dissolves, even with vigorous stirring.
+In course of adding salt in little chunks, why, at a certain stage, the salt does not
+dissolve despite constant stirring? The cause is, in the process of adding salt at
+regular intervals, the solution has become saturated. This is a state when the solvent
+(water) is unable to dissolve any more solute (salt). So, in a certain temperature, a
+solution is called saturated when it contains the maximum amount of dissolved
+solute that the solvent can hold. On the other hand, in a solution if the amount of
+Mixture
+solute dissolved is less than the maximum amount of solute. the solvent can
+dissolve, that solution will be unsaturated solution.
+In the above events, the solution obtained in all the phases before the last chunk
+of added salt that remained undissolved are examples of unsaturated solution. In
+a saturated solution, a little amount of the solute will not dissolve in spite of
+much stirring. On the other hand, in a unsaturated solution, the added solute will
+continue to dissolve due to stirring till the solution converts into a saturated solution.
+Solubility
+In the above section, you have known what saturated solution is. The amount of
+solute in gm required to make a saturated solution at a particular temperature by
+any solvent of 100 gram is called the solubility of that solute in that solvent. It
+is seen by experiment that, 100 gm water can dissolve a maximum 36 gm of salt
+at 250 Celsius. That means, at this temperature the solubility of salt (solute) is
+36 gram. Again the solubility of sugar at 250 Celsius is 211.4 gm. That is, 100
+gm water can dissolve maximum 211.4 gm sugar at this temperature.
+Liquid-Liquid solution
+The solution in which the solvent is liquid and solute is solid is called a
+liquid-solid solution. If the solvent and solute both are liquid, the solution is
+called a liquid-liquid solution. By taking a glass of water, if we add one spoon
+lemon-juice in and stir well, we will get a liquid-liquid solution. Similarly, with
+vinegar or acetic acid and water we can make a liquid-liquid solution.
+Liquid- Gas solution
+Now, let us see some solutions, where the solvent is a liquid and the solute is a
+gaseous substance. Soft drinks such as CocaCola or 7up is familiar to us. As
+soon as the bottles of such soft drinks are opened, a gaseous substance will be
+released in the form of bubbles and hissing sound. This gaseous substance is
+carbon dioxide which is dissolved in liquefied state in the soft drink. Therefore,
+we can say that the soft drinks are examples of liquid-gas solutions.
+Do you know from where the animals living (say, fish) in water get oxygen
+which is essential for their respiration? They cannot take oxygen directly from
+the air as we do. The creatures living in water take the oxygen hat is dissolved
+in water. Then the water of large river-stream, canal-channel or other water
+bodies is a kind of liquid gas solution. It is true that many substances besides
+oxygen are dissolved in the found in such natural sources. Formalin (which
+is a much objectionable chemicals used illegally for the preservation of fruits
+and fishes) is a solution of water and formaldehyde gas.
+The effect of temperature on the solution
+Task: To observe the effect of temperature
+on solution.
+Required accessories: One beaker, stirrer,
+tripod stand, wire-net, one balance, salt,
+water and spirit lamp.
+Procedure: Use the balance to take 100 gm water
+in a clean beaker. Adding salt to in little amounts
+and continue to stir. Stop adding salt when the
+added salt is no more dissolving. Now, place the Fig. 8.4 : Observing the effect
+beaker on the wire-net kept over the tripod and of temperature on solution
+apply heat at the bottom of the beaker by the spirit
+lamp and continue to stir the solution.
+Do you observe any change in the solution after applying heat? Yes, slowly
+the amount of undissolved salt begins to decrease. In this way, with the
+heating up of the solution for some time, the entire salt will be dissolved.
+Then it can be said that, the solubility of salt in water has been
+increased due to increase of temperature. For this reason the undissolved
+salt got dissolved after the solution was heated. But in case of some
+solutions (For example: cerium-sulphate and calcium hydro-oxide in water),
+solubility of the solute decreases with the increase of temperature.
+Lessons 8-9: Universal Solvent
+You have known Before about the solvent in the solution. What does the
+universal solvent mean? It is such a solvent which is able to dissolve all kind of
+substances. Is it possible to get such type of solvent in reality? Perhaps, it is not.
+How ever, the only solvent that can dissolve many kinds of substances is water
+and it is well known to us. water. That is, water is the only universal solvent
+found so far. Water can dissolve innumerable inorganic substances (except
+calcium carbonate, silica etc). It can dissolve many organic substances too. (for
+example: spirit, acetone, acetic acid) and it can also dissolve gaseous substances.
+Mixture
+Observe the solubility of various organic and inorganic substances within
+your reach in water of by conducting practical experiments.
+Making homogenous mixture and separating the components
+At the beginning of this chapter, we have seen below examples of
+homogeneous mixture. Now we will observe how these mixtures can be made
+and their components can be separated.
+Task: To make homogeneous mixture
+Required instruments: One beaker, measuring flask, spoon, stirrer, 4 watch
+glasses, glucose, water, wire-net, tripod stand and spirit lamp.
+Procedure: First, clean the beaker and take 200 millimeters (a different
+amount may be taken) of water with the help of a measuring flask. Now add
+4-5 spoons of glucose in the beaker and stir gently. Let us see by testing
+whether the mixture prepared with glucose and water is a homogeneous
+mixture. Divide the entire mixture into four portions and keep them in 4 watch
+glasses. Take the weight of each watch glass individually using the balance
+and write down the weight. Now, place the watch glasses individually on the
+wire net over the tripod and apply heat with the help of burning spirit lamp to
+dry up the entire water. Again take weight of each watch glass individually
+when they cool down. Calculate the mass of the glucose in each glass by
+subtracting the second weight from the first weight of each watch glass.
+Can you see the particles of the glucose anymore in the solution? Not at all,
+as the glucose has entirely dissolved in water.
+Now, see whether you have found the same amount of glucose in each watch
+glass. Yes, the obtained glucose in each watch glass is of the same mass.
+Hence, it can be said that the mixture of water and glucose was a homogeneous
+mixture. If it was not so, then in some portion, glucose could be found more
+and in othrr portion it, could be found less.
+Do you know the name of the process by which the water has become quite dry
+after applying heat? It is vaporization. That is, the process in which heat is
+applied to a liquid for converting it into vaporous state is called vaporization. Do
+you think that the glucose can be separated from water by any other process
+except Evaporization? No, this is the only process. It is difficult and
+time-consuming to carry out.
+Making heterogeneous mixture and components
+Task: To make heterogeneous mixture of impure salt and water.
+Required instruments: One beaker or glass, spoon, stirrer, impure salt, water
+and measuring flask
+Procedure: First, clean the beaker and take 200 millimeters (a different
+amount may be) of water with the help of a measuring flask. Now add 1-2
+spoons of impure salt in the water of the beaker and stir gently. Leave the
+mixture for bor a while.
+What can you see? The grains of salt have been dissolved in the water while the
+heavy dust particles have been piled up at the bottom of the beaker. On the other
+hand, the light minute dust particles are floating on the surface of the water. That
+is the dirts or impurities are not uniformly distributed in the water, so it is sure
+that the mixture is a heterogeneous mixture of salt, water and impurities.
+How can it be proved by experiment that the impurities (the dust particles) are
+not distributed uniformly? Dividing the remaining impurities into several equal
+portions and vaporizing the entire water from each portion like as done before
+and then by measuring the mass of the remaining substances, it will be seen that
+the different portion have different amount of substances. Can you tell any
+method to whit or eliminates these undissolved impurities?
+We can separate these particles from the mixture with the help ofa strainer as we
+separate the tea leaves from the liquor by a tea strainer. Now let us see how pure
+salt is obtained by separating the impurities i.e. dust particles from the saline
+water by a filter paper.
+Task: To make pure salt from impure salt
+Required instruments: The heterogeneous
+mixture of impure salt, stirrer, tripod stand,
+wire-net, funnel, filter paper, stand with ring,
+water Procedure: At first take a filter paper and
+fold it into four equal parts. Next set it in the
+funnel keeping three folds at one side and the rest
+fold at the other side as shown in the figure. Soak
+the filter paper slightly with water so that the filter
+paper do not get displaced. Place the funnel in the
+ring attached to the stand as shown in the figure.
+Keep a beaker under the funnel. Now, pour
+Fig. 8.5 Filtration
+the heterogeneous mixture of impure salt (taking from the previous
+experiment) slowly on the filter paper. Wait until all the clean water drains out
+of the funnel. Now dry up the entire water by placing the beaker o
+Mixture
+pure salliie water on the wire net over the tripod stand and applying heat
+at the bottom of the beaker with the help of burning spirit lamp.
+What happened after pouring the mixture in the funnel? The impurity (soil
+particles) free pure saline water slowly and pass through the filter paper and is
+collected in the beaker under the funnel. The impurities (particles) of soil were
+detained by the filter paper. This process of separating the particles of soil from
+the mixture of soil and water by the filter paper is called filtration. Therefore,
+filtration is such a process by which solid substances can be separated from the
+heterogeneous mixture of solid and liquid.
+After becoming the entire water of the beaker quite dry, what do you obtain?
+You obtain layers of white, dazzling and clean salt. Because all the impurities of
+the impure salt taken at the beginning were entirely eliminated by filtration with
+a filter paper. Remember, if there is any water- soluble part present in the dirt,
+that part cannot be separated from the salt using the above method.
+Lessons 10-12: Making Crystals of Salt From Saline Water
+We have seen in the previous lesson, the process of making pure salt by filtration
+and Evaporation. The salt obtained from that process was not crystalline, but the
+layer of salt which was basically non-crystalline. Now we will see the technique
+of making crystals of salt from saline water.
+Task: To make crystals of salt from saline water
+Required instruments: 2 beakers, spoon, stirrer, tripod stand, wire-net,
+funnel, spirit lamp, filter paper, stand with ring, some impure salt and water
+Procedure: Make a mixture by taking 200 ml water and 50 gm impure salt in
+another beaker. Make a salt-water solution e.g. pure saline water by filtration.
+Now take saline water in a beaker, keep it on the wire-net over the tripod stand
+and continue to apply heat with the help of a burning spirit lamp. When the
+saline water in the beaker reduces to half of its volume due to heat, stop
+heating it. After this, cover the beaker and leave it to cool down.
+After the cooling down of the beaker can you see any change? The grains
+of salt begin to accumulate on the bottom or wall of the beaker. These
+grains are the cry tals of the salt. This process of making the crystals
+of the salt is called crystallization. Some time to get crystals from the saline
+water, a few salt grains from outside are to be added in it. At this, grain
+granulated salt begins to accumulate quickly surrounding the added salt.
+Producing pure water from saline water :
+To produce pure water from the saline water or any mixture the easiest way
+is the distillation process. This process
+requires a distillation apparatus A
+distillation apparatus is shown in figure
+8.6:
+There is a receiving flask (l) in the
+left side of the apparatus to keep the saline
+water required for the experiment. A
+condenser (2) is connected with it in
+which a narrow glass tube (3) is
+placed inside. To flow cold water on
+all sides of the tube there are an inlet
+8
+9
+10 |
+1
+f
+7
+5
+2
+6
+Fig . 8.6 : Distillation apparatus
+tube (4) and a outlet tube (5). Again,
+on the right side, there is another spherical flask (round bottomed) (6) to
+collect the pure water. Moreover to apply heat on the water there is an
+electric heater (7). There is an glass made adapter (9) on the left side flask
+to set a thermometer (8) over it in order to measure the temperature and
+to connect with the condenser. Also to hold both the flask and condenser
+in correct position, there are stands (IO) and clamps (l l). Now let us see
+how the distillation apparatus functions.
+Task: To produce pure water from saline water
+Required instruments: I distillation apparatus, 500 milliliters of saline water
+Procedure: Place the distillation apparatus as in figure 8.6 and take saline
+water in the receiving flask (round bottomed) (l). Connect the inlet tube (4) of
+the apparatus with a water tap and open it to flow water. Connect a plastic pipe
+with the outlet tube (5) and keep it in the basin. Now continue to heat the flask
+by electric heater. If there is no electric heater system, heat can be applied by a
+spirit lamp or any other way. Observe the temperature in the thermometer of
+the apparatus. When the vaporized water through the narrow tube of the
+condenser (2) in the spherical flask (6) start getting condensed keep waiting.
+When the amount of saline water in the spherical flask is (round bottomed) (1)
+reduced by three-fourth portion, then stop heating.
+Mixture
+What happens after applying heat? The temperature of the thermometer
+increases slowly and at 1000 celsius, the water begins to boil and converts to
+steam. That steam, when enters into the condenser, then converts into liquid.
+This process of converting steam (vapour) into liquid is called condensation.
+The condensed water continues to accumulate in the receiving flask in drops.
+This collected water is the pure water.
+Hence we see that to make pure water from any mixture of water, we are to
+apply two processes. One of the process is evaporation and the other one is
+condensation. Now will you be able to make pure water from the sea water?
+Suspension and Colloids
+Task: To make suspension
+Required instruments: I glass, spoon, mud of soil and water
+Procedure: Take a glass and fill there faunth of it with water. Add one
+spoon clay of soil to the water of the glass nd stir gently. Leave the
+mixture for a while.
+What can you see? At first the entire mixture seems to be opaque. After
+keeping it for some time, the comparatively heavy particles of the soil are
+accumulating at the bottom of the glass, although some particles of the soil
+which are light and minute are still in floating condition as the water and the
+mixture appears to be less muddy. Leave the mixture undisturbed for some
+more time. Can you see any change in the mixture? Yes, some more small
+particles of the soil have gathered at the bottom but the water does not
+look completely transparent or clear. Still then some small particle remain
+in floating in the water.
+This type of mixture of soil and water from which the components are partially
+separated is called suspension. Similarly the mixtures obtained by adding fine chalk-
+powder or flour with water and stirring gently are also suspension. The antibiotic or
+antacid suspensions which we use at home also becomes partially separated when
+kept at rest and forms sediment at the bottom of the bottle. That is why, those bottles
+are to be shaken well before use.
+Now, can you find out the differences among solutions, suspensions and heterogeneous
+mixtures? The components of heterogeneous mixtures can be identified and separated
+easily. In case of suspension, although the components can be identified, they can not
+be separated easily and in case of solutions the components neither can be identified nor
+can be separated easily.
+Now let us come to the story of colloids. In case of suspension we saw that the
+small particles of a components remains floating but if it is kept for a long
+time, then the particles gather as sediments. However, can not it be the case
+that the particles so small and light will never be able to gather at the bottom
+of the pot but will always remain floating or
+suspending condition? Yes, surely it can be. Hence that type of mixture where
+very small particles of a substance remain floating or suspended condition
+in the middle of the particles of another substance and even if it is kept at
+rest, it will never gather as sediment this process is called colloid.
+The existing components of a colloid are not
+dissolved into one another but remain scattered. In
+colloid, the main component or the component which
+is more in amount is called continuous phase and
+which remains less in amount is called dispersed
+phase. milk is a colloid, which is made of water and
+fat. The small particles of fat (dispersed phase)
+remain scattered in water (continuous phase) which
+can not seen by naked eye but with the help of a
+microscope. The picture of milk found with the help
+of a microscope is shown in the figure 8.7.
+Fig. 8.7: Colloid
+Fog is another colloid like milk, where small water particles remain scattered
+in air. Again aerosol well known to us is one kind of colloid, where liquid
+particles of insect- killers float in the air. Now the question is, to make a colloid,
+how small should the floating small particles be. Usually, the size of the
+existing floating particle is 1-1000 nanometer. Again if the size of the particle
+is I micrometer or more, the mixture will not be colloid but suspension.
+Things we have learnt from this chapter are:
+Mixing of more than one pure substances makes a mixture.
+Solutions are one special type of mixture where the solute is uniformly
+distributed in the solvent and one can not be easily separated from another.
+In heterogeneous solutions, the components are not uniformly distributed in the
+mixture and the components can be quite easily separated from one another.
+In a solution, the component that remains more in quantity and dissolves another
+component is called solvent and the component that remains less in quantity and
+being dissolved by another component is called solute.
+Among the two solutions of same quantity, the solution in which the amount of
+solute is more than the other, the solution is more concentrated. In saturated
+solution a definite amount of solvent which can dissolve the maximum
+amount of solute is being dissolved by the solvent.
+The amount of solute required to make a saturated solution of that solute at a
+particular temperature by a solvent of 100 gram is called the solubility of that
+solute in that solvent.
+Mixture
+By applying heat, the solubility of some solutes increases while for some
+solutes it decreases.
+Filtration is such a process, by which solid and liquid substances can be
+separated from the heterogeneous mixture.
+The process by which liquid is converted into vapour by heating is called
+evaporation.
+The process by which vapour is converted into liquid by cooling is called
+condensation.
+Suspension is such a mixture, in which the components are partially
+separated after keeping it at rest.
+Colloid is one type of mixture, in which the small particles of one
+component remains scattered in another component.
+Sample Questions
+Multiple Choice Questions
+l. Which one is a liquid-gas solution?
+(a) Lemon juice
+(c) Vinegar
+(b) Soft drink
+(d) Saline
+2. Which one is a colloid?
+(a) Chalk and water
+(b) Flour and water
+(c) Fat and water
+(d) Soil and water
+Answer the questions 3 and 4 based on the stimulus:
+The solubility of sodium carbonate at room temperature is 21.6.
+3. How much sodium carbonate is required to prepare a saturated solution of
+sodium carbonate using 200 grams of water at room temperature?
+(a) 2.16 grams
+(c) 21.6 grams
+(b) 4.32 grams
+(d) 43.2 grams
+4. Ifthe amount of sodium carbonate is IO grams less, the solution is—
+(a) Saturated solution
+(c) Suspension
+(b) Unsaturated solution
+(d) Colloid
+Creative Questions
+I .Priyonti and Ruponti were enjoying a lot in the seawater in Cox's Bazar.
+Suddenly, seawater entered Ruponti's mouth, and she noticed that the seawater
+has salinity. Ruponti asked the reason for it, and Priyonti explained it was a
+solution of salt and water. They collected a sample, kept it in a glass, and later
+noticed some sediment at the bottom. Priyonti then showed Ruponti how to
+extract salt from the sample.
+(a) What is a saturated solution?
+(b) Why is water called a universal solvent? Explain.
+(c) What type of mixture is the sample water collected from the sea? Explain.
+(d) Evaluate the possibility of regaining two substances used in our daily life
+from the solution.
+2. Scenario 1: On Adil's birthday, while opening a soft drink bottle, he observed
+that gas was coming out with a sound.
+Scenario 2: Adil observed that every time his mother gives him medicine, she
+shakes the bottle, but she doesn't shake milk before serving it.
+(a) What is a heterogeneous mixture?
+(b) "Solubility of salt in water is 36 at 250C temperature." Explain.
+(c) Describe the type of solution in Scenario l.
+(d) Are the two mixtures in Scenario 2 the same? Justify your answer.
+Short Answer Questions
+1. "Liquid milk is a colloid." Explain.
+2. "Water is a universal solvent." Explain.
+3. What type of solution is a soft drink? Explain.

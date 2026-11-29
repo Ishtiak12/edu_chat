@@ -1,0 +1,25 @@
+188
+8.
+English Grammar and Composition
+Write an application to the Head teacher, requesting him to contact the
+Bishwa Shahitto Kendro to provide the school library with more books.
+12 December, 2016
+The Headteacher
+Blossom School
+Dhaka- 1205
+Subject : Contacting the Bishwa Shahitto Kendro for providing books
+Dear Sir,
+This is to inform you that we, the students of your institution, would like to
+draw your attention to the fact that we have a library in our school. But it
+cannot provide us with enough books. Many students cannot read in the
+library at times. You must have learnt that the Bishwa shahitto Kendro has
+taken an initiative to lend books on some easy conditions.
+Therefore, we earnestly request you to contact Bishwa Shahitto Kendro and
+ask them to provide our library with books.
+We are looking forward to a positive response.
+Thanking you.
+Sincerely yours,
+Swati Rema
+Roll No : 01
+Class Seven
+Section : A

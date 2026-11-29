@@ -1,0 +1,219 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 4: Algebraic Formulae and Applications
+Lesson 3: Two more Formulae related to Cubes :  (book: Section 4.3)
+Source PDF pages: 65-72
+------------------------------------------------------------
+
+Formula 7. a3 + = (a + — ab + 172)
+Proof : a3 + b3 = (a + — 3ab(a + b)
+= (a + b){(a + — 3ab}
+= (a + b)(a2 + 2ab + — 3ab)
+= (a + — ab + 172)
+Conversely, (a + — ab + b2)
+= a(a2 — ab + 172) + b(a2 — ab + 172)
+= a —a2b+ ab2 + a2b — ab2 +173
+(a + — ab + 172) = -k 173
+Algebraic Formulae and Applications
+Formula 8. a3 —b3 = (a — + ab + 172)
+Proof : a3 —b3 = (a — + 3ab(a —b)
+= (a — b){(a — + 3ab}
+= (a — — 2ab + 172 + 3ab)
+= (a — + ab + 172)
+Conversely, (a + ab + 1)2)
+= a(a2 + ab + 172) — b(a2 + ab + 172)
+= a + a2b+ ab2 —a2b—ab2 —173
+= a3 —b3
+(a — -k -k 172) = a3 —
+Example 28. Find the product of (x2 + 2) and (x 4 — 2x2 +4) with the
+help of formula.
+Solution : (x2 + — 2x2 +4)
+Example 29. Find the product of (4a — 5b) and (16a2 + 20ab + 25172) with
+the help of formula.
+Solution : (4a - + 20ab + 25b2)
+= + (5b)2}
+l. Find the product of (2a + 3b) and (4a2 — 6ab + 9172) by an appropriate formulae.
+61
+- (5b)3
+= (4a)
+= 64a3 —125b3
+Activity :
+1.
+2.
+10.
+11.
+12.
+13.
+14.
+Math
+Exercise
+Find the cube of the following expressions with the help of formula :
+(a) 3x+y (b) x2+y (c) 5p +2q (d) a2b+ c2d (e) 6p—7 (f) ax—by
+(g) 2p2 —3r2 (h) x3+2 (i) 2m +3n —5p (j) x 2 —Y2 +z2 (k) a2b2 —c2d2
+(l) a2b—b3c (m) x3 — 2y3 (n) Ila —12b (o) x3 + y
+Simplify :
+(a) (3x + y) 3 -k 3(3x + y) 2 (3x — y) -k 3(3x + — y) 2 + (3x — y) 3
+(b) (2 p + 5q)3 -k 3(2p + 5q)2 (5q — 2 p) + 3(2p + — 21)) 2 -k (5q
+(c) (x + 2y)3 — 3(x + — 2y) + 3(x + 2y)(x — 2y)2 — (x — 2y)3
+(d) (6m + — 3(6m + 2)2(6m — 4) + 3(6m + 2)(6m —4)2 — (6m —
+(e) (x —y) 3 +6x(x2 —y 2)
+If a+b=8 and ab = 15 , what is the value of a3 +b3 ?
+If x + y = 2, show that x3 + y3 +6xy=8 .
+If 2x+3y = 13 and xy=6, find the value of 8x3 +27y3 .
+If p —q = 5, pq = 3, find the value of p3 —q .
+If x—2y = 3 , find the value of x3 — 8y3 —18xy .
+If 4x—3 = 5, prove that 64x3 —27 —180x = 125
+—3 and b = 2 , find the value of 8a3 + 36a2b + 54ab2 + 27173 .
+If a-
+If a = 7 , find the value of a3 + 6a2 +12a +1 .
+If x = 5, what is the value of x 3 —12x2 + 48x — 64 ?
+If a2 +172 = , prove that +126 +3a2b2c2 = c
+— 2p)3
+If a--
+4, prove that x 3 +
+= 5 , what is the value of a —
+Algebraic Formulae and Applications
+15. Find the product with the help of formula :
+(a) (a2 +1) — a2b2 -k 174)
+(c) (2ab2 + 2ab2 + l)
+(e) (7a -28ab +16B)
+(b) (ax — + abxy + b2y2)
+(d) (X 2 + — + (12)
+(g) (X + — CIX + — + + a2)
+(h) (5a + -15ab+ - 27173)
+44 Resolving into Factors :
+Factor : If an expression is the product of two or more expressions, each of
+these two or more latter expressions is termed as factor of the first expression. For
+example, a2 —b2 = (a + b)(a —b) , here (a + b) and (a —b) are two factors of the
+expression (a2— b2).
+Resolving into factors : When any expression is expressed as the product of
+two or more expressions, it is said to have been factorized and each of such
+expressions is called the factor of the first expression.
+For example, x2 +2x = x(x+2) [here, x and (x +2) are the factors].
+Rules of factorization are stated below :
+(a) Arranging conveniently :
+px—qy +qx—py is arranged as, px+ qx — py— qy .
+Now, PX+ qx— py—qy = x(p + q) — y(p + q) = (p + q)(x — y).
+Again, px—qy +qx—py is arranged as, px—py + qx—qy .
+Now, px—py+qx—qy = p(x — y) + — y) = (x— y)(p + q).
+(b) Expressing an expression in the form of square :
+x2 + + 4y2 = (x)2 + 2 x x x 2y + (2y)2
+= (x + 2y)2 = (x + 2y)(x + 2y)
+(c) Expressing an expression as the difference of two squares and
+applying the formula a2— b2 :
++2ab-2b-1
+= a + 2ab + —b2 —2/7—1 [Here, 172 is added and then subtracted. In this way,
+there is no change of the value of expression]
+= -k -k 1)2) — (b 2 + 2b -k l)
+Alternative rule :
+a2 +2ab-2b-1
+= (a2 -1) + (2ab - 2b)
+= (a + l)(a — l) + 2b(a — l)
+= (a — + 21) + I)
+3—8
+Math
+(d) Applying the formula, x 2 + (a + + ab = (x + a)(x + b) :
+(e) Expressing the expression in the form of cubes :
+8X3 + 36X2 + 54X + 27
+= (2x)3 (2x)2 2xx (3)2 + (3)3
+(f) Applying two formulae : a 3 + 103 = (a + — ab + 102) and
+a3 —b3 = (a — + ab+ 172) •
+8x3 + 125 = (2x)3 + (5)3 = (2x + - (2x) x 5 + (5)2}
+= (2x + -10x+ 25)
+27x3 -8 = (3x)3 -(2)3 = (3x- + (3x)x2+ (2)2}
+= (3x — + 6x + 4)
+Example-I: Factorize : 27x4 +8xy.
+3
+Solution : 27x4 + 8xy3 = x(27x3 + 8y3)
+= x{(3x)3 + (2y)3}
+= x(3x + 2y){(3x)2
+- (3x) x (2y) + (2y)2}
+= x(3x + 2y)(9x2 — 6xy + 4y2)
+Example-2: Factorize : 24x3 —81y3.
+Solution : 24x3— 81y
+Activity : Factorize :
+1. 4x2 — 2. 6ab2
+= 3 (8x3- 27y3)
+= (3y)3]
+= 3 [(2x - 3y + (3y)2
+= 3(2x
+— 24a
+3. x2 + 2 px+l) —4
+4. x3+27y
+5. 27a
+Algebraic Formulae and Applications
+Factors of the expression of the form x2 + px+ q .
+We know, x 2 + (a + b) x + ab = (x + a)(x + b) . If the expression of the left-
+hand side of this formula is compared with the expression x + px + q ,
+it is found that in both the expressions there are three terms. The first term
+is x2 whose coefficient is 1 (one), the second or middle term x whose
+coefficients are (a + b) and p respectively and the third term is free from
+x, where there are ab and q respectively.
+x + (a +b)x+ ab consists of two factors. Therefore, the expression x +px+q
+has also two factors.
+Let, two factors of x2 + px+q be (x + a) and (x + b)
+Hence, x 2 + px+q = (x + a)(x + b) = x 2 + (a + b)x + ab
+Then, p = a + b and q = ab
+Now, in order to find the factors of x2 +px+q, q is to be expressed in
+two such factors that their algebraic sum is equal to p . This method
+is called Middle term breakup.
+If it is required to factorize x +7x+12, the number 12 is to be expressed
+into two such factors whose sum is 7 and the product is 12. The possible
+pairs of factors of 12 are 1, 12; 2,6 and 3, 4. Of them, the sum of the pair
+3,4 is 3+4 = 7 and the product is 3 x 4= 12.
+X2 + 7 X -k 12 = (X 4)
+Remark : In each case, considering both p and q positive, in order to
+factorize the expressions x2 + px + q, x2 — px + q, x2 + px —q
+and x2 —px—q , both the factors of q will be of the same sign i.e.
+both the factors will be either positive or negative since q is positive in
+the first and the second expressions. In this case, if p is positive, both the
+factors of q are positive and if p is negative, both the factors of q are negative.
+In the third and the fourth expression, q is negative i.e. (—q) and hence
+two factors of q will be of opposite sign and if p is positive, the positive
+number of two factors will be greater than the absolute value of the
+negative number and if p is negative, the absolute value of negative number
+of two factors will be greater than the positive number.
+Example 3. Factorize : x +5x+6.
+Math
+Solution : We have to find two such positive numbers whose product is
+6 and their sum is 5.
+The possible pairs of factors of 6 are l, 6 and 2, 3.
+Of them, the sum of numbers of the pair 2, 3 is 2 + 3 = 5 and the product is 2 x 3 = 6.
+Example 4. Factorize : x —15x+54.
+Solution : We have to find two such numbers whose product is 54 and their
+sum is— 15. Here the sum of two numbers is negative but the product is positive.
+Therefore, both the numbers will be negative.
+The possible pairs of factors of 54 are -1,-54; -2, -27; -3,-18; -6,-9. Of them, the
+sum of numbers of the pair -6, -9 is - 6 - 9 -15 and the product is ( -6) x ( -9)
+54.
+x2 —15x + 54 = x2 — 6x —9x + 54
+= x(x — 6) — 9(x — 6)
+= (x — 6)(x — 9)
+Example 5. Factorize : x2 + 2x—15 .
+Solution : We have to find such two numbers whose product is —15 and their
+sum is 2. Here the sum of two numbers is positive but their product is negative.
+Hence of two numbers, the number whose absolute value is greater than that of
+the other is positive and that number is negative whose absolute value is smaller
+than the other. The possible pairs of factors of (—15) are
+1 15 -3, 5.
+Of them, the sum of the numbers of the pair (—3, 5) is —3+5 = 2 .
+x 2 +2x—15 = x2 +5x
+-3x-15
+= x(x + 5)
+= (x + 5)(x —
+3)
+Algebraic Formulae and Applications
+Example 6. Factorize : x —3x—28.
+Solution : We have to find two such numbers whose product is (-28) and their
+sum is (—3) . Here, the sum of two numbers is negative and their product is
+negative. Hence, of the two numbers, the number whose absolute value is
+greater than that of the other is negative and the number whose absolute value is
+smaller than that of the other is positive. The possible pairs of factors of
+(—28) are —1, 28; 2, —14 and (4, —7). Of them, the sum of numbers
+of the pair (4, —7) is —7+4 = —3 .
+X —3X—28=X —7X+4x—28
+= (x — 7)(x + 4)
+Activity : Factorize :
+1. x2 -18x+72
+2. x2 -9x-36
+3. x2 -23x+132

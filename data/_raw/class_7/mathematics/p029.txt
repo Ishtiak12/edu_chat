@@ -1,0 +1,37 @@
+24
+Continued Proportion
+Proportion, Profit and Loss
+Suppose we have three quantities: Tk. 5, Tk. 10, and Tk. 20. We can form two
+ratios— 5:10 and 10:20 — with these quantities. Here, we can write 5:10: : 10:20.
+This type of proportion is called continued proportion. Tk. 5, Tk. 10 and Tk. 20
+are said to be in continued proportional.
+Out of three quantities if the ratio of first and second quantities and the ratio of
+second and third quantities are mutually equal, the proportion is called continued
+proportion. The three quantities are said to be continued proportion.
+If three quantities a, b, c are proportionals of the proportion a : b
+— or, ax c = 172 TPt is, multiplication of first and third quantities
+then —
+Secön qua
+is equal to the square of second quantity.
+Observe :
+ntity is called mid-proportional or mid-quantity of first
+and third qüåntltles.
+• The three quantities of continued proportion are of same kind.
+Example 4. If first and third quantities of a continued proportion are 4
+and 16, determine mid-proportional and continued proportion.
+Solution : We know that, first quantity x third quantity = (second quantity)2
+Here, first quantity = 4 and third quantity = 16.
+4 x 16 = (mid-quantity)2
+or, (mid-quantity)2 = 64
+mid-quantity 64 = 8
+The required continued proportion is 4 : 8 :: 8 : 16 and mid-proportional is 8.
+Example 5. If the price of 5 notebooks is Tk. 200. What is the price of 7
+notebooks?
+Solution : Here, if the number of notebooks is increased, the price of
+notebooks will be increased.
+That is, the ratio of the number of notebooks the ratio of the prices of notebooks
+5 : 7 Tk. 200 : the price of 7 notebooks
+5
+or,
+Tk. 200
+7 the price of 7 notebooks

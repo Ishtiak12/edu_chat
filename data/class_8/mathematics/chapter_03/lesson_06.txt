@@ -1,0 +1,56 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 3: Measurement
+Lesson 6: Measurement of Volume of Liquids  (book: Section 3.6)
+Source PDF pages: 38-39
+------------------------------------------------------------
+
+The space of any container occupied by any liquid is its volume. A solid body
+has length, breadth and height. But no liquid material has definite length,
+breadth and height. Liquid takes the shape of the container where it is put in.
+That's why liquid is measured by a pot or a cup of definite volume. Usually, we
+use litre pots. But at present in the market we can have some cups, measuring
+cylinders, conically or cylindrically shaped mugs which are made of food grade
+plastic, transparent glass, aluminum or tin sheet. Besides, internationally gill,
+pint, quart, gallon, liquid ounce etc. pots are also being used for measuring
+volume of liquid materials. Usually, those pots are used to measure milk,
+alcohol, oil and others liquid materials. At present for the convenience of buyers
+and sellers edible oil, drinking water, soft drink, engine oil etc. are sold in
+millilitre or litre bottles.
+Metric Units for measurement of Volume of Liquids
+10 millilitres (ml)
+10 centilitres
+IO decilitres
+IO litres
+IO decalitres
+IO hectolitres
+= I centilitre (cl)
+I decilitre (dl)
+= I litre (l)
+I decalitre (decal)
+= I hectolitre (hl)
+I kilolitre (kl)
+Math
+The unit of measuring volume of liquid : litre
+Remarks : The weight of I cubic centimetre of pure water at 40 Celsius is I
+gram. Cubic centimetre is abbreviated as cc in English.
+Weight of I litre of pure water is I kilogram
+In metric units, if the unit of any measurement is known, the others can easily be
+derived. If the units of measurement of length are known, the measurement of
+weight and volume of liquid are found by only putting gram or litre in place of
+metre.
+Activity :
+1. Measure the capacity of your water container in c.c and express it in
+cubic inches.
+2. Assume the volume of a pot of an unknown volume given by your
+teacher. Then find the exact volume and estimate the error.
+Example 3. The length of a tank is 3 metres, the breadth is 2 metres and the
+height is 4 metres. How many litres and kilograms of pure water will it contain?
+Solution : The length of the tank = 3 metres, breadth = 2 metres and height = 4 metres
+The volume of the tank (3 x 2 x 4) cubic metres 24 cubic metres
+24000000 cubic cm
+= 24000 litres
+[1000 cubic cm I litre]
+The weight of 1 litre pure water is 1 kilogram
+. The weight of 24000 litres of pure water is 24000 kilogram.
+Therefore, the tank contains 24000 litres of water and its weight is 24000 kilograms.

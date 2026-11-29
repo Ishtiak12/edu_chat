@@ -1,0 +1,36 @@
+38
+Relation between Metric and British Systems of Volume
+Math
+I Stayor
+I decastayor
+I cubic feet
+Activity :
+35.3 cubic feet (app.)
+13.08 cubic yards (app.)
+28.67 litres (app.)
+l. Measure the length, the breadth and the height of your most voluminous
+book and find its volume.
+2. Guess the volume of an unknown box specified by your class teacher.
+Then find its exact volume and determine the error.
+Example 7. The length of a box is 2 metres, the breadth is I metre 50 cm and the
+height is I metre. What is the volume of the box?
+length
+Solution :
+breadth
+and height
+Volume of the box
+2 metres 200 cm
+1 metre 50 cm = 150 cm
+I metre = 100 cm
+length x breadth x height
+(200 x 150 x 100) cubic centimetres
+3000000 cubic cm
+3 cubic metres
+Alternative method : length = 2 metres, breadth = 1 metre 50 cm = I — metres
+and height I metre
+Volume of the box length x breadth x height
+3
+cubic metres
+2
+3 cubic metres
+Required volume is 3 cubic metres.

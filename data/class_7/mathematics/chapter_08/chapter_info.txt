@@ -1,0 +1,105 @@
+Class: 7
+Book: Mathematics (NCTB 2026, English version)
+Chapter 8: Parallel Straight Lines
+Lessons: 2
+------------------------------------------------------------
+
+Some of the things we see or use in our everyday life are rectangular or
+circular shaped. The rooms we live in, doors and windows, chair, table, books
+etc. are of rectangular shape. If we consider the opposite edges of these objects
+as straight lines, they are parallel.
+At the end of this chapter, the students will be able to
+Explain the properties of the angles made by parallel straight lines and a
+transversal
+State the conditions of parallelism of two straight lines.
+Prove the conditions of parallelism of two straight lines.
+Geometrical argument method
+Proposition : The subjects discussed in Geometry is generally called a proposition.
+Construction: The proposition in which one has to draw geometrical figure
+and prove its validity by arguments is called Construction.
+Parts of a construction:
+a) Data: The given facts in the construction are data
+b) Steps of construction: The drawings which are made to solve the problem.
+c) Proof: Justification of the construction by arguments.
+Theorem: The proposition which is established for some geometrical statement
+by arguments is called a theorem.
+The theorem consists of the following parts:
+a) General enunciation: This is a preliminary statement describing in general
+terms the purpose of the proposition.
+b) Particular enunciation: This repeats in special terms the statement
+already made, and refers it to a diagram, which enables the reader to
+follow the reasoning more easily.
+c) Construction: The additional drawing made to prove the truth of a problem.
+d) Proof: The proof shows that the object proposed in a problem has been
+all accomplished, or that the property stated in a theorem is true.
+Corollary: This is a statement of the truth of which follows readily from
+an established proposition as an inference or deduction, which usually
+requires no further proof.
+Parallel Straight Lines
+For discussion of modern deductive geometry some basic propositions,
+definitions and symbols are required.
+The symbols used in Geometry
+Symbol
+11
+Transversals
+Meaning
+addition
+equal to
+is greater than
+is less than
+is congruent to
+is parallel to
+Symbol
+A
+Meaning
+angle
+is perpendicular to
+triangle
+circle
+since
+therefore
+A transversal is a straight line that intersects two or more straight lines at
+different points. In the figure, AB and CD are any two straight lines and the
+straight line LM intersects them at P and Q respectively. The line LM is a
+transversal of the lines AB and CD. The transversal has made eight angles with
+the lines AB and CD which are denoted by ZI , Z 2 , Z 3 , Z4 , Z5 , Z6 , Z 7 , Z8 .
+The angles may be classified as internal and external or corresponding and
+alternate.
+Internal angles
+External angles
+Pairs of corresponding angles
+Pairs of internal alternate angles
+Pairs of external alternate angles
+135
+Z5 , Z6
+ZI
+Z3
+ZI
+and
+and
+and
+and
+Z4
+Z4
+and Z6
+and Z8
+and Z5
+and Z 7
+and Z6
+Pairs of internal angles on one side of the transversal Z 3 and
+Properties of corresponding angles:
+(a) have different angular points of the angles
+(b) are on the same side of the transversal
+Properties of alternate interior angles:
+(a) have different angular points of the angles
+(b) are on opposite sides of the transversal an
+(c) lie between the two lines.
+Activity
+l. (a) Name the pairs of angles in each figure.
+(b) Identify the corresponding angles of Z3 and Z6 .
+(c) Identify the vertical opposite angle of Z4 and the angle supplementary to
+5
+3
+4
+2
+6

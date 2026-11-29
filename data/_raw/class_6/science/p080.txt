@@ -1,0 +1,36 @@
+Mixture
+75
+solute dissolved is less than the maximum amount of solute. the solvent can
+dissolve, that solution will be unsaturated solution.
+In the above events, the solution obtained in all the phases before the last chunk
+of added salt that remained undissolved are examples of unsaturated solution. In
+a saturated solution, a little amount of the solute will not dissolve in spite of
+much stirring. On the other hand, in a unsaturated solution, the added solute will
+continue to dissolve due to stirring till the solution converts into a saturated solution.
+Solubility
+In the above section, you have known what saturated solution is. The amount of
+solute in gm required to make a saturated solution at a particular temperature by
+any solvent of 100 gram is called the solubility of that solute in that solvent. It
+is seen by experiment that, 100 gm water can dissolve a maximum 36 gm of salt
+at 250 Celsius. That means, at this temperature the solubility of salt (solute) is
+36 gram. Again the solubility of sugar at 250 Celsius is 211.4 gm. That is, 100
+gm water can dissolve maximum 211.4 gm sugar at this temperature.
+Liquid-Liquid solution
+The solution in which the solvent is liquid and solute is solid is called a
+liquid-solid solution. If the solvent and solute both are liquid, the solution is
+called a liquid-liquid solution. By taking a glass of water, if we add one spoon
+lemon-juice in and stir well, we will get a liquid-liquid solution. Similarly, with
+vinegar or acetic acid and water we can make a liquid-liquid solution.
+Liquid- Gas solution
+Now, let us see some solutions, where the solvent is a liquid and the solute is a
+gaseous substance. Soft drinks such as CocaCola or 7up is familiar to us. As
+soon as the bottles of such soft drinks are opened, a gaseous substance will be
+released in the form of bubbles and hissing sound. This gaseous substance is
+carbon dioxide which is dissolved in liquefied state in the soft drink. Therefore,
+we can say that the soft drinks are examples of liquid-gas solutions.
+Do you know from where the animals living (say, fish) in water get oxygen
+which is essential for their respiration? They cannot take oxygen directly from
+the air as we do. The creatures living in water take the oxygen hat is dissolved
+in water. Then the water of large river-stream, canal-channel or other water
+bodies is a kind of liquid gas solution. It is true that many substances besides
+oxygen are dissolved in the found in such natural sources. Formalin (which

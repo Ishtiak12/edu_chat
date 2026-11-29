@@ -1,0 +1,38 @@
+30
+Information and Communication Technology
+Now the question is how the switch works.
+Switch allocates a different address for every node connected to it and exchanges
+data or information to the addresses -that is, the switch transfers data from one
+address to another whenever necessary. This is called Media Access Control (MAC)
+address according to the terminology of information and communication
+technology. Switch works faster than the hub as it uses separate addresses. That
+is why switch is the most popular device for creating network.
+Router
+The word 'Router' originated from
+'Route'. It is an important device
+which is the combination of both
+hardware and software. It is used to
+create network. The Internet is made
+up of numerous networks. Router is
+used to connect two active networks
+under the same protocol ( This will
+be discussed in details in the higher
+classes). A huge number of routers are
+active in the Internet now.
+Router
+The main job of the router is to show the route of data or information. Suppose
+someone wants to send a photo to a friend in Australia. The image,
+after being divided into several data packets, will reach the friend's computer
+through the Internet. The address of destination is linked in every data packet.
+As the Internet is globally extended like a web, the data packet can reach the
+destination through different routes. When a data packet reaches a router, it
+gives the direction to reach the destination easily and quickly.
+An example will clear the matter to you. Suppose you want to visit a country
+by air, but there is no direct flight from Bangladesh. What will you do then?
+The airlines company will take you to a convenient country from where you
+will get the connecting flight to reach your destination. Have you understood
+the nature of the workings of a router now ?
+Group Activity
+Show the differences among the hub, switch and router.
+Vocabulary: Hub, USB hub, Node, Switch, MAC Address, Router, Protocol, Data
+packet.

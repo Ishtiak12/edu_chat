@@ -1,0 +1,53 @@
+6
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+(8)
+(9)
+From right side, take two digits at a time and form
+pair. Place a horizontal line over every pair.
+Draw a vertical line to the right of the number as in division.
+The first pair is 23. Its previous square number is 16,
+whose square root is 16 or 4. Write 4 at the right
+side of vertical line. Now write 16 just below 23.
+Now subtract 16 from 23.
+Place the next pair 04 to the right of the remainder 7. Draw
+a vertical line (division symbol) to the left of 704.
+Put twice of the quotient 4 i.e. (4 x 2) or 8 to the left
+side of vertical line. Keep a space for inserting a digit
+in between 8 and the vertical line.
+Now, find an one digit number which is to be
+placed at the right of 8 so that the number
+so formed when multiplied by that digit equals
+to 704 or less than704. In this case it is 8.
+Put this 8 to the right of4 in the quotient.
+8
+88
+Mathematics
+23 04
+23 04
+23 04 4
+16
+23 04 4
+16
+7
+23 04 4
+16
+7 04
+23 04 4
+16
+7 04
+2304 48
+16
+7 04
+7 04
+0
+The quotient obtained is 48. This is the required square root.
+2304
+— 48
+N.B. while finding the square root using the division method, if the last digit of
+the number does not form a complete pair when grouping from the right, it
+should be considered without pairing.

@@ -1,0 +1,69 @@
+Class: 7
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 2: Computer Oriented Devices
+Lesson 2: Input Devices  (book: Lesson 9)
+Source PDF pages: 26-28
+------------------------------------------------------------
+
+Digital Camera: A very familiar device to us is
+the camera. Digital cameras are very popular
+at this time. Although the introduction of
+digital cameras started a long time ago, its use
+as an input device for computers started much
+later. Initially, digital cameras were used as an
+input device for computers, especially in
+research work, especially in space research.
+Nowadays, almost all types of digital cameras
+can be used as an input device for computers.
+The digital camera is connected to the
+computer through the USB port and digital
+images are entered into the computer.
+21
+Digital Camera
+Webcam
+Webcam: Webcam or web camera is a special form of
+digital camera. It is connected to the computer as
+hardware. Usually, a web camera is connected to a
+laptop computer. Still images or video images can be
+entered into the computer as input through a web
+camera. Using a web camera, computer users can
+exchange images or videos directly with each other
+over the network. Webcam is used for mutual
+communication on social websites. Webcam are
+most commonly used in video conferences or video phones. It is called a
+webcam because of its widespread use on the World Wide Web.
+Webcams are currently being used for various security-related purposes.
+Starting from important state installations to various government and private
+institutions, these cameras are used for security purposes in homes. There is a
+direct connection to the computer with this camera. As a result, this camera
+constantly sends video images to the computer and stores them on the
+computer. Later, it is possible to identify criminals by viewing those video
+images. This method is also being used in our country to suppress crime.
+Scanner: Once we would make copies of documents by
+photocopiers, but we had to use the machine as many
+times as we needed to copy. The information was not
+preserved. The machine that solved the problem is called
+the scanner. The scanner is the name of the machine
+which makes digital images of photographs, printed or
+written documents. These digital images can be stored on
+a computer.
+Scanner
+OMR (Optical Mark Reader):
+OMR is the abbreviation for Optical Mark
+Reader which is also an input device. It can understand information by
+analysing the reflection of light. The nature of its working is like that of a
+scanner.
+Optical Mark Reader
+It is now familiar to almost everyone as it is mostly used in evaluating answer
+sheets of objective questions in competitive examinations. The positions of
+circles of the correct answers are previously stored in the memory of the
+computer. If the candidates fill up the circles of correct right answers, they will
+get the credit. Incorrect filling up of circles, even with the correct ones will not
+give any credit. This system has provided the facility of assessing thousands of
+answer scripts in a very short time. There is no possibility of anomaly or
+partiality in the evaluation. That is why it is very popular.
+Group Activity
+Represent after writing the names of the devices that have cameras
+though not mentioned here.
+New Learning: Webcam, Digital camera, Scanner, OMR
+Computer Oriented Devices

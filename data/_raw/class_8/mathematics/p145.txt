@@ -1,0 +1,47 @@
+140
+Math
+The solid of figure I is a rectangular solid. It has six rectangular faces or surfaces
+each of which is a rectangular region. The two mutual opposite faces are equal
+and parallel. So, the area of each pair of opposite faces are equal.
+The solid of figure 2 is a square solid. It has six mutually
+equal square faces or surfaces each of which is a square
+region.
+Figure-2
+Again, two opposite faces are parallel. The square solid is called a cube. The
+intersecting line segments of each of the two faces are called the edges or sides
+of the cube. All the edges or sides ofa cube are equal. So, the area of all faces are
+equal.
+Determination of area of the faces of a solid
+(a) Rectangular solid
+If the length, breadth and height of a
+rectangular solid are a unit, b unit
+and c unit respectively, Then
+according to the figure, area of the
+6
+3
+2
+4
+1
+5
+-b_
+a
+1
+a
+b
+6
+3
+a
+4
+b
+whole face of the solid = {(ab + ab) + (bc + bc) + (ac + ac)} sq. unit
+2(ab + bc + ac) sq. unit
+(b) Cube
+If the side of a cube is a unit, then area of each of the six faces of the
+cube=a x a sq. unit a2 sq. unit.
+Therefore, area of all the faces of the cube = 6a2 sq. unit.
+Example : The length, the breadth and the height of a rectangular solid are
+7.5 cm, 6 cm and 4 cm respectively. Find the area of the entire faces of the solid.
+Solution : We know, if the length, the breadth and the height of a solid are
+a unit, b unit and c unit respectively, then the area of the entire faces of the
+solid = 2(ab + bc + ac) sq. unit.
+Here, a 7.5 cm, b = 6 cm, c = 4.

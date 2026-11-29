@@ -1,0 +1,147 @@
+Class: 6
+Book: Mathematics (NCTB 2026, English version)
+Chapter 6: Basic Concepts of Geometry
+Lesson 3: Angles  (book: Section 6.3)
+Source PDF pages: 131-135
+------------------------------------------------------------
+
+In a plane, when two rays meet at a point, an
+angle is formed. The rays are known as the
+sides of the angle and their common point as
+vertex. In the adjoining diagram the rays OP
+and OQ have formed the angle ZPOQ at
+O
+the vertex O.
+Straight angle
+In the adjoining figure, AB is a ray.
+A ray AC is drawn at A opposite to the ray AB.
+The ray AC is called the opposite ray of
+the ray AB. The rays AB and AC have
+formed an angle ZBAC at their common
+end point A. The BAC is called a straight C
+angle. The measure of a straight angle is
+1800.
+The angle formed at the common end point
+of two opposite rays is called a straight
+angle.
+Adjacent angles
+In the adjoining figure two angles Z BAC and
+ZCAD are produced at A. This point A is the
+vertex of both angles. The side AC is common
+to both the angles. The two angles are on
+opposite sides of AC. These angles Z BAC and
+ZCAD are adjacent angles.
+If two angles in a plane have the same vertex
+and lie on opposite sides of their common ray,
+then those two angles are called adjacent
+angles.
+Q
+D
+Activity :
+1.
+2.
+Measurements ofa few angles are given; draw the angles with the
+help of a protractor
+(a) 300 (b) 450 (c) 600 (d) 900 (e) 1200 (f) 1800.
+Measure and classify the angles :
+Right angle and Perpendicular
+Two angles ZBAC and ZCAD are produced at point A of the line BD. The
+point A is their common vertex and the angles lie on the opposite sides of
+the common side AC. So, the two angles are adjacent angles. If these two
+angles are equal, each of them is called a
+right angle. Measurement ofa right angle is
+900. Besides, the sides AD and AC (or
+AB and AC) are called perpendicular
+to each other.
+If two adjacent angles on a line are equal,
+each of them is called a right angle. The
+two sides of a right angle are mutually
+perpendicular.
+Complementary Angles
+In the adjoining picture, angle ZAOB is a right
+angle. The ray OC lies between the two sides
+of this angle. Thus two adjacent angles Z AOC
+and angle ZCOB are produced. The sum of the
+measurements of the two angles is equal to the
+measurement of angle Z AOB i.e. 900. angle
+Z AOC and angle Z COB are complementary
+angles. If the sum of the measurements of two
+angles is 900, the angles are complementry to
+each other.
+Supplementary Angles :
+AB is a straight line. The ray OC meets AB
+at O. Thus two adjacent angles Z AOC and
+ZCOB are produced. The sum of the
+measurements of the two angles is equal to the
+measurement of the straight angle ZAOB, i.e.
+1800. The two angles are supplementary
+angles
+to each other,
+simply,
+or
+supplementary.
+If the sum of the measurements of two angles
+is 1800, the angles are supplementary to each
+other.
+• Ifthe sum of two angles is 900, they are called complementary angles
+Ifthe sum of two angles is 1800, they are called supplementary angles
+• Two supplementary angles drawn as adjacent angles produce a straight
+angle.
+Vertically opposite angles:
+AB and CD are two straight lines. They intersect
+each other at the point O. Thus, the angles ZAOC, A
+ZCOB, ZBOD and ZDOA are formed. The
+vertex O is common to all the angles. Among
+these angles, ZAOC and ZBOD are vertically
+opposite angles. Similarly, ZBOC and ZDOA C
+are vertically opposite angles.
+The rays OA and 0B are opposite rays, since the three points A, O, B
+lie on the same straight line. Similarly, OC and OD are opposite rays.
+The angle ZBOD is produced by the rays 0B and OD. Its vertically
+opposite LAOC is produced by the two rays OA and OC- the rays
+opposite to 0B and OD.
+Vertically opposite angles rae formed when two lines
+intersect and they are opposite to each other.
+Two pairs of vertically opposite angles are produced at the point
+of intersection of two straight lines.
+The sides of a pair of vertically opposite angles are two intersecting
+straight lines with the vertex as the point of intersection.
+Observe: Any angle is equal to its vertically opposite angle.
+Activity:
+l. Measure and classify the identified angles
+in the adjacent figure.
+c
+Theorem 1
+D
+a
+o
+c
+b
+The sum of two adjacent angles produced by a ray, when it meets a
+straight line, is equal to two right angles.
+The ray OC meets the straight line AB at O.
+As a result, two adjacent angles LAOC
+and ZCOB are formed. We want to
+prove that ZAOC + ZCOB = 2
+right angles.
+Draw a perpendicular DO on AB.
+Now, ZAOC+ ZCOB= ZAOD+ ZDOC+ZCOB
+=ZAOD + ZDOB
+[Since ZDOC+ ZCOB = ZDOB]
+= 1 straight angle + 1 straight angle = 2 right angles. [Proved]
+Theorem 2
+When two straight lines intersect, the vertically opposite angles formed
+are equal.
+Let AB and CD be two straight lines, which intersect at O. As a result, the
+angles ZAOC, ZCOB, ZBOD, LAOD are formed. We want to prove
+that LAOC vertically opposite angle LBOD and LCOB vertically opposite
+angle LAOD.
+Now, the ray OA meets the line CD at O.
+So, LAOC + LAOD = I straight angle = 2
+right angles. (Theorem l)
+Similarly, the ray OD meets the line AB at O.
+so, LAOD + LBOD = 1 straight angle = 2
+right angles. (Theorem 1)
+Thus, AOC + GOD = LAOD + ZBOD.
+LAOC = ZBOD [ Omitting LAOD from both sides]
+Similarly, we can prove that ZCOB = ZAOD. [ Proved]

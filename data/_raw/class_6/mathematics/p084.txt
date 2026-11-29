@@ -1,0 +1,24 @@
+Mathematics
+79
+Now let us find the sum of 3 and —3. We first move from 0 to +3
+and then from +3, we move 3 points to the left. Where do
+we reach ultimately ?
+-8-7 -6 -5 -4 -3 -2 -1 0 1 2 3 4 5 67 8
+figure-13
+From the figure 13, we see that 3+(—3) = 0. That is, ultimately we
+have reached 0.
+Since (+3) +(—3) = 0, +3 and —3 are called additive inverses of each other.
+Activity :
+l. Write some positive and negative integers. Then write their
+additive inverses and represent them on the number line.
+2. Use number line to find the sum of (a) (—2) + 6 (b) (—6) + 2
+Form another two similar problems and solve it using number line.
+Example 1. Find the sum of (—9) + (+4) + (—6).
+Solution : We can arrange the numbers so that the negative integers
+are grouped together. We have,
+Example 2. Find the value of (+30) + (—23) + (—63) + (+55) .
+Solution : We can rearrange the numbers so that the positive integers
+and the negative integers are grouped together. We have
+(+30) + (—23) + (—63) + (+55)
+= (+30) + (+55) -k (—23) -k (—63)
+= (+85) + (-86) = 85-86

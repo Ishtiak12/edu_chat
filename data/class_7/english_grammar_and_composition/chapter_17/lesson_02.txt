@@ -1,0 +1,44 @@
+Class: 7
+Book: English Grammar and Composition (NCTB 2026, English version)
+Chapter 17: Voice
+Lesson 2: Interrogative Sentences
+Source PDF pages: 158-159
+------------------------------------------------------------
+
+A. An interrogative sentence in the active voice will remain interrogative in
+the passive voice. We form passive questions by putting the auxiliary
+verb before the subject (according to the tense). Then we place the
+subject and the past participle form of the main verb.
+The following example shows how the voice of interrogative sentences is
+changed:
+Does your brother draw a picture?
+Is a picture drawn by your brother?
+If the question in the active voice begins with an auxiliary verb, the passive
+voice must also begin with a suitable auxiliary verb. If the question begins
+with a 'wh' question word (what, when, how ...), the passive voice must
+begin with the same.
+Look at the following changes:
+Active Voice
+Are you reading a book?
+Has she cooked the food?
+Will you close the door?
+Who broke the glass?
+Why did you write such a letter?
+Where can you keep the box?
+Forma-20, English Grammar and Composition, 7
+Passive Voice
+Is a book being read by you?
+Has the food been cooked by her?
+Will the door be closed by you?
+By whom was the glass broken?
+Why was such a letter written by you?
+Where can the box be kept by you?
+Where can you keep the box? Where can the box be kept by you?
+Passive structure: (question word) auxiliary verb+ object of the active verb +
+past participle form of the main verb + by + subject of the active verb
+Change the following sentences into the passive form :
+1. Do you write a letter?
+2. Did you receive my letter?
+3. Which newspaper do you read?
+4. Does she do her duty?
+5. Will she make candles?

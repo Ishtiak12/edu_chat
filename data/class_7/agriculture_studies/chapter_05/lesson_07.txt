@@ -1,0 +1,84 @@
+Class: 7
+Book: Agriculture Studies (NCTB 2026, English version)
+Chapter 5: Agricultural Production
+Lesson 7: Method of Keeping Agricultural Accounts (Crop
+Source PDF pages: 92-94
+------------------------------------------------------------
+
+Production)
+Many people take crop production as a business. So they calculate the
+expenditure in crop production and income by selling the products. If the
+income is more at its expected level than the production cost, it will be worth
+going for producing that crop. Income and expenditure in crop production may
+vary in consideration to place, time and person. To calculate the returns and
+costs in crop production, we should know about the heads of income and
+expenditure first. We find three heads of expenditure in the crop production
+viz. (a) ingredients cost, (b) supplementary cost, and (c) total production cost.
+Ingredients cost: Ingredient cost may be of two types e.g. —
+Material ingredient cost: The expense for seed, fertilizer, irrigation, etc. for crop
+production is called materialistic ingredient cost. Materialistic ingredient
+cost can be calculated by using the table below—
+Serial Ingredient Per hectare required
+ingredient
+no.
+Rate of
+ingredient
+(taka)
+Cost per
+hectare
+(taka)
+Other ingredient cost: The expense required for necessary labourer and
+animal or machinery strength for producing crops is called other ingredient
+cost, e.g. - labourer for planting saplings, land tilling cost etc. extraneous
+ingredient cost can be calculated by using the table below -
+Serial Description
+of work
+no.
+No. of labourer or
+no. of tilling
+Per day
+wage or per
+tillin cost
+Cost per
+hectare
+taka
+Supplementary cost: Interest on the total ingredient cost and land value during
+crop production is called supplementary cost.
+Total production cost: Sum total of total ingredient cost and total
+supplementary cost is called the total production cost.
+Total production cost = Total ingredient cost + Total supplementary cost
+In crop production, income is divided into two types, viz. total income and net
+income. Total income includes the total income of the produced crops and the
+byproducts, as in the case of rice cultivation. As for example the incomeafter
+selling rice and straws. The residue amount after deduction of the total
+production cost from the total income is called net income.
+Net income = Total income — Total production cost
+Will you be able to calculate the net income in papaya cultivation in a given
+land? To calculate the net income from papaya cultivation, we will have to
+calculate the income and expenditure as described below:
+Material ingredient cost
+Seed, fertilizer, insecticide, fungus spray , bamboo, thread, irrigation costs.
+Extraneous ingredient cost
+1.
+2.
+3.
+4.
+Number of labourers and expenses for making seedbed, sowing seeds,
+nursing saplings, and plucking saplings.
+Expenses for 3 times land tilling and harrowing.
+Number of labours and costs for seedbed preparation, fertilizer mixing,
+planting saplings.
+Expenses for using fertilizer and nursing, and collecting crops.
+Agricultural Production
+Supplementary cost
+l. Calculated interest on the total ingredient cost at the rate of 12.50% during
+crop production.
+2. Calculated interest on the market value of land at the rate of 12.50% during
+crop production.
+Total production cost: Add the total ingredient cost and supplementary cost.
+Total income: Multiply the probable production by the market price.
+Net income: Deduct the total production cost from the total income.
+Activity: Get into two groups and calculate the income and expenses of
+papaya cultivation in 1200 sqm field.
+New words: material ingredient cost, extraneous cost, supplementary cost,
+total production cost, total income, net income.

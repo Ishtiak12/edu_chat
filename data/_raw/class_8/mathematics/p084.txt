@@ -1,0 +1,59 @@
+Algebraic Fractions
+Here, H.C.F of 16 and 8 is 8
+a and a
+is
+173 and b 2
+is
+c 4 and c
+is
+is
+y and x
+79
+2
+a
+b2
+4
+c
+1
+H.C.F Of 16a2b3c4y and 8a3b2c5x is 8a2b2c4
+16a2b3c4y
+by 8a2b2c4 ,
+Dividing the numerator and the denominator of the fraction
+8a3b2c5x
+2by
+we get —
+acx
+16a2b3c4y . 2by
+The lowest form of
+(b) Given fraction =
+Here, the numerator
+and the denominator
+8a3b2c5x
+acx
+a(a2 + 2ab —b3)
+= a(a2 —103)
+= a(a + + ab + 172)
+= (a + —ab —b4)}
+= b(a + — ab + b2 )(a + b)(a — +1)2)
+= b(a + b) 2 (a —ab -kb2)
+. H.C.F of the numerator and the denominator = (a + —b)
+Dividing the numerator and the denominator of the given fraction by (a + —b) ,
+we get
+b(a2 —ab + 172)
+CI(a2
+The lowest form of the fraction is
+b(a2 — ab -Fb2)
+x
+Example 2. Express the fractions
+a
+m
+with a
+x y—xy xy(a2 —b2) ' m3n — mn
+3
+common denominator.
+x
+Solution : Here the fractions are
+a
+m
+x y—xy xy(a2 —b2) ' m3n — mn
+3

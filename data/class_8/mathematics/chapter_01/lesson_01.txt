@@ -1,0 +1,22 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 1: Patterns
+Lesson 1: Patterns  (book: Section 1.1)
+Source PDF pages: 6-7
+------------------------------------------------------------
+
+Let us have a look at the tiles of figure- I below. These are arranged in a pattern.
+The alternate tiles are arranged vertically and horizontally. This rule of
+arrangement creates a pattern.
+Figure- 1
+1
+Figure-2
+Math
+In the figure-2, some numbers are arranged in a triangular form. The numbers
+are chosen according to a certain rule. The rule is: Put I at the beginning and at
+the end of each row and the other numbers in a row is the sum of two consecutive
+numbers just above it. This rule of arrangement of sum creates another pattern.
+Again, the numbers 1,4,7,10,13, ... exhibit a pattern. If we closely look at the
+numbers, we find a rule. The rule is, begin with 1 and add 3 everytime to get the
+next number. Another example: 2, 4, 8, 16, 32 where each number is double
+the previous number.

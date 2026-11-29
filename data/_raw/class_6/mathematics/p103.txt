@@ -1,0 +1,56 @@
+98
+Mathematics
+Power : a is an algebraic expression. If a is multiplied once, twice, thrice
+by a, it will be :
+a x a = a , where a is the second power ofa and it is read as square ofa .
+a x axa = a , where a is the 3rd power of a and it is read as cube of a .
+a x a x a x a = a , where a is called the 4th power of a.
+Similarly, if a is multiplied n times by a, then it will be a x a x a x ...
+x a (n times) = an . Here, an is called the n th power ofa and n is the
+index and a is its base. So in the case of a , 2 is the index of power of
+a and its base is a ; in the case of a3, 3 is the index of power of
+a and its base is a etc.
+In the case of numbers, the exponents when simplified give a
+result free of indices. But in the case of alphabet, the result will
+be in the form of index.
+For example, 23 +
+32
++ 24
+ax ax ax a +2><2><2><2—
+C14 + 16.
+Example 8. Simplify :
+(i) a x a2 (ii) a3 x a
+2
+2
+(iii) a
+3
+Solution : (i) a x a
+—axaxa=a
+(ii) a3 x a2 = (a xa x a) x (a x a) = a
+(iii) a xa =(axaxaxa)x(axaxa)=a xa x
+3
+xaxaxaxa=a
+axaxaxaxa
+5
+7
+2
+2
+Observe :
+3
+a
+1+2
+2
+3
+5
+a
+7
+a
+3+2
+4+3
+etc.
+a
+m and n are integers. This process of
+So, we write a x a
+multiplication is called the multiplication rule of the indices.
+If the power of any number is l, the index I is usually omitted,
+For example, a=a , x = x etc.

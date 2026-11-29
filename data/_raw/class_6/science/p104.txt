@@ -1,0 +1,36 @@
+Motion
+Lesson 3-4: Different Kinds of Motion
+Motion may be classified into different kinds. They are-
+99
+a. Translational motion, b. Rotational or circular motion, c. Complex motion,
+d. Peroidic motion, e. Vibratory or Oscillatory motion.
+Translational Motion
+Suppose, a box AC has been pushed along the floor to
+move it somewhere. The box has been shifted from A to B
+and the point C of the lower portion of the box has been
+moved to point D.
+All the points of the box have been displaced in the same
+direction travelling the same distance CD. This is an Fig. 10.3: Translational motion
+example of translational motion.
+Hence, translational motion is the motion, when an object moves in such
+a way that all the particles or points of the object traverse the same distance
+in the same direction taking the same time. Therefore, you are in motion
+along with the word, that means you are moving.
+Task: Collect the brick. Keep the brick at a definite point
+A on the table in your classroom. Mark the front and back
+edges of the brick on the table with a chalk. Now push the
+object forward to a certain distance. Now measure the
+distance between the marked front edge on the table to the
+front and back edges of the brick in the new position.
+Fig. 10.4: Rectilinear motion
+You will find both the distances are the same. Similarly, if you measure the
+distance of the middle point to the new middle point, you will find the
+same distance.
+The motion of the drawer of a table, the motion of a box sliding along an
+inclined plane and the motion of the hand while writing- all of these
+are translational motions. Translational motion may be divided into two
+kinds (1) Rectilinear motion and (2) Curvilinear motion. When we write,
+our hand travels in a straight line for some times and again through
+different curve lines in other times. When an object travels in a straight
+line, it is called rectilinear motion. Again when an object travels through
+curved line, the motion is called curvilinear.

@@ -1,0 +1,35 @@
+112
+Putting the value of x in equation (l), we get
+or, — y = 40 — 84
+or, — Y = —44
+Y = 44
+Math
+The number of jujube of Faiaj is 28 and the number of jujube of Ayaj is 44.
+Example 3. 10 years ago the ratio of ages of father and son was 4 : l. After
+10 years the ratio of father and son will be 2 : 1. Find the present age
+of father and son individually.
+Solution : Let, at present father's age is x year and son's age is y year.
+According to the 1st condition, (x —10) : (y — 10) = 4 : 1
+x —10 4
+or,
+y-10 1
+or, x —10 = 4y —40
+x — = — 40
+According to the 2nd condition, (x + 10) •
+x+10 2
+or,
+or, x = -k 20
+or x-2y = 20-10
+. x— 2 y = 10........(ii)
+From equation (l) and (2) we get
+x — 4 y = —30
+10
+— 40
+— 40
+— = 20
+-2
+[by subtracting]
+Putting the value of y in (2), we get,
+or x = O + 40
+.x=50
+At present father's age is 50 years and son's age is 20 years.

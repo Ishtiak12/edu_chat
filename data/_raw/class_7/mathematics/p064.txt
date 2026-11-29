@@ -1,0 +1,38 @@
+Mathematics
+4.3 Monomial Multiplied by Monomial
+59
+In the case of the multiplication of two monomial expressions, their
+numerical coefficients are to be multiplied by the rule of multiplying the signed
+numbers. The product is to be written by multiplying the algebraic symbols
+which exist in both terms using the law of indices. Other symbols remain
+unchanged in the product of multiplication.
+Example 1. Multiply 5x2y4 by 3x2y3 . Example 2. Multiply12a2xy2 by — 6ax3b.
+Solution : 3x y
+= (5 x 3) x (x 2 x x 2) x (y 4 xy3)
+= 15x4y7 [by rules of indices]
+The required product is 15x y .
+Example 3. Multiply— 7a2b4c by
+4a2c3d •
+Solution : (— 7a2b4c) x 4a2c3d
+— (—7 x (a2 x (c xc3)xd
+— 28a4b4c4d
+The required product is — 28a4b4c4d.
+Activity : Multiply :
+Solution : 12a2xy2 x (—6ax3b)
+= 12 x (—6) x (a2 x a) x bx (xx x3)xy
+2
+— — 72a3bx4y2
+The required product is — 72a3bx y
+Example 4. Multiply— 5a3bc5 by — 4ab5c2
+Solution : (—5a3bc5) x (—4ab5c2)
+= (—5) x (—4) x (a3 x a) x (b x 175) x (c 5 xc2)
+— 20a4b6c7
+The required product is 20a4b6c7 .
+(a) 7a2b5 by 8a5b2
+(b) —10x3y4z by 3x2y5
+(c) 9ab2x3y by —5xy2 (d) —8a3x4by2 by —4abxy
+Polynomial Multiplied by Monomial
+Any algebraic expression having more than one term is called polynomial
+expression. Such as: (5x2 y + 7xy2) is a polynomial expression. If a polynomial
+is multiplied by a monomial, then every term of the multiplicand (the first
+expression) is to be multiplied by the multiplier (the second expression).

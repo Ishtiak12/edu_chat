@@ -1,0 +1,28 @@
+102
+Math
+The values of the variables by which equations are satisfied simultaneously, are
+called the roots or solution of simultaneous equations. Here the equations x + y
+= 5 and x —y = 3 are simultaneous equations. Their only solution is x= 4, y = 1
+which can be expressed by (x, y) (4, l).
+6.2 Method of solution to simple simultaneous equations in two
+variables.
+Here, the following two methods of the solutions to simple simultaneous equations
+in two variables have been discussed.
+(l) Method of substitution
+(2) Method of elimination
+Method of substitution
+Applying this method, we can solve the equations by following the steps below:
+(a) From any equation express one variable in terms of the other variable.
+(b) Substitute the value of the obtained variable in the other equation
+and solve the equation in one variable.
+(c) Put the obtained value in any of the given equations to find the
+value of other variable.
+Example 1. Solve the equations
+Solution : Given equations
+..(1)
+In equation (2) expressing x in terms ify we get
+...(3)
+From (3) putting the value of x in (l) we get , y +3 + y
+or, 2y=7-3
+or, 2y = 4
+or, y=7-3

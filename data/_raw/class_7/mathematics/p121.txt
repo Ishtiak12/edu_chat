@@ -1,0 +1,38 @@
+(2) Cancellation law
+(a) Cancellation law for addition :
+Next step
+(a) 2x+3-3
+Equation-1 2x + 3 = a + 3
+(b) 2x = a
+Next step
+(a) 7x-5+5
+Equation-2 7 x —5 = 2a —5
+116
+Example 1. Solve .
+Solution : X +3 = 9
+or, X = 9
+— 3 [by transposing]
+or, X = 6
+Solutonx : 6
+-2)
+-2
+Simple Equations
+— 3 [¯axiom (2)]
+= 2a — 5 475 [ axiom (l)]
+In (b) in equation-I, 3 has been cancelled from both sides.
+In (b) in equation-2, — 5 has been cancelled from both sides.
+Similar terms with same sign can directly be cancelled from both sides of
+an equation. This law is called the cancellation law of addition (or subtraction).
+Alternative method : x + 3 = 9
+or, x+3—3 = 9—3 [subtracting 3 from both sides]
+or, x =6
+Solution : X = 6
+(b) Cancellation law of multiplication
+[¯axiom (4)]
+Equation 4(2x + l)
+Next step
+4(2x + 1)
+(a)
+4
+(b) 2x + I = x
+4

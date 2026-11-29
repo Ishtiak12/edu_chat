@@ -1,0 +1,60 @@
+2
+1.2 Perfect Square
+Observe the following table :
+Length of the side
+Area of the
+= 25 = 52
+Mathematics
+square (m2)
+of the square (m)
+1
+2
+3
+5
+7
+a
+= 49
+= 72
+2
+axa=a
+The characteristic of the numbers l, 4, 9, 25, 49 is that they can be expressed
+as square of any other integer. l, 4, 9, 25 and 49 are called perfect squares.
+The square root of a perfect square is a natural number. For example, the
+square of 21 is 212 or 441, which is a perfect square and square root of 441
+is 21 which is a natural number.
+Generally, if a natural number m can be expressed as the square (n2) of
+another natural number n , m is called a square number. This number m is
+known as a perfect square.
+Properties of Square Numbers
+The square of numbers from 1 to 20 have been given in the following rows,
+Fill up the vacant boxes :
+Number
+Sq. Number
+Sq. Number
+Sq. Number
+sq.
+3
+4
+5
+number
+9
+25
+8
+9
+number
+64
+81
+13
+14
+number
+169
+196
+18
+19
+number
+289
+324
+361
+Let us closely observe the unit digits of the square numbers listed in the table.
+We notice that the unit digit of these numbers is either 0, 1, 4, 5, 6, or 9. No
+square number ends with the digits 2, 3, 7, or 8.

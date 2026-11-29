@@ -1,0 +1,32 @@
+Information and Communication Technology
+56
+Space
+Caps
+Lock
+Shift Z
+Ctrl
+v
+Ait
+Space Bar
+The Bijoy Keyboard Layout
+Ait
+Return
+Shift
+Ctrl
+Press Ctrl +Alt+ B together to activate the Bijoy keyboard in word processor on
+your computer. Press 'g' after the first letter to write conjunct-letter in the Bijoy
+keyboard and then press the second letter.
+Some conjunct-letters:
+letter key
+jgN
+letter key
+NgB
+letter key
+qgo
+letter
+key
+ugl
+Though Bangladesh Computer Council has approved a keyboard layout called
+'National Keyboard', it is yet to be introduced on the computer. Like other
+languages of the world, Bangla can be written by using Unicode and voice dictation.
+Phonetic Keys

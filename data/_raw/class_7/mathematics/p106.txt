@@ -1,0 +1,59 @@
+Mathematics
+fraction ; such as
+2a
+101
+, etc. are algebraic fractions.
+5x' x +1
+Equivalent Fractions
+Let us look at two equal square regions. In figure 1,
+one part out of two equal parts, i.e. —part has been
+2
+coloured black and in figure-2, two parts out of
+four equal parts have been coloured black. But we
+see that the total black coloured portions of the two fig. I
+1
+1
+figures are equal. So, we can write
+again
+fig. 2
+3
+6
+5
+In this way
+2 4 6 10
+a
+Similarly, in algebraic fraction,
+b
+denominator by c, c o ]
+2
+, are equivalent fractions.
+ax c ac
+[multiplying numerator and
+b x c bc
+ac + c
+Again, ac
+g [ dividing numerator. and denominator. by C , C O ]
+bc
+bc + c
+b
+ac
+a
+and
+are mutually equivalent fractions.
+bc
+b
+So, if the numerator and denominator of any fraction are multiplied or divided
+by the same non-zero quantity, there will be no change in the value of the
+fraction.
+Activity :
+2
+a
+Write down three equivalent fractions for each of the fractions
+and
+5
+x
+6.3 Reducing fractions
+Reducing a fraction means to simplify the fraction to its lowest terms. For
+this purpose, both the numerator and denominator are to be divided by their
+common divisor or factor. If there is no common divisor or factor in between
+numerator and denominator of a fraction, such fraction is its lowest terms.

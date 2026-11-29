@@ -1,0 +1,38 @@
+174
+20
+15
+10
+Activity :
+Math
+14
+124
+134
+144
+154
+174
+1. Form groups of 30. Put the frequency distribution of the marks obtained in
+Mathematics of the members.
+2. Draw histogram of the frequency distribution.
+Pie-chart : A pie-chart is also a diagram. Sometimes the collected statistics
+consists of the sum of the elements or it is divided into some classes. If these
+classes are expressed by different slices of a circle, the diagram thus obtained is
+a pie-chart. A pie-chart is also known as a circular diagram. We know that the
+angle subtended at the centre ofa circle is 3600. If statistics is presented as a part
+of 3600, it will be a pie-chart.
+We know that the runs are scored by l, 2, 3 ,4 and 6 in a cricket game. Extra runs
+are also scored by no-ball and wide ball. The runs scored by Bangladesh cricket
+team in a match is placed in the following table.
+Run scored
+Scored Run in
+different wa s
+66
+50
+36
+48
+30
+Extra
+10
+Total
+240
+Ifthe data of cricket match is shown by a pie-chart, it becomes attractive as well
+as so easy to understand. We know that the angle subtended at the centre is 3600

@@ -1,0 +1,39 @@
+104
+Mathematics
+each term of the
+Here,
+The required difference is 2a + 8b + c
+subtraction has been added
+after changing its sign.
+Example 16. Subtract — 3xy2 — 4x2y + 5x2 from 5x2 — 4x2y + 5xy
+2
+Solution : Changing the sign of each term of subtracting expression,
+we get
+3xy2 + 4x2y — 5x
+2
+Now, adding this changed subtracting expression to the first
+expression, we get,
+5x2 — 4x2y + 5xy
+2
+— 5X2 -k 4X2Y + 3XY
+2
+2
+o + o + 8xy
+2
+The required difference is 8xy
+Example 17. Subtract :
+(i) 3xy — yz + 2zx from 4xy + 2yz + 5zx
+(ii) 2ab — 2bc — 5ca —6 from 3ab + bc — 4ca — 5
+Solution : (i) 4xy + 2yz + 5zx
+3xy — yz+2zx
+xy + 3yz + 3zx
+(ii)
+3ab + bc —4ca —5
+2ab — 2bc — 5ca — 6
+3bC-l- I
+The required difference is xy+3yz+3zx.
+The required difference is
+Clb+3 I
+Observe : After writing the first expression, changing the sign of
+terms of the second expression, it is added by placing
+the similar terms one below the other.

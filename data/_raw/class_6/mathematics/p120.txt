@@ -1,0 +1,33 @@
+Mathematics
+Activitiy :
+115
+1.
+2.
+Solution of the equation 2x+5 = 9 is x = 2 . Verify the
+correctness of the solution.
+Solve the equation 3x—8 = x+2 and verify the
+correctness of the solution.
+54 Formation of equations related to real life problems and its
+solutions:
+You had some chocolates. Out of them you gave your sister Rita 3
+chocolates. You still have 7 more chocolates. Can you say, how many
+chocolates you had at first?
+It is unknown, how many chocolates you had at first. Let us suppose,
+you had at first x chocolates. Then after giving your sister Rita 3
+chocolates, your chocolates will be less by 3. So, you will have then
+(x-3) chocolates. according to the question, you still have 7 choco-
+lates left. Therefore, we can write,
+x -3=7
+or, x — 3 + 3 = 7 +3 [adding 3 on both sides]
+or, x = IO
+You had 10 chocolates in total.
+Here, the formed equation is x — 3 = 7
+and its solution is x = IO.
+Activity :
+The breadth ofa rectangular garden is 3 meters less than its length.
+Each of you write down the length and the breadth of the garden in
+terms of x.
+Example 6 . If 5 is added to twice a number, the sum will be 17.
+What is the number ?
+Solution : Let us suppose that the number is x . Its twice is 2 x .
+If 5 is added to it, the sum will be 2x + 5

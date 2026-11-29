@@ -1,0 +1,38 @@
+Class: 7
+Book: Mathematics (NCTB 2026, English version)
+Chapter 1: Rational and Irrational Numbers
+Lessons: 3
+------------------------------------------------------------
+
+We perceive the diversity of this varied nature through numbers and
+calculations. In our previous classes we have learned about natural numbers,
+integers and fractions. These numbers are known as rational numbers. These
+numbers can be expressed as the ratio of two integers. Apart from these, there
+are numbers which can not be expressed as the ratio of two integers and those
+numbers are known as irrational numbers. In this chapter, we shall be acquinted
+with irrational numbers and discuss their applications.
+At the end of this chapter, the students will be able to—
+Explain the square and square roots of a number ;
+Find the square root using factorization and division methods;
+Solve real-life problems by applying different methods of finding square
+roots;
+Identify rational and irrational numbers;
+Locate the rational and irrational numbers in the number line.
+1.1
+Squares and square roots
+A square is a rectangle whose sides are equal. If the
+length of each side of a square is x unit, then the area of
+the square will be (x x x) square units or x2 square units.
+Conversely, if the area of a square is x2 square units, then
+the length of each of its sides will be x units.
+In the figure, 9 marbles are arranged in a square array. The marbles are placed at
+equal distances with 3 marbles in each of 3 rows. So the total number of marbles
+is 3 x 3 = 32=9. Here, the number of marbles in a row and the number of rows
+are equal. Hence, the figure is a square. Therefore, the square of 3 is 9 and the
+square root of 9 is 3.
+A square is the product of a number
+multiplied by itself and that number
+is the square root of the product.
+2 x 2=22 = 4
+(The square of 2 is 4)
+The square root of 4 is 2

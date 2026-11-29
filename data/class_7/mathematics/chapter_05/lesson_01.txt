@@ -1,0 +1,858 @@
+Class: 7
+Book: Mathematics (NCTB 2026, English version)
+Chapter 5: Algebraic Formulae and Applications
+Lesson 1: Algebraic Formulae  (book: Section 5.1)
+Source PDF pages: 83-104
+------------------------------------------------------------
+
+Formula 1. (a + b) 2 = a + b
+2
+(a + b) 2 means to multiply (a + b) by (a + b)
+Proof :
+= a(a + b) + + b) [ multiplying polynomial by polynomial]
+2
+The square of the sum of two expressions square of first expression +2 x
+first expression x second quantity + square of second expression.
+The geometrical explanation of the formula
+ABCD is a square, where
+AB side = a b
+BC Side = I)
+The area of the square region
+(Length of the side)2 — (a+b)2
+According the figure, the square
+and S.
+ABCD
+A
+a
+b
+B
+a
+R
+a
+b
+Q
+s
+b
+79
+D
+a
+b
+c
+has been divided into four parts
+Here, Pand S are squares and Q and R are rectangles.
+We know, the area of square = (length)2 and
+the area of rectangle length x breadth
+2
+Therefore, area of P = axa = a
+Area of Q = ax b = ab
+Area of R = ax b = ab
+Area of S = b x b = 172
+Now, the area of square ABCD the area of (P + Q + R + S)
+Corollary 1. a + b
+We know, (a +
+= (a + — 2ab
+— 2ab
+— 2ab
+= a2 + 2ab + 172 — 2ab [subtracting 2ab from both sides]
+— 2ab.
+2
+Example 1.
+Determine the square of (m + n) .
+2
+Solution : The square of (m + n)
+= (m)2 +2 xmxn+ (n)2
+2
+= m +2mn+n
+Algebraic Formulae and Applications
+Example 2. Determine the square of (3x + 4)
+Solution : The square of +
+= (3x)2 +2 x 3x x 4+ (4)2
+= 9X2 -k 24X 16
+Example 3. Determine the square of
+Solution : The square of (2x+3y)
+is (2x + 3y)2
+Example 4. Determine the square of
+105 by applying the formula of square.
+Solution : (105)2
+= (100 + 5) 2
+= (100)2 +2 x + (5)2
+= 10000+1000+25
+= (2x)2 + 2 x 2 xx 3 y + (3 y
+= 11025
+= 4X2 + + 9
+2
+Activity : Determine the square of the expressions with the help of the formula :
+2. 3a+ 5b
+3.
+Formula 2. (a — = a —2ab + b2
+(a — means to multiply (a — b) by (a
+Proof :
+= (a — b)(a — b)
+= a(a — b) — b(a — b)
+= a —ab—ba+b2
+= a2 —ab —ab + 172
+:. (a —b)2 = a2 —2ab +172
+4. 15
+-b).
+5. 103
+Square of the difference of two quantities = square of first quantity — 2 x
+first quantity x second quantity + square of second quantity.
+Observe : The second formula can be obtained by using the first formula.
+We know, (a + b) 2 = a2 + + 172
+{(a + (—b)}2 = a2 + a x (¯b) + [substituting —b instead
+Now (a-b)2
+= a2 —2ab +b2
+of b]
+Corollary 2. a + b 2 = (a — + 2ab
+We know, (a — = a2 — 2ab + b 2
+or, (a — + 2ab = a2 — 2ab + 172 + 2ab
+or, (a — + 2ab = a2 + b2
+a + b = +2ab.
+81
+[adding 2ab on both sides]
+Example 5. Determine the square of p— q. Example 6. Determine the square of (5X — 3 y)
+Solution : The square of (p-q)
+= (p)2 —2><pxq+(q)2
+= p2 — 2pq + q
+2
+Solution : The square of (5x-3y)
+=(5x — 3y)2
+= (5x)2 —2 x 5xx 3y + (3y)2
+= 25x2 —30xy + 9y
+2
+Example 7. Determine the square of 98 by applying the formula of square.
+(98)2
+Solution :
+= 9604
+Activity: Determine the square of the expressions with the help of the formula :
+2. ax—by
+l. 5x-3
+3. 5x-6
+Corollaries from the first and second formulae
+Corollary 3. (a + I)) 2 = a + 2ab +
+= a2 +102 —2ab + 4ab
+= a2 —2ab+b2 + 4ab
+= (a — b) 2 +4ab
+Corollary 4. (a — = a2 — 2ab + 172
+— 4ab
+— 4ab
+4. 95
+= —2ab + 4ab]
++2ab
+—2ab
+= +2ab
+— 4ab]
+= -k 2aI)
+— 4ab
+Corollary 5. (a + b) 2 + (a — b) 2
+Algebraic Formulae and Applications
+= (a2 +2ab +172) + (a2 —2ab + 172)
+= -k 21)2
+= 2(a2
+= 2(a2 -k b2)
+Corollary 6. (a + — (a —
+= 4ab
+= (a2 + 1)2)
+— (a2 —2ab +172)
+= a +2ab+b2—a +2ab—b2
+= 4ab
+Example 8. If a + b = 7 and ab = 9,
+2
+Determine the value of a + b
+Solution:
+we Know, a2 +b2 = (a + - 2ab
+= 49 —18
+Solution : p +
+1
+Example 9. If a + b = 5 and ab = 6,
+2
+Determine the value of (a — b)
+Solution:
+= (a + —4ab
+= (5)2
+= 25
+— 24
+1
+Example 10. If p = 8 , prove that p + —j = 66
+2
+1
+-c
++2 x px
+= (a — b) 2 + 2ab
+= 64 + 2
+= 66 (proved)
+Alternative method:
+1
+Given that, p — —
+= (8)2
+[Squaring both sides]
+p
+1
+—2xpx—+
+1
+= 64
+1
+= 64 + 2
+2
+1
+= 64
+= 66 (proved)
+Activity : l. If a + b = 4 and ab = 2 , find the value of (a — b)
+2
+1
+1
+= 5 , show that, a +
+a
+a
+Example 11. Determine the square of a + b + c .
+- 27.
+Solution : Let, a + b = p
+2
+= p +2 pc+c
+= (a + + 2 x (a + b) x c + c 2 [substituting
+2 the value of p]
+= + + + + 21)c + c
+= a -k -k C + + 2bC -k 2 ca
+Alternative Solution :
+2
+2
++ + + 2ac + 21)c c
++ + c2 + 2aI) + 21)c +
+Activity: l. Determine the square of a + b + c , where (b + c)
+2. Determine the square of a + b + c , where (a + c)
+Example 12. Determine the square of (x + y — z).
+Solution : Let, x + y = m
+= m —2mz+z
++2xy+y —2xz—2yz+z
+= x 2 + y 2 + z 2 + 2xy — 2xz — 2yz
+Algebraic Formulae and Applications
+[substituting the value of m]
+Example 13. Determine the square of 3x — 2Y+ 5z .
+Solution : The square of 3x-2y+5z
+= {(3x — 2 y) + 5z}2
+= (3x — 2y)2 +2 x (3x — 2 y) x 5z + (5z)2 [
+1 st quantity
+= 3x—2y, 2nd quantity
+= (3x)2 —2 x 3xx 2 y + (2y)2 +2 x 5z(3x — 2y) + 25z2
+= 9x2 —12xy+ 4y2 + 30xz — 20yz + 25z2
+= 9x2 +4y2 + 25z2 —12xy+ 30xz — 20yz.
+Example 14. Simplify : (2x + 3y)2 — 2(2x + 3y)(2x
+-Sy) + (2x-5y)2
+Solution : Let, 2x + 3y = a and 2x — 5 y = b
+2
+Given expression = a — 2ab + b
+= {(2x + 3y) — (2x — [substituting the values of a
+and b]
+= (8y)2
+Example 15. If x = 7 and y = 6 , find the value of 16x
+2
+Solution : Given expression = 16x — 40xy + 25y
+= (4x)2 —2 x 4x x 5y + (5y)2
+= (4x — 5y)2
+- 40xy + 25y2 .
+Activity :
+[substituting the values of x and y]
+= (28 -
+l. Determine the square of 3x — 2y — z .
+2. Simplify : (5a - + 2(5a - -4a)+ (9b - 4a)2
+3. If x = 3, then what is the value of 9x — 24x + 16
+Exercise
+Determine the square with the help of the formulae (l
+5. 55
+9. 97
+6. 990
+3. 3a—11xy
+7. xy—6y
+4. 5a
+8. ax—by
+12. x
+2
+2
+10. 2x+y—z II. 2a—b+3c
+13. a —2b —c 14. 3x—2y+z 15. bc + ca + ab
+Simplify (17—24) :
+(2a -k l) 2 — -k l) + 40/2
+(5a + 3b) 2 + 2(5a + — 3b) + (4a — 3b) 2
+20. (2x +
+21. (5x-2)2 + (5x+ -2(5x- + 7)
+(3ab — cd)2 + 9(cd — ab)2 + 6(3ab — cd)(cd — ab)
+17.
+18.
+19.
+22.
+23.
+24.
+(2x 5 Y -F 3z)2 + (5 Y 3z
+(2a — 3b + 4c)2 + (2a + 3b
+16. 2a2 2b —c
+2
+— x)(2x + 5 y + 3z)
+- -2(5y+3z
+— 4c)2
+Determine the value (25—28) :
+25. 25x2 + 36y2 — 60xy, when x
+26. 16a2 — 24ab + 9172, when a = 7, b = 6.
++ 2(2a - 3b + + 3b - 4c)
+= -4, y--5
+27.
+28.
+30.
+32.
+9x2 +30x+25, when x- 2
+81a2 +18ac+c , when a = 7 c
+Algebraic Formulae and Applications
+= -67.
+= 61.
+1
+31. If x +
+x
+33. If x+y
+1
+34. If m
+m
+29. If a —b = 7 and ab = 3 , show that, (a + b)
+2
+= 5 and ab = 12, show that, a + b
+2
+1
+2
+= 5, prove that, x —
+= 525
+2
+x
+= 8 and a—b = 4, ab = what ?
+= 7 and xy=10, what is the value of x + y +5xy
+1
+— 2, show that, m +
+-2.
+m
+2
+Formula 3. (a + — b) = a —b
+Proof : (a + b)(a —b) = a(a — b) + b(a —b)
+a2 —ab + ab — b2
+(a + b)(a — b) = a2 —b2
+Example 16. Using formula, multiply 3x + 2 y by 3x — 2 y
+Solution : (3x + 2y)(3x 2 y)
+= (3x)2 -(2y)2
+= 9x2 —4 y
+2
+Example 17. Using formula, multiply ax + b by ax
+—b.
+Solution : (ax 2 + — b)
+= (ax2)2 — (b)2
+2
+—ax —b
+Example 18. Using formula, multiply 3X + 2 y + I by 3X —
+Solution : (3x -k 2 y + — 2 Y -k l)
+- (2y)2
+= 9x2 + —4 y
+2
+= 9x2 —4 Y2 + 6 x +1
+Sum of two expressions x their difference = the difference of the squares of the
+two expressions.
+Formula 4. (x + + b) = x 2 + (a + b)x + ab
+Proof : (X + -k b) = (X -k + (X +
+That is, (x + + b) = x 2 + (algebraic sum of a and b) x product of a and b)
+Example 19. Multiply a + 3 by a + 2 .
+Solution : (a + + 2)
+Example 20. Multiply PX + 3 by PX — 5 .
+Solution : (px + 5)
+= (px)2 + {3 + } px +3 x (—5)
+= p2x2 + (3 — 5)px —15
+= p2x2 + (—2)px 15
+= p2x2 —2px—15
+Example 21. Multiply p — 2r by p —3r
+Solution : (p2 — — 3r)
+= (p2)2 + (—2r — 3r)p2 + (—2r) x (—3r)
+= p 4 — 5rp2 +6r
+2
+2
+Example 22. Determine the product with the help of formula (2x+y) (2x-y) (4x2 +y2).
+Solution : (2x+y) (2x-y) (4x2 + y2)
+{(2x)2 - y2} (4x2 + y2)
+= (4x2 - y2) (4x2 + y2)
+= {(4x2)2 -(Y2)2}
+16x4 -Y
+4
+l. Multiply (2a + 3) by (2a — 3) .
+Activity :
+2. Multiply (4x + 5) by (4x + 3) .
+3. Multiply (6a — 7) by (6a + 5).
+Algebraic Formulae and Applications
+Exercise
+Determine the products using formula:
+1. (4x+3), (4x-3)
+3. (ab+3), (ab-3)
+5. (4x2 +3y2), (4x2 —3y2)
+2. (13-12p), (13+12p)
+4. (10
+—xy), (10+xy)
+6. (a—b—c), (a + b + c)
+1
+2
+5
+2
+1
+1
+9.
+4
+1
+1
+4
+II. (x +1), (x —1), (x 2 +1)
+IO. (a4 +3a2x2 +9x4), (9x4 —3a2x2 +a4)
+12. (9a2 +b2), (3a+b), (3a-b)
+Factors of algebraic expressions
+We know, 6 = 2 x 3.
+Here, 2 and 3 are the two factors of 6.
+2
+From the formula 3, we know that, a — b
+= (a + b)(a —b)
+2
+Then, (a + b) and (a —b) are the two factors of the algebraic expression a —b
+When an algebraic expression is a product of two or more expressions, each of
+these latter expressions is termed as a factor of first expression.
+By using the algebraic formulae and also by using commutative, associative
+and distributive laws for multiplication, we can resolve any algebraic
+expression into factors.
+Factorization with help of distribution law of multiplication
+Example 22. Find the factors : 20x + 4 y •
+Solution : 20x + 4y = 4 x 5x + 4 x y
+— 4(5x + y) [according to distributive law of multiplication]
+Example 23. Find the factors : ax — by + ax — by .
+Solution : ax—by + ax—by = ax + ax—by— by
+= 2ax — 2by = 2(ax — by) (According to distributive law of multiplication)
+2
+Example 24. Find the factors : 2x — 6x
+2
+Solution : 2x — 6x
+= 2x(1-3x)
+Example 25. Find the factors : X + 4X + xy + 4y .
+Solution: x 4 y
+— x(x + 4) + y(x + 4) (According to distributive law of multiplication)
+Observe : To select two expressions in such a way that by applying the
+distributive law we can find a common factor between the two quantities.
+Activity : Find the factors :
+l. 28a+7b 2. 15y—9y2 3. 5a2b4 —9a4b2 4. 2a2 +3a+2ab+3b
+5. X 4-6X + 4X3 24X
+Find the factors with the help of algebraic formulae
+25 -9x2.
+Example 26. Find the factors :
+Solution : 25 — 9x2 = (5) 2
+- (3x)2 = (5 + - 3x)
+8x —2x a.
+Example 27. Find the factors :
+Solution : 8x — 2x a = 2 x (4 x —a ) [According to distributive law]
+= —(a)2} = 2x2 (2x + —a)
+Example 28. Find the factors : 25(a + 2b) 2
+Solution : Let, a + 2b = x and 2a —5b = y
+Algebraic Formulae and Applications
+Given expression = 25x —36y
+= (5x)2
+— (6y)2
+= (5x + 6y)(5x — 6y)
+= {5(a + 2b) + 6(2a - 5b)} {5(a + 2b) - 6(2a - 5b)} [substituting the
+values of x and y]
+= (Sa +10b +12a +10b -12a +30b)
+= (17a - - 7a)
+Example 29. Find the factors : X + 5x + 6
+Solution: x +5x+6
+Example 3(). Find the factors : 4x
+2
+Solution : 4x —4xy+y —z
+= (2x)2 —2 x 2xxy+ (y) 2
+= (2x — — (z)2
+= (2x y + z)(2x y —z)
+Example 31. Find the factors : 2bd
+• : (x + a)(x + b)
+Here, a = 2 and b = 3
+2
+—4xy+y —z
+2
+—a —c +172 -kd2 +2ac.
+Solution : a —c -k + +
+= 172 + 2bd + d 2 —a2 + 2ac —c
+2
+[arranging]
+Activity : Find the factors : :
+l. a2 —81b2
+4. x +7x+1()
+2. 25x4 -36y4
+m + m —30
+5.
+3.
+Find the factors:
+Exercise
+1.
+3.
+5.
+7.
+9.
+11.
+13.
+15.
+17.
+5.3
+x + xy+zx+yz
+ab(px+qy)+a2qx+b py
+9a2 —4b2
+16x4 —81 y 4
+(2x —3y + 5z)2
+2a +6a-80
+p2 -15p+56
+a2 +3a —40
+x + 30
+— (x — 2 y + 3z)2
+2.
+4.
+6.
+8.
+10.
+12.
+14.
+16.
+18.
+20.
+91
+a + bc + ca+ ab
+2
+a2b2 —49y
+2
+4
+4+8a +9 a
+y 2 -6y-91
+45a8 —5a x
+a —172 +2bc—c
+2
+4x2 +12xy+ 9 y 2 —16a
+2
+Dividend, Divisor, Factor and Multiple
+x, y and z are three expressions.
+Let, X
+z
+Dividend Divisor Quotient
+Here , the process of division has been shown. x is divided, so x is dividend
+divided by y, so y is divisor and z is quotient.
+For example, 10 + 2 = 5
+10 Dividend
+Here,
+2 Divisor
+5 Quotient
+Here, IO is a multiple of 2. Again, IO is also a multiple of 5. on the other hand,
+2 and 5 are both factors of IO.
+If an expression (Dividend) is divisible by another expression (Divisor), the
+dividend is a multiple of the divisor. The divisor is called a factor.
+Algebraic Formulae and Applications
+5.4 Highest Common Factor (H.C.F.)
+From arithmetic we know,
+The factors of 12 are
+The factors of 18 are
+The factors of 24 are
+9, 18
+4,0, 8, 12, 24
+The common factors of 12, 18 and 24 are 2, 3, and 6. Among these, the
+highest factor is 6.
+The H.C.F. of 12, 18 and 24 is 6.
+In Algebra,
+The factors of XYZ are O, y, z
+The factors of 5X are
+The factors of 3xp are
+The common factor of the expressions xyz, 5x, 3xp is x .
+The H.C.F. of the expressions is X .
+The number which is the factor of each of two or more numbers, then that
+number is a factor of each of them and that number is called the common factor
+of the given numbers..
+The product of the highest number of factors which are common to two or
+more numebrs is called the Highest Common Factor (H.C.F.) of those numbers
+by which the given expressions are divided without reminder.
+Rules of finding H.C.F.
+To find H.C.F. of the numerical coefficients by applying the rules
+of Arithmetic.
+To find the factors of the algebraic quantities.
+Product of the H.C.F. of the numerical coefficients and the
+successive multiplication of prime common factors of the Algebraic
+expressions will be the required H.C.F.
+Example 32. Determine the H.C.F. of 8x yz and 10x3y2z3
+Solution : 8x yz2 = 2 x2x2xxxxxyx z xz
+10x3y2z3 =2x5xxxxxxxyxyxzxzxz
+Therefore, the common factors are 2, x, x, y, z, z.
+The required H.C.F. 2 xxxxxyxzxz = 2x yz
+Example 33. Determine the H.C.F. of 2(a2 — 172) and (a2 — 2ab + 172) .
+Solution : quantity = 2(a2 — 172) = 2(a + b)(a — b)
+2nd quantity = a2 — 2ab + b 2
+= (a — b)(a — b)
+Here, H.C.F. of the coefficients 2 and I is l.
+and that of the common factors is (a — b)
+The required H.C.F. is x (a — b)
+Example 34. Determine the H.C.F. of x 2 — 4, 2x+4 and x +5x + 6 .
+Solution : ISt expression
+93
+2nd expression = 2X + 4 = + 2)
+3rd expression = x +5x+ 6 = x +2x + 3x+6 resolving into factors
+Here, the H.C.F. of the numerical coefficients of the given expressions I, 2
+and I is l. Common factor = (x + 2)
+The required H.C.F. is 1 (x + 2) = (x + 2)
+Activity : Find the H.C.F.
+1. 3x3y2, 2x2y3
+3. (x2 -25), (x-5)2
+2. 3xy, 6x2y, 9xy
+2
+4. x2 —9, x2 +7 x +12, 3x+9
+Least Common Multiple (L.C.M.)
+In Arithmetic, we know,
+The multiples of 4 are 4, 8, 12, 16, 20, 24, 28, 32, 36, ..... .....
+The multiples of 6 are 6, 12, 18, 24, 30, 36, ..... ..
+The common multiples of 4 and 6 are 12, 24, 36 ,
+The least common multiples of 4 and 6 is 12.
+The L.C.M. of two or more numbers is such a number which is the least
+amon the common multi les of those uantities.
+In algebraic expressions,
+x2y2 + x2y = y
+and xy + xy = x
+Algebraic Formulae and Applications
+2
+That is, X y is divisible by both the quantities x y and xy
+2
+Therefore, x y is a common multiple of x y and xy
+Again, x y=xxxxy
+xy = xxy xy
+Here, X occurs maximum two times and y occurs maximum two times in the
+two expressions.
+L.C.M. = XXXXyXy=X y
+Remark : L.C.M. = common factors >< factors which are not common.
+The product of highest power of all possible factors of two or more expressions
+is called the least common multi le L.C.M. of the ex ressions.
+Rules of finding L.C.M.
+At first the L.C.M. of the numerical coefficients should be determined for
+finding the L.C.M. Then the highest power of factors should be found. Then
+their product will be the L.C.M. of the given expressions.
+Example 35. Determine the L.C.M. of 4x2y3z, 6xy3z2 and 8x3yz
+3
+Solution : The L.C.M. of the numerical coefficients of the given expressions
+4, 6 and 8 is 24 The highest power of the included factors of the given
+expressions X, y, z are x , y and z respectively.
+333
+The required L.C.M. is 24x y z
+Example 36. Determine the L.C.M. of a —b2 and a +2ab + 172
+Solution : ISt expression = a —b 2 = (a + b)(a — b)
+2
+2nd expression = a + 2ab + b
+2
+The highest powers of the included factors of given expressions are (a — b) and (a + b)
+The required L.C.M. is (a — +
+Example 37. Find the L.C.M. of 2x2y + 4xy2 , 4x3y — 16xy3 and
+5x2y2 (x2 + 4xy + 4y2)
+Solution : 1st expression = 2x y +4xy = 2xy(x + 2 y)
+2nd expression 4x3y —16xy3 = 4xy(x2 —4y2) = 4xy(x + 2y)(x — 2 y)
+22 2
+2
+3rd expression =5x y (x +4xy+4y )=5x y (x + 2 y)
+The L.C.M. of the numerical coefficients 2, 4 and 5 is 20.
+The highest powers of the included factors of the given expressions
+are x , y , (x + — 2 y) respectively.
+The required L.C.M. is 20x2y2 (x — 2y)(x + 2y)2
+Activity : Find the L.C.M. :
+l. 3x2y3, 9x3y2 and 12x2y2
+3. x2 + lox +21, x4 -49x2
+2. 3612 +9, a 4 —9 and a4 + 6a2 +9
+Example 38. x3 —3x2 —l Ox, x 3 + 6x2 +8x and x 4 —5x
+Algabraic expressions.
+(a) Determine square of (3a + 2b — c)
+(b) Determine H.C.F of 1st and 2nd expressions
+(c) Determine L.C.M of the three expressions.
+Solution:
+—14x2 are three
+(a)
+(b)
+Square of (3a + 2b — c)
+= (3a+2b-c)2
+= (3a+2b)2
+= (3a)2 +2.3a.2b + (2b)2 —6ca —4bc + c2
+= 9a2 +4172 -Fc2
+= x 3 —3x2 —IOx
+1st expression
+= x(x2 —3x—10)
+= x(x2 -5x+2x-10)
+= x(x+2)(x—5)
+(c)
+2nd expression
+Algebraic Formulae and Applications
+= x(x2 +
+= X(X2 + 2 X 8)
+The required H.C.F = x(X+2)
+ISt expression =
+2nd expression =
+3rd expression =
++ 2)(x — 5); [ got from 'b']
++ 2)(x + 4); [ got from 'b']
+— 14x2
+x —5x
+x 2 (x 2 —5x—14)
+7x-14)
+-70+2)}
+x 2 (x + 2)(x
+-7)
+x 2 (x + 2)(x + 4)(x — 5) (x
+The Required L.C.M =
+Exercise
+1. Which one is the square of a —5 ?
+-7)
+(a) a2 +10a+25 (b) a2 -IOa+25 (c) a2 +5a+25 (d) a2 -5a+25
+2. Which one is the value of (x + y) 2 + 2(x + y)(x — y) + (x — y) 2 ?
+(a) 8x2
+3. If a + b
+(c) 4x2
+= 4 and a —b = 2, what is the value of ab ?
+(c) 12
+4. If a number is divisible without remainder by another
+called dividend in respect of divisor?
+(a) Quotient
+(b) Remainder
+(c) Multiple
+(d) 4y2
+(d) 16
+number, what is
+(d) Factor
+5.
+6.
+7.
+8.
+9.
+11.
+= O , then
+What is the H.C.F. of 2a and 3b ?
+97
+(d) 6ab
+(c) ab
+-25y2and 15ax-25ay.
+What is the L.C.M of 9x2
+(a) (3x + 5y)
+(c) (9x2 —25y2)
+(b) (3x — 5y)
+(d) 5a (9x2 -25y2)
+—b2
+(b)
+What is the H.C.F of x3y5and a
+(a) x3y5
+(c) xy4
+1
+If x
+x
+(ii) x = —l
+(iii) x =±1
+Which of the following is correct?
+(a) i & ii
+1
+If a +
+a
+(b) i & iii
+(c) ii & iii
+= 4 , what is the value of a
+(d) i, ii & iii
+What is the square of (a + 5)?
+(a) a2 + 25
+(c) a 2 -k 5 a -k 25
+If a+b=8,
+(c) 12
+= 4, then ab —
+a2 —IOa + 25
+(b)
+(d) +1011-25
+(b) IO
+(d) 18
+Determine the H.C.F. (12 — 21):
+12.
+14.
+16.
+18.
+20.
+3a3b2c, 6ab c
+3a2x2,6axy ,9ay
+2
+2
+a +ab,a —b
+x2 +7 x +12, x2 +9x+ 20
+a2 —16, 12, a2
+13.
+15.
+17.
+19.
+21.
+Algebraic Formulae and Applications
+5ab2x2 , 10a2by
+2
+16a3x4y, 40a2y3x, 28ax
+3
+x y—xy3, (x — y)
+2
+a —ab2,a +2a b + a b
+xy—y,x y—xy,x —2x+l
+Determine the L.C.M. (22 - 3 1):
+6a3b2c, 9a4bd2
+22.
+24. 2p2xy2, 3pq2 , 6pqx
+2
+X + 2X,X + 3X+2
+26.
+x -3x-10,x2 -10x+25
+28.
+30.
+23. 5x2y2, 10xz3, 15 y z
+25. (b 2 —c2), (b +
+27.9x2 — 25y2, 15ax — 25ay
+29.a -7a+12,a + a-20,a +2a-15
+x —8x+15,x —25, x +2x—15 31. x +5, x +5x,x +7 x +10
+32. If a = 2x —3 and b = 2x + 5, then
+(a) Determine the value of a + b .
+(b) Determine the value ofa using the formula.
+(c) Determine the product of a and b using the formula.
+If x then ab=?
+33. x2—3x—10, x 3 +6x2 +8x and x 4 —5x3 —14x2 are three algebraic
+expressions.
+(a) Determine the square of (3x —2y + z).
+(b) Determine H.C.F of 1st and 2nd expressions.
+(c) Determine L.C.M of the three expressions.
+Sample Questions
+Multiple Choice Questions:
+a(a+b) ?
+1.
+2.
+Which one is the Least Common Multiple of a, a
+2
+If x = a + 7 and y = a— 7 then—
+(d) a2(a + b)
+= a2+ 14a+49
+(i) x —y = 14
+(ii) xy = a2 — 49
+Which of the following is correct?
+(iii) Y2
+(d) i, ii & iii
+(a) i & ii
+(b) i & iii
+(c) ii & iii
+(x3y —xy ) and (x — y)(x + 2 y) are two algebraic expressions.
+Answer to the qustion no. 3 & 4 based on the above information:
+3.
+4.
+Which one of the following is the factorization of first expression?
+(a) (x + y)(x — y)
+(c) y(x + y)(x — y)
+(b) x(x + y)(x — y)
+(d) xy(x + y)(x — y)
+Which one of the following is the L.C.M of the two algebraic expressions?
+(a) x(x + y)(x — y)
+(c) xy(x2¯ y2) (x +2y)
+Creative Question:
+(b) y(x + y) (x — y)
+(d) xy(x + y) (x +2y)
+5. x 4 — 625 and x +3x —IO are two algebraic expressions.
+(a) Using a formula, find the product of (m2 — 3) and (m2 + 3).
+(b) Determine the H.C.F. of the two expressions.
+(c) Determine the L.C.M. ofthe two expressions.
+Short Answer Questions:
+6. (a) Express 9x2 — 24x + 16 in the form (a —
+(b) Ifa — b = 5 and a2 + 172 = 37, find the value of ab.
+(c) Using a formula, find the square of (ab — bc + ca).
+1
+(d) If x2+
+= 7, find the value of .

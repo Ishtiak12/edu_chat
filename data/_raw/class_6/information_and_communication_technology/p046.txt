@@ -1,0 +1,40 @@
+Information and Communication Technology
+Sample Questions
+41
+1. At present, which one of the following is the most important wireless
+means of communication?
+a. Radio
+c. Mobile Phone
+b.
+d.
+Television
+Land Phone
+2. The processor is called the brain of the computer because the processor
+i. is connected to the motherboard
+ii. performs data processing
+iii. performs data exchange
+Which of the following is correct?
+a. i and ii
+c. ii and iii
+b. i and iii
+d. i, ii and iii
+3.
+4.
+5.
+Suppose you want to save your written poems in the computer for a long
+time. Which device will you use for this?
+a. RAM
+c. Processor
+b. Hard disc drive
+d. Pen drive
+Which one acts as both an input and output device?
+a. Monitor
+c. Keyboard
+b. Touch screen
+d. Motherboard
+The main function of the operating system is-
+a. Input output operation
+b. Controlling file system
+c. To arrange a set up for running programmes
+d. To detect problems in other devices
+Forma-6, ICT -6

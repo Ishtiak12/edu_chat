@@ -1,0 +1,668 @@
+Class: 7
+Book: Mathematics (NCTB 2026, English version)
+Chapter 6: Algebraic Fractions
+Lesson 1: Reducing fractions  (book: Section 6.3)
+Source PDF pages: 106-118
+------------------------------------------------------------
+
+Reducing a fraction means to simplify the fraction to its lowest terms. For
+this purpose, both the numerator and denominator are to be divided by their
+common divisor or factor. If there is no common divisor or factor in between
+numerator and denominator of a fraction, such fraction is its lowest terms.
+4a2bc
+Example 1. Reduce the fraction
+6ab c
+4a bc 2><2xaxaxbxc
+Solution :
+6ab2c
+2><3xaxbxbxc
+4a2bc
+2abc x 2a
+Alternative method :
+2abc x 3b
+6ab c
+Algebraic Fractions
+2a [H.C.F. of numerator and
+3b denominator is 2 abc]
+Fill in the blank spaces below through reduction of fraction .
+9
+12
+2
+ab
+3x
+6xy
+3
+4
+211 -F 3CIb
+23
+24
+3
+x
+x
+2mn
+2
+Example 2. Simplify
+into its lowest terms.
+4 a2 —9102
+2a + 3ab
+2a + 3ab
+Solution :
+4a2 — 9b2
+(2a)2 - (3b)2
+a(2a + 3b)
+a
+-3b) 2a-3b
+(2a + 3b)(2a
+Example 3. Reduce :
+Solution :
+x + x+2x+2
+xxxxx
+x
+xxx
+— Y2 = (x + y)(x
+64 Fractions with common denominators
+Fractions with common denominator is also known as the fractions with
+equal denominator. Here, the denominators of the given fractions are to be
+made equal.
+a
+m
+We consider the fractions
+and
+L.C.M. of the denominators 2b and
+2b
+3n
+3n is 6bn.
+Therefore, we are to make the denominators of the two fractions each equal to 6bn
+a
+Here,
+2b
+m
+and
+ax 3n
+6bn + 2b
+2b x 3n
+3an
+6bn
+m x 2b
+6bn + 3n
+31 x 2b
+2bm
+6bn
+= 311]
+= 2b]
+3an
+2bm
+The fractions with common denominator are
+and
+6bn
+6bn
+Rules for expressing the fractions with common denominator
+• Find the L.C.M. of the denominators of the fractions.
+• Divide the L.C.M. by the denominators of each fraction to find the quotient.
+• Multiply the numerator and denominator of the respective fraction by the
+quotient thus obtained.
+Example 4. Express the fractions with common denominator :
+4x' 2x
+2
+2
+Solution : L.C.M. of the denominators 4x and 2x is 4x
+a
+4x
+And
+b
+2
+2x
+ax x
+4xx x
+2x2 x 2
+2
+2b
+• : 4x2 + 2X2 = 2
+2
+4x
+ax 2b
+The fractions with common denominator are
+4x2
+Algebraic Fractions
+Example 5. Reduce the fractions to its common denominator:
+5
+a2 —4' a2 +3a—10
+Solution : Denominator of the first fraction a —4 = (a + 2)(a
+Denominator of the second fraction
+-a +3a-10 = a -2a+5a-10
+a(a — 2) + 5(a — 2)
+= (a — 2)(a + 5)
+L.C.M. of the two fractions
+Now let us express the fractions with common denominators
+-2)
+2
+2
+[Multiplying numerator
+a2 — 4 (a + 2)(a — 2) (a + 2)(a — 2) x (a + 5) and denominator by
+5
+And
+5
+(a2 — + 5)
+[Multiplymg the
+numerator and
+denominator by
+The required fractions are
+(a2 — 4)(a + 5) (a2 — 4)(a + 5)
+Example 6. Reduce the fractions to its common denominator:
+1
+2
+3
+x 2 +3x x2 + 5x+6 x2 —x —12
+Solution: Denominator of the first fraction is = x + 3x = x(x + 3)
+Denominator of the second fraction is x + 5x + 6 = x + 2x + 3x + 6
+Denominator of the third fraction is
+L.C.M. of the three denominators is
+— x 2 —x —12 = x 2 +3x—4x—12
+= x(x + 3) — 4(x + 3) = (x + 3)(x — 4)
+First fraction is
+Second fraction is —
+Third fraction is =
+x
+Now let us express fractions with common denominators
+-a-12.
+105
+I x (x + 2)(x — 4)
+x2 + 3x x(x + 3) x (x + 2)(x — 4)
+(x + 2)(x — 4)
+x(x + 2)(x + 3)(x — 4)
+2
+12
+2
+(x + 2)(x + 3) x x(x — 4)
+2x(x — 4)
+x(x + 2)(x + 3)(x — 4)
+3
+3
+3x(x + 2)
+x(x + 2)(x + 3)(x — 4).
+The required three fractions respectively are
+2x(x — 4)
++ + —4) ' + 2)(x + —4)
+Activity :
+3x(x + 2)
+1. Find the L.C.M. of the three expressions: a +3a, a + 5a + 6, a
+2. Express with common denominator
+2x' 4 y
+Express in lowest terms (1-10) :
+Exercise
+Algebraic Fractions
+xy+ y
+a2b
+4a2b
+6a3b
+a2bc
+ab2c
+2a — 4Clb
++2x-15
+x
+10.
+x2 +9x+ 20
+333
+xyz
+222
+xyz
+4a2 — 9172
+Express the fractions with common denominator (11-20) :
+11.
+13.
+15.
+17.
+19.
+a
+a
+bc
+ac
+2x
+3y
+3m
+2n
+— 2ab' a + 2b
+a
+a(a + b)
+12.
+14.
+16.
+18.
+a—b'a+b
+a—b a
+20.
+x
+X
+—6
+Addition, Subtraction and Simplification of Algebraic Fractions
+Let us observe :
+Arithmetic
+Ifthe whole square region is taken as l,
+then its black coloured part
+Al ebra
+If the whole square region is taken
+as X , then its black coloured part
+2
+2x
+2
+2
+of I —
+4
+4
+Line drawn part —
+of x
+4
+4
+1
+1
+of I
+Line-drawn part
+4
+4
+4
+4
+4
+1
+4
+1
+x
+of x
+4
+4
+2x x
+. Total coloured part
+(Black and line drawn) —
+3
+White part = I —
+4
+4
+:. Total coloured part
+2x + x
+3
+4
+3
+4
+(Black and line drawn) =
+3x
+4
+:. White part = X —
+4
+4x — 3x x
+4
+x
+4
+x
+4
+4
+4
+We observe, the fractions written into above boxes have been made into common
+denominators while addition and subtraction.
+Algebraic Fractions
+Rules for addition and subtraction of algebraic fractions
+Make the fractions to their lowest common denominator.
+Denominator of the sum will be the lowest common denominator and
+the numerator will be the sum of the numerators of the reduced fractions.
+Denominator of the difference will be the lowest common denominator
+and numerator will be the difference of the numerators of the reduced
+fractions.
+Addition of algebraic fractions
+and
+x
+Example 7. Add •
+a
+a
+Solution : — + _ _
+a
+3a
+Example 8. Find the sum :
+3axy
+Solution .
+2x x y
+bxx
+[Taking L.C.M.
+3ay + bx
+2x,2y]
+2xy
+2xy
+of
+Subtraction of Algebraic Fractions
+b
+a
+Example 9. Subtract : — from
+x
+x
+a—b
+Solution :
+from
+2a
+Example 10. Subtract :
+b
+2axy bxx
+2a
+Solution : —
+3x 3y 3xy 3xy
+[ L.C.M. of 3x and 3y is 3xy]
+2ay — bx
+3xy
+Example 11. Find the difference :
+a—3
+1
+1
+• [L.C.M. of 3x and 3y is 3xy]
+1
+1
+Solution:
+Activit : Com
+13
+x 2x
+2
+3
+2
+1
+1
+lx(a-2)
+1
+a
+2z
+xy
+2
+3p
+1
+—4 a+2 (a + 2)(a — 2)
+a-2-1
+-2)
+lete in the followin
+chart :
+5
+7
+xyz
+5
+P
+Simplification of Algebraic Fractions
+Simplification of algebraic fractions means to reduce two or more
+fractions associated with operational signs into one fraction or expression. Here,
+the obtained fraction is to be expressed in its lowest terms.
+b
+a
+Example 12. Simplify :
+Solution :
+a
+b
+a+b a—b
+ax (a — b) + b x (a + b)
+(a + b)(a — b)
+(a + b)(a — b)
+a2 —172
+Example 13. Simplify :
+Solution :
+xy
+xy
+YZ
+y + z z x (x + y) — xx (y + z)
+xyz
+yz—xy _ y(z—x)
+zx+zy—xy—xz
+xyz
+xyz
+xyz
+xz
+y—z
+Example 14. Simplify :
+xy
+x —y y—z z—x
+Solution :
+xy
+zx
+xyz
+zx—yz + xy — zx — yz + xy
+xyz
+zx
+2xy—2yz = 2y(x—z) _ 2(x—z)
+xyz
+xyz
+Exercise
+xz
+Algebraic Fractions
+2
+fractions
+and
+In
+1.
+2.
+3.
+4.
+Which one of the following pairs expresses
+equal denominators?
+9
+10b
+a.
+15ab' 15ab
+3
+2
+c.
+15a2b' 15a2b
+6
+b.
+15ab '
+IOa
+d.
+15a2b'
+b
+15ab
+15a2b
+x
+Which one of the following pairs expresses
+common denominator?
+fractions
+3a
+and
+ac
+bc
+5ab
+with
+zx
+2
+zx2 y z
+a.
+xyz2' xyz
+2
+c.
+xyz xyz
+2
+x
+b.
+xyz
+2
+X
+d.
+xyz
+2
+2
+xyz
+2
+y
+xyz
+Which one of the following is the solution of —+1 — 3 '7
+Mlhich of the following is the eqiuvalent fraction of
+2
+a
+bc
+ac
+b
+3
+a
+5.
+6.
+Which of the following is the lowest term of
+4a2b -
+4a2b + 6ab2
+2ab
+(c) 2a —3b
+(b) 2a-3b
+2ab
+(d) 2a+3b
+Wlat is the value of —+
+x
+(c)
+Find the sum (7—12)
+3a 2b
+7.
+5
+5
+10. 2a
+Subtract (13 — 18):
+(b)
+(d)
+8.
+11.
+14.
+1
+c
+x
+a+b—c
+x
+x
+2
+2
+a
+CI -k 2 — 2
+2x 4y
+5a 5a
+9.
+12.
+x
+a
+15.
+8x
+13.
+7
+3
+16.
+3b
+3
+— 4x
+b
+4y
+7
+2
+4
+2
+xy + 2 y
+Simplify (19 — 24):
+5
+1
+17. P+q
+1
+20.
+1
+19.
+a
+22.
+b
+—6 a +5 a—I
+2b 3b
+23.
+YZ zx xy
+2x
+18.
+21.
+xy
+3a
+8
+y—z
+YZ
+zx
+25.
+26.
+Algebraic Fractions
+Three algebraic fractions are :
+2
+a. Factorize: a2 — 3a + 2.
+b. Express the first and second fractions with equal denominator.
+c. Find the sum of the given three fractions.
+The three algebriac fractions :
+1
+1
+1
+(a) Factorize the denominator of the Yd fraction.
+(b) Turn ISt and 2nd fractions into fractions with equal denominators.
+(c) Determine the sum of ISt 2nd and 3rd fraction.
+Sample Questions
+Multiple Choice Questions:
+1.
+2.
+1
+1
+What is the value of
+2
+(a)
+201
+(c)
+a2—b2
+a + b a—b
+(b)
+a2—b2
+ab
+(d)
+a?-b2
+2
+x
+For the fraction
+xy
+x
+i. simplest form is
+x2+l
+ii. equivalent fraction is
+xy+l
+iii. a fraction with a common denominator is
+Which of the following is correct?
+(a) i & ii
+(b) i & iii
+(c) ii & iii
+xy
+(d) i, ii & iii
+Based on the information below, answer to the question no. 3 & 4.
+and
+are two algebraic fractions.
+x2—4
+113
+3.
+4.
+What is the simplest form of the first fraction?
+x
+(a)
+(b)
+(c)
+What is the result when the first fraction is subtracted from the second?
+(a)
+Creative Question:
+2
+(b)
+3
+-2
+(c)
+4
+-2
+(d)
+5. Consider the four fractions:
+and
+x2—9
+a2 — 2a
+(a) Express
+in the simplest form.
+x(x2 + 5x +6)
+(b) Express the first and second fractions with a common denominator.
+(c) Find the sum of the third and fourth fractions.
+Short Answer Questions:
+1
+x
+(a) Express the fractions
+and
+with a common denominator.
+bx
+(b) Find the result when
+is subtracted from
+a—b
+(c) What fraction should be added to
+so that the sum is l.
+a—b

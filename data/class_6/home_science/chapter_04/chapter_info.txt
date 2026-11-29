@@ -1,0 +1,5 @@
+Class: 6
+Book: Home Science (NCTB 2026, English version)
+Chapter 4: Family and Child
+Lessons: 5
+------------------------------------------------------------

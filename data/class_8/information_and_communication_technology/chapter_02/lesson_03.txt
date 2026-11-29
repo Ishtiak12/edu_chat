@@ -1,0 +1,65 @@
+Class: 8
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 2: Computer Network
+Lesson 3: Use of Network  (book: Lesson 10)
+Source PDF pages: 30-32
+------------------------------------------------------------
+
+Man is a social being. In ancient times, man started to live collectively in a socity
+to tackle dangers. Everyone has some responsibilities in society, and everyone
+learns to perform their duties accordingly.
+Living together socially has added a new dimension to the advancement of the
+society. Now a days , the network of information and communication technology has
+changed our lives a lot. The way we do certain things has also changed.
+The most important use of network is to use information effectively. Once, it was
+a very difficult task to send a piece of information to somebody. Now it is
+possible to disseminate any information not only to acquaintances, but also to the
+whole country, even to the whole world instantly. Once, information was
+considered as asset: The more information a man had, the more powerful he was.
+This concept has changed, thanks to the innovation in network. Now,
+information is open to all. Different organizations protect their information
+according to their own needs, but other information is accessible to all. Both a
+powerful and an ordinary person have equal access to information. Now both of
+them can get the some information from the same database.
+A new trend hasbeen introduced in the world for presenting information through network.
+database, but once it was preserved in
+papers, and people would have to
+search through a mountain of papers
+was unpleasant and time-consuming.
+Now anybody can preserve the
+with a stroke of finger and use it
+when needed as well.
+Once, reams of papers were required
+white, but now it is preserved in
+computer database. The use of
+papers has dropped dramatically. Air
+ticket is an example of this. Once,
+the passengers had to carry
+You need not keep air ticket with you as
+it is possible to download e-ticket from
+anywhere.
+the tickets with them to the airport, but now the system of e-ticket has been
+introduced in the whole world. The airlines officers can access all relevant
+information of the passenger from his identity and can arrange everything for
+him. In the future, no one will have to carry passports for travelling. The
+information of a person can be searched in the database by taking finger prints or
+by scanning the retina of his eyes.
+Another important use of network is to share software
+related to information technology. In the past, it was
+necessary to load the required software separately in every
+computer. Now it is unnecessary to keep software in
+personal computer. Softwares are kept either in the main
+computer or in a server, and the other computer users can use
+that software kept in the server. Thus, a user can use software
+for free or subscribing at a minimum charge. In this way, a
+user can keep his personal files of information in a different
+location. He can use it from anywhere of the world. Dropbox
+Scanning finger print
+is the name of such a popular service and it has been
+used to store all the information at the time of writing this book.
+Get to work, with a lot less work
+Home page of Dropbox
+Group Activity
+Write five use of networks that are not mentioned here.
+Vocabulary: e-ticket, Retina scan, dropbox.
+Computer Network

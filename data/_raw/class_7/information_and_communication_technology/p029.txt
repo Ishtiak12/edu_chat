@@ -1,0 +1,24 @@
+24
+Information and Communication Technology
+That is why today's computers require at least 8 GB or more of memory. RAM
+speeds are now much faster than processor speeds. Here is one thing you need
+to know - whether or not the information in RAM is stored depends on the flow
+of electricity. If the electricity is turned off, all its information is erased. That is,
+when the computer is turned on, the RAM starts storing the necessary
+information. Again, when the computer is turned off, the RAM information
+becomes empty.
+ROM or Read Only Memory is connected to the motherboard. Some
+ROM:
+instructions are required to keep the ICT equipment or computer hardware
+running. Without these instructions, the computer cannot be started.
+Therefore, these instructions are permanently stored in ROM.
+This memory does not depend on the availability of electric power. The user
+cannot erase it without special measures. Since this memory can only be read,
+it is called ROM or Read Only Memory. Since its information cannot be added or
+removed without special measures, it is called permanent memory.
+Rom
+Group Activity
+Form two teams, RAM and ROM, and debate which is more important in
+computers.
+New Learning:
+Microprocessor, Bit, Byte

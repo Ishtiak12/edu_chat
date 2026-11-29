@@ -1,0 +1,64 @@
+Mathematics
+Example 11. Find the difference :
+a—3
+109
+1
+1
+• [L.C.M. of 3x and 3y is 3xy]
+1
+1
+Solution:
+Activit : Com
+13
+x 2x
+2
+3
+2
+1
+1
+lx(a-2)
+1
+a
+2z
+xy
+2
+3p
+1
+—4 a+2 (a + 2)(a — 2)
+a-2-1
+-2)
+lete in the followin
+chart :
+5
+7
+xyz
+5
+P
+Simplification of Algebraic Fractions
+Simplification of algebraic fractions means to reduce two or more
+fractions associated with operational signs into one fraction or expression. Here,
+the obtained fraction is to be expressed in its lowest terms.
+b
+a
+Example 12. Simplify :
+Solution :
+a
+b
+a+b a—b
+ax (a — b) + b x (a + b)
+(a + b)(a — b)
+(a + b)(a — b)
+a2 —172
+Example 13. Simplify :
+Solution :
+xy
+xy
+YZ
+y + z z x (x + y) — xx (y + z)
+xyz
+yz—xy _ y(z—x)
+zx+zy—xy—xz
+xyz
+xyz
+xyz
+xz

@@ -1,0 +1,39 @@
+Computer Network
+Lesson 11: Use of Network
+27
+Networking of ICT resources is a new concept in sharing information. Usually it
+is called 'Cloud Computing'. An organization has to purchase hardware, server,
+etc. to have services of information technology. Experts need to be appointed,
+and expensive and complicated software are bought for the skilled use of server.
+Thus, the organization can get proper service from information technology.
+Sometimes, an organization requires a temporary service, but this, too is an
+expensive process. The information technology devices are being upgraded so
+fast that its value falls within a few years after purchasing, and the organization
+suffers financial loss.
+To counter this problem, a
+new kind of service called
+'Cloud Computing' has
+come into being in the field
+of information technology.
+The idea behind it is very
+simple. Either a user or an
+organization can receive
+any kind of service from
+computer-service
+-disseminating organization
+by using network. Here, the
+organization will arrange
+everything for he client . If
+the user's need is temporary,
+he will use it for a certain
+time and pay the charge
+only for the service used.
+Viewing image and listening to the speaker simultaneously is
+possible through the use of network.
+This concept has become popular and the world wide use of cloud computing is
+gradually increasing. The technology of sending email by hotmail, yahoo or
+gmail is a part of cloud computing.
+A new trend of communication through social network has begun by using
+network. Photos, videos, information, emails, etc. can be sent or exchanged
+through the network. Now Facebook and X (previously Twitter) are on the top of
+the list of social networking sites.

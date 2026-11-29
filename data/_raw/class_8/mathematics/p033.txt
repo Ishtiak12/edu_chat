@@ -1,0 +1,42 @@
+28
+Math
+3. At a 10% interest rate, a 3-year compound interest on Tk. 200 is Tk. 66.
+Which of the following is true?
+i. Simple interest = Tk. 60
+ii. Compound amount Tk. 266
+iii. Difference between compound and simple interest Tk. 6
+Which is correct?
+(a) i and ii
+(b) i and iii
+(c) ii and iii
+(d) i, ii, and iii
+Mr.Jamil deposited Tk. 2,000 in a bank at the rate of profit 10% per annum:
+Answer the following 4 & 5 using stem
+4. In simple profit, what will be the profit-principal at the end of 2nd year?
+a. Tk. 2,400
+b. Tk. 2,420
+c. Tk. 2,440
+d. Tk. 2,450
+5. What will be the compound principal at the end of 1st year ?
+a. Tk. 2,050
+b. Tk. 2,100
+Creative Question:
+c. Tk. 21,500
+d. Tk. 2,200
+6. At the same rate of compound profit a principal will amount to Tk. 19,500
+after I year and Tk. 20,280 after 2 years.
+A. Write down the formula for profit.
+B. Find out the principal.
+C. Find the difference between simple profit and compound profit after 3
+years at the same rate for the principal.
+Short Answer Questions:
+7. (a) At a 5% interest rate, in how many years will Tk. 500 yield Tk. 250 in
+interest?
+(b) If a product is sold at Tk. 1344 with a 12% profit, what is the cost
+price?
+(c) At what annual interest rate will Tk. 2500 earn Tk. 600 in 3 years?
+(d) If Tk. 1000 is deposited in a bank at 12% compound interest, what will
+be the compound amount in 2 years?
+(e) The current population of a city is 30 lakh, and the population is
+increasing at a rate of 30 per 1000 annually. What will the population be
+after I year?

@@ -1,0 +1,36 @@
+Mathematics
+(v) —xyz
+—l x xyz
+93
+the coefficient of xyz is
+-1.
+Example 4. Find the letter coefficient of x .
+(i) bx
+(ii) pqx
+Solution : (i) bx = bx x
+(ii) pqx = pq x x
+(iii) mx + c
+mxx+c
+(iv) ax — bz
+(iv) ax — bz.
+(iii) mx + c
+. the coefficient of x is b
+the coefficient of x is pq
+the coefficient of x is m
+the coefficient of x is a
+Example 5. If the price of a pen is Tk. x, the price of a notebook is Tk. y
+and the price of a clock is Tk. z; what is meant by each of the
+following expressions ?
+(i) 5x
+(ii) 7 y (iii) 2x + 5y (iv) x + y + z (v) 4x+ 3z
+Solution : (i) 5x means the price of 5 pens.
+(ii) 7 y means the price of 7 notebooks.
+(iii) 2x + 5y means the total price of 2 pens and 5 notebooks.
+(iv) x + y + z means the total price of a pen, a notebook and
+a clock.
+(v) 4x + 3z means the total price of 4 pens and 3 clocks.
+Example 6. If the price of a cow is Tk. x and the price of a goat is Tk.
+(i) What is the total price of four cows and six goats ?
+(ii) What is the total price of seven cows and five goats ?
+Solution : (i) Total price of four cows and six goats is Tk. (4x + 6y) .
+(ii) Total price of seven cows and five goats is Tk. (7x + 5y) .

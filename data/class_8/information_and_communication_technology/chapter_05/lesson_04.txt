@@ -1,0 +1,185 @@
+Class: 8
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 5: Use of the Internet in Education and Daily Life
+Lesson 4: email  (book: Lesson 47-69)
+Source PDF pages: 73-80
+------------------------------------------------------------
+
+The meaning of email is 'electronic mail' or 'electronic letter'. We can send
+any writing or photo to any email account through electronic device. Those
+who have email addresses have mailboxes as well. The email is stored in the
+mailbox. The user who own the mailbox can open the mail at any time.
+The most interesting thing is that the sending and reading of the letter can be done for
+free. Now the communication through email has become a very simple matter. Many
+people ofyour acquaintance have email accounts. Internet browsing is possible almost
+in all the Smartphones. So, both sending and receiving emails are possible through the
+internet. You can send any file by attaching it with the mail. Different types of files that
+could be sent are any word document or excel file or image. Nowadays, it is
+impossible to think of conducting business and trade without email.
+It is very easy to send email after opening an email account. We will learn how to do
+it very shortly. Opening an email account is possible with only a little practice. If an
+ICT device is attached to the internet, email accounts can be created for free. It can be
+sent very fast from one comer of the world to the other. It is not necessary to keep the
+device open for receiving emails. It is possible to send and read email 24 hours a day.
+One letter can be sent to many accounts. It is also possible to send mails by
+maintaining secrecy. But some caution is necessary for opening emails. Any
+unfamiliar suspicious email should not be opened because it may be carrying a virus
+and opening it would put your ICT device in danger. So be careful!
+Use of the Internet in Education and Daily Life
+Opening an email Account:
+Let us learn how to open an email account. At first, we have to decide which email
+service provider we would like to use. There are many websites for opening email.
+You are familiar with the popular sites of the world, such as yahoo mail service, gmail
+service, hot mail service, etc. Many people acquainted with us have email accounts
+with these services.
+Choose your service provider
+Now connect to the internet an your computer. Running the browser of your
+computer, enter the service provider site that you prefer.
+After entering a site, we have to sign up for opening a new email account. The
+system of signing up in all the sites is almost the same with a few exceptions.
+The user has to fill up a form, and this is very easy.
+Following the directions of the site, finally click on 'Create account', and thus,
+your email account is created. Your ID and password should be preserved
+carefully and secretly, or anybody can log into your account unlawfully.
+The information required to fill up the form and the system of opening the email are
+mentioned here. For example, here we have used Yahoo website, but you can use
+any other website. You have to use English language for opening an email account,
+but you can exchange message in Bangla. We will gradually become accustomed to
+using it.
+Steps for opening an email account in the popular website 'yahoo' :
+1. Go to website of Yahoo : http://www.yahoo.com
+2. Click on 'mail'
+3. Click on 'Create account'
+The following devices are neede
+to open an email account:
+l. A computer or ICT device
+1. Internet connection
+This form will be seen on the monitor after clicking on 'Create Account'
+4. Fill up the form : All the information should be given in English.
+(a) Write the first part of your name in the box written 'First name' and the
+last part of your name in the box 'Last name'
+(b) Write your ID in the box written 'Yahoo username.'
+i. You have to start writing your ID with letters. Its length should be 4-32
+characters. In the ID letters, numbers, underscore ( ) and a dot (.) can be
+used. Here, you can see the advice of Yahoo. You can accept it if you like.
+ii. Keep your ID easy and understandable
+iii. Sample ld : Suppose, the name ofa student is 'Anika'
+Anika's Yahoo ID may be : anika_dhaka. Then Anika's Yahoo mail
+account will be : anika dhaka@yahoo.com.
+(c) Type the password :
+i. The length of the password should be limited between 6-32 letters. For
+password, capital letters and small letters are considered as different
+letters. The name of any place, person or yahoo ID should not be used
+Use of the Internet in Education and Daily Life
+as password.
+ii.To protect your password, use
+Letters and numbers;
+Special character (for example, @);
+Combination of capital and small letter ;
+iii. Do the following after you have typed the password :
+Select the country and type your mobile number;
+71
+Select your date of birth. Here you have to select first the month,
+then the day and at last the year.
+Select the gender;
+Next, alternate recovery number should be given. (in case someone
+forgets their email ID)
+Select the country and type mobile number
+Type the relation between you and the user of this mobile number
+Click on 'Create Account' button.
+Your email account has been created now. But remember, to open an email
+account in Yahoo this form is not always used. The Yahoo authority very
+often changes this form for opening an email account.
+Now, you have your own email address, havn't you?
+Will you send an e-mail now?
+Sending an e-mail:
+To send an e-mail, you need to browse on the website where your e-mail
+address is. Below is shown how to send an e-mail by using Yahoo mail:
+1.
+2.
+First open Yahoo browser site and Click on the 'Mail'
+YAHOO,"
+Write your yahoo ID and password. Then click on the "Sign in" button.
+YAHOO!
+in to ym.r
+Kep in
+What we need to send an e-mail:
+A computer or ICT device
+Internet connection
+Email address
+3. Now click on the 'Compose button with the mouse and wait for a bit.
+4. Now, beside the header 'To' unite your friend's e-mail address and wHte something
+in the subject line and the compose a letter in the blank space below.
+5. Now, Click on the 'Send' button and send your email.
+Tell your friend to open his/her email account and ask whether he/she has
+received your mail or not.
+Have you understood everything?
+Can you send an email to anyone you like?
+Practise the procedure several times. Now, you have learnt to communicate
+with people by e-mail.
+How to Sign out from your e-mail account:
+I. Put the cursor to the right of your email account. The profile menu will appear.
+Now, click on "Sign out"
+Use of the Internet in Education and Daily Life
+This is a safe way ofsinging out. Your e-mail account will remain safe. This means,
+your e-mail account and password will be protected from being hacked.
+To send an attachment:
+We have learnt earlier that any document file, excel file, photo or PDF file etc. can be sent
+by attaching it with the email. This can be done very easily. Finish writing the email by
+following the above procedure. Now click on the attachment icon beside 'send' button.
+The following page will be visible on the screen
+Select a file from a location and click the open button, the file will be attached
+to email. How much time it will take to be attached will depend on the size of
+profile and the speed of your internet connection. After the completion of the
+attachment, send it following the directions mentioned earlier, and the email
+will reach the desired destination. You have leamt the process of attaching files.
+Practise several times to accustom yourself to the process.
+Group Activity
+Following this lesson, open up email account with gmail and send emails with
+attachment to one another.
+1.
+2.
+What is email?
+a. Emergency mail
+c. Engineering mail
+Sample Questions:
+b. Electrical mail
+d. Electronic mail
+To read the online version of any newspaper, you need—
+i. an internet connection;
+ii. to pay regularly for reading newspaper;
+iii. to learn how to browse the website;
+Which one is correct?
+a. i & ii
+c. ii & iii
+b. i & iii
+d. i, ii & iii
+Read the text below and answer the question nos. 3 & 4:
+Era told her niece Topa, 'you will inform your Daddy that I will send an email with a photo
+attachment at I I pm.' Topa replied, 'Auntie, send the email by 10 am tomorrow. We shut down
+our computer after 9 pm.'
+3. When should Ira send an email?
+a. At 10 AM
+c. Anytime that is convenient
+b. At 11 PM
+d. After checking if the computer is on
+4. In which sequence should Ira attach a picture to an email?
+a. Scan -+ Copy -+ Paste
+c. Copy —+ Paste -9 Send
+Which one is correct?
+c. ii & iii
+Short Answer Questions
+b. Attach -+ File Select —+ Open
+d. Copy -+ Paste -+ Open
+b.
+i & iii
+d.
+i, ii & iii
+l. How can the internet help in learning a subject?
+2. Describe the importance of internet usage in daily life.
+3. How can internet technology help continue educational activities if an
+institution is unexpectedly closed?
+The End
+2026 Academic Year
+Class Eight : ICT
+For free distribution by the Government of the People's Republic of Bangladesh.

@@ -1,0 +1,23 @@
+60
+Information and Communication Technology
+Microsoft Word
+Microsoft Word and the Open Office Writer look quite similar though they are
+completely different word processors.
+Whichever word processor you may use, you will find a page, like a
+white paper, open in the entire monitor. A vertical straight line (cursor) will start
+"blinking" at the beginning of the page which means your word processor is
+ready for writing. Now you may start writing.
+You will need some time to learn how to write by using keyboard. But there is
+no need to write something meaningful at this stage. Press the keys of the
+keyboard and you will find writings on the white screen. You may pay attention
+to the writings that appear after pressing the different keys. You will have an
+advantage if you know some rules. These are
+a. If you press the shift key, writings will be in capital letters, not in small
+letters.
+b After writing a word, press the "space bar" and you will get a blank space.
+c. If you press ' 'Enter" key after finishing a paragraph a new paragraph will
+start.
+d. When you write something, the cursor remains at the end of your writing; if
+you move the mouse, the cursor will also go there. You may start writing
+from that place by clicking the mouse.
+e. If you press the "Delete" key, writings after the cursor will be deleted. If

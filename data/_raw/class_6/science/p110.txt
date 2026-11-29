@@ -1,0 +1,43 @@
+Motion
+Lesson 11: Acceleration
+105
+Suppose a motor-cycle was running with a velocity of 20 meter/second.
+As a result of pressing on the accelerator by the driver the motor-cycle
+was going with more velocity. Suppose the velocity of the motor-cycle was
+increasing at the rate of 5 meter/second.
+The primary or the initial velocity of the motor-cycle was 20 meter/second.
+After I second, the velocity increased to 25 meter/second.
+After 2 second, the velocity increased to 30 meter/second.
+After 3 second, the velocity increased to 35 meter/second.
+After 4 second, the velocity increased to 40 meter/second.
+After 5 second, the velocity increased to 45 meter/second
+The amount of velocity increasing per second is the acceleration. Here the
+velocity increasing per second is 5 meter/second. Hence, acceleration
+per second is 5 meter/second, which can be written as 5 meter/second2
+If the total increase of velocity and total time are known, the acceleration can
+be easily found out.
+Here, the initial velocity was 20 meter/second and the final velocity was 45
+meter/second. Here, the initial velocity was 20 meter/second and the final
+velocity was 45 meter/second. Hence, the total increase in velocity is, (final
+velocity)-(initial velocity) (45-20) meter/second 25 meter/second. Total time
+taken is 5 seconds.
+total increase in velocity 25 m/s
+Hence, acceleration =
+total time
+5 m/s2
+5s
+Hence, acceleration is the rate of increasing in velocity with unit time or
+increase in velocity per second.
+Retardation
+In the above example, the velocity of the motor-cycle was increasing 5
+m/s per second. Ifthe driver pressed on the brake instead of accelerator then
+the motion of the motor-cycle becomes slower. Its velocity may decrease to 5
+m/s per second. The rate of decrease in velocity of the motor-cycle per unit
+time is called negative acceleration or retardation. Hence, retardation is negative
+acceleration or deceleration.
+Lesson 12: Excessive Motion (Hight Speed) and of Life
+Task: Make several groups by taking 5/6 friends. Discuss in each group about
+the causes of road accidents. After discussion write the causes in your
+note-book. Present it by one of you from each group. After presentation from
+all groups summarise or make a gist of the discussion.
+Science - Class-6, Forma-14

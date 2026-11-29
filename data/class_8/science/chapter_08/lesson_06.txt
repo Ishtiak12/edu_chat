@@ -1,0 +1,196 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 8: Chemical Reaction
+Lesson 6: Dry cells  (book: Lesson 12-14)
+Source PDF pages: 93-97
+------------------------------------------------------------
+
+Dry cells are portable source of electrical energy. We use dry cells in torch light,
+remote controller, toy cars and in many electric machines. We will discuss how
+this cell is made and how it works.
+To make such a dry cell first of all, ammonium
+chloride (NH4Cl), charcoal powder and manganese
+dioxide (Mn02) to be mixed thoroughly with little
+water added to make a paste. This mixture is taken in
+a cylindrical shaped zinc container. A carbon rod is
+introduced at the centre of the container in such a way
+that it does not touch the zinc container. At the top of
+the carbon rod there is a metal cup. The upper part of
+the cell is covered by a layer of pitch. The surface of
+the zinc cylinder acts as the negative electrode or as
+the anode. The carbon rod with the metal cap acts as
+the positive electrode or cathode.
+Now let us see howdry cell works-
+Metal cap (+)
+Mixture of
+ammonium
+chloride,
+carbon dust,
+manganese
+dioxide
+Zinc container (—)
+Fig. 8.2: Dry cell
+Activity: To make a electric circuit using a dry cell and observe the energy
+Necessary components: An electric bulb, dry cell, two copper wires
+Methodology: Connect one end of a copper wire to the anode and the other
+copper wire with the cathode of the dry cell. Now connect the free ends of the
+copper wires through the bulb as shown in the figure. The bulb will light up.
+This is because an electric circuit is completed through the cell, bulb and the
+wires.
+Instruction: The activity will be completed with the help and guidance of the teacher.
+What type of energy transformation does take place
+here? The completion of the electric circuit causes the
+bulb to give light. This light is coming from the
+battery. The cell's energy sources are chemicals such
+as zinc, charcoal powder, ammonium chloride, and
+manganese dioxide. We can say chemical energy
+stored in the chemicals within the cell is the source of
+light energys. So here chemical energy transform
+Fig. 8.3: Dry cell circuit
+tolight energys.
+Chemical Reaction
+Electrolysis
+Activity: To know about electrolysis.
+89
+Necessary components: Battery, two copper wires, two zinc rods (electrode),
+water, salt, one glassware.
+Methodology: Take 300 milliliter of water, 30
+gram of sodium chloride in a glassware and stir
+them thoroughly. Now connect the two zinc rods to
+the battery using the copper wires as shown in the
+figure. Observe carefully at the zinc rods. Do you
+find bubbles of gas on the body of both the rods?
+Battery
+Anode ' Cathode
+fig 8.4 : Electrolysis
+Instruction: The activity will be completed with the help and guidance of the teacher.
+Yes, the reason is that sodium chloride gets dissociated in aqua solution to
+produce sodium ion (Na ) and chloride ion (Cl- )
+NaCl
+This is how water dissociation produces hydrogen ions and hydroxide ions.
+H20
+H + OH
+When electricity flows through dissolved salt connected to a battery, hydroxide
+ions and chloride ions move toward the anode. When chloride ions reach the
+anode, they undergo a chemical reaction to produce chlorine (C12) gas. This is
+why bubbles form on the anode. Meanwhile, sodium ions (Na ) and hydrogen
+ions (H ) move toward the cathode, where they react chemically to produce
+hydrogen gas (EL). As a result, bubbles of hydrogen gas become visible on the
+cathode, while sodium ions (Na ) and hydroxide ions (OH-) remain in the
+solution.
+Chloride ion
+Chlorine atom
+Hydrogen ion
+Hydrogen atom
+e
+electron
+Chlorine atom
+electron
+Hydrogen atom
+Cl
+Chlorine atom
+C12
+Chlorine gas
+Hydrogen atom
+Hydrogen gas
+As electricity passes through a sodium chloride solution, chlorine gas forms at
+the anode, hydrogen at the cathode, and sodium hydroxide stays in the solution.
+The solutes that carry electricity when dissolved and produce different solutes
+through chemical reactions due to electricity are called electrolytes. For
+example: salt.
+All materials do not produce chemical reaction due to electric current. The materials
+which do not allow electric current to pass through in their dissolved state or
+in the melted form do not take part in chemical reaction. These materials are
+called non electrolyte. Sugar, glucose are such examples.
+New words : Valency, radical, addition, combustion, displacement,
+neutralization, anode, cathode, electrolysis, electrolyte , slack lime.
+What we have learned at the end of this chapter
+According to the number of valency of the element, elements form compounds by
+chemical bondage.
+In a chemical equation, the reactants are on the left side of the arrow, and the
+products are on the right side.
+More than one substance can combine through addition reactions to form a
+new material.
+By combustion reaction a substance can burn with the help of oxygen in the air and
+produce lot of energy as heat and light.
+In a substitution reaction, an element can replace another element in a compound
+and produce a new substance.
+A chemical reactions in which a compound is broken down into more than one
+new substance is called a decomposition reaction.
+By chemical reaction there is transformation of energy.
+In a neutralization reaction, substances with opposite properties react to transform
+each other into neutral substances. In the combustion reaction, the chemical energy
+generally transforms into heat and light energy.
+When dry cells are used, the chemical energy transforms into light or other forms
+of energy.
+When dissolved or melted materials that allow electricity to pass through them are
+called electrolytes.
+When melted or dissolved materials that do not allow electricity to pass through
+them are called nonelectrolytes.
+Chemical Reaction
+Sample Questions
+Multiple Choice Questions
+1.
+91
+Which one is slaked lime?
+a. Cao
+c. caC12
+b.
+d.
+CaC03
+2.
+From which of the decomposition reactions given below does a diver
+gets his oxygen.
+a. CaC03
+c. KC103
+b. cuC03
+d. NH4Cl
+In the light of the paragraph below, answer the questions no. 3 and 4
+Shapna took some lime in a beaker in the lab. Then some vinegar is added by
+a dropper. After some time she touched the beaker to find out the change of
+temperature.
+What type of chemical reaction will occur between the compounds?
+3.
+4.
+a. Combustion
+c. Addition
+b. Neutralizing
+d. Substitution
+The reaction between the compounds will produce —
+i. calcium acetate
+ii. calcium carbonate
+iii. water
+Which one of the following is correct?
+a. i & ii
+c. ii & iii
+b. i & iii
+d. i, ii & iii
+Creative Questions
+l. A student completed the following reactions in the chemistry laboratory:
+i. Carbon +
+I-leat
+ii. Limestone
+iii. Hydrogen + Oxygen
+iv. Zinc + Sulfuric Acid
+a. What is an electrolyte?
+b. "NH4 is called a compound radical." - Explain.
+c. In which reaction from the stimulus was an elemental gas produced?
+Explain.
+d. Though both reactions i and iii are combination/addition reactions, they
+have differences. — Analyze.
+2. Tamanna was watching her doll dance using battery power. At that moment,
+electricity went off, and her younger sister Tahsina lit a candle.
+a. What is a neutralization reaction?
+b. What is meant by lime water? Explain.
+c. Explain the structure of the battery used in Tamanna's doll.
+d. What kind of energy transformation occurs in the doll and the candle?
+Analyze.
+Short Answer Questions
+l. Turning carbon into carbon dioxide by burning—what kind of chemical
+reaction is this? Explain.
+2. What happens when water is added to lime? Explain.
+3. What happens when potassium chlorate is heated? Explain.
+Project: Form a group of 4 to 5 and identify 5 chemical reactions which are
+closely related to our day to day life. Think whether there is
+transformation of energy in these reactions. If there are transformations
+of energy, try to find out. Make a report, what kind of transformation occure

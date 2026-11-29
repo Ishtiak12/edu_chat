@@ -1,0 +1,52 @@
+Mathematics
+The frequency distribution table for the data is :
+183
+Temperature Classes
+9-13
+14-18
+19 -23
+24 -28
+Tally Marks
+WIM ///
+Total
+Frequency
+10
+13
+7
+1
+31
+Activity : Form groups of 30 from the students of your class. Measure the
+heights (in cm.) of each member of the group. Make the frequency
+distribution table of the obtained data.
+114 Frequency histogram
+Any statistics when presented through diagram, becomes easier to understand
+and draw conclusion as well as eye-catching. The presentation of frequency
+distribution is a widely used method. Histogram or frequency distribution
+histogram is the diagram of frequency distribution table. Following steps
+are to be followed for drawing histogram:
+• The class interval of frequency table is taken along x-axis at convenient scale.
+• The frequency at convenient scale is considered along y-axis and for both
+axes of the histograw, the same of the different convenient scale can be taken.
+• Histogram is drawn considering class interval as base and frequency as
+height of rectangle.
+Example 2. The frequency distribution table of weights (in approximate kg.)
+of 60 students of a school is placed below. Draw the histogram of the data from
+frequency distribution table and find the mode (approximate value) from the
+histogram.
+Class interval
+Fre uenc
+Solution :
+40 — 45
+45 - 50
+50-55
+55 - 60
+60 - 65
+8
+15
+25
+10
+2
+The frequency histogram has been drawn considering each side of the
+smallest squares of graph paper along x-axis to be one unit of class interval and
+each side of the square along y-axis to be one unit of frequency. The class
+interval is along x-axis and the frequency is along y-axis. Since the class

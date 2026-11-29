@@ -1,0 +1,35 @@
+46
+Measurement
+In figure 1 the length of sides of each small square is 1 decimetre. From the
+figure 2, it is visible that there are 100 very small squares in 1 small square in
+figure 1. So,
+1 square metre = 100 square decimetres.
+Similarly, considering the square with side of I decimetre in length and
+dividing into IO equal parts as before, it can be shown that the area I square
+decimeter = IO centimetres x IO centimetres or 100 square centimetres. So,
+I square metre 100 x 100 square centimetres = 1 10000 square centimetres.
+Observe, the meaning of 4 metres square is not the same as 4 square metres.
+4 metre square means a square region with a side of 4 metres in length and
+whose area is or 16 square metres. But 4 square metres means the area
+of region is 4 square metres.
+Formulae for area of some regions:
+Rectangle
+Parallelogram
+Area of the rectangle region
+b (breadth)
+I (length)
+h(height)
+I (base)
+Triangle
+h (height)
+b(base)
+= length x breadth
+=lxb
+Area of the parallelogram region
+base x height
+Area of the triangle region
+1
+x base x height
+2
+1
+2

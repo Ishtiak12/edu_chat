@@ -1,0 +1,22 @@
+Mathematics
+3. In the figure ZBAC= ZACD and DC.
+Prove that BC, ZCAD ZACB and
+ZADC= ZABC.
+165
+D
+4. If the other side of an isosceles triangles are extended both ways, show that
+the exterior angles so formed are equal.
+5. In the figure, AE, CE and ZAEC=ZADB.
+Prove that AB = AC.
+6. In the figure, AABC and ADBC are both isosceles
+triangles. Prove that, AABD = AACD.
+7. Show that the medians drawn from the extremities of the base of an
+isosceles triangle to the opposite sides are equal to one another.
+8. Prove that the angles of an equilateral triangle are equal to one another.
+Theorem 3 (SSS theorem)
+If the three sides of one triangle are equal to the three corresponding
+sides of another triangle, the triangles are congruent.
+Particular Enunciation: Let in the AABC and ADEF, AB = DE, AC = DF
+and EF. It is required to prove that MBC=DEF.
+Proof: Let the sides BC and EF be respectively the two greagtest sides of
+AABC and ADEF.

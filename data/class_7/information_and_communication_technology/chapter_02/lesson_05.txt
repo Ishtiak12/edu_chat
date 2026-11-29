@@ -1,0 +1,61 @@
+Class: 7
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 2: Computer Oriented Devices
+Lesson 5: Motherboard and Power Supply  (book: Lesson 12 &13)
+Source PDF pages: 32-34
+------------------------------------------------------------
+
+Motherboard is a very familiar word to you. You have already seen the picture
+of the motherboard. However, you need to know more about the
+motherboard. If you open any electronic device, a board will catch everyone's
+attention. This board is actually a printed circuit board. Almost all the necessary
+components are connected to this board. This board maintains the flow of
+electricity in addition to interconnecting the components. Before such boards
+were invented, it was necessary to connect the components with wires. It was
+a sight to behold!
+Motherboard
+This motherboard is known as mainboard, system board or logic board for Apple
+computer. Whatever it is called, it is the board that connects the computer's processor
+to all other input, memory', output, or storage devices, including all other devices.
+At one time, in addition to the processor or CPU socket, there were slots or sockets for
+installing video cards, sound cards, RAM, etc. on the motherboard. However, recently,
+other cards (built-in) other than RAM are permanently attached to the motherboard. This
+has reduced the cost of manufacturing a computer. Moreover, due to the increase in
+processor power, the processor itself performs the work of many devices.
+An essential part ofthe motherboard is the chipset, which coordinates the activities ofthe
+CPU and other devices. The working capabilities and features of the motherboard depend
+on this chipset. That is, the type of processor that the motherboard is suitable for is
+determined based on this chipset.
+A modern motherboard, along with other components, typically includes:
+1. Microprocessor or CPU socket;
+2. RAM slot;
+3. Chipset;
+4. ROM;
+5. Clock generator;
+6. Extension slot; and
+7. Power connection slot.
+Additionally, USB ports, networking cards, and ports are currently connected to the
+motherboard.
+Power supply: You know that a computer is an
+electronic device, so it needs to be supplied with
+electricity to make the computer work. The part
+from which different levels of electricity are
+supplied to make the motherboard, hard disk and
+other parts of the computer work is called a power
+supply unit. This power supply unit of the
+computer converts the AC electricity of the power
+line into DC electricity. Different parts of the
+desktop computer require different levels of direct
+current or DC electricity from +3 volts to +12 volts.
+Power Supply
+That is why different types of connectors are used to provide different levels of electricity
+in the power supply unit. Different types of power supply units are available in the market
+for desktop computers ranging from 200 watts to 800 watts. If the quality of the power
+supply unit is not good, the computer components may be damaged.
+Group Activity
+Open up an old broken computer, look at the motherboard, and draw and label its
+various parts.
+*At least one class activity must be allocated for this task.
+New Learning: Printed Circuit Board, Built-in, Chipset, RAM Slot, Clock
+Generator, Expansion Slot, Networking Card, Power Supply
+Computer Oriented Devices

@@ -1,0 +1,36 @@
+To subtract an integer from another integer it is enough to add the
+additive inverse of the 2nd integer to the 1st integer.
+From the above example, it is clear that when we subtract a negative
+integer from any integer, we get an integer greater than the one
+from which the other one is subtracted.
+(c) Finding the value of using number line.
+-9- 8-7 -6 -5 -4 -3 -2 -1 0 1 2 3 4 5 67 8
+figure- 16
+We know that — 5 — (+4) —
+—5 + (—4), since the additive inverse of +4
+is —4. Now, to evaluate —5 + (—4) we move 4 steps to the left of —5
+— 9. (figure-16)
+and reach —9. So, we get —5 — (+4)
+(d) To evaluate —5—(—4) using number line.
+We know that —5— (—4)
+—5 +4 as the additive inverse of
+To evaluate —5 + 4, we move 4 steps to the right of—5 and reach —1.
+82
+—6
+—5
+—4
+Mathematics
+Hence, we get,
+-9
+— 8—7
+= —1. (figure 17)
+-3 -2-1 0 1 2
+figure- 17
+3
+4
+5
+Example 1.
+Find the value of — 8 — (—10) .
+Solution : We know that the additive inverse of — 10
+678
+is 10.

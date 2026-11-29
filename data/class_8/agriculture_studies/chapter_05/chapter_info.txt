@@ -1,0 +1,23 @@
+Class: 8
+Book: Agriculture Studies (NCTB 2026, English version)
+Chapter 5: Agricultural Production
+Lessons: 19
+------------------------------------------------------------
+
+This chapter discusses the production technologies of wheat and mushroom;
+harvesting and grading of agro-products. The mixed culture methods of fish
+culture among fish production (rui, katla, mrigel) and shrimp culture are
+described here. Cattle rearing and its disease management on domestic
+animals have been discussed here.
+Fig : Wheat
+Fig : Mushroom
+At the end of studying this chapter, we will be able to:
+Fig : Shrimp
+Fig : Cow
+explain crop cultivation methods.
+explain the importance of mushroom culture.
+explain the mixed cultivation methods of fish culture.
+describe shrimp culture methods
+explain the cultivation method of domestic animals.
+analyse the management and control of disease of these domestic animals.
+explain the harvesting and grading of agro-products.

@@ -1,0 +1,80 @@
+Simple Simultaneous Equations
+80
+Putting the value of x
+in equation (l), we get
+9
+1 80
+3
+16
+3
+11. _
+109
+or,
+or,
+or,
+9
+3
+3
+3
+y
+1
+16
+9
+27- 16
+9
+11
+9
+11
+27
+27
+11
+80
+Required solution is (x, y) = (
+9
+27
+Exercise 6.1
+(a) Solve the following by using the method of substitution (1-12) :
+1.
+4.
+a
+a
+y
+b
+y
+b
+1
+1
+1
+1
+5
+6
+1
+6
+2.
+5.
+8.
+7. ax + by = ab
+bx + ay = ab
+1
+3x-2y=O
+17x-7y=13
+ax — by
+bx — ay = ab
+= ab
+2
+a
+2
+b
+3. 3x+2y=10
+x-y=o
+6. x—y=2a
+ax—by = a + b
+9. ax —by = a b
+ax + by —
+12. — +
+1
+1
+1
+b
+1
+a

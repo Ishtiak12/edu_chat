@@ -1,0 +1,38 @@
+Growth and Heredity of Living Organism
+Meiosis Cell Division
+21
+During meiosis cell division, a primordial germ cell is divided into two successive
+phases. The first phase is called meiosis-I, and the second phase is called meiosis-II.
+During the first division, the chromosomes of the daughter cells become half of the
+mother cells. The second division is the same as mitosis. This means that each cell
+produced in the first division divides again to form two daughter cells. As a result, four
+daughter cells (n) are produced from a primordial germ cell (2n).
+Meiosis - I
+First division
+(reduction division)
+Second division
+(equational division)
+Reproductive mother cell (2n)
+(n)
+(n)
+(n)
+(n)
+(n)
+Meiosis - 2
+Fig. 2.10: Concept of meiosis cell division.
+Lesson 7-9 : The Role of Chromosome, DNA and RNA in Determination
+of Heredity
+Children inherit some characteristics of their parents. The process by which
+characteristics from parents are passed to the offsprings is called heredity. The
+characters passed on to children are called hereditary characters. Once, the knowledge
+of heredity was imaginary. Later, scientists explained how these characters are passed
+to offspring from their parents.
+During the second half of the nineteenth century, Gregor Johann
+Mendel first postulated two laws about how the traits of the parents
+are passed on to the offsprings. The research of Mendel and his
+laws of genetics are now well established as an important branch of
+life science. The modern theory of heredity is based on the
+discoveries made by Mendel. This is why Johann Mendel is called
+the father of heredity.
+Gregor Johann Mendel
+(1822-1884)

@@ -1,0 +1,30 @@
+Algebraic Formulae and Applications
+Example 6. Factorize : x —3x—28.
+67
+Solution : We have to find two such numbers whose product is (-28) and their
+sum is (—3) . Here, the sum of two numbers is negative and their product is
+negative. Hence, of the two numbers, the number whose absolute value is
+greater than that of the other is negative and the number whose absolute value is
+smaller than that of the other is positive. The possible pairs of factors of
+(—28) are —1, 28; 2, —14 and (4, —7). Of them, the sum of numbers
+of the pair (4, —7) is —7+4 = —3 .
+X —3X—28=X —7X+4x—28
+= (x — 7)(x + 4)
+Activity : Factorize :
+1. x2 -18x+72
+2. x2 -9x-36
+3. x2 -23x+132
+4.6 Factors of the expression in the form of ax2 +bx+c :
+Let, + -k c = (rx -k + q)
+= rsx2 + (rq + sp)x + pq
+Then, a = rs, b = rq + sp and c = pq
+Hence, ac = rspq = rq x sp and b = rq + sp
+Now, to find the factors of ax2 + bx+c , the product of the coefficient a
+of x and the constant c is to be expressed in two such factors that their
+algebraic sum is equal to b, the coefficient of x and the product is equal toa& c.
+To factorize 2x +11x+15, = 30 is to be expressed into two such
+factors whose sum is II and their product is 30.
+The pairs of factors of 30 are l, 30; 2, 15; 3, 10 and 5, 6. Of them, the
+sum of the pair 6, 5 is 5 + 6 = II and their product is 5 x 6 = 30.
+2x2 = 2x2 6x+15
+= X(2X + 5) + 3(2X + 5) = (2X + + 3)

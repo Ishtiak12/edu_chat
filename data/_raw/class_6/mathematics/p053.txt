@@ -1,0 +1,37 @@
+48
+Different Ratios
+Equivalent Ratios
+Mathematics
+The value of a ratio remains unchanged when its antecedent and consequent
+are multiplied or divided by any number except 0. Such ratios are called
+equivalent ratio.
+4
+For example, 2 : 5 —
+= 4:10
+5 x 2 10
+5
+2 : 5 and 4 : 10 are equivalent ratios.
+There are an infinite number of equivalent ratios of any ratio.
+Such as , 2 : 3, 4 : 6, 6 : 9 and 8 : 12 are all equivalent ratios.
+Again, in 1 : 2 5 if we put 10 in the blanks, the ratio will be
+an equivalent rat10.
+Observe :
+The ratio can be simplified if the terms of the ratio are divided by
+H.C.F. (Highest Common Factor).
+Each part of the ratio can be found if they are divided by the sum
+of the antecedent and consequent of the ratio.
+Example 1: The present age ratio of Jesmin and Abida is 3:2. The present
+age ratio of Abida and Anika is 5:1. The present age of Anika is 3 years 6
+months.
+(a) Express the first ratio in the stem into percentage.
+(b) What will be Abida's age after 5 years?
+(c) What is the percentage of Jesmin's present age to Anika's present age?
+Solution:
+(a) The first ratio of the stem = 3.2
+3
+2
+3 x 100
+2 x 100
+3 x 100
+-(
+= 150%

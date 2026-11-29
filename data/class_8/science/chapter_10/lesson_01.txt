@@ -1,0 +1,123 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 10: Acid, Base and Salt
+Lesson 1: Acid, Base and Indicators  (book: Lesson 1-4)
+Source PDF pages: 109-111
+------------------------------------------------------------
+
+Activity: To know about acid.
+Necessary components: Lemon juice, litmus paper, beaker, forceps
+Methodology: Take 2-3 mililitre of lemon juice. First dip the red litmus pape
+into the lemon juice holding it by forceps. Did the colour of the paper change?
+No, it did not. Now dip the blue litmus paper. Is there any change of colour?
+Yes, the colour of the litmus paper changed from blue to red.
+Instruction: The activity will be completed with the help and guidance of the teacher.
+DoYou Know the Reason for the Change
+Are you aware of the reason for the change? Litmus paper is made from ordinary
+paper using the color from the leaves ofa tree called lichens. Litmus paper prepared
+this way appears red. When the litmus paper is tested in an alkaline solution, it turns
+blue. Conversely, when blue litmus paper is treated with acid, it turns red.
+In lemon juice, there is Citric
+acid. When red litmus paper is
+dipped, no chemical reaction
+takes place, and consequently no
+change of colour of the litmus
+paper is observed. On the other
+hand, if you dip blue litmus paper
+in Citric acid, chemical reaction
+takes place and consequently
+there is change of colour.
+Activity: Divide
+yourselves in groups.
+Take some vinegar,
+Carambola or Orange
+juice instead of lemon
+juice. Examine them
+with red and blue litmus
+paper. Observe the
+change of colour.
+Thus we can say that one of the properties of acids is to change the blue litmus
+paper into red. Do you know why just like lemon juice amloki, koromcha,
+carambola, lime, grape juices are sour?
+The reason is that those fruits have different types of acids in them. Thus we can
+say acids taste sour.
+A list of fruits and the acid present in each are given in the table below:
+Name of the Fruits
+Grapes, Orange, Lemon
+Tamarind
+Tomato
+Amloki
+Apple, Pineapple
+The type of acid present
+Citric acid
+Tartaric acid
+Oxalic acid
+Ascorbic acid
+Malic acid
+Acid, Base and Salt
+Activity: To know about bases.
+Necessary components: Lime, beaker, water, red and blue litmus papers,
+hand gloves, stirrer, forceps, dropper, spatula
+Methodology: Put on the hand glove and take 5 to 10 gram of lime in the
+beaker using spatula. Now slowly add 100 milliliter of water to it by the
+dropper. Shake the mixture with the stirrer properly. Keep the mixture for ten
+minutes, separate the clean solution from the top of the mixture carefully.
+This clear solution is lime water. Now dip in the red and blue litmus paper in
+turn. What change do you see in the colour of the litmus papers?
+Instruction: The activity will be completed with the help and guidance of the teacher.
+You will see that the red litmus paper turns blue in colour, but the blue litmus
+paper does not change its colour. Later you will know about colour change in detail.
+Materials that contain chemicals in lime water, {like which turn red
+litmus paper blue, are called bases. Sodium hydroxide (NaOH) is a base used in
+soap manufacturing. It is also used in the paper and rayon industries.
+Indicator: The litmus paper you used above can show whether a substance is an
+acid or a base by changing color. Materials like litmus paper, which identify
+whether a substance is an acid, base, or neither, are called indicators. Examples
+include litmus paper, methyl orange, phenolphthalein, and methyl red. These
+can determine whether an unknown material is an acid, a base, or neutral.
+Acid: Let us look at the symbol of some acids. Vinegar or acetic acid
+(CH3 COOH), oxalic acid (HOOC-COOH), hydrochloric acid (HCl), sulphuric
+acid (H2 SO ).
+Where do the similarities lie in all these acids?
+Note that all these substances contain one or more hydrogen atoms. These
+hydrogen atoms produce hydrogen ions (H ) when in contact with water.
+Therefore, we can say that these chemical substances are acids if they have
+hydrogen atoms and generate H in water.
+HCl
+H20
+H20
+cr
+CH3 COO -
+CH3COOH
+Is methane (CH4) an acid
+No, it is not an acid. Methane has four hydrogen atoms, it does not produce H
+in water. Now let us look at two bases. For example, sodium hydroxide (NaOH)
+and calcium hydroxide [Ca(OH)2].
+Those chemical substances which have hydrogen and oxygen atoms and
+produce hydroxide OH - in water are base.
+H20
+NaOH Na
+H20
+Ca2+
+20H-
+However, there are some chemical substances like calcium oxide or lime,
+ammonia (NH3) which do not have oxygen and hydrogen atoms, but they
+produce OH - in water. They are also called base.
+Cao
+NH3
+H20
+H20
+Ca (OH)2
+NH40H
+Base: You have known before that a base is a metal oxide or a hydroxide. There
+are some bases which dissolve in water. There are also some bases which do not
+dissolve in water. The bases which are dissolved in water are called alkali. Thus
+alkali is a special kind of base. NaOH, Ca(OH)2 and NH OH are alkalis. These
+are also called base. On the other hand, aluminium hydroxide [Al (OH)3] does
+not dissolve in water. That is why, it is a base but not an alkali. Therefore,
+we can say that all alkalis are base but all bases are not alkali.
+Everyone knows that when you touch soap, it feels slippery. The reason is that
+soap contains base. Therefore, we can say that a common property of alkali and
+soap is that both of them are slippery. Again, both bases and alkalis taste basic. It
+is to be remembered that we should not examine the taste of an alkali in the
+laboratory.

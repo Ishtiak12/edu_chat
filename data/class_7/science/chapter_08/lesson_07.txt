@@ -1,0 +1,61 @@
+Class: 7
+Book: Science (NCTB 2026, English version)
+Chapter 8: About Sound
+Lesson 7: Limit of Audibility and Noise  (book: Lesson 8-9)
+Source PDF pages: 98-100
+------------------------------------------------------------
+
+We know that sound is produced as a result of vibration of an object. Can we
+hear the sound of all vibrating objects? No, we cannot hear the sound of all
+vibrating objects. We humans cannot hear sound that is created with fewer
+than 20 vibrations per second. Such sound is called inaudible sound. On the
+other hand we cannot hear the sound which vibrate much more. We cannot
+hear the sound which vibrates more than 20000 times/Second. Such a sound
+is also inaudible that is called ultrasound. So the limit of sound audibility for
+man is vibrated ranging from 20 to 20000 times. The number of vibrations
+per second of an object is called the frequency. It is denoted by the unit
+Hertz. When any object vibrates 20times/second, and if it vibrates is 20 Hz,
+if it vibrates 20,000/second, the vibration is 20,000 Hz. So,the limit of
+audibility of man is from 20 to 20,000 Hz. Such limit of vibration of sound is
+called audible sound.
+Some animals can hear the sounds which have more than 20,000 Hz. The dog
+has this ability. Police uses high frequency whistles which the dog can hear but
+man cannot. In medical science, we are familiar with excess sound creating
+machine. One of them is ultra-sonogram. This machine works with more than
+20,000 Hz of frequency.
+Well Audible Sound and Noise: We can hear different sounds all around. Out
+of them, some sounds are pleasing and comfortable to ear. Such sounds are tune
+of songs, tune of flutes, the sound of Harmonium, and play on Sitar etc. Such
+sounds are called well audible sounds. Many sounds are unpleasant, harsh and
+disturbing to the ear. Such sounds are- the sound of pushing nail, sound of
+construction, the sound of chalk while we write on the board. The uniformed
+of vibration of an object produces well audible sound. The sounds that are
+painful, irritating or disturbing to hear are called unpleasent sounds or noise.
+Sound Pollution: We all are fimiliar with air and water pollution .
+We call water pollution when it contains foreign particles. In our environment
+if there is excess or unexpected sound, then we call it pollution of sound. The
+main causes of pollution are: horn of vehicles, explosion, sounds of machines,
+sound of mikes and sound of construction works. Besides, watching TV or
+listening to radio with excessive sounds, the sounds from kitchen, sound of air
+cooler etc. are the causes of sound pollution.
+Activity: Point out the causes of sound pollution in your area and note down the
+causes after discussion. You can make a group of 5-6 persons to do the work.
+What are the harmful effects of sound pollution?
+You know the excessive sound all around creates health hazards. The
+problems are insomnia, headache, high blood pressure, disturbance, depression
+and many other problems. If a man hears a loud sound, it may be the cause of hard
+of hearing even he/she can be deaf.
+How can we prevent sound pollution?
+If we want to prevent the sound pollution, we have to control the
+source of sound. How can we do it?
+If we want to prevent sound pollution in a residential area-
+• We should keep out all the things which create noise.
+• We should not establish any factory in residential area which creates noise
+• the horn of vehicles should be used as little as possible.
+• We should not use radio, TV and other musical instruments with high volume
+• We have to plant trees around the houses, by the side of a road so
+that they can prevent sound.
+Besides, in order to prevent sound, pollution silencer should be used
+with the engine of aero-plane, vehicles, engines and machinery of factory.
+Silencer is an arrangement which does not allow sound to go out by fits and starts.
+About sound

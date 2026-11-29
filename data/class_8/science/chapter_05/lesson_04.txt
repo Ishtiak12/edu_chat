@@ -1,0 +1,74 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 5: Co-ordination and Secretion
+Lesson 4: Spinal Cord  (book: Lesson 8-10)
+Source PDF pages: 57-59
+------------------------------------------------------------
+
+The spinal cord is protected by vertebral column. In spinal cord the
+positions of grey matter and white matter are reversed i.e., grey matter
+inside and white matter outside. A large number of nerve fibres (sensory
+and motor) ascend or descend along the white matter of the spinal cord.
+Reflex Action
+What will you do when a mosquito sits on your hand? You must
+Brain
+Spinal
+coard
+Nerve
+Fig. 5.5: Human nervous
+try to kill the mosquito. How do you feel that mosquito is on your
+system
+hand? You feel the mosquito bite, so you react. You feel mosquito
+bite through nerve impulse and your response to this stimulus is
+also due to nerve impulse. A mirror reflects light instantly when it
+receives it; a reflex action works in a similar way.
+Co-ordination and Secretion
+A reflex action is the result of the immediate response of a nerve impulse. What
+is a nerve impulse? Information that travels through the nerve cell as an
+electrical signal is called a nerve impulse. When a mosquito sits on our hand, we
+quickly drive it away, or when a pin pricks our hand or foot, we pull it back
+immediately. How does this happen? The mosquito on the hand stimulates a
+sense organ. This sensation travels from the sense organ to the spinal cord
+through sensory nerve fibres. In response, the central nervous system sends back
+a message through motor nerve fibres to the muscle of hand and as a result we
+drive away or kill the mosquito.
+A reflex action happens automatically, without conscious thought. It can be
+defined as an inborn, automatic response of the body that does not require
+thinking or use of the brain. Thus these actions are immediate and spontaneous
+and may be described as automatic response to stimuli. Reflex actions are
+usually conveyed through spinal cord by a path called reflex arc. A reflex arc has
+the following constituents: (l) receptor (sensory organ) (2) sensory (afferent)
+nerve (3) intemeurones (4) motor (efferent) nerve and (5) effector organ.
+Sensory nerve
+Central canal
+Grey matter
+White matter
+Skin (receptor organ)
+Motor nerve
+spinal Cord
+Voluntary muscle
+-v
+(effectro organ)
+Fig. 5.6: A reflex arc of human body
+Explanation: Immediately after a pin pricks the skin, the receptor senses the
+pain. This painful stimulus travels to the spinal cord through sensory nerves.
+Interneurons pass the impulse from the sensory (afferent) neurons to the motor
+(efferent) neurons. The motor nerve then carries the message from the spinal cord
+to the muscles. The effector organ responds to the stimulus and the muscle
+contracts, so we withdraw our hand from the painful object.
+It is important to remember that figure 5.6 shows a very simple version of a reflex
+action. In a reflex action, a sense organ is first stimulated by a pin prick. This
+sensation travels to the spinal cord through the afferent (sensory) nerve fibres. In
+response, the central nervous system sends back a message through the efferent
+(motor) nerve fibres to the muscle, and as a result, the part of the body moves
+away from the pain.
+Apparently, a simple reflex action is in fact a very complex events. The nerve
+fibres conduct impulses from the sensory side of a reflex arc to the brain, and
+other fibres conduct impulses from the brain to the opposite side of the spinal
+cord. These connections with the brain allow a person to be aware of certain
+spinal reflexes and, to some extent, control them. Reflex action is a combined
+act. If any of the five parts that make a reflex action effective are missing, it will
+not work properly.
+Task: What will you do if a pin pricks your hand or if you touch a hot
+chimney of a lantern (Hurricane)? Why do you do so? How do you do so?
+Explain it with a diagram.

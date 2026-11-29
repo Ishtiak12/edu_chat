@@ -1,0 +1,38 @@
+14
+Determination of H.C.F. by division method :
+Example 2. Determine the H.C.F. of 12 and 30.
+Solution : Here, 12) 30 (2
+24
+6) 12 (2
+Mathematics
+12
+0
+The last divisor is 6.
+H.C.F. of 12 and 30 is 6.
+Example 3. Determine H.C.F.
+Solution : 28) 48 (l
+28
+20) 28 (1
+20
+8) 20(2
+16
+8
+0
+of 28, 48 and 72.
+Again,
+4) 72 ( 18
+4
+32
+32
+Here, the last divisor is 4 which is H.C.F of 28 and 48 and 72 is
+divisible by 4 .
+H.C.F. 0f28, 48 and 72 is 4.
+Activity:
+Write the smallest number consisting of 4 digits and the greatest
+number consisting of 3 digits in each of which 8 will be in ones
+place. Find the H.C.F. of these two numbers by prime factors
+and division process.
+Lowest Common Multiple (L.C.M.)
+We know, multiples of 4 are : 4, 8, 12, 16,20, 24, 28, 32, 36, 40,44, etc.
+multiples of 6 are : 6, 12, 18, 24, 30, 36, 42, $ , 54 etc.
+and multiples of 8 are : 8, 16, 32, 40, as, 56, 64 etc,

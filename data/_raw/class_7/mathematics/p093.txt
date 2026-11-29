@@ -1,0 +1,42 @@
+88
+Algebraic Formulae and Applications
+Exercise
+Determine the products using formula:
+1. (4x+3), (4x-3)
+3. (ab+3), (ab-3)
+5. (4x2 +3y2), (4x2 —3y2)
+2. (13-12p), (13+12p)
+4. (10
+—xy), (10+xy)
+6. (a—b—c), (a + b + c)
+1
+2
+5
+2
+1
+1
+9.
+4
+1
+1
+4
+II. (x +1), (x —1), (x 2 +1)
+IO. (a4 +3a2x2 +9x4), (9x4 —3a2x2 +a4)
+12. (9a2 +b2), (3a+b), (3a-b)
+Factors of algebraic expressions
+We know, 6 = 2 x 3.
+Here, 2 and 3 are the two factors of 6.
+2
+From the formula 3, we know that, a — b
+= (a + b)(a —b)
+2
+Then, (a + b) and (a —b) are the two factors of the algebraic expression a —b
+When an algebraic expression is a product of two or more expressions, each of
+these latter expressions is termed as a factor of first expression.
+By using the algebraic formulae and also by using commutative, associative
+and distributive laws for multiplication, we can resolve any algebraic
+expression into factors.
+Factorization with help of distribution law of multiplication
+Example 22. Find the factors : 20x + 4 y •
+Solution : 20x + 4y = 4 x 5x + 4 x y
+— 4(5x + y) [according to distributive law of multiplication]

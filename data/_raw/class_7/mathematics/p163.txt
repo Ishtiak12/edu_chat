@@ -1,0 +1,49 @@
+158
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+Triangles
+Exercise
+If two sides of a triangle and one angle opposite to one of the sides are
+given, then how many triangles can be drawn?
+When is it possible to draw a triangle when the lengths of the sides are
+respectively —
+(a) 1 cm, 2 cm, 3 cm
+(c) 2 cm, 4 cm, 6 cm.
+(b) 3 cm. 4 cm, 5 cm.
+(d) 3 cm, 4 cm, 7 cm.
+What is the sum of length of the three sides of triangle called?
+(a) Area
+(c) Length
+(b) Volume
+(d) Perimeter
+How many internal angles are there of triangle?
+If one angle of aright angled triangle is 600 , how much degre in the other
+angle?
+(a) 300
+(b) 600
+(c) 900
+(d) 1800
+The lengths of three sides of a triangle are given. Construct the triangle.
+(a) 3 cm, 4 cm and 6 cm (b) 3.5 cm, 4.7 cm and 5.6 cm
+The lengths of two sides and the angle included between these sides are given.
+Construct the triangle.
+(a) 3 cm, 4 cm and 600
+(b) 3.8 cm, 4.7 cm and 450
+The length of a side and two of its adjoining angles are given. Construct the
+triangle.
+(a) 5 cm, 300 and 450
+(b) 4.5 cm, 450 and 600
+Two angles and a side opposite to the first angle are given.
+Construct the triangle.
+(a) 1200, 300 and 5 cm (b) 600, 300 and 4 cm
+IO. Two sides and an angle opposite to the first side are given.
+Construct the triangle.
+(a) 5 cm, 6 cm and 600
+(b) 4 cm, 5 cm and 300

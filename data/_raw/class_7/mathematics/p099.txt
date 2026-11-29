@@ -1,0 +1,35 @@
+94
+In algebraic expressions,
+x2y2 + x2y = y
+and xy + xy = x
+Algebraic Formulae and Applications
+2
+That is, X y is divisible by both the quantities x y and xy
+2
+Therefore, x y is a common multiple of x y and xy
+Again, x y=xxxxy
+xy = xxy xy
+Here, X occurs maximum two times and y occurs maximum two times in the
+two expressions.
+L.C.M. = XXXXyXy=X y
+Remark : L.C.M. = common factors >< factors which are not common.
+The product of highest power of all possible factors of two or more expressions
+is called the least common multi le L.C.M. of the ex ressions.
+Rules of finding L.C.M.
+At first the L.C.M. of the numerical coefficients should be determined for
+finding the L.C.M. Then the highest power of factors should be found. Then
+their product will be the L.C.M. of the given expressions.
+Example 35. Determine the L.C.M. of 4x2y3z, 6xy3z2 and 8x3yz
+3
+Solution : The L.C.M. of the numerical coefficients of the given expressions
+4, 6 and 8 is 24 The highest power of the included factors of the given
+expressions X, y, z are x , y and z respectively.
+333
+The required L.C.M. is 24x y z
+Example 36. Determine the L.C.M. of a —b2 and a +2ab + 172
+Solution : ISt expression = a —b 2 = (a + b)(a — b)
+2
+2nd expression = a + 2ab + b
+2
+The highest powers of the included factors of given expressions are (a — b) and (a + b)
+The required L.C.M. is (a — +

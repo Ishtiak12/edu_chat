@@ -1,0 +1,29 @@
+Mathematics
+Step 3 Use the same compass
+setting to draw an arc with P as
+the centre, cutting PQ at Q.
+Step 4 Set your compass to the
+length BC. Place the compass
+pointer at Q and draw an arc to cut
+the arc drawn earlier at R.
+Step 5 Join PR. This gives us
+ZRPQ. It has the same measure
+as LA. This means ZRPQ has
+same measure as ZA
+Activity
+153
+l. Take a point O on a sheet of paper. With O as the initial point, draw
+two rays OA and 0B to get ZAOB. Fold the sheet through O in such
+a way that the rays OA and 0B coincide. Let OC be the crease
+of paper which you see after unfolding the paper. Measure LAOC
+and ZCOB with a protractor. Are they equal? OC is known as the
+angle bisector ofZAOB .
+Construction 8
+Construction of the bisector of an angle
+(Construction with ruler and compasses)
+Let an angle, say, ZBAC be given. Find the angle bisector with a ruler and
+a compasses.
+Step 1 With A as the centre and using
+the compasses, draw an arc that cuts both
+rays of ZA at B and C.
+Forma-20, Mathematics, Class-6

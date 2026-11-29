@@ -1,0 +1,636 @@
+Class: 7
+Book: Mathematics (NCTB 2026, English version)
+Chapter 10: Congruence and Similarity
+Lesson 1: Congruence and Similarity
+Source PDF pages: 166-184
+------------------------------------------------------------
+
+We see objects of different sizes and shapes around us. Some of them are
+exactly identical and some of them are similar in shape but not equal. The math
+textbooks of your class are same in shape, size and weight; they are equal
+or congruent in all respects. Again, the leaves of a tree are similar in shape but
+different in size and we call them similar. In a Photoshop when we ask for
+some copy of an original that may be smaller, equal or larger than the original
+one. If the copy is equal to the original, we say copies are identical. If the copies
+are smaller or larger, they are similar but not identical. In this chapter we shall
+discuss these two important geometrical concepts. We shall confine our discussion
+to congruence and similarty in a plane only.
+At the end of the chapter, the students will be able to
+Identify identical and similar geometrical figures from different shapes
+and sizes;
+Distinguish between congruence and similarity ;
+Prove congruence of triangles ;
+Explain the similarity of triangles as well as that of quadrilaterals;
+Solve mathematical and real life problems using congruence and similarity.
+10•1 Congruence
+The two figures below are of the same size and shape. To be sure about this,we
+can use the method of superposition. In this method make a trace copy of any
+one and place it on the second. If the figures exactly cover each other, then
+we call them congruent. The figures Fl and F2 are congruent and we express
+them as Fl 172
+(ii)
+When are two line segments congruent? In the figure two pairs of line segments
+have been drawn.By the method of superposition place a copy of AB on CD
+and find that CD covers AB, with ConA and D on B. Hence, the line segments
+Congruence and Similarity
+are congruent. Repeat this activity for the other pair of line segments. The line
+segments do not coincide when placed one over other. They are not congruent.
+Note that the first pair of line segments has equal lengths.
+c
+Q
+s
+(i)
+(ii)
+If two line segments have the same length, they are congruent. Conversely, if
+two line se ments are con ent, the are of same len th.
+When are two angles congruent? In the figure two angles of measure 400
+have been drawn. Bu the method of superpositon, make a trace-copy of the first
+angle and try to superpose it on the second. For this, first place B on Q and
+BA along QP . Note that since the measurement of these two angles are same ,
+BC falls on QR. We write ZABC =ZPQR.
+c
+400
+Q
+400
+(ii)
+If the measures of two angles are equal, the angles are congruent. Conversely,
+if two angles are congruent, their measures are the same.
+10•2 Congruence of triangles
+If a triangle when placed on another, exactly covers the other, the triangles
+are congruent. The corresponding sides and angles of two congruent triangles
+are equal. AABC and ADEF of the following are congruent.
+c
+Ifthe triangles AABC and ADEF are congruent and the vertices A, B,
+D, E, F respectively, AB = DE, AC = DF, BC = EF•, also
+ZA LD, ZB ZE, ZC =ZF.
+To mean the congruence of AABC and ADEF, it is written as AABC
+C fall on
+= ADEF.
+What information is needed to prove that two triangles are congruent? In
+order to find them, perform the following group activity.
+Activity :
+l. Draw a triangle AABC such that AB= 5 cm, BC 6 cm and ZB=600
+(a) Measure the length of the third side and the two other angles.
+b Com are our results within the rou . What do ou find?
+Theorem 1 (SAS theorem)
+If two sides and the angle included between them of a triangle are equal
+to two corresponding sides and the angle included between them of another
+triangle, the triangles are congruent.
+Particular Enunciation: In the AABC andADE1f AB -DE, AC DF and the
+included ZBAC= the included ZEDF. It is required to prove that
+AABC -ADEF.
+Proof :
+Steps
+(1) Place AABC on ADEF so that the point A falls on
+the point D, the side AB along the side DE and C falls
+on the same side of DE as F. Now as AB=DE, the
+point B must coincide with the point E.
+(2) Again, since AB falls along DE. and ZBAC
+=ZEDF, AC must fall along DF .
+(3) Now since AC DF, the point C must coincide
+with the point F.
+(4) Then since B coincides with E and C with F the
+side BC must coincide with the side EF. Hence the
+AABC coincides with the ADEF. AABC=DEF
+(Proved).
+Justification
+[congruence of sides ]
+[congruence of angles]
+[congruence of sides]
+[A unique line can
+be drawn through two
+points]
+Example 1. In the figure, AO 0B, CO
+Prove that, AAOD ABOC.
+Proof: In the AAOD and ABOC, given that
+Congruence and Similarity
+OD.
+AO 0B, CO OD and the included LAOD
+the included ZBOC (vertically opposite angles are
+equal to each other).
+MOD ABOC [SAS theorem] (proved)
+Theorem 2
+If two sides of a triangle are equal, the angles opposite to the equal sides
+are also equal.
+Particular enunciation:
+Suppose in the AABC, AB AC. It is required to
+prove that, ZABC ZACB.
+Construction : We construct the bisector AD of
+ZBAC, which meets BC at D.
+Proof : In the AABD and AACD
+(l) AB = AC (given)
+(2) AD is common sides
+(3) the included ZBAD = the included ZCAD (by
+construction).
+Therefore, AABD AACD [SAS theorem]
+ZABD = ZACD, that is, ZABC
+(Proved).
+ZACB
+l.
+2.
+Exercise 10•1
+In the figure, CD is the perpendicular bisector of AB.
+Prove that AADC = ABDC.
+In the figure, CD CB and ZDCA—
+- ZBCA.
+Prove that AB AD.
+D
+3. In the figure ZBAC= ZACD and DC.
+Prove that BC, ZCAD ZACB and
+ZADC= ZABC.
+165
+D
+4. If the other side of an isosceles triangles are extended both ways, show that
+the exterior angles so formed are equal.
+5. In the figure, AE, CE and ZAEC=ZADB.
+Prove that AB = AC.
+6. In the figure, AABC and ADBC are both isosceles
+triangles. Prove that, AABD = AACD.
+7. Show that the medians drawn from the extremities of the base of an
+isosceles triangle to the opposite sides are equal to one another.
+8. Prove that the angles of an equilateral triangle are equal to one another.
+Theorem 3 (SSS theorem)
+If the three sides of one triangle are equal to the three corresponding
+sides of another triangle, the triangles are congruent.
+Particular Enunciation: Let in the AABC and ADEF, AB = DE, AC = DF
+and EF. It is required to prove that MBC=DEF.
+Proof: Let the sides BC and EF be respectively the two greagtest sides of
+AABC and ADEF.
+Congruence and Similarity
+We now place the AABC on ADEF in such a way that the point B falls on
+the point E and the side BC falls along the side EF but the point A falls on the
+side of EF opposite the point D. Let the point G be the new position of the
+point A. Since BC= EF, the point C falls on the point F.
+So, AGEF is the new position of the AABC.
+That is, EG BA. FG CA and ZEGF= ZBAC.
+We join D and G
+Steps
+(1) Now, in the AEGD, EG = ED [since EG = BA
+ED].
+Therefore, ZEDG = ZEGD.
+(2) Again, in the AFGD, FG FD,
+Therefore, ZFDG ZFGD
+(3) so, ZEDG + ZFDC ZEGD + ZFGD
+or, ZEDF = ZEGF.
+that is, ZBAC = ZEDF
+so, in the AABC and ADEF, AB DE, AC and
+the included ZBAC the included ZEDF.
+Therefore, LABC ZZDEF (proved).
+Theorem 4 (ASA theorem)
+If two angles and the adjoining side of
+Justification
+[The angles oppsite
+to two equal sides
+of the triangle are
+equal]
+[Theorem-2]
+[SAS theorem]
+a triangle are equal to
+two corresponding angles and the adjoining side of another triangle, the
+triangles are congruent.
+Particular Enunciation: Let In the AABC and
+ADEF ZB = ZE, ZC ZF and the side
+BC = the corresponding side EF. It is
+required to prove that the AABC ADEF.
+c
+F
+Proof:
+Steps
+Justification
+(l) Place the AABCon the ADEF, so that B falls
+on E, BC along EF and A falls on the side of EF as
+D. Then, since BC = EF, C coincides with F.
+(2) Again because ZB =ZE, BA must fall along ED [congruence of sides ]
+and because ZC= ZF, CA must fall along FD. [congruence of angles]
+(3) The common point A of BA and CA coincides
+That is, AABC falls on ADEG equally.
+with the common point D of ED and FD .
+ZABC=ADEF ( Proved)
+Corollary:
+If one side and two angles of a triangle are respectively equal to one side and
+two angles of another triangle, the triangles are congruent.
+Activity :
+Ifin AABC and ADEF, BC-EF and ZB=ZE and ZC-ZE,
+Show that, A ABC ADEF
+Hints : ZA+ZB+ZC = ZD+ZE+ZF = 2 right angles.
+:. Since, LB-ZE, ZC=ZF, then ZA=ZD
+Then apply theorem 4.
+Example 1:
+If the bisector of the vertical angle of a triangle is perpendicular to the base,
+prove that it is an isosceles triangle.
+Particular Enunciation:
+In the figure, the bisector AD of the vertical angle ZA is perpendicular at
+the point D on the base BC of the triangle ABC.
+It is required to prove that, AB =AC.
+Proof. In the AABD and AACD, ZBAD =ZCAD
+Congruence and Similarity
+[ •.•AD is the bisector of the ZBAC]
+ZADB Z ADC [ AD is perpendicular to BC]
+and AD is common side.
+Therefore,AABD ZAACD [ Angle-side-angle theorems]
+Hence, AB AC (proved)
+Theorem 5 (HS theorem)
+If the hypotenuse and one side of a right angled triangle are respectively
+equal to the hypotenuse and one side of another right angled triangle,
+the triangles are congruent.
+Particular Enunciation: Let ABC and DEF be two right angled triangles, in
+which the hypotenuse AC hypotenuse DF and AB DE.
+It is required to prove that AABC=ADEF.
+Proof :
+Ste s
+Justification
+(l) Place the AABCon the ADEF so that the point B falls
+on the point E, side BA falls on the side ED and the point C
+on the side of DE oppsite to F. Let G be the new position
+of the point C falls.
+[If two sides of
+(2) Since AB = DE, A falls on D. Thus ADEG represents a triangle are
+the AABC in its new position.
+That is, DG AC, ZG ZC.
+ZDEG ZB 1 right angle.
+(3) Since ZDEF +ZDEG 1 right angle
++ 1 right angle = 2 right angles = I straight
+equal, then the
+angles opposite
+to the equal sides
+are also equal.]
+angle, GEF is a straight line.
+Therefore, ADGF is an isoseeles triangle
+Whose DG = DF
+ZF ZG ZC
+(4) Now in the AABC and ADEF
+ZB = ZE [ Each is 1 right angle]
+ZC ZF and side AB corresponding side DE
+Therefore , AABC ADEF (Proved)
+Exercise 10•2
+169
+[angle-side-angle
+theorem]
+l. In the AABC, AB = AC and O is an interior point of the AABC such that
+0B OC. Prove that ZAOB= ZAOC.
+2. In the AABC, D and E are points on AB and AC respectively such that BD
+CE and BE CD. Prove that ZABC ZACB.
+3.
+4.
+5.
+6.
+In the figure AB = AC,BD = DC and
+BE = CF . Prove that ZEDB = ZFDC .
+In the figure, AB = AC and ZBAD= ZCAE.
+Prove that AD = AE.
+In the quadrilateral ABCD, AC is the bisector of the ZBAD and ZBCD.
+Prove that ZB LD.
+In the figure, the sides AB and CD of a
+quadrilateral ABCD are equal and parallel and
+the diagonals AC and BD intersect at the point
+O. Prove that AD = BC.
+D
+7.
+8.
+9.
+Congruence and Similarity
+Prove that, the perpendiculars from the end points of the base of an isosceles
+triangle to the opposite sides are equal.
+Prove that, if the perpendiculars from the end points of the base of a triangle
+to the opposite sides are equal, then the triangle is an isosceles triangle.
+In the quadrilateral ABCD, AB = AD and ZB = ZD = I right angle. Prove
+that AABC =AADC.
+10•3 Similarity
+Following are the different sizes of same figure. The shapes of different parts
+are same, but the distance between two similar points are not the same. The
+figures are said to be similar.
+II
+Activity :
+(a) Do the two triangles of the figures similar?
+Angles
+L-
+c
+171
+Sides
+LM-
+BC
+CA
+(b) Measure the angles of the two triangles and fill up the table. Is there any
+relation among the angles?
+(c) Measure the lengths of the sides of the two triangles and fill up the table.
+Is there any relation among the sides?
+From the filled chart it is noticed that
+ZC = ZN
+Z L, ZMand ZL are corresponding of Z A, ZB and ZC respectively.
+It is more noticeable that
+AB BC CA
+LN MN NL
+Sides LM, MN and NL are corresponding of sides
+AB, BC and CA
+If two triangles or polygons are similar,
+• the matching angles are equal
+• the matching sides are proportional.
+The ratio of matching sides of similar figure indicates the enlargement or
+reduction with in comparison to the original figure.
+Congruence and Similarity
+The similar figures are of same shape but not necessarily of same size. If the
+sizes of two similar figures are equal, the figures are congruent. Therefore,
+congruence is a special case of similarity.
+104. Similar triangles
+The matching angles of the similar triangles are equal and the matching sides
+are proportioned. We will now look for minimum information necessary to
+show that the two triangles are similar.
+Activity :
+Work in groups of 3 or 4 to complete this activity.
+z
+1. (a) Draw ALMNwith 2 cm, 3
+cm and LN= cm.
+(b) Draw AXYZ with 6 cm, 9 cm
+and 7-5 cm.
+(c) Are the matching sides of the triangles
+ALMN and AX YZ in the same ratio?
+(d) Is ALWIN similar to AXYZ?
+2.5cm
+3cm
+2cm
+M
+2 . (a) Draw AABC with ZA 480 and ZB —750
+(b) Now draw ALMN with ZL 480 and ZM=75.0
+7.5cm
+x
+6cm
+480
+8 cm
+9cm
+750
+(c) Is AABC similar to ALMN'? Why?
+(d) Compare your triangles with those of
+others. Are they all similar?
+3 . (a) Draw ADEF with DE =3 cm, DF=4 cm
+and included angle ZD =500.
+(b) Draw AKLMwith KL = 6 cm, KM=8 cm
+and included angle ZK 500.
+(c) Are the two matching pairs of sides of
+the triangles proportioned?
+(d) Are the triangles ADEF and AKLM
+similar? Explain.
+750
+480
+4 cm
+500
+3 cm
+501)
+6 cm
+4 (a ) Construct ARTY with RT
+= 900 and TY = 6 cm
+(b) Construct ABFG with BF
+900 and 4.5 cm.
+4 cm,
+3cm,
+R
+6 cm
+4 cm
+T
+173
+4.5 cm
+F 3 cm B
+(c) Calculate these ratios of matching sides
+of ARTY and ABFG. Are they equal?
+(d) Are the two triangles ARTY and ABFG
+similar?
+10•5 Conditions of similarity of triangles
+From the above discussion we can set some conditions for the similarity
+of triangles. The conditions are:
+Condition 1. Side, Side, Side (SSS)
+If the three sides of one triangle are proportional to the three sides of
+another triangle, the two triangles are similar.
+2
+5
+4
+4
+10
+8
+Condition 2. Side, Angle, Side (SAS)
+If two sides ofa triangle are proportional to two sides of another triangle and
+the included angles are equal, the two triangles are similar.
+5
+B
+3
+50
+E
+30
+D
+Condition 3. Angle, Angle (AA)
+Congruence and Similarity
+If two angles of a triangle are respectively equal to two angles of another
+triangle, the two triangles are similar.
+4. Condition Hypotenuse, Side (HS)
+If the hypotenuse and a side of a right angled triangle are proportional
+to the hypotenuse and a side of another right angled triangle,
+the two
+triangles are similar.
+6
+5
+15
+2
+10•6 Similar quadrilaterals
+We can set some conditions for the similarity of quadrilaterals. The conditions
+are:
+Activity:
+1. Work in groups of 3 or 4 to complete this the following activities.
+(a) Draw the quadrilateral KLMN with sides ZK = 450,. KL= 3 cm,
+2 cm, 3 cm, NIC= 2.5 cm.
+[ Hints: First draw the angle ZK and locate two points on its sides at
+distances equal to KL and KN respectively. Then draw the other two sides
+(b) Draw the quadrilateral WXYZ with sides WX= 6 cm, 4 cm, 6
+cm, ZW= 5 cm, ZW= 450. Is the quadrilateral unique?
+(c) Are the ratios of the matching sides of KLMN and WXYZ equal?
+(d) Measure the matching angles of the quadrilaterals KLMN and WXYZ.
+Are they equal?
+(e) Are the quadrilaterals KLMN and WXYZ similar?
+Observe that of two similar quadrilaterals,
+• the matching angles are equal and
+• the matching sides are proportional.
+Two quadrilaterals are similar if their matching sides are proportional.
+175
+The matching angles of two similar quadrilaterals are equal and the matching
+sides are proportional.
+Activity :
+l. Identify the similar pairs from the following figures. Justify your answer.
+L
+K
+O
+x
+AD, BE and CF are the three medians of the equilateral triangle AABC.
+Example 1.
+Solution:
+(a)
+(a)
+(b)
+(c)
+Draw a right angled isosceles triangle.
+Show that, B = ZC
+Prove that, AD=BE CF
+AB=BC of the right angled isosceles triangle.
+c
+Congruence and Similarity
+(b)
+c
+Given that
+AB=AC=BC of the equilateral trianlge: It is required to prove that LA =
+ZB = ZC
+ZABD = ZACD
+Construction
+Proof
+That is ZC
+Shown that,
+(c)
+Particular Enunciation: Given that AD, BD and CF of the equilateral triangle
+ABC are the three medians. It is required to prove that AD=BC=CF.
+• Draw there medians AD, BE and CF.
+: In ABD and AACD
+AB=AC
+CD [ median AD]
+AD common side
+AABD AACD
+ZA- ZB
+Proof:
+ABC is an equilateral triangle
+1
+— AB = —AC
+2
+F and E are respectively the midpoints of AB and AC.
+CE
+In ABEC and ABFC
+BF=CE
+BC= BC common side
+And included ZBCE= included ZCBF
+ABEC ABFC
+CF
+So shown that,
+BE
+(proved)
+Exercise 10.3
+In the figure, ABCD is a parallelogram.
+1.
+2.
+3.
+4.
+5.
+6.
+Then ZB = ?
+(c) LA-ZD
+(d) ZC-ZD
+If in AABC, ZB > ZC, which one is correct?
+(a) BC > AC
+What is the sum total of the four angles of quadratiteral?
+(a) I right angle
+(b) 2 right angles
+(c) 3 right angles
+(d) 4 right angles
+Explain why the two triangles in each of the following diagrams are similar.
+z
+9
+c
+BEIICD
+6
+6
+4
+x
+wxllyz
+QNIILM
+7
+3
+26
+z
+10
+13
+5
+x
+Prove that the two triangles in each of the following diagrams are similar.
+x
+5
+3
+2
+Prove that APTN and ARWT are
+similar.
+4
+5
+3
+10 N
+7. DYbisects ZCDW. Prove that ACDY
+is similar to AYDW.
+8. Estimate the value of y from each of
+the following pairs of triangles.
+9. Show that the three triangles in the
+diagram are similar.
+IO. Identify the matching angles and
+matching sides of the quadrilaterals.
+Verify whether the quadrilaterals are
+similar or not?
+11. A stick of I meter length casts a
+shadow of 0.4 meter when placed in
+the ground. In the same time, if a
+vertically standing tree cast a shadow
+of length 7 metres, what is the height of
+the tree?
+Congruence and Similarity
+€75
+9
+12
+4 cm
+x
+.éV0.4'1n
+12.
+13.
+In an isosceles triangle ABC, AB=AC, amidst which D is a point so that
+BDC is an isosceles triangle.
+(a) If ACDE has ZC = 900 and CD CE, Explain what type of triangle is it?
+(b) Prove that, ZABC = ZACB
+(c) Show that, AABD MCD
+In ABC, AB=AC and BF and CF are perpendiculas of AB and AC
+respectively.
+(a) In APQR, if ZP 600 and PQ = PR, Explain what type of triangle is it?
+(b) Show that, ZB=ZC
+(c) Prove that, ZBE= ZCF.
+Sample Questions
+Multiple Choice Questions:
+If in AABC , ZA = 700, ZB = 200, what type of triangle is it?
+1.
+(a) right angled
+(c) acute angled
+(b) isosceles
+(d) equilateral
+Based on the adjacent figure, where in triangle
+ABC, AB AC and AD BC,
+answer questions 2 and 3:
+D
+179
+c
+2.
+3.
+B
+According to the figure
+i. LBAD = LCAD
+ii. AABC is an isosceles triangle
+Which of the following is correct?
+(a) i & ii
+(b) i & iii
+(c) ii & iii
+(d) i, ii & iii
+If LBAC = 800, what is the value of ZABD?
+(b) 450
+(c) 500
+iii. BD = CD
+(d) 600
+Creative Question:
+4. Of the isoscles triangle ABC, AB =AC and D is the mid-point of BC. DE
+and DF are perpendicular on AC and AB respectively.
+(a) Draw two similar right-angled triangles and show one pair of
+corresponding sides.
+(b) Show that, AD BC
+(c) Prove that, DE = DF
+Short Answer Questions:
+5.
+(a) If in triangles AABC and APQR, LA LP, LB LQ and LC
+Can the triangles be congruent? Explain with reason.
+(b) In an equilateral triangle AABC, if AD L BC, show that AABD
+- LR.
+= AACD.
+(c) In triangle AABC, if AB = AC and LBAC = 700. What is the
+measurement of LABC?

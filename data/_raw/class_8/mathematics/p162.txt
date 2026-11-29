@@ -1,0 +1,40 @@
+Pythagoras Theorem
+10. In AABC, ZA is a right angle. BP and CQ is are two medians.
+Prove that, 5BC2 4(BP2 + CQ2)
+157
+11.
+5
+cm
+3 cm
+In figure, if 0B 4 cm
+find the length of BD and AC.
+12. Prove that any square region is one half of the square region drawn on
+its diagonal.
+13. In triangle ABC, A= 1 right angle and D is a point on AC. Prove that
+BC2 + AD = BD + AC2.
+14. In triangle ABC, ZA= 1 right angle. If D and E are respectively the mid
+points of AB and AC, prove that DE 2 = CE2 + BD
+2
+15. In AABC, AD is the perpendicular to BC and AB>AC. Prove that
+AB2 -AC2 = -CD2
+16. In AABC, AD is the perpendicular to BC and P is any point on AD and
+AB>AC. Prove that PB -pc2 = AB -AC
+2
+Sample Questions
+Multiple Choice Questions:
+l. The ratio of the three sides of a triangle is What is the value
+of the greatest angle?
+A. 800
+B. 900
+c. 1000
+2. In A ABC, ZA = I right angle
+i. Hypotenuse is BC
+ii. Area - .AB.AC
+2
+iii. BC2 AB2+ AC2
+Which one of the following is correct?
+A. i & ii
+B. i & iii
+C. ii & iii
+D. 1200
+D. i, ii & iii

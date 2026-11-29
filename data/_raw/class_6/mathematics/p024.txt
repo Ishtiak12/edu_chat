@@ -1,0 +1,47 @@
+Mathematics
+The required number of boys will be the H.C.F. of 156, 221 and 390.
+Here,
+156
+130
+52
+26
+Again,
+13) 390 ( 30
+39
+0
+so, the L.C.M of 156, 221 and 390 is 13.
+So, the number of boys is 13
+Alternative Method
+2 156
+2 78
+339
+13
+so, 156=2x2x3x3x13
+13 221
+17
+so, 221 = 13 x 17
+2 390
+3 195
+5 65
+13
+so, 390=2 x
+So, the prime factor of 156,
+221 and 390 is 13
+So, the number of boys is 13.
+l.
+2.
+3.
+4.
+Exercise
+Determine H.C.F. using prime factors :
+(a) 144, 240, 612 (b) 525, 495, 570 (c) 2666, 9699
+Determine H.C.F. by division method :
+(a) 105, 165
+(b) 385, 286, 418
+Determine L.C.M. using prime factors :
+(b) 22, 88, 132, 198 (c) 24, 36, 54, 72, 96
+(a) 15, 25, 30
+Determine L.C.M. by Euclid's method :
+(a) 96, 120
+(b) 35, 49, 91
+(c) 33, 55, 60, 80, 90

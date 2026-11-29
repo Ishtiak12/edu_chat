@@ -1,0 +1,72 @@
+Class: 8
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 4: Use of Spreadsheet
+Lesson 1: Spreadsheet  (book: Lesson 22)
+Source PDF pages: 57-58
+------------------------------------------------------------
+
+Human beings have been keeping accounts since the down of time. They
+would keep it by using symbols either on stones or on the bark of trees. The
+invention of abacus is the result of this attempt. Paper and ink were the only
+means of keeping the accounts 50 years ago. The invention of calculator gave
+human beings the advantage in calculating, but the problem of carrying out
+complicated and large calculation persisted. These problems were solved with
+the invention of computer.
+Abacus
+Concept of Spreadsheet
+Calculator
+Computer
+According to the dictionary, spreadsheet is a sheet of paper big in size. This
+kind of sheet is used to keep the accounts of business firms. The accounts were
+recorded in table format and gave an overview of the firms account, but now
+the software based spreadsheet programme has replaced paper-based
+spreadsheet. Thus, the use of spreadsheet became popular.
+In the late 70s, the Apple Company first invented the spreadsheet software
+called 'VisiCalc. After that software called Microsoft Excel, Open Office Calc,
+KSpread were devised. Now, the most popular and extensively used spreadsheet
+software is Microsoft Excel.
+The icons of different Spreadsheet software are as below:
+wsrc•uc"
+Excel
+Open Office Calc.
+Use of Spreadsheet
+What is Spreadsheet Programme?
+Spreadsheet is a kind of application computer programme. It is sometimes
+called 'workbook'. Just as a register book has numerous pages, so does a
+workbook have numerous worksheets. A worksheet has many rows and
+columns. It looks like the picture given below:
+c
+D
+1
+2
+3
+Columns and rows are numbered by A, B, C... and l, 2, 3... respectively. The
+boxes are called the cells.
+Spreadsheet and ICT
+This is the age of information and communication technology. Data processing
+is a very important job today. The data collected for any research work or for use for
+any business-purpose requires analysis in order to be presented in a comprehensive
+way. The primary analysis of data can be done with the help of spreadsheet programmes.
+In a worksheet of the spreadsheet programme, data entry of all kinds is
+possible. So an enormous volume of data can be edited, calculated, and
+analysed, and an effective report can be prepared.
+Objectives of Using Spreadsheet Software
+Case Study 1. A large register used to be used to prepare the results of various term tests
+of 'N atun Kuri High School'. The teachers would write down the marks
+obtained by the students against their names or roll numbers, and by
+calculating the subject wise grade points, they would finally sum up the
+GPA. Errors were made in this process, and they had to correct it when it
+was detected. They required a few days to complete the whole process.
+Case Study 2. 'SR Enterprise' is a business organization that makes huge
+transactions everyday. Some of it is done by cash, some on credit. The
+cashier has a difficult time keeping the accounts.
+Case Stydy 3. Mr. Suman always tries to live within his means. He keeps the
+records of income and expenditure, but sometimes, discrepancies occur.
+In the above case studies the problems faced by individuals and the business
+organisations can be solved by using spreadsheets. A huge amount of data
+can easily be processed in the spreadsheet software, and the calculation can be
+done unerring. As there is a scope of using formula in this software, the
+calculation is automatically done. As the same formula can frequently be used,
+it requires minimum time to process the data. Showing figures of data in this
+software is easy, too. The management and preservation of postal and email
+address is easy with spreadsheets.

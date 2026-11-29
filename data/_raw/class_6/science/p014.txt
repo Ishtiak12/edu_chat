@@ -1,0 +1,31 @@
+Scientific Process and Measurement
+9
+Volume area x height = length x breadth x height
+In the International System of Unit, the unit, of volume is cubic-meter. The space
+occupied by a cubical body of I meter length, I meter breadth and I meter
+height is equal to 1 cubic-meter (m3). I cubic-meter —
+— I meter x I meter x I
+meter. In C.G.S system, the unit of volume is cubic-centimeter. In short, it is cc
+(cubic-centimeter). The volume ofa liquid is measured in liter. 1000 cc = I liter.
+One cc is also called one milliliter. Hence, I liter 1000 cc = 1000 milliliter.
+Measuring the volume of solids of different size
+It is easy to determine the volume of a regular cubic shaped body like brick or
+classroom by measuring their length, breadth and height and multiplying
+them. However, how the volume of a body of irregular shape can be determined?
+ask: First we will measure the volume of a regular shaped body so that w
+ecome confident about using this method through verification. Tie a rectangula
+iece of brick with a thread. Now take water in a measuring flask and mark
+he water level. Keep record of the water level. Now immerse the piece of bric
+•n the measuring flask by the help of the thread and take the reading of wate
+evel again. The volume of the rectangular piece of brick can be found fro
+he difference between the two readings. Now to find out the volume of the
+ectangular brick, measure the length, breadth and height of the brick by a scale
+nd compare the two results. Now immerse two irregular- shaped solid bodlés, on
+t a time only, in the measuring flask to measure their volume. Determine thei
+olume by calculating the differences of the readings separately.
+Fig 1.4 Measuring flask
+recaution: The reading of the measuring flask should be recorde
+arefully. Firstly, the measuring flask must be placed vertically on a plan
+urface. Secondly, eye should be placed parallel to the water surface at th
+ime of taking reading.
+Science - Class-6, Forma-2

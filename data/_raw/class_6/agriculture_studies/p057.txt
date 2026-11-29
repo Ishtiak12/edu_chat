@@ -1,0 +1,30 @@
+52
+880
+26
+25
+24
+23
+22
+880
+890
+e.
+890
+900
+ang a es
+Cold and rainfall areas
+Bengal
+900
+910
+Agriculture studies
+920
+Symbolic Sign
+Tl- Very low cold region
+T 2- Low cold region
+T 3- Moderate cold region
+T4- High cold region
+T5- Very high cold region
+- Low rainfall area
+- Heavy rainfall area
+920
+Figure : Different regions according to the intensity and duration of
+coldness in Bangladesh and rainfall areas in Bangladesh

@@ -1,0 +1,46 @@
+Class: 7
+Book: Science (NCTB 2026, English version)
+Chapter 6: Structure of Matter
+Lesson 4: Atom and Symbol  (book: Lesson 6)
+Source PDF pages: 70-71
+------------------------------------------------------------
+
+From the previous lesson, you came to know that atoms differ from elements
+to elements. Now the question is how many elements are there or what types of
+atoms are there? Till now 118 elements have been invented, among them 98 is
+found in nature and the rest of 20 is artificially made elements. Every element
+has a name. To express them shortly and easily, we use symbols for each of
+them. Generally, symbols are expressed by the first one or two letters of the
+Latin, Greek or English name of the elements. In case of expressing symbols
+with one letter, capital letter is used. In case of expressing symbols with two
+letters, the first one will be in capital letter and the second one will be in small
+letter.
+Some symbols of atoms and their English, Greek or Latin names are given below.
+Atom
+H dro en
+Helium
+Lithium
+Be Ilium
+Boron
+Carbon
+Nitro en
+Ox en
+Fluorine
+Iron
+S mbol
+Li
+Be
+c
+O
+Fe
+En lish, Greek or Latin name
+H dro en
+Helium
+Lithium
+Be Ilium
+Boron
+Carbon
+Nitro en
+Ox en
+Florine
+Ferrum iron

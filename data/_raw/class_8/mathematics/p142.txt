@@ -1,0 +1,51 @@
+Quadrilateral
+Proof:
+Ste s
+(l) The lines AB and DC are parallel and AC is
+their transversal.
+Therefore, ZBAC = alternate ZACD.
+(2) The lines AB and DC are parallel and BD is
+their transversal
+Therefore, ZBDC alternate ZABD.
+(3) Now, between AAOB and ACOD
+ZOAB = ZOCD , ZOBA = ZODC and
+AB = DC .
+so, AAOB ACOD.
+137
+Justification
+[Alternate angles are equal]
+[Alternate angles are equal]
+• ZBAC = Z ACD
+and ZBDC = Z ABD
+[ ASA theorem]
+Therefore, AO = CO and BO = DO. (Proved)
+Activity
+1. Prove that, if the diagonals of a quadrilateral bisect each other, it is a
+parallelogram.
+Theorem 4
+Two diagonals of a rectangle are equal and bisect each other.
+Proposition: : Let the diagonals AC and
+BD of the rectangle ABCD intersect at O.
+D
+It is required to prove that,
+(i) AC = BD
+(ii) AO =CO, BO = DO.
+Proof:
+Steps
+(l) A rectangle is also a parallelogram.
+Therefore, AO = CO, BO = DO .
+(2) Now between AABD and AACD,
+AB = DC
+and AD = AD.
+ZDAB = ZADC
+Therefore, AABD AACD.
+Therefore, AC = BD (Proved)
+Justification
+[Diagonals of a parallelogram
+bisect each other]
+[ Opposite sides of a
+parallelogram are equal ]
+[ each angle is a right angle]
+[ ASA theorem]
+Activity : 1. Prove that every angle of a rectangle is the right angle.
+Forma-18- Mathematics, Class-8

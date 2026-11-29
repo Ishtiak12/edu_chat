@@ -1,0 +1,38 @@
+44
+Information and Communication Technology
+Lesson 1: The Safe Use of Information and
+Communication Technology
+There was a time when little boys and girls were kept away from any instrument.
+You can see that the time has changed. Instead of keeping boys and girls of your
+age away from using instruments of ICT, they are encouraged to use those
+instruments. This chapter has been written to teach you how you can use
+computer, printer or modem safely and fearlessly.
+Those who manufacture computer know it well that today not only the adults but
+also the young children use computers. So, all computers are made in such a way
+that there is no danger or health risk in using them. The only thing about which
+everyone needs to be careful is the electric connection of the computer. Desktop
+computers always need electric connection and laptop computers need electric
+connection only during the time of charging the battery. We can feel the
+electricity when its voltage is more than 50 volts. The voltage of electricity-flow
+in our country is 220 volts; so we will feel a strong electric shock if the electric
+wire touches our body in any way. Signals are sent from our brain through the
+nerves to make our heart beat or to move hands and legs by using our muscles.
+You will be surprised to know that these are electric signals which are very low.
+When a person gets an electric shock, huge electricity flows through his/her
+body; small signals sent from the brain get suppressed by this strong electric
+flow. So, a person cannot move his hands and legs when he becomes
+electrocuted; if it lasts for a long time, his heart-beat may stop. So, electric
+connections should never be neglected. We cannot do even for a single moment
+without electricity in present age. But we should use electricity carefully. We
+always need to use the right socket and the right plug in using electric
+connection. We should never give electric connection from an open wire by
+removing its plastic and then entering the plug. We must also stop anyone who
+does this type of work.
+When the electric connection is proper, we need to be careful about only one
+more thing regarding the computer. We have already mentioned that the
+processor of a computer may sometimes become very hot and so now-a-days
+separate fans are set on a processor. Other ICs of the motherboard may also
+become hot. So the inside temperature of a computer may be much higher than
+the outside temperature. So, fans are set in every computer to push out the hot air
+from the computer. This fan pulls in air from outside and pushes out hot air from
+inside.

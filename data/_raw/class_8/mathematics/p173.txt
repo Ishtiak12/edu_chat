@@ -1,0 +1,36 @@
+168
+10.7 Cylinder
+If a rectangular region (fig-I) or a square
+region is revolved once completely by keeping
+its one side fixed, than a solid will be
+produced (fig-2). Such a solid is called a right
+h
+circular cylinder. The fixed line is called the
+axis of the cylinder and its opposite side is
+called its generator which the height of the
+Fig-I
+cylinder. The length of the other side is the
+radius of the cylinder.
+Math
+Fig-2
+Determination of the area of the faces of a right circular cylinder
+Let r be the radius of a right circular cylinder and h be its height.
+If the cylinder (as a hollow can of tin) is cut
+perpendicularly to the end circular surfaces and is made
+a plane surface, it will be a rectangular region whose
+length will be 21tr (circumference of a circle) and the
+Circumference = 21tr
+other side will be the height h of the cylinder.
+So, the area of the whole surface of the right circular cylinder
+area of the two end surfaces (which are circular regions)
++ area of the curved surface (which is a rectangular region)
+2 x Itr2 + 21tr x h
+21tr2 + 21trh
+21tr (r + h) sq. unit
+Example 5 : The radius of a right circular cylinder is 4.5 cm and its height
+is 6 cm. Find the area of the curved surface of the cylinder (It = 3.14)
+Solution : The radius of the given right circular cylinder is r = 4.5 cm
+and its height h = 6 cm.
+The area of the curved surface of the cylinder
+21trh = 2 x 3.14 x 4.5 x 6 sq. cm
+6.28 x 27 sq. cm = 169.56 sq. cm

@@ -1,0 +1,35 @@
+Remark : To factorize ax + bx+c, the rules which are followed for
+different values of p, q having positive and negative signs of x2 + px + q are
+also followed for different values of a, b,c having positive and negative signs.
+Here b for p and (ax c) for q are to be considered.
+Example 7. Factorize : 2x2 +9x+ 10
+Solution : Here, 2 x 10 = 20 [product of coefficient of x2 and constant term]
+Now, and 4+5=9
+2x2 + 9x + 10 = 2x2 + 4x+ 5x+10
+= 2x(x + 2) + + 2) = (x + + 5)
+Example 8. Factorize : 3x2 + x—10.
+Solution : Here, (—10) —
+-30
+Now, and +6=1
+3x2+x-10=3x2+6x-5x-10
+= 3x(x + 2) - + 2)
+Example 9. Factorize : 4x2 — 23x + 33 .
+Solution : Here, = 132
+Now, and = -23
+4x2 -23x+33=4x2 -Ilx-12x+33
+= x(4x —l l) — 3(4x —11)
+Example 10. Factorize : 9x2 —9x—4.
+Solution : Here, 9 x =
+-36
+Now, and 3+(-12)
+9x2 —9x—4 = 9x2 +3x — 12x —4
+= 3x(3x + l) — 4(3x + I)
+68
+- 6a -20
+Math
+= (3x + 1)(3x
+Activity : Factorize :
+I. 8x2
+2. 27x2
+3.
+2a

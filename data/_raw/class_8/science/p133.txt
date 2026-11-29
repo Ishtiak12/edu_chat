@@ -1,0 +1,40 @@
+128
+Science
+Astronomers believe that a few cosmic clouds revolved around a star when the
+planet was formed. They condensed due to the force of gravity and eventually
+solidified, transforming into planets. In this way, again satellites are formed
+around the planet. These satellites are natural satellites. The planets and
+satellites do not emit light or heat. Sunlight is reflected falling on them. The
+Earth has 1 satellite, Mars has 2 satellites, Jupiter has 67 satellites, Saturn has 62
+satellites, Uranus has 27 satellites, and Neptune has 14 satellites*. They revolve
+around the planets due to the influence of the force of gravity of their respective
+planets.
+Lesson 4 : Artificial Satellites and History of Their Development
+A smaller body orbiting a larger one, usually a planet, is called a satellite. An
+artificial satellite is a space vehicle designed to orbit a large body, usually the
+earth.
+The moon is a natural satellite of our earth. An artificial satellite is much smaller
+than the moon and moves in a much smaller orbit. For every orbit there must be
+a definite outward centrifugal acceleration of the satellite to balance the inward
+attraction due to gravity. For this the velocity of a satellite is smaller when its
+distance from the earth is larger. It then takes more time to complete one revolu-
+tion round the earth. We know that the earth revolves on its axis once in 24 hours.
+If an artificial satellite revolves round the earth in 24 hours, it will appear to be
+at rest with respect to the earth.
+The history of artificial satellite is not very old. The first journey into the outer
+space was initiated by the Soviet Union on 4th October, 1957 when they sent the
+artificial satellite Sputnik 1. The meaning of the word Sputnik is travelling mate.
+In the same year they sent Sputnik 2 on 2nd December. The first American
+artificial satellite was Explorer- I, which was launched on 2nd February 1958.
+Vostok-I was the first manned space mission by Soviet Union which carried the
+first person in space Yuri Gagarin on 12th April, 1961. Valentina Tereshkova of
+USSR is the first woman who went to space on 16th June, 1963 in Vostok-6.
+Intelset-l was launched as communication satellite for commercial use. For
+remote sensing the satellite Candset-l was launched in 1972. A satellite, named
+Apollo Souz test project, was sent first on a mission in 1975 for international
+communication. Over 5000 satellites have been launched to transmit telephone,
+radio and television signals around the world. Under Bangladesh Satellite
+Company Limited (BSCL) 'Bangladesh Satellite-I' an artificial satellite, is
+orbiting the Earth. It was launched on May 12, 2018. Fewer than half are still
+orbiting and many have stopped working and are orbiting as space junk.
+Ref * www.encyclopediabritanica.com

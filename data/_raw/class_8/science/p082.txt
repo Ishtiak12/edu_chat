@@ -1,0 +1,39 @@
+The Earth and Gravitation
+77
+New words: Gravity, gravitational constant, acceleration due to gravity, mass,
+weight, weightlessness, lift.
+What we have learned at the end of this chapter
+- The attractive force that exists between any two material particles in the universe due to
+their masses is called the gravitational force.
+- Every material particle in the universe attracts every other particle, and the value of this
+mutual force is proportional to the product of their masses and inversely proportional to
+the square of the distance between them. This force acts along the line joining the two
+masses.
+- The attractive force between the earth and any other material object is called the force of
+gravity.
+- The rate at which the velocity ofa freely falling body changes due to gravity is called the
+acceleration due to gravity.
+- The standard value of 'g' (acceleration due to gravity) is 9.8 meters per second squared
+(m/s2).
+- The amount of material present in an object is called its mass.
+- The force with which the earth pulls an object towards its centre is called the weight of
+the object.
+Sample Questions
+Multiple Choice Questions
+1. What is the unit of weight?
+b. kilogram
+a. gram
+d. newton
+c. quintal
+2. Which of the following comments is correct with reference to the mass of an object?
+a. The mass of an object changes
+with the change in its location.
+c. The net amount of material in
+an object is its mass.
+b. The attractive force on an object due
+to the earth is nothing but mass.
+d. The unit of mass is newton.
+From the figure given below, give answer to questions no. 3 and 4
+30 gram
+5 cm
+40 gram

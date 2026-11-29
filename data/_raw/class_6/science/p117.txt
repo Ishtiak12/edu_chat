@@ -1,0 +1,43 @@
+112
+Lesson 4: Lever
+Lever is a simple machine in which
+a strong bar can freely move upward
+and downward or rotate on a
+supporter. Similar is to the pole and
+stone or brick system in the event
+deseirsbad in Lasson 3. The simple
+example of lever is the act of lifting
+a heavy body with a crowbar which
+Science
+Fig. 11.4: Lever
+depends on a brick or stone to take support. Similar is to the pole and stone or
+boick system in event described in Lesson-3. Here, the heavy body is the weight
+and the force required to lift it is the force. The point on the support where the
+rigid bar rests and freely moves up and down or rotates is called the fulcrum of
+the lever. Lever helps raise or move a heavy body (load) with minimum
+application of force. Here the mechanical advantage is-
+weight
+mechanical efficiency —
+applied force
+Now you have to understand how you can avail mechanical anvantage by using a
+lever. The principle of leaver is as follows:
+Applied force x the length of force-arm —
+force arm
+weight x the length of load-arm
+Here the length of force-arm is the distance
+between the point of applied force and the
+pivot. Similarly the distance from the pivot
+to the centre of load is the length of the load-
+arm.
+load arm force arm
+load arm
+falcurm
+falcurm
+Fig. 11.5: Lever
+Then the above principle can be understood in the following way:
+load (weight)
+the length of force/arm
+applied force
+the length of load/arm
+Here, we shall show through one activity how to obtain mechanical advantage in
+lifting or moving a specific mass using a particular force.

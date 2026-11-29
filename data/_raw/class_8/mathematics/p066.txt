@@ -1,0 +1,24 @@
+Algebraic Formulae and Applications
+Formula 8. a3 —b3 = (a — + ab + 172)
+Proof : a3 —b3 = (a — + 3ab(a —b)
+= (a — b){(a — + 3ab}
+= (a — — 2ab + 172 + 3ab)
+= (a — + ab + 172)
+Conversely, (a + ab + 1)2)
+= a(a2 + ab + 172) — b(a2 + ab + 172)
+= a + a2b+ ab2 —a2b—ab2 —173
+= a3 —b3
+(a — -k -k 172) = a3 —
+Example 28. Find the product of (x2 + 2) and (x 4 — 2x2 +4) with the
+help of formula.
+Solution : (x2 + — 2x2 +4)
+Example 29. Find the product of (4a — 5b) and (16a2 + 20ab + 25172) with
+the help of formula.
+Solution : (4a - + 20ab + 25b2)
+= + (5b)2}
+l. Find the product of (2a + 3b) and (4a2 — 6ab + 9172) by an appropriate formulae.
+61
+- (5b)3
+= (4a)
+= 64a3 —125b3
+Activity :

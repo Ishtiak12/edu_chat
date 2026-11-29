@@ -1,0 +1,40 @@
+24
+Information and Communication Technology
+If a computer gets damaged in this topology,
+the rest of the computers remain active, but if
+the central hub/switch is damaged, the total
+network will stop functioning. It is not
+necessary for the computers to be arranged in
+star formation in this topology.
+Tree Topology
+Star Topology
+Tree Topology: This topology looks like a tree. If
+you look at the image carefully, you will notice that
+it really resembles a tree. Just branches grow out
+from the trunk and multiply rapidly, each computer
+branches out. The interesting thing here is that
+numerous star topologies are integrated together to
+form a tree topology.
+Mesh Topology: In this system of topology,
+computers are connected to each other
+through a number of ways. The computers
+connected here can not only receive the
+information but also distribute it among
+other computers. If all the computers of a
+network are directly connected to all other
+computers, it is called a complete mesh. An
+image of a complete mesh of 6 computers
+Mesh Topology
+has been represented here.
+Hybrid Topology
+Group Activity
+Hybrid Topology: A hybrid topology is a
+network structure combining two or more
+topologies, such as a star, ring, bus, or mesh
+topology. It is designed to leverage the
+advantages of individual topologies (star, ring,
+bus, or mesh) and minimize their weaknesses to
+improve functionality.
+Design a poster on topology in groups
+Vocabulary: Bus topology, Ring topology, Star topology, Tree topology, Mesh topology,
+PAN, LAN, WAN.

@@ -1,0 +1,41 @@
+Chapter Seven
+Practical Geometry
+We see many objects of different shapes and sizes around us. Some of
+them are square, some are rectangular and some are circular. In this
+chapter we shall learn to draw these shapes.
+The students, at the end of the chapter, will be able to—
+measure a line segment.
+use information to draw line segments.
+draw figures of different measurement.
+7.1 Line
+In making geometrical shapes we need to use some tools. We shall
+begin with listing these tools, describing them and looking at how they
+are used.
+1.
+2.
+Name, Figure and Use
+l. The Ruler
+To draw and measure line
+segments
+The Pencil-compass
+To draw arcs and circles
+Description
+On both sides of a ruler,
+markings are made according to
+the inch and centimeter scales.
+Each inch is divided into IO or
+16 parts, each centimeter is
+divided into IO parts, meaning
+each small marking represents
+I millimeter.
+A Pencil-compass consists
+of a pair of arms with pointer
+on one end and and a place
+to attach a pencil on the other.
+The pencil is fastened in such
+a way that equal length of
+each arm is maintained. The
+two arms of the pencil-compass
+are fixed with a screw in such a
+way that the distance between the
+tips of the arms can be varied.

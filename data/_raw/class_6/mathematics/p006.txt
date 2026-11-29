@@ -1,0 +1,35 @@
+Chapter One
+Natural Numbers and Fractions
+Ancient people first got the concept of number while counting various objects
+or things. At first a small number of objects had to be counted. As civilization
+developed, more and more things needed to be counted. From there, people
+found simpler and more efficient ways of counting through various symbols
+and methods. Since these numbers were created for the purpose of
+calculation, they are called natural numbers. Eg: l, 2, 3, 4, 5, 6, 7, 8 ...etc.
+The numbers created by people in ancient times while counting various
+objects or things is called counting or natural or natural numbers. Eg: 1, 2, 3,
+4, 5, 6, 7, 8, ...etc.
+At the end of the chapter students will be able to
+form natural numbers through arithmetic.
+read or write natural numbers by calculating in domestic and international
+style.
+identify prime numbers, composite numbers and co-prime numbers.
+explain divisibility.
+check divisibility by 2, 3, 4, 5, 9.
+determine the greatest common divisor (GCD) and least common
+multiple (LCM) of natural numbers, fractions, and decimal fractions.
+solve mathematical problems by simplifying fractions and decimal
+fractions.
+1.1 Enumeration :
+In arithmetic, all numbers can be expressed by ten symbols. These
+symbols are l, 2, 3, 4, 5, 6, 7, 8, 9, 0. These are also known as digits.
+Again, these are numbers as well. The numbers except zero are
+Natural Numbers. Among them, first nine digits are significant digits
+and the last one is zero. The intrinsic or proper values of the numbers
+are one, two, three, four, five, six, seven, eight, nine and zero
+respectively.
+All the numbers greater than 9 are written by placing two or more
+than two digits side by side. Any number written in digits is known
+as the numeration. All these ten symbols are used in enumeration.
+The numbers are ten based and that is why, they are called the
+Forma-l, Mathematics, Class-6

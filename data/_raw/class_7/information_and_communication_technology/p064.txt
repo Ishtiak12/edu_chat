@@ -1,0 +1,46 @@
+Word Processing
+Formatting a Document:
+59
+After creating and editing a document, you need to arrange it in such a way
+that it will look good. This is called formatting. We can arrange it in a different
+way, but we will keep our discussion limited on some elementary items. You
+will know more while working.
+Increasing or reducing the font size: To increase or reduce the font size either
+of the partial or of the whole document, select it and then change the
+numerical figure by the side of font name on the toolbar or ribbon. Select the
+figure on the basis of what you want to make it, bigger or smaller in size. You
+can do it by giving commands through keyboard.
+Functions
+To make font size 1 point bigger
+To make font size I point smaller
+Commandin ke s
+Ctrl + ]
+Ctrl + [
+Making writing bold, italic and underlining: At first Select which part you want
+to change, then taking the pointer on B, l, U on the toolbar, and clicking the
+right button of the mouse get the desired effect. You can do it by commanding
+through keyboard:
+Functions
+Bold
+Italic
+Underline
+Commandin ke s
+Ctrl + b
+Ctrl + i
+Ctrl + u
+Alignment of a document: The margin alignment of the paragraphs of a
+document is determined by this command. Usually the paragraph is aligned
+with left, but the alignments are of four kinds, left, right, centre and justified
+alignment. To change the alignment of a document, at first select it, then
+clicking the icons get the desired alignment.
+Keyboard Shortcut:
+Functions
+Left Alignment
+Right Alignment
+Centre Alignment
+Justified Alignment
+Commandin ke s
+Ctrl + 1
+Ctrl + r
+Ctrl + e
+Ctrl +

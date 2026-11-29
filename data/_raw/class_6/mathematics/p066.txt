@@ -1,0 +1,36 @@
+Mathematics
+61
+In this case, a person requires 10 times more time to do the work. That is,
+one person can do this work in 90 days. Now, if 5 persons do the work, the
+time needed is less than that of one person. That is, 5 persons can do the
+90
+days or 18 days.
+same work in
+5
+Here, the time of one person is divided by 5, then we get the time of 5
+persons.
+Example 15. In a hostel of 50 students there is food for 4 days. How many
+days will that quantity of food be sufficient for 20 students?
+Solution : For 50 students the food lasts 4 days
+1
+20
+(50 x 4) days or 200 days
+50 x 4
+days or 10 days
+20
+Here, we see that the food of 50 students is enough for 4 days. The same
+quantity of food is enough for 200 days for one student. Again, it is
+enough for 20 students for 10 days. Thus it is seen that a reduced number
+of persons need more days; again an increased number of persons need
+less days.
+Example 16. 20 workers can dig a pond in 15 days. How many workers
+can dig the pond in 20 days.
+Solution :
+In 15 days the pond is dug by 20 persons
+1
+20
+The number of required workers is 15.
+20x15 „
+20x15
+or 15 persons
+20

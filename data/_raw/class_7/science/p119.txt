@@ -1,0 +1,34 @@
+Science
+Lesson 4: Conductor, Non-conductor and Semi-conductor
+We are familiar with the words conductor and non-conductor. The electrons of
+conductors can move from one atom to another easily. For example, metals,
+especially, silver, copper, aluminum. A new form of carbon, graphite is
+conductor though carbon is a non metal.
+Electrons cannot move freely in atoms of non-conductor. But it can be charged
+by rubbing. Besides if electron is received or left, it can be charged. For exam-
+ple: plastic, glass and rubber.
+At low temperature the semi-conductor behaves like non-conductor. It behaves
+like conductors when the temperature increases. Germanium, Gallium etc are
+the examples of semi-conductors.
+Lesson 5: Producing Current Electricity from Static
+Electricity
+From the previous experiments, we have seen that plastic combs attract small
+pieces of paper after being rubbed through woolen cloth. It will not attract the
+small pieces of paper if it is touched by hand. What can be understood from this?
+It has been understood that there is no static electricity in the comb. Where has
+that static electricity gone? This electricity has gone to the ground through hand
+from the comb. The electricity, which flows through a body from one place to
+another or one matter to another, is called current electricity.
+Here it is important to remember that a specific and little amount of charge is
+produced because of rubbing. This charge moves to the ground just after being
+touched with hand or metals. The flow of electricity stops when the charge is
+finished. Thus the flow of electricity is created for a while. To continue this flow
+the continuous supply of electricity from any source should be ensured. We will
+have more idea of it later on.
+Lesson - 6: Simple Circuit and Its Use
+The flow of electricity needs a path like man needs a path to move on. This path
+of the flow of electricity is known as an electric circuit. Generally the complete
+path of flowing electricity from the positively charged end of the source from
+negative is called electric circuit. Generally bulb and battery are connected with
+wire in this circuit. When they are connected, the circuit completes. The simple
+circuit is shown in the following figure.

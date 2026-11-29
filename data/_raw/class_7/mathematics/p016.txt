@@ -1,0 +1,47 @@
+Mathematics
+Rules for finding approximate value of square root
+11
+• To find the square root upto two decimal places, the square root upto
+three decimal point is to be determined.
+• If the next digit after decimal place upto which square root is to be
+determined is 0, l, 2, 3 or 4, I should not be added with the previous digit.
+• If the next digit after decimal place upto which square root is to be
+determined is 5, 6, 7, 8 or 9, 1 is to be added to the previous digit.
+Activity:
+l. Find the square root of 50•6944.
+2. Find the square root of 7•12 upto two decimal places.
+Perfect square fraction
+50
+25
+Writing — in its lowest terms, we get:
+32
+16
+25
+Here, the numerator of the fraction
+is 25, which is a perfect square number
+16
+and denominator 16 is also a perfect square number.
+25
+is a perfect square fraction. :. When the numerator and denominator
+so,
+16
+of a fraction are perfect square or numerator and denominator of a reduced
+fraction are perfect square, the fraction is called a perfect square fraction.
+Square root of a fraction
+The square root of a fraction is determined by dividing the square root of
+numerator by the square root of denominator of the fraction.
+64
+Example 5. Find the square root of
+81
+Solution : Square root of the numerator 64 of the fraction
+64 = 8
+and square root of denominator 81 —
+81 = 9
+64
+Square root of
+81
+The required square root
+64 8
+81
+8
+9

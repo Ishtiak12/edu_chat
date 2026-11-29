@@ -1,0 +1,32 @@
+Mathematics
+(ii)
+Solution :
+(i)
+7x-5y+7z
+2x + 7 y — 3z
+8x + 2 y — 3z
+103
+4x2 —3y + 7 z
+8x2 + 5 y — 3z
+12x2 3 y + 6z
+The required sum is 17 x + 4y + z The required sum is 12x2 + 3y + 6z
+Observe : If there is no sign before any expressions, it is supposed
+that there is the plus (+) sign.
+Activity :
+l. Make some algebraic expressions of similar and dissimilar terms.
+2. Add •
+(ii) 3x+7y+4z, y+4z, 9x+3y+6z.
+(iii) 2x2 + y 2 + y 2 + z 2, 4x2 —y 2 +4z .
+2
+3. Make three similar and dissimilar algebraic expressions consisting
+of addition and subtraction sign and find out the sum of them.
+Subtraction of algebraic expressions
+a—b = a+(—b)
+For subtraction the expression obtained by changing the sign of each
+term of the subtraction is to be added to the first expression.
+Example 15. Subtract 3a — 4b — 6c from 5a + 4b — 5c .
+Solution : Changing the sign of each term of 3a — 4b — 6c ,
+the subtracting expression becomes — 3a + 4b + 6c .
+Now, we add the changed subtracting Alternative methods :
+expression to 5a + 4b — 5c . Then we get,
+5a + 4b — 5c

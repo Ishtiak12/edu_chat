@@ -1,0 +1,182 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 10: Circle
+Lesson 3: Diameter and Circumference  (book: Section 10.3)
+Source PDF pages: 165-169
+------------------------------------------------------------
+
+In the adjacent figure, a chord AB is drawn which passes
+through the centre of the circle at O. In this case we call
+the chord a diameter of the circle. The length of a diameter is
+also called diameter. The arcs made by the diameter AB
+are equal; they are known as semi-circle. Any chord that A
+passes through the centre is a diameter. The diameter is the
+largest chord of the circle. Half of the diameter is the radius
+of the circle. Obviously, diameter is twice the radius.
+The complete length of the circle is called its circumference. That means,
+starting from a point P, the distance covered along the circle until you reach the
+point P again, is the circumference.
+The circle is not a straight line, so its circumference can not be measured with a
+ruler. We can apply an easy trick to measure the circumference, Draw a circle in
+an art paper and cut along the circle. Mark a point on the circumference. Now,
+draw a line segment on a paper and put the circle in upright position so that the
+marked point can coincide with the end point of line segment. Now roll the circle
+along the line segment until the marked point touches the line segment again.
+Locate the touching point and measure the length from the other end of line
+segment. This is the length of the circumference. Observe that the diameter of a
+small circle is small; so is the circumference. On the other hand, the diameter of
+a larger circle is large, and the circumference is also larger.
+Circle
+104 Theorems Related to Circle
+Activity :
+161
+1. In a tracing paper, draw a circle of any radius with the centre at 0. Also
+draw a chord AB other than the diameter. Fold the paper through the point O
+in such a way that the end points of the chord AB coincide. Now, draw the line
+segment OM along the crease which meets the chord at M. Then M is the
+midpoint of the chord. Measure the angles ZOMA and LOMB. Is each of
+them equal to one right angle?
+Theorem 1
+The line segment joining the centre ofa circle to the midpoint of a
+chord other than diameter, is perpendicular to the chord..
+Proposition: Let AB be a chord other than
+diameter of a circle with centre O and O is joined
+to the midpoint M of AB . It is to be proved that
+OM is perpendicular to AB.
+Construction: Join O,A and O,B.
+Proof:
+Ste s
+(1) In AOAM and AOBM,
+and OM OM
+Therefore, AOAM AOBM
+ZOMA=ZOMB
+Justification
+[M is the midpoint of A B]
+[radius of same circle]
+[common side]
+[SSS theorem]
+(2) Since the two angles are equal and make a
+straight angle
+ZOMA = ZOMB = 1 right angle.
+Therefore, OM L AB . Proved
+Activity :
+l. Prove that the perpendicular from the centre of a circle to a chord other tha
+the diameter bisects the chord.
+[Hint : Make the use of congruence of right-angled triangles]
+Corollary 1: The perpendicular bisector of any chord passes through the
+centre of the circle.
+Corollary 2: A straight line cannot intersect a circle in more than two points.
+Math
+Exercise 10.1
+1. Prove that, if two chords of a circle bisect each other, their point of
+intersection will be the centre of the circle.
+2. Prove that the line joining the midpoints of two parallel chords
+passes through the centre and is perpendicular to the two chords.
+3. Two chords AB and AC of a circle make equal
+angles with the radius through A. Prove that AB=AC.
+4. In the figure, O is the centre of the circle and the
+chord AB = chord AC. Prove that ZBAO = ZCAO.
+O
+c
+5. A circle passes through the vertices of a right-angled triangle. Show
+that the centre lies on the midpoint of the hypotenuse.
+6. A chord AB of one of two concentric circles intersect the other at C
+and D. Prove that AC=BD.
+Theorem 2
+Equal chords of a circle are equidistant from the centre.
+Proposition: Let AB and CD be two equal chords of a
+circle with the centre O. It is to be proved that the chords
+AB and CD are equidistant from the centre.
+Construction: Draw from O, the perpendiculars OE
+and OF to the chords AB and CD respectively.
+Join and O,C.
+Steps
+(l) OEL AB and OF LCD
+Therefore, AE=BE and CF=DF.
+AE=-AB and CF=-CD
+2
+2
+(2) But AB=DC
+1
+1
+(3) Now between the right-angled AOAE and A OCF
+Justification
+[Perpendicular from the
+centre bisects the chord]
+[ supposition]
+[radius of same circle]
+[Step 2]
+[ RHS theorem]
+Circle
+hypotenuse OA = hypotenuse OC and AE = CF.
+AOAE AOCF
+OE = OF.
+(4) But OE and OF are the distances from O to the
+chords AB and CD respectively.
+Therefore, the chords AB and CD are equidistant from
+the centre of the circle. (Proved)
+Theorem 3
+Chords equidistant from the centre of a circle are equal.
+Proposition: Let AB and CD be two chords of a circle
+with centre O. OE and OF are the perpendiculars from O to c
+the chords AB and CD respectively. Then OE and OF
+represent the distances from centre to the chords AB and CD
+respectively.
+If OE = OF , it is to be proved that AB = CD.
+Construction : Join O,A and O, C.
+163
+Proof:
+Steps
+(1) Since OE and OF 1 CD.
+Therefore, ZOEA = ZOFC = I right
+angle
+(2) Now, between the right-angled
+AOAE and AOCF
+hypotenuse OA= hypotenuse OC and
+OE=OF
+AOAE AOCF
+(3) AE=-AB and CF=-CD
+(4) Therefore, — AB = — CD
+i.e., AB=CD
+Justification
+[ right angles ]
+[radius of same circle]
+[supposition]
+[ RHS theorem]
+[Perpendicular from the centre
+bisects the chord]
+Math
+Example 4. Prove that the diameter is the greatest chord of a circle.
+Proposition: Let O be the centre of the circle ABCD. Let AB be the
+diameter and CD be a chord other than diameter of the circle. It is required
+to prove that AB > CD.
+Construction: Join O, C and O,D.
+Proof: OA = 0B = OC = OD [radius of the same circle] A
+D
+c
+Now, in AOCD,
+OC + OD > CD
+or, OA+OB>CD
+Therefore, AB > CD.
+[ the sum of two sides is greater
+than the third side of a triangle.]
+Exercise 10.2
+1. If two equal chords of a circle intersect within the circle, prove that the
+segments of one chord are equal to corresponding segments of the other
+chord.
+2. Prove that the bisecting points of equal chords lie on a circle.
+3. Show that equal chords drawn from the end points on opposite sides of a
+diameter are parallel.
+4. Show that parallel chords drawn from the end points of a diameter are equal.
+5. Prove that between the two chords the larger one is nearer to the centre than
+the smaller one.
+6.
+In a circle with centre 'O', PQ and RS are two equal chords and their mid
+points are M and N respectively.
+A.
+B.
+c.
+Find out the radius of the circle with area 314 sq.cm.
+Prove that ON.
+If the chords PQ and RS bisect each other, prove that the two parts of
+one chord are equal to the two parts of the other.

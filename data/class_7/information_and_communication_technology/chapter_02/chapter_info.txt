@@ -1,0 +1,13 @@
+Class: 7
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 2: Computer Oriented Devices
+Lessons: 9
+------------------------------------------------------------
+
+oo
+00
+After completing this chapter, we will be able to—
+1. describe the activities of different computer devices ;
+2. explain the interrelations of different computer devices ;
+3. identify the devices after drawing their pictures.
+Computer Oriented Devices

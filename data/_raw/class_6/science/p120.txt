@@ -1,0 +1,44 @@
+Force and Simple Machines
+115
+length of the inclined plane
+load (weight)
+mechanical efficiency
+force
+height of the inclined plane
+From this equation, it can be understood that to raise a body over the same height
+the more the length of the inclined plane increases, the more mechanical
+efficiency is availed.
+Have any one of you seen how a can wheel is being changed? At first, one end
+of the car is raised off the ground with the help of a simple machine or
+jack-screw. Then it is done to remove and replace the wheel easily.
+Jack-screw follows the principle of lever and inclined
+plane at the same time. The height of the portion of the
+twisted screw is the height of the inclined plane and the
+distance travelled through the twisted path is the length of
+the inclined plane. Mechanical advantage can be availed
+by increasing the length of the inclined plane. On the other
+hand, the direction in which the force is applied on the
+handle, the load acts in the opposite direction. So by
+increasing the force, as well as changing the direction of
+Fig. 11.11: Jack-screw
+force jack-screw makes a task easier.
+Pulley
+Pulley is one kind of simple machine. There is grooved
+small wheel (dish) from which a rope is hanged from
+two sides. The pulley rotates round an axis-rod which
+is connected to a fixed block . Pulley is generally
+used to lift heavy bodies or to collect water from the
+well.
+Pulley may be static or dynamic. In a static pulley, the
+block remains at rest and only the disc rotates. On the
+other hand in adynamic pulley the block is not at rest,
+it rotates with the rotation of the pulley.
+block
+axis
+Fig. 11.12: Pulley
+Usually for hoisting flags,we use static pulley. In this case,
+only the pulley rotates as soon as the rope is pulled. In this
+case, the flag will be hoisted as high as much the rope is
+pulled down. As a result, although mechanical efficiency is
+not available but the direction of force is changed.
+Fig. 11.13: Pulley to hoist flag

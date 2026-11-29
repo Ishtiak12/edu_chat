@@ -1,0 +1,22 @@
+Information and Communication Technology
+29
+you shut down the computer. The information kept in the hard disc does not
+vanish when you shut down the computer. But you can erase one information
+and keep another if you want to.
+The easiest way to carry information of a computer is through a pendrive. The
+pendrives are so small that you can keep them in your pocket just like a pen; yet
+you can store ten to twenty thousand books in one pen drive!
+SSD
+256".
+SSD
+512a
+Pendrive
+SSD or Solid State Drive: Solid State Drives (SSDs) have become a popular
+alternative to traditional hard disk drives (HDDs). They use flash memory to
+store data and are compatible with various digital devices, including servers,
+workstations, laptops, mobile devices, and media players. SSDs are available in
+different length 3.5-inch, 2.5-inch, and 1.8-inch. Capacities range from
+128 gigabytes (GB) and 256 gigabytes (GB) to I Terabyte (T B) and 2 Terabytes
+(TB). Some standalone SSD models offer even higher capacities, up to 8 Tera-
+bytes (TB).
+New Learning: Storage device, RAM, Hard Disc, Pendrive, SSD

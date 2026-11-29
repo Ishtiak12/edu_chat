@@ -1,0 +1,5 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 5: Algebraic Fractions
+Lessons: 1
+------------------------------------------------------------

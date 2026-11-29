@@ -1,0 +1,69 @@
+Class: 7
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 2: Computer Oriented Devices
+Lesson 3: Memory and Storage Devices  (book: Lesson 10)
+Source PDF pages: 28-30
+------------------------------------------------------------
+
+We have learned a lot about memory and storage devices in Grade VI. Now let's
+learn a little more about them. Nowadays, memory and storage devices are
+used in almost all types of technological products, apart from computers or
+mobile phones. All modern technological products are operated by
+microprocessors. Some instructions have to be given to this microprocessor to
+operate it. Memory or storage devices are required to store these instructions.
+Memory is very important in the functioning of computers, smartphones, game
+consoles or all such devices. Memory is of two types. Main or primary memory
+and auxiliary or secondary memory. When the central processing unit (CPU)
+processes information, the necessary information or software is located in the
+main memory. Since the speed of the main memory is very high, it is able to
+work quickly in line with the CPU.
+There are generally two types of main or primary memory - one is RAM
+(Random Access Memory) and the other is ROM (Read Only Memory).
+The capacity of main memory is expressed in two ways. One is the speed which
+is expressed in Hertz (Hz) and the other is the storage capacity which is
+expressed in 'bytes'. One byte is equal to 8 bits, so 1024 bytes as very close to
+1000 is called a kilobyte.
+8 bits = I byte
+1024 bytes = I Kilobyte
+(1024><1024) bytes = I Megabyte
+bytes = I Gigabyte
+RAM is connected to the
+RAM:
+motherboard of an ICT product, i.e. a
+computer or smartphone. The processor
+initially stores the necessary information
+in RAM. The processor processes the
+bytes —l Terabyte information bytaking information from
+RAM.
+Since the processor collects information
+directly from any place in RAM, it is
+called Random Access Memory or RAM
+for short. As the power of the processor
+has increased these days, the software
+has become more efficient and complex,
+so they have to use a much larger part of
+the memory.
+Ram
+That is why today's computers require at least 8 GB or more of memory. RAM
+speeds are now much faster than processor speeds. Here is one thing you need
+to know - whether or not the information in RAM is stored depends on the flow
+of electricity. If the electricity is turned off, all its information is erased. That is,
+when the computer is turned on, the RAM starts storing the necessary
+information. Again, when the computer is turned off, the RAM information
+becomes empty.
+ROM or Read Only Memory is connected to the motherboard. Some
+ROM:
+instructions are required to keep the ICT equipment or computer hardware
+running. Without these instructions, the computer cannot be started.
+Therefore, these instructions are permanently stored in ROM.
+This memory does not depend on the availability of electric power. The user
+cannot erase it without special measures. Since this memory can only be read,
+it is called ROM or Read Only Memory. Since its information cannot be added or
+removed without special measures, it is called permanent memory.
+Rom
+Group Activity
+Form two teams, RAM and ROM, and debate which is more important in
+computers.
+New Learning:
+Microprocessor, Bit, Byte
+Computer Oriented Devices

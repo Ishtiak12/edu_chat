@@ -1,0 +1,50 @@
+Mathematics
+breadth =
+29
+I metre
+metre
+I metre
+From the figure above, we observe :
+The area of the square lmxlm= 1 sq. m.
+The length of the square is divided into 7 parts and breadth
+is divided into 4 parts. That is why the whole square is
+divided into 28 rectangles. The area of each rectangle is
+28 sq. m.
+The length of the dark part isnm. and breadth is— m. whose
+area is
+sq.m.
+Again, there are 15 small rectangles in the dark part. So the area of
+1
+the dark part is=
+x15 sq. m.
+28
+15
+15
+I.e.
+7 4 28
+7 x 4 28
+15
+sq. m.
+28
+The product of the two fractions —
+The product of the numerators of the two fractions
+The product of the denominators of the two fractions
+2
+Example 1. 2— x 3
+Solution :
+5
+3
+2 17
+17
+[expressing into improper
+2
+x
+7
+5
+7
+289
+35
+5
+9
+35
+fraction]

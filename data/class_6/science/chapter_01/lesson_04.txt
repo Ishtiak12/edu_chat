@@ -1,0 +1,112 @@
+Class: 6
+Book: Science (NCTB 2026, English version)
+Chapter 1: Scientific Proccess and Measurment
+Lesson 4: Unit of Mass  (book: Lesson 7)
+Source PDF pages: 12-14
+------------------------------------------------------------
+
+As per the International System of Units, the unit of mass is kilogram. In short
+form, it is written as 'kg'. The fixed mass kept in the office of the International
+Bureau of Weights and Measures situated at Sevres in French is considered to be
+the standard of kilogram. The used unit of smaller mass is gram. On the other
+hand, in case of measuring big bodies, quintal and metric ton are used as units.
+I metric ton IO quintals
+1 kilogram = 1000 grams
+Unit of Time
+1 quintal = 100 kilograms
+I gram = 1000 milligrams
+As described earlier the unit of time is second in all the systems of units. But the
+multiple units of second (for example, minute, hour, day, month, year, etc.)rather than
+second itself is used more in our real life. The time taken by the earth to rotate once
+round its own axis is equivalent to one day. The one twenty-fourth part of a day
+is one hour and the one sixtieth part of an hour is one minute. The one sixtieth part
+of a minute is our fundamental unit of time that is one second. Hence,
+I day = 24 hours
+I hour 60 minutes
+1 minute = 60 seconds
+Lessons 8-9: Measurement of Length, Mass and Time
+Measurement of Length
+Task: First draw a straight line on a white heet of
+paper. Now place a scale on the line.
+Measure the length of the straight line.
+Make sure to fix your eye at the correct
+position.
+Correct method Wrong method
+Fig. 1.1 Measurement of length
+Task: Make a pile of some 50 paisa coins
+as shown in the picture and measure the
+height of the pile.
+Total no. of coins —
+Thickness of a coln =
+Total height
+Fig. 1.2 Determination of the
+thickness of a coin
+Measurement of Mass:
+Task:Put a weight of100 gram on the left pan of the balance. Now give marbles
+one after another on the right pan of the balance until the left and right pans of
+the balance become equilibrium.
+. ... ..... ... numbers of marble
+100 grams =
+Hence, the mass of I marble =
+. ..... grams
+Timestamping
+Task: Set a stick vertically in your school ground
+in the sun-light as shown in the figure. You will
+observe that a shadow of the vertical stick is
+formed. Now put a mark at the end point of the
+shadow and record the time using a clock. Go and
+observe the shadow after each period, put a mark at
+the end point every time you observe and write the
+time. In this way, make a sun clock by marking the
+shadows of the stick every one hour and keeping a
+record of the times when the shadow was marked.
+With this sun clock, you will be able to tell the time
+by looking at the position of the shadow.
+Lessons 10: Areaa and Its Measurement
+Fig. 1.3 Sun-clock
+Put your class six mathematics book on your study table. Now try to see
+how many books of similar size can be placed side-by-side on the table.
+Again, can you tell how many tables of the size of your study table can be
+accommodated in your reading room? Are you confused thinking how to
+solve this problem? In fact, you need to determine the area of your study
+table in order to solve this problem. By measuring the area you will be
+able to know how much space is occupied by the surface of the table and
+the floor of the room. In order to measure the area, you are to multiply the
+length with the breadth. Hence,
+Rectangular area = length x breadth
+Lessons 11: Volume and Its Measurement
+It is generally comprehensible that your geometry-box occupies lesser space
+than your science book. Again two bricks occupy more space than that
+of one. The space occupied by a body is known as its volume. So we can
+say that the volume of the geometry-box is less than that of the science
+book or the volume of one brick is less than the volume of two bricks. To
+get the volume,we need to multiply the area with the height.
+Scientific Process and Measurement
+Volume area x height = length x breadth x height
+In the International System of Unit, the unit, of volume is cubic-meter. The space
+occupied by a cubical body of I meter length, I meter breadth and I meter
+height is equal to 1 cubic-meter (m3). I cubic-meter —
+— I meter x I meter x I
+meter. In C.G.S system, the unit of volume is cubic-centimeter. In short, it is cc
+(cubic-centimeter). The volume ofa liquid is measured in liter. 1000 cc = I liter.
+One cc is also called one milliliter. Hence, I liter 1000 cc = 1000 milliliter.
+Measuring the volume of solids of different size
+It is easy to determine the volume of a regular cubic shaped body like brick or
+classroom by measuring their length, breadth and height and multiplying
+them. However, how the volume of a body of irregular shape can be determined?
+ask: First we will measure the volume of a regular shaped body so that w
+ecome confident about using this method through verification. Tie a rectangula
+iece of brick with a thread. Now take water in a measuring flask and mark
+he water level. Keep record of the water level. Now immerse the piece of bric
+•n the measuring flask by the help of the thread and take the reading of wate
+evel again. The volume of the rectangular piece of brick can be found fro
+he difference between the two readings. Now to find out the volume of the
+ectangular brick, measure the length, breadth and height of the brick by a scale
+nd compare the two results. Now immerse two irregular- shaped solid bodlés, on
+t a time only, in the measuring flask to measure their volume. Determine thei
+olume by calculating the differences of the readings separately.
+Fig 1.4 Measuring flask
+recaution: The reading of the measuring flask should be recorde
+arefully. Firstly, the measuring flask must be placed vertically on a plan
+urface. Secondly, eye should be placed parallel to the water surface at th
+ime of taking reading.

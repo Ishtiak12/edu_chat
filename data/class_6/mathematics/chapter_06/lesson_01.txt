@@ -1,0 +1,28 @@
+Class: 6
+Book: Mathematics (NCTB 2026, English version)
+Chapter 6: Basic Concepts of Geometry
+Lesson 1: Space, surface, line and point  (book: Section 6.1)
+Source PDF pages: 128-129
+------------------------------------------------------------
+
+The adjoining diagram represents a brick.
+The brick occupies some space. Similarly,
+every object around us occupies some space.
+An object with length, breadth and height is
+called a solid body. Examples of solid bodies
+are a brick, a book, a match box, a piece
+of wood etc. By space we mean the volume
+occupied by a body of definite shape.
+Brick
+The side of the solid represents a surface. The faces of a brick, the top of
+a table or page are examples of surfaces. Each of the six faces of a brick
+represents a plane. When a face meets another face, an edge is formed.
+This edge is the segment of a line. Again, three edges of the brick meet
+at a corner. The corner occupies no space.
+It gives the idea of a point which has
+only existence but no dimensions.
+A dot made with the tip ofa sharp
+pencil on a piece of paper may be
+taken as representation of a point.
+Points are denoted by letters like
+A, B, P, Q etc.

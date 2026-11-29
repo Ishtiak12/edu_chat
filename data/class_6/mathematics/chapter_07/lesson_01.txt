@@ -1,0 +1,164 @@
+Class: 6
+Book: Mathematics (NCTB 2026, English version)
+Chapter 7: Practical Geometry
+Lesson 1: Line  (book: Section 7.1)
+Source PDF pages: 148-152
+------------------------------------------------------------
+
+In making geometrical shapes we need to use some tools. We shall
+begin with listing these tools, describing them and looking at how they
+are used.
+1.
+2.
+Name, Figure and Use
+l. The Ruler
+To draw and measure line
+segments
+The Pencil-compass
+To draw arcs and circles
+Description
+On both sides of a ruler,
+markings are made according to
+the inch and centimeter scales.
+Each inch is divided into IO or
+16 parts, each centimeter is
+divided into IO parts, meaning
+each small marking represents
+I millimeter.
+A Pencil-compass consists
+of a pair of arms with pointer
+on one end and and a place
+to attach a pencil on the other.
+The pencil is fastened in such
+a way that equal length of
+each arm is maintained. The
+two arms of the pencil-compass
+are fixed with a screw in such a
+way that the distance between the
+tips of the arms can be varied.
+3.
+4.
+5.
+The Divider
+To mark off equal lengths
+Set-squares
+1 23 6 7 9 10 II 12 13
+To draw perpendicular and
+parallel lines.
+The Protractor
+80 |
+10
+90
+60
+00100
+00
+A pair of pointers of equal
+length are fixed together with a
+screw in such a way that the
+distance between the pointers
+can be extended or reduced as
+desired.
+Set- squares are two triangular
+pieces — one of them has 450,
+450, 900 angles at the vertices
+and the other has 300, 600, 900
+angles at the vertices. The
+adjacent sides of the right angle
+are marked in centimetres.
+A protractor is a semi-circular
+device graduated into 1800
+parts. The measurement starts
+from 00 on the right hand side, the
+700 710
+80 20
+60 %
+so 40
+MM
+numbers IO, 20, 30,
+180
+are written at every 100 degree
+interval, and ends with 1800 on
+the left hand side and vice-versa.
+To draw and measure angles.
+We are going to draw geometrical figures using ruler and compass. We use
+ruler to draw lines and compass to draw arcs only. Be careful while
+doing these constructions. Here are some tips for you.
+• Draw thin lines and mark points lightly.
+• Maintain instruments with sharp tips and fine edges.
+• Have two pencils in the box, one to insert into the compass and
+the other to draw lines or curves and mark points.
+Construction 1
+Construction of a line segment of a given length
+Suppose we want to draw a line segment of length 4.7 cm. We can use our
+ruler to mark two points A and B which are 4.7 cm apart. Join A and B and
+get AB.
+Use of ruler and compass
+A better method would be to use compass to construct a line segment of a given
+length.
+Step 1 Draw a line segment and mark a
+point A on a line segment.
+Step 2 Place the compass pointer on the
+zero mark of the ruler. Open it to place the
+pencil point upto the 4.7 cm mark.
+Step 3 Take out the compass carefully
+so that the opening of the compass has
+not changed. Place the pointer on A and
+swing an arc to cut the line segment at B.
+Step 4 AB is a line segment of required
+length 4.7 cm.
+Construction 2
+0
+1
+2
+3 4475
+4.7
+Construction of a copy of a given line segment
+Suppose AB is a given line segment. You want to draw a line segment
+whose length is equal to the given line segment AB. A quick and natural
+approach is to use your ruler to measure the length of AB and then use the
+same length to draw another line segment CD. A better approach would be
+to use ruler and compass for making this construction.
+By the use of ruler and compasses
+Follow the following steps to make a
+copy of AB whose length is not known.
+Step 1 Draw a line segment AB of a
+convenient length.
+Step 2 Place the pointer of the pencil-
+compass on A and the pencil end on B. The
+opening of the instrument now gives the
+length of AB.
+Step 3 Draw any ray CE. Choose a point C on
+the ray. Without changing the compass
+setting, place the pointer on C. Swing an arc
+taking equal radius of AB line segment that
+cuts the ray CE at a point, say, D. Now CD
+is a copy of AB.
+Activity
+l. Draw a line segment of the length 7 cm.Use a ruler and a compass to draw
+a copy of th1S Ime segment and veV1fy that the lengthofthe copy is really 7 cm.
+Construction 3
+The perpendicular bisector of a line segment
+Suppose AB is a given line segment. Follow the steps below to bisect
+the line segment:
+Step 1 Draw a line segment AB of any
+length.
+B
+Step 2 With A as centre, using a
+pencil-compass, draw two arcs on both
+sides of AB. The radius of your circle should
+be more than half the length of AB.
+Step 3 With the same radius and with B as
+the centre, draw another two arcs on both sides
+of AB the compass. Let it cut the previous circle
+at C and D.
+Step 4 Join C, D. It cuts AB at O.The point
+O bisects the line segment AB.
+Activity
+147
+D
+c
+l. Draw a line segment of length 7 cm using a ruler. Use the ruler
+and the compass to bisect the line segment and verify whether the
+lengths of the two segments are really equal.
+2. Use the ruler to draw a line segment of length 8 cm. Also, use the ruler
+and the compass to divide the line segment into four equal parts.

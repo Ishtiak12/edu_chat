@@ -1,0 +1,225 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 2: Profits
+Lesson 3: Problems related to profit  (book: Section 2.3)
+Source PDF pages: 20-25
+------------------------------------------------------------
+
+If any three of the four data namely principal, rate of profit, time and profit
+are known, the remaining one can be found. It is discussed as follows :
+(a) Determination of profit :
+Example 3. Mr. Ramiz deposited Tk. 5,000 in a bank and decided not to
+withdraw any amount from the bank till next 6 years. The annual profit given by
+the bank is 10%. How much profit will he get after 6 years ? What will be the
+profit-principal ?
+Solution : The profit of Tk. 100 in I year is Tk. 10
+Tk. 1
+10
+1
+Tk.
+Tk. 5,000 „ 1
+Tk. 5,000 „ 6
+. Profit-principal = principal + profit
+= Tk. (5,000 + 3,000)
+= Tk. 8,000.
+100
+Tk.
+100
+50
+Tk.
+= Tk. 3,000
+1
+. Profit is Tk. 3,000 and Profit-principal is Tk. 8,000.
+We observe : Profit of Tk. 5,000 in 6 years at the percentage
+10
+of Tk. 10 per annum = Tk. 5,000 x
+100
+Formula : Profit = Principal x Rate of Profit x time, 1=Pr n
+Profit-Principal = Principal + Profit, +rn)
+Alternative solution to example 3 :
+We know, 1=Prn, i.e., Profit = Principal x rate of profit x time
+10
+.. Profit -Tk.
+100
+Tk. 3,000
+Profit-Principal = Principal + Profit
+= Tk. (5,000 + 3,000) or Tk. 8,000
+. Profit is Tk. 3,000 and Profit-Principal is Tk. 8,000.
+(b) Determination of Principal :
+Math
+Example 4. If the rate of profit is 8 —0/0 per annum, what amount will make
+profit Tk. 2,550 in 6 years ?
+17
+Solution : Rate of profit
+8—% or —%
+2
+2
+We know, I = Prn or, p
+profit
+. Principal
+rate of profit x time
+50
+2,550
+- Tk.
+17
+= Tk. (50 x 100) = Tk. 5,000.
+. Principal is Tk. 5,000.
+2580xz
+Where,
+P Principal Required
+1 Profit Tk. 2,550
+r = Rate of Profit
+17
+— 8—% or —%
+2
+2
+n Time 6 years
+(c) Determination of the rate of profit:
+Example 5. What is the rate of profit by which the profit of Tk. 3,000 will be
+Tk. 1,500 in 5 years ?
+Solution : We know, I = Prn or,
+profit
+rate of profit
+principal x time
+1
+2
+1
+10
+The rate of profit is 10%
+Where,
+P = Principal = Tk. 3,000
+1 = = Tk. 1,500
+r = Rate of Profit = Required
+n = Time = 6 years
+Profits
+Example 6. The profit-principal of some principal is Tk. 5,500 in 3 years. If
+the profit is — part of the principal, find the principal and the rate of profit ?
+• We know, principal + profit = profit-principal
+Solution .
+or,
+8
+1+— x P = 5,500
+8
+11
+x P = 5,500
+8
+500
+1
+= Tk. 4,000.
+Profit = profit-principal — principal
+- Tk. (5,500 - 4,000) or, Tk. 1,500
+Again, we know, I = Prn
+or, r
+1500
+- Tk.
+4000 x 3
+25
+LSOO>U-OO
+25
+Where,
+P = Principal
+Where,
+P = Principal = Tk. 4,000
+1 = Profit = Tk. 1,500
+r = Rate of Profit = Required
+n = Time = 3 years
+% or, — % or,
+4060
+2
+2
+2
+. Principal is Tk. 4, 000 and rate of profit is 12—0/0
+(D) Determination of time :
+Example 7. In how many years will the profit of Tk. 10,000 be Tk. 4,800 at the
+rate of 12% profit?
+Solution : We know, I = Prn
+1
+or, n
+where profit I
+rate of profit r
+Time n
+Time
+Math
+= Tk. 4,800, Principal P = Tk. 10,000
+=12%, time n = ?
+profit
+principal x rate of profit
+4,800
+years
+12
+100
+4
+1
+48-00
+years
+= 4 years
+:. Time is 4 years.
+Exercise 2.1
+I. On selling a commodity, the profit of a wholesale seller is 20% and the profit
+of retail seller is 20%. If the retail selling price of the commodity is Tk. 576,
+what is the cost price of the wholesaler?
+2. A shopkeeper sold some amount of pulses for Tk. 2,375 at the loss of Tk. 5%. What
+would be the selling price of pulses to make a profit of Tk. 6% ?
+3. An equal number of bananas is bought at 10 and 15 pieces per Tk. 30 and all
+the bananas are sold at 12 pieces per Tk. 30. What will be the percentage of profit
+or loss?
+4. What will be the profit for Tk. 2,000 in 5 years if the percentage of profit is
+Tk. 10.50 per annum?
+5. How much less will be the profit of Tk. 3,000 in 3 years if the percentage of
+profit per annum is decreased from Tk. IO to Tk. 8 ?
+6. What is the percentage of profit per annum by which Tk. 13,000 will be Tk.
+18, 850 as profit-principal in 5 years ?
+7. For what percentage of profit per annum, some principal will be double in
+profit-principal in 8 years ?
+8. How much money will become Tk. 10,200 as profit-principal in 4 years at the
+same rate of profit at which Tk. 6,500 becomes Tk. 8,840 as the profit-principal
+in 4 years ?
+Profits
+9. Mr. Riaz deposited some money in a bank and got the profit of Tk. 4,760
+after 4 years. If the percentage of profit of the bank is Tk. 8.50 per annum,
+what amount of money did he deposit in the bank ?
+IO. What amount of money will become Tk. 2,050 as profit-principal in 4 years,
+at the same rate of profit at which some principal becomes double as
+profit-principal in 6 years ?
+11. For how much money will the profit at the rate of Tk. 5 per annum in 2 years
+6 months be same as that ofTk. 500 at the rate ofTk. 6 per annum in 4 years?
+12. Due to increase in the rate of profit from 8% to 10%, the income of Tisha
+Marma was increased by Tk. 128 in 4 years. How much was her principal?
+13. Some principal becomes Tk. 1,578 as profit-principal in 3 years and Tk.
+1,830 as profit-principal in 5 years. Find the principal and the rate of profit.
+14. Tk. 3,000 at the rate of 10% profit and Tk. 2,000 at the rate of 8% profit are
+invested. What will be the average percentage of profit on the total sum of
+the principals?
+15. Rodrick Gomage borrowed Tk. 10,000 for 3 years and Tk. 15,000 for 4
+years from a bank and paid Tk. 9,900 in total as a profit. In both cases if the
+rate of profit is same, find the rate of profit.
+16. Some principal becomes its double as profit-principal in 6 years at the same
+percentage of profit. In how many years will it be thrice of it as
+profit-principal at the same percentage of profit ?
+17. The profit-principal for a certain period of time is Tk. 5,600 and the profit
+is 2 of the principal. If the percentage of profit is Tk. 8, find the principal
+and time.
+18. After having the pension, Mr. Jamil bought pension savings certificates of
+Tk. IO lac for five years term on the basis of having the profit in three
+months' interval. Ifthe percentage of profit is 12% per annum, what amount
+of profit will he get at the first installment, that is, after first three months ?
+19.
+A.
+B.
+c.
+20.
+Math
+A fruit seller bought some bananas at the cost of Tk. 36 for 12 pieces from
+Jessore and Tk. 36 for 18 pieces from Kustia. He bought equal pieces of
+bananas both from Jessore and Kustia. His salesman sold the bananas at Tk.
+36 for 15 pieces.
+What was the cost price of 100 pieces from Jessore?
+Ifthe salesman sold all bananas, how much would be profit or loss?
+If the fruit seller wants to make 25% profit, what would be the selling
+price for 4 pcs of banana?
+A principal is turned to an amount in 3 years of Tk. 28,000 and in 5 years
+of Tk. 30,000 at simple interest.
+A. Using the symbols in details, write the formula for Principal.
+B. Find out the rate of interest or profit.
+C. How much principal should be deposited to get the amount of Tk.
+48, 000 at the same rate of interest ?

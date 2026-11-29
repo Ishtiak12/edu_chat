@@ -1,0 +1,37 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 12: The Outer Space and Satellites
+Lesson 5: Motion of an Artificial Satellite
+Source PDF pages: 134-134
+------------------------------------------------------------
+
+For the orbital motion of a satellite around the earth there must be a centripetal
+force working inwards. This force comes from the earth's gravitational
+attraction. The calculation shows that to launch a satellite into an orbit round the
+earth a speed of about 8 kilometer per second is needed when the satellite is
+lifted above 250 kilometers parallel to the earth. But it is not an easy matter to
+apply so much velocity to an object at this height. Because the intense friction
+with the atmosphere will create as much temperature that the object will be burnt
+and turned into ashes. This speed is achieved by using a multi-stage launching
+system. As the first stage motor uses up its fuel, it drops off. So the second stage
+rocket does not carry its weights. The speed is increased stage by stage because
+at lower atmosphere the air friction is larger for the higher density of air. This can
+create enormous heat and burn the rocket. Then the artificial satellite begins to
+revolve around the earth. To understand how an artificial satellite orbits the earth
+you can do the following activity.
+Activity: To understand the revolving motion of
+artificial satellites around the earth.
+Methodology: Fix a tennis ball to the end of a
+thread about one meter long. Now holding the
+other end of the thread, throw the tennis ball in a
+plane parallel to the earth's space. You will notice
+that after passing a little distance it shows a
+tendency of circular movement. If you want to
+revolve the ball holding the end of the thread, the
+ball will revolve in circle due to tension of the
+thread. Here the inward pull on the thread is analogous to the gravitational
+force and the outward tension on the thread is centrifugal force due to the
+rotational motion of the ball. The circular path of the ball is analogous to the
+orbit of the satellite and the ball here is representing the satellite.
+You can now see why the satellite revolves in definite orbits around the earth after
+launching.

@@ -1,0 +1,123 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 3: Measurement
+Lesson 7: Measurement of Area  (book: Section 3.7)
+Source PDF pages: 39-42
+------------------------------------------------------------
+
+Measurement of area of a rectangle = length x breadth
+Measurement of area of a square = (side)2
+1
+Measurement of area of a triangle =
+x base x height
+Measurement
+Unit of measure of area : square metre
+Metric Units in Measuring Area
+100 square centimetres (sq. cm)
+100 square decimetres (sq. deci m)
+100 square metres (sq. m)
+100 are (squre decametre)
+100 hectors (or I square hecto metre)
+Units in British Measurement
+144 square inches = I sq. feet
+= I Ganda
+I sq. arm
+9 sq. feet I sq. yard
+20 Ganda = I Chatak
+4840 sq. yards = I acre
+16 Chatak
+= 1 Katha
+100 decimals I acre
+= 1 Bigha
+20 Katha
+Relation between Metric, and British System in Measuring Area
+I sq. inch
+I sq. feet
+1 sq. yard
+35
+I square decimetre (sq. deci m)
+I square metre (sq. m)
+I are (squre decametre)
+I hector (or 1 square hecto metre)
+I square kilometre
+Local Units
+I sq. centimetre
+I sq. metre
+1 hector
+Is
+. mile
+0.16 sq. inches (approx.)
+10.76 sq. feet (approx.)
+2.47 acres (approx.)
+6.45 sq. cm (approx.)
+929 sq. centimetres (approx.)
+0.84 sq. metres (approx.)
+640 acres
+Math
+Relation between Metric, British and National Units in Measuring Area
+I sq. arm
+I sq. yard or 4 ganda
+1 Katha
+1 Bigha
+1 Acre
+1 decimal
+I sq. mile
+I sq. metre
+I are
+Activity :
+324 sq. inches
+9 sq. feet = 0.836 sq. metres (approx.)
+720 sq. feet -
+80 sq. yard = 66.89 sq. metres (approx.)
+1600 sq. yards
+1337.8 sq. metres (approx.)
+3 Bigha 8 chatak = 4046.86 sq. metres (approx.)
+435.6 sq. feet
+= 1000 sq. kari ( 100 kari = 66 feet )
+1936 Bigha
+4.78 ganda (approx.) = 0.239 chatak (approx.)
+23.9 chatak (approx.)
+1. Measure the length and the breadth of a book and table in inches and
+centimetres by a scale and find their areas in both units. From this find
+the relation between I sq. inch and I sq. centimetre.
+2. Measure the length and the breadth ofa bench, table, door, window etc. in a
+group in inches and centimetres by scale and find their areas.
+Example 4. I inch = 2.54 centimetres and I acre = 4840 sq. yards. How many
+square metres are there in I acre ?
+Solution : I inch 2.54 centimtres
+36 inches or I yard = 2.54 x 36 centimetres
+I yard x I yard
+or, lsq. yard
+4840 sq. yard
+1 acre
+— 91.44 centimetres
+100 metres = 0.9144 metres
+= 0.9144 metres x 0.9144 metres
+- 0.83612736 sq. metres
+= 0.83612736 x 4840 sq. metres
+= 4046.85642240
+4046.86 sq. metres (app.)
+= 4046.86 sq. metres (app.)
+Measurement
+Example 5. The area of Jahangirnagar University is 700 acres. Express it in
+hectors in the nearest integer.
+Solution : 2.47 acres I hector
+1
+700
+1
+2.47
+1 x 700 x 100
+hectors
+247
+= 283.4 hectors
+Therefore, required area is 283 hectors (app.)
+Example 6. The length of a rectangle is 40 metres and the breadth is 30 metres
+30 cm. What is the area of the rectangle?
+Solution : Length of the rectangle = 40 metres
+= cm = 4000 cm
+and breadth = 30 metres 30 cm
+= cm + 30 cm
+= 3030 cm
+Required area = sq. cm = 12120000 sq. cm
+— 1212 metres = 12 ares 12 sq. metres
+Therefore, the area of the rectangle is 12 ares 12 sq. metres.

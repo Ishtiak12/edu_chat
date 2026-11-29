@@ -1,0 +1,128 @@
+Class: 8
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 1: The Importance of Information & Communication
+Lesson 7: Research
+Source PDF pages: 22-24
+------------------------------------------------------------
+
+Our civilization is advancing due to new inventions and researches.
+17
+Perhaps you have guessed that information technology has not only brought
+about a change in the field of research but has also added a new dimension to it.
+Nowadays, no one can think of any research work in any field like literature, art,
+sociology, mathematics, technology, science, etc. without computer and
+To carryout research work, it is imperative to work with information.
+Information should be collected, processed, analyzed and in the end, represented
+in an orderly manner. Researchers had to do all these works manually in the past,
+but now they can process everything by computer. Now they need not worry
+about processing information. They can only concentrate on research work. You
+will be pleased to know that the researchers of our country are doing an
+excellent job in the fields of literature, sociology, economics, and other subjects,
+and they all use computers for their research.
+Computer and information technology play a very important role in
+science and technology oriented research. These research works are divided
+into two parts: theory and practice. In theoretical research work, the
+researchers only concentrate on the theoretical aspect, and they have to rely on
+computer for their work. They have to match the information stored in
+enormous database and information bank to be certain whether the research is
+on the right track, and so
+technology.
+After experimenting in the laboratory, the collected
+data should be processed in the computer.
+Practical research is
+done in the laboratory
+where machineries are
+used for experiments.
+Scientists use computers
+to innovate, run and use
+machines. Computer is
+always used to process
+the data collected through
+the help of machines.
+Nowdays the size of
+computer is
+smaller than the image
+of
+that
+computer
+instantly comes to our
+mind. Small micro
+controller, FPGA (Field
+Programmable Gate
+Array), PLA
+(Programmable Logic
+Array), etc. that work as
+computers have been
+invented. By installing
+these devices into the
+machines, they can be
+made automatic and the entire
+research is made easier.
+As network can be used
+in practical research, the scientists need not stay physically in the laboratory.
+They can control the whole process of research remotely. This process is a part of
+virtual laboratory which can be used for practical research and experiments
+similar to a real laboratory. The example of such virtual laboratory is
+www.softpedia.com. Along side traditional computers used for experiment and
+research, sometimes, the scientists use powerful specialised computers.
+Group Activity:
+What will you do with 10 nail size computers if given to you? Write in details.
+Vocabulary: Micro controller, FPGA, PLA.
+l.
+2.
+Sample Questions:
+Which invention has created facilities for doing official works from home ?
+a. Computer
+b. The Internet
+c. Mobile phone
+d. Optical fibre
+Which one of the following is not a website for outsourcing?
+a. www.upwork.com
+c. www.guru.com
+b. www.elance.com
+d. www.bikroy.com
+The Importance of Information & Communication Technology
+3. What was the means of communication during the war of liberation in 1971?
+a. Radio
+c. Computer
+b. Television
+d. Land Phone
+4. The use of information and communication technology in government work will
+result in
+i. Creating opportunities for the general public to easily access information
+ii. Making it easier to receive government services
+iii. Reducing public participation in government work
+Which of the following is correct?
+a) i and ii
+b) i and iii
+c) ii and iii
+d) i, ii and iii
+Read the text below, and answer the question nos. 5 & 6:
+Raihan goes to his district's land office to collect various records of the land he
+inherited. A land office official tells him that he could have obtained the necessary
+records online from Dhaka itself. Therefore, there was no need to spend time and
+money to come here. Raihan thanks the land office official and returns to his village
+home. At night, he suddenly feels unwell. Since the local hospital is far away, he
+feels helpless. His wife calls 16236 on her mobile phone to consult a specialist
+doctor. The doctor listens to his symptoms, provides necessary advice, and
+recommends immediate hospitalization.
+5. Which service did Raihan's wife use to receive medical assistance?
+a. Internet
+c. Computer
+b. Telemedicine
+d. Optical fiber
+6. Based on the advice of the land office official, Raihan can—
+i. avail e-Parcha service
+ii. obtain digitized land records
+iii. collect records of land documents
+Which of the following is correct?
+a) i and ii
+b) i and iii
+c) ii and iii
+d) i, ii and iii
+Short Answer Questions:
+1. What is meant by outsourcing?
+2. How does ICT help reduce business costs?
+3. Why does a student need knowledge of ICT?
+4. Describe the use of the internet and intranet in the business sector.
+5. What is 'e-Parcha'? Write one advantage of e-Parcha.

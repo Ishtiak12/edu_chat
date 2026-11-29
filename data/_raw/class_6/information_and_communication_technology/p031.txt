@@ -1,0 +1,26 @@
+26
+Information and Communication Technology
+Lesson 3 : Input Device
+From the last two lessons we have come to know that an input device is needed
+for making entries of information and data in the computer. We have already
+mentioned that the keyboard and the mouse are such input devices.
+We can write in Bangla or in English or in various languages of the world using a
+keyboard. When any key is pressed in the keyboard, a particular letter of that
+key appears on the screen of the computer.
+It is not that we always write letters or words; very often we need to do
+some other things. For example, if we want to draw a picture, we cannot do it by
+the keyboard. We can do it by moving the mouse.
+Sometimes we need to insert a full picture in the computer. Ifthe picture is taken
+on a digital camera, or smartphone that picture can be directly inserted into the
+computer from the camera. If the picture is in print form, we have to scan it
+using a scanner to insert it in the computer. So, the digital camera,or smartphone
+and the scanner are also input devices.
+Keyboard
+Mouse
+Digital Camera
+Scanner
+Webc am
+Video Camera
+Different input devices
+Like digital camera, video camera or web camera is also an input device. We
+can insert video into the computer from these cameras. Those who play

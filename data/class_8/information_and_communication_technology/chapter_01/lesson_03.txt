@@ -1,0 +1,135 @@
+Class: 8
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 1: The Importance of Information & Communication
+Lesson 3: Communication
+Source PDF pages: 11-14
+------------------------------------------------------------
+
+We can divide the system of communication into two types one way and two way.
+When a person or an organisation communicates with numerous people, it is called
+one-way or Broadcast'. Radio and television are the common examples of that
+system as programmes are broadcast from the stations for the people. The viewers
+or the listeners can not communicate with the broadcasting station. Nowadays, in
+some live programmes, the viewers have the opportunity to communicate with the
+performers, but out of thousands of viewers, only a few become successful. So, in
+one sense, it's a 'one-way' communication system. Communication can take many
+forms, including verbal, written, nonverbal, and sometimes through signals.
+The entire port of Chittagong quaked terribly with the sound of explosion at 2.15 at
+night on 15 August 1971. A group of naval commando freedom fighters, evading
+the tight vigilance of the Pakistan arrny, succeeded in capsizing a good number of
+marine vessels by exploding mines. The channel to the entrance of the port was
+blocked by the sunk-vessels. So, neither home nor foreign vessels could enter the
+port. It was one of the valiant operations in the liberation war.
+Do you know how the group received the command of this daring move? As there
+was no way to communicate with them, on the freedom fighters' request, on 13th
+August 'Akashbani' radio played Tagore's song, 'Ami tomay joto suniyechilem
+gaan,'(The songs that I sang for you) sung by Pankaj Mullick. Listening to the song,
+which was a signal to the naval commandos, they understood that it was time to hit.
+After so many years, this incident may seem unbelievable to you.
+Information can be sent over long distances via radio or television. The formats of
+the programmes of radio and television have been changed remarkably due to the
+epoch-making development of information technology. It has made it possible for
+The Importance of Information & Communication Technology
+us to watch hundreds of channels instead of a few. It is possible to watch many
+television channels of the world from Bangladesh. The channels can instantly telecast the
+recent events occurring at any place of the world.
+Other examples of broadcast system are newspaper and magazine. Do you know
+that with the passage of time, the readership of online newspapers is increasing? It
+is possible to view not only on computer monitor, but also on smart mobile phone.
+The online version of the world famous newspaper
+The New York Times. At least 3 crore people read this
+newspaper every month.
+Viewing along with talking over telephone
+is possible.
+The supplementary system of one-way broadcast is two-way communication.
+The best example of this is the telephone. You know that two persons can com-
+municate simultaneously on telephone. In Bangladesh, only the wealthy and
+influential persons could use telephone just an era ago. Now almost everyone
+can communicate with people on mobile phone, and it has been made possible
+for the amazing development of information and communication technology.
+A large number of people of our country have been contributing a lot to strength-
+en the economy of our country by earning wages abroad. Now, their relatives
+can see and talk to them at the same time whenever they wish. And all these
+have become possible due to information and communication technology.
+Once, the name of a person was their only identity, but now another identity has
+become essentially important, and it is his email address. An email address is
+created just by using a few letters and special characters, and people can com-
+municate with anyone living anywhere in the world through email. Perhaps you
+already know that most of the communication among people is done through
+email. Another important facet of ICT is social networking. It is one-way broad-
+cast and two-way personal communication as well. Now a days, a person can
+contact a large number of people by using social network, and by successfully
+organising them, can participate in development activities.
+So you can understand that information technology, by enhancing the
+communication among the people world wide , has started creating a new world
+called virtual world where everyone is reachable through the click of a mouse.
+You may already know that, despite being in different geographical locations, it
+is possible to conduct meetings or conferences, organize seminars, and create
+virtual classrooms in the virtual world or over the internet. In the business sector,
+web conferencing technology is widely used for holding meetings among
+employees of an organization, arranging telemedicine sessions involving
+doctors, patients, and hospitals, and organizing virtual get-togethers within a
+community for social interaction. Web conferencing refers to various types of
+online conferencing services, including webinars, webcasts, and web meetings,
+using different media (audio, video, or both) over the internet.
+Video conferencing software allows participants, even when located in different
+geographical regions, to experience a face-to-face meeting environment. On the
+other hand, audio conferencing software offers the ability to make calls or
+teleconference at a lower cost compared to traditional telephone services.
+With internet connectivity, a built-in webcam, microphone, and speakers
+available on modern smartphones, tablets, and laptops, web conferencing
+software can be easily used. However, on a desktop computer, to use this
+software, you will need an internet connection, a webcam, and a headset (or a
+microphone and audio speakers).
+Features of Web Conferencing Software
+Video Conferencing: Video conferencing software, using appropriate
+hardware, provides a virtual face-to-face experience for individuals located
+in different geographical areas during a meeting. This software sets up a
+virtual meeting room where two to several thousand participants can gather
+from anywhere. In such meetings, a moderator or presenter typically
+manages the session.
+Audio Conferencing: Web conferencing software includes an easy and
+comparatively affordable IP telephony system for making phone calls and
+conference calls from any location. Audio conferencing software is often
+integrated with video conferencing software that allows users to join the
+meeting without activating their camera.
+Video Streaming: The moderator or presenter can display or share video or
+other media files from their computer with all participants.
+Slideshow Presentation: When the presenter discusses or explains a slide
+presentation, all participants can view the slideshow.
+File, Screen, and Application Sharing: Files, screens, and applications shared
+by the meeting moderator can be accessed by participants. During their
+presentation, the presenter can also see what they are displaying and what
+actions they are taking.
+The Importance of Information & Communication Technology
+Internal Messaging or Text Chat: Participants in the meeting, even if muted,
+can send questions to the moderator, share comments with other participants,
+or use the chat function for questions and answers.
+Whiteboard: Any participant can use a virtual whiteboard to write notes,
+draw images, or provide instant explanations.
+Scheduled Meetings and Calendar Integration: Web conferencing
+applications allow for meeting scheduling. Often, these applications integrate
+with users' existing calendars to help distribute the meeting link to
+participants, which allows them to join directly from the calendar invitation.
+The meeting software can be launched, and users can send meeting
+invitations via email or share a public meeting link for webinars on social
+media.
+Maintaining Meeting Privacy or Encryption: Secure web conferencing
+software protects the privacy of meetings. Virtual waiting rooms or
+permission settings are used to verify the identity of new attendees.
+Additionally, various encryption methods are applied to prevent data theft.
+Meeting Recording Feature: Web conferencing software allows for the
+recording of an entire meeting or specific parts in MP3 or MP4 file formats.
+This feature is useful for preparing meeting minutes or reusing the
+conference content as needed.
+Popular Web Conferencing Software: Some popular web conferencing
+software includes Zoom, FaceTime, Facebook Messenger Room, Microsoft
+Teams, Cisco Webex, Skype, Google Meet, etc.
+Whereby
+Cisc
+webex
+Whereby
+Group Activity: Arrange a debate creating two teams. one for printed version and
+another for online version of newspaper.
+Vocabulary: one-way broadcast, two-way communication, email address,
+social network, virtual world.

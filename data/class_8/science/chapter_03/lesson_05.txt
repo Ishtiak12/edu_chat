@@ -1,0 +1,59 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 3: Diffusion, Osmosis and Transpiration
+Lesson 5: Transpiration  (book: Lesson 6)
+Source PDF pages: 35-36
+------------------------------------------------------------
+
+Transpiration is a special physiological process of plants. We learned from the
+earlier lesson that, water is essential for different physiological processes of
+plants. For this, plants absorb a large amount of water from soil through root
+hairs. Plants use a part of this water in different metabolic activities and the rest
+of it goes out in the form of vapour to the atmosphere. The loss of water as
+vapour by evaporation from the moist surfaces inside the aerial parts of the plant,
+especially the leaves, is called transpiration.
+There are three kinds of transpiration, based on the outlet of the plant through
+which water is lost. Such as-
+l. Stomata transpiration: This is the major form of transpiration.
+2. Cuticular transpiration: This occurs through the cuticle of the leaves and stem.
+3. Lenticular transpiration: Some water vapour escapes through the lenticels in
+the stem.
+O
+o
+o
+A Stomata
+Chloroplast
+Nucleus
+Stomata
+Gaurd cell
+Cell wall
+Supporting cells
+Fig. 3.8: Site of transpiration
+Lenticel
+B Lenticel
+Diffusion, Osmosis and Transpiration
+The stomata under simple microscope and lenticels of stem in naked eyes can be
+seen easily.
+Activity : Experiment of transpiration.
+Requirement : Potted plants, table, water, polythene, thread, vaseline
+Method: Take two plants grown in tubs,
+place them on the table and pour
+necessary water. Wrap one plant bearing
+leaves with polythene. Tie the polythene
+with the help of a thread at the base of the
+plant and smear vaseline over there to
+prevent air and water to pass. Cut all the
+leaves of the other plant and wrap it with
+polythene in the same way. Keep both the
+plants in the sunlight.
+Water droplets
+Leaf
+Polythene
+wrap
+Thread tie
+Fig. 3.9: Transpiration experiment with polythene wrap
+Observation: After sometime you will see inside the polythene of the plant with
+leaves water droplets appear but they do not appear on the plant without leaves.
+Why does water appear inside the polythene of the plant with leaves and not in
+plant without leaves? What can you prove from this experiment? What do you
+decide from your observation?

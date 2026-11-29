@@ -1,0 +1,36 @@
+164
+Example 1. In the figure, AO 0B, CO
+Prove that, AAOD ABOC.
+Proof: In the AAOD and ABOC, given that
+Congruence and Similarity
+OD.
+AO 0B, CO OD and the included LAOD
+the included ZBOC (vertically opposite angles are
+equal to each other).
+MOD ABOC [SAS theorem] (proved)
+Theorem 2
+If two sides of a triangle are equal, the angles opposite to the equal sides
+are also equal.
+Particular enunciation:
+Suppose in the AABC, AB AC. It is required to
+prove that, ZABC ZACB.
+Construction : We construct the bisector AD of
+ZBAC, which meets BC at D.
+Proof : In the AABD and AACD
+(l) AB = AC (given)
+(2) AD is common sides
+(3) the included ZBAD = the included ZCAD (by
+construction).
+Therefore, AABD AACD [SAS theorem]
+ZABD = ZACD, that is, ZABC
+(Proved).
+ZACB
+l.
+2.
+Exercise 10•1
+In the figure, CD is the perpendicular bisector of AB.
+Prove that AADC = ABDC.
+In the figure, CD CB and ZDCA—
+- ZBCA.
+Prove that AB AD.
+D

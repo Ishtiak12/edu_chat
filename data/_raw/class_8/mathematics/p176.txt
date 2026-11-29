@@ -1,0 +1,36 @@
+Chapter Eleven
+Information and Data
+Information and data have an important role in and contribution to the wide
+expansion and rapid development of knowledge and science. Based on
+information and data, research is carried out and continuous research results are
+the unthinkable development ofknowledge and science. The use of numbers has
+expanded largely in the presentation of information and data. The number based
+information is statistics. So, the fundamental concepts and related contents of
+statistics are essential to learn. The basic contents of statistics have been
+presented in the previous class gradually. In continuation of the presentation, the
+central tendency and its measure namely mean, median and mode have been
+discussed in detail in this chapter.
+At the end of the chapter, the students will be able to—
+explain the central tendency;
+determine average, median and mode with the help of mathematical
+formulae and solve related problems;
+draw histogram and pie-chart.
+11•1 Information and data
+We have gained the fundamental concept and learnt it in detail in the previous
+class. Now, we shall discuss it in a small scale. We know, any information or
+data based on numbers or events is statistics. And the numbers used for
+information or events are the data of statistics. Suppose, out of 50 marks, the
+marks obtained by 20 participants in a competitive examination are 25, 45, 40,
+20, 35, 30, 35, 30, 40, 41, 46, 20, 25,30, 45, 42, 45, 47, 50, 30. Here the numbers
+used for marks obtained in Mathematics is statistics and the numbers are the data
+of statistics. The data can be collected directly from the source. The data collected
+directly from the source are more reliable. The data collected directly from the
+source are primary data. Since the secondary data are collected from indirect
+sources, it is less reliable. The numbers of the above data are not organized.
+They are not arranged in any order. The data of this type are disorganized data.
+The numbers of the data if arranged in any order would be organized data. The
+numbers arranged in ascending order will be 20, 20, 25, 25, 30, 30, 30, 30, 35,
+35, 40, 40, 41, 42, 45, 45, 45, 46, 47, 50, which are organized data. The
+arrangement of data in this way is very difficult and there is every possibility of
+making mistakes. The disorganized data can be made organized easily through
+classification and can be presented in a frequency distribution table.

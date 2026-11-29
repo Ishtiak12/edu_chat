@@ -1,0 +1,93 @@
+Class: 6
+Book: Science (NCTB 2026, English version)
+Chapter 11: Force and Simple Machines
+Lesson 2: Lever  (book: Lesson 4)
+Source PDF pages: 117-119
+------------------------------------------------------------
+
+Lever is a simple machine in which
+a strong bar can freely move upward
+and downward or rotate on a
+supporter. Similar is to the pole and
+stone or brick system in the event
+deseirsbad in Lasson 3. The simple
+example of lever is the act of lifting
+a heavy body with a crowbar which
+Fig. 11.4: Lever
+depends on a brick or stone to take support. Similar is to the pole and stone or
+boick system in event described in Lesson-3. Here, the heavy body is the weight
+and the force required to lift it is the force. The point on the support where the
+rigid bar rests and freely moves up and down or rotates is called the fulcrum of
+the lever. Lever helps raise or move a heavy body (load) with minimum
+application of force. Here the mechanical advantage is-
+weight
+mechanical efficiency —
+applied force
+Now you have to understand how you can avail mechanical anvantage by using a
+lever. The principle of leaver is as follows:
+Applied force x the length of force-arm —
+force arm
+weight x the length of load-arm
+Here the length of force-arm is the distance
+between the point of applied force and the
+pivot. Similarly the distance from the pivot
+to the centre of load is the length of the load-
+arm.
+load arm force arm
+load arm
+falcurm
+falcurm
+Fig. 11.5: Lever
+Then the above principle can be understood in the following way:
+load (weight)
+the length of force/arm
+applied force
+the length of load/arm
+Here, we shall show through one activity how to obtain mechanical advantage in
+lifting or moving a specific mass using a particular force.
+Force and Simple Machines
+Task: Make a lever by binding a pencil with a scale with a rubber band.
+Here, the pencil will act as pivot. At first,make the scale parallel to th
+ground by moving it forward and backward. Now keep five 50 paisa
+coins on each end of the scale in such a way that the scale
+remains again parallel to the ground. Now, again keep 5 TKgoins on th
+right side. What happens? Surely the right hand leans toward the ground.
+Now again moving the scale forward and backward, make it parallel to
+the ground by keeping 5 coins on the left side and IO coins on the
+right side of the scale. What happens now? The length of the load-arm
+decreases and the length of the force-arm increases. We can tell that
+mechanical efficiency has been obtained. That is by the application
+of less force more weight has been lifted. Again, by putting 5 more
+coins we may see what happens.
+Lessons 5-6: Classificatiom of Lever
+The Levers can be classified into three types on the basis of applied force, load and
+pivot.
+Class I lever: In this case, the position of the pivot is in the middle of
+applied force and the load. For example, scissors, forceps, balance, handle
+of tube-well, watering-can, husking pedal, etc.
+Class II lever: In this case, the load remains in the middle and the position
+of the applied force and the pivot are on the two edges. For example,
+nut-cracker, one wheeled push cart, bottle openers, etc.
+Class III lever: In this case, the applied force is effective in the middle. The
+load and pivot remain on the two edges. For example: pincers.
+Now we will see how we can do work easily with scissors, nut-cracker
+and pincer.
+Firstly: At the time of cutting something (says cloth)
+by scissors it will be much easier to cut the thing
+placing closer to the pivot. Basically, in this case the
+mechanical efficiency is increased by trying to
+decrease the length of the load-arm.
+Secondly : In case of nut-cracker, the closer the pivot
+is to the load (for example : betel nut), the less force
+will be required to apply. In this case, we get
+mechanical advantage also by decreasing the length
+of the load-arm, that means, by increasing the length
+of the force-arm.
+Fig 11.6 : Scissors
+Fig. 11.7 : Nut cracker
+Thirdly: In case of griping a substance by pincers
+the closer the pressure of the finger to the substance,
+the easier will it be to grab the substance. Here also
+basically increasing the length of the force-arm, that
+is by decreasing the length of the load-arm the work
+is made rather easy.

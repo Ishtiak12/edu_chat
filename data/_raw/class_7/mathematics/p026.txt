@@ -1,0 +1,43 @@
+Mathematics
+21
+To convert two ratios into continued ratio, both the antecedent and the subsequent
+of second ratio are to be multiplied by the subsequent of first ratio and both
+antecedent and subsequent of first ratio are to be multiplied by antecedent of
+second ratio.
+Example 1. 7 : 5 and 8 : 9
+Solution : First ratio = 7 :
+7
+5
+5
+are two ratios. Express them as continued ratio.
+5
+- 56
+40
+40
+45
+Alternative solution :
+first ratio = 7 : 5 = 7 5
+= 56 : 40
+second ratio 8 : 9 8 9
+40 : 45
+Second ratio
+= 56 : 40
+8
+9
+40 : 45
+Successive ratio of two ratios is 56 : 40 : 45
+Activity : Express the following ratios as continued ratio .
+1.
+2.
+3.
+4.
+12:17 and 5:12
+23 : 11 and 7: 13
+19:25 and 9:17
+5: 8 and 12:17
+Proportion
+Suppose Shohag bought a packet of chips for IO taka and I kilogram of salt
+for 25 taka a shop. Here the ratio of the prices of salt and chips = 25 : IO or
+Again, there are 70 students in the class of Shohag. Among them, there are 50
+boys and 20 girls. Here the ratio of the number of boys and girls 50 : 20 or
+5 : 2. In both the cases, the ratios are equal.

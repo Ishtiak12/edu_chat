@@ -1,0 +1,49 @@
+160
+Mathematics
+are arranged in ascending or descending order necessary
+conclusion can be drawn very easily. The collected data, if arranged
+in ascending order, will be 40, 40, 40, 42, 44, 44, 45, 45, 45, 47, 47,
+50, 50, 50, 50, 52, 55, 55, 55, 56. Such arranged data are called
+organized data.
+Example 1. Statistics of the tallest IO students in centimetres studying
+in class VI are 125, 135, 130, 138, 137, 142, 145, 152, 150, 140.
+(a) Organize the data described above
+(b) Put the described data in tabular form
+Solution : (a) The data organized in ascending order will be 125,
+130, 135, 137, 138, 140, 142, 145, 150, 152.
+(b) Table
+Serial number of
+Students
+1
+2
+3
+4
+5
+Activity :
+Height in
+cm.
+125
+130
+135
+137
+138
+Serial number of
+Students
+6
+7
+8
+9
+10
+Height in
+cm.
+140
+142
+145
+150
+152
+1.
+2.
+Form 2/3 groups consisting of 20 students studying in your class
+and collect their secured marks in mathematics and organize
+them.
+Put the organized data in tabular form.

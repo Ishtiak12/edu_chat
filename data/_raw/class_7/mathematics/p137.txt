@@ -1,0 +1,48 @@
+132
+Simple Equations
+Sample Questions
+Multiple Choice Questions:
+1.
+Length of three sides ofa triangle are (x +1) cm., (x + 2) cm. and
+(x + 3) cm. (x > O) . If the perimeter of the triangle is 15 cm., what is the
+value of X ?
+(a) 3 cm.
+(b) 6 cm.
+(c)8 cm.
+(d) 9 cm.
+Based on the information below, answer Questions 2 & 3:
+—x + 4 is an equation and (2, — l) is a point.
+2x-5
+2.
+3.
+What is the solution to the equation?
+(2, — l) is a point so that
+i. the x—coordinate of the point is 2
+ii. the point lies in the fourth quadrant
+iii. the point lies on the graph of2x — 5
+Which of the following is correct?
+(a) i & ii (b) i & iii
+(c) ii & iii
+(d) i, ii & iii
+4.
+Creative Question:
+3y—2 y +7 y +1
+5
+and 3x— 1 = x + I are two equations.
+4
+10
+(a) Ifthe sum of 2 added to any positive number is 9, find the number.
+(b) Solve the first equation to find the value of y.
+(c) Solve the second equation using a graph.
+Short Answer Questions:
+(a) If the sum of two consecutive positive integers is 21, find the larger
+5.
+number.
+(b) If
+— I then, find the value of x.
+5
+5
+(c) A daughter's age is one-third of her mother's age and their total age
+is 48 years. Find the mother's age.
+(d) The perimeter of a pond is 34 metres. If its width is 7 metres less than
+its length, find the width.

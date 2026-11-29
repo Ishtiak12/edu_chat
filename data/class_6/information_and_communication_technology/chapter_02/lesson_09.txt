@@ -1,0 +1,125 @@
+Class: 6
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 2: and Communication Technology
+Lesson 9: Some More Machinery of Information and Communication Technology
+Source PDF pages: 43-47
+------------------------------------------------------------
+
+In our attempt to discuss the instruments used in information and
+communication technology, we have discussed the hardware and the software,
+which are the most important parts of this technology. Now we are going to
+discuss some other instruments used in information technology.
+Land Phone and Mobile Phone: There was a time when electric wires were
+used to transfer our phone conversations from one place to another. Our
+conversations commuted as electric signals through the wire. As the signals had
+to be sent through electric wires, the telephone always had to be connected with
+the wire; these phones are called land phones.
+Due to the advancement of technology we now can send wireless signals if we
+desire. Since this phone does not need to be connected through wires, we can
+carry it in our pocket, and roam . That's why we call this phone "mobile
+phone". The price of this phone has come down significantly, so even the
+ordinary people of the country can use this phone.
+It is not only that the price of the mobile phone has come down; mobile
+phone has been gradually become "smartphone". We can take pictures, listen to
+songs , listen to radio programmes, travel with GPS, play games, even use
+internet with this smartphone. We can now do almost all the tasks of a computer
+with these smartphones.
+QSS'%.
+Mobile Phone
+Modem: A modem is a device that
+connects
+computers,
+your
+smartphones, tablets, and other devic-
+es to the internet. It converts digital
+signals from these devices into analog
+signals, allowing them to be transmit-
+ted over telephone lines or cable
+networks.
+Satellite: When we need to send
+to another, satellites are often the
+solution. Information is transmitted from
+an Earth-based antenna towards space,
+Modem
+Launching Bangladesh Satellite-I
+where it's received by a satellite. The satellite then beams the signal back down
+to its destination on the other side of the globe. This process enables the
+worldwide distribution of countless television channels. On May 12, 2018,
+Bangladesh launched its first satellite into space, making it the 57th country
+globally to possess its own satellite.
+Optical Fibre: There was a time when any infor-
+Optical fibre
+Optical fibre; it is possible to send
+through the fine fibre of glass.
+mation was sent anywhere in the world as electric
+signals through wires or as wireless signals. Now,
+a new technology has come up throughout the
+world for sending information and data, and that
+is "optical fibre technology". Actually optical
+fibre is a transparent fibre of glass; it is as thin as
+hair, and data can be transmitted through this in
+the form of light-signals. Laser light is used in the
+light-signals. You will be surprised to know that
+this light cannot be seen with our eyes. It is possi-
+ble to send as much information with an optical
+fibre as can be done with one crore telephone
+lines. So, optical fibre is now used throughout the world as a means of commu-
+nication.
+Activity
+Draw a picture of how information can be sent from one computer to another by using Optical
+fibre, Modem and Computer.
+New Learning: Modem, Satellite, Antenna, Optical Fiber, Laser
+Sample Questions
+1. At present, which one of the following is the most important wireless
+means of communication?
+a. Radio
+c. Mobile Phone
+b.
+d.
+Television
+Land Phone
+2. The processor is called the brain of the computer because the processor
+i. is connected to the motherboard
+ii. performs data processing
+iii. performs data exchange
+Which of the following is correct?
+a. i and ii
+c. ii and iii
+b. i and iii
+d. i, ii and iii
+3.
+4.
+5.
+Suppose you want to save your written poems in the computer for a long
+time. Which device will you use for this?
+a. RAM
+c. Processor
+b. Hard disc drive
+d. Pen drive
+Which one acts as both an input and output device?
+a. Monitor
+c. Keyboard
+b. Touch screen
+d. Motherboard
+The main function of the operating system is-
+a. Input output operation
+b. Controlling file system
+c. To arrange a set up for running programmes
+d. To detect problems in other devices
+Read the following passage and answer questions No 6 and 7:
+Mr. Hasan was talking to his grandchildren about Various scientific inventions.
+He said, "Many things have now been invented; interesting programmes can be
+watched, heard, and recorded to be enjoyed later on using the same device. It has
+now become very easy to send any news anywhere at any time. But there was a
+time when we did not have any of these things. It used to take several months to
+get any urgent news".
+6. The development of which aspect of sciences been spoken by Mr. Hasan
+a. Development of satellite television
+b. Development of postal communication system
+c. Development of information and communication technology
+d. Development of motherboard
+Short Answer Questions
+l. How does a satellite transmit and receive information?
+2. What is optical fiber?
+3. Why can a pen drive be called both input and an output device?
+4. Why is the processor called the most important part of a computer?

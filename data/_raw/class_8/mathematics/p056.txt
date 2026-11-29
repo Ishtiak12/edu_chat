@@ -1,0 +1,38 @@
+Algebraic Formulae and Applications
+1
+Example 8. If x —— = 5 , find the value of
+x
+2
+1
+Solution: x +
+x
+Activity:
+51
+2
+1
+x
+1
+x
+2
+1
+x
+x
+= (5)2 +4
+= 25 +4
+= 29
+l. Find the square of 2a + 5b.
+2. Find the square of4x — 7
+3. Ifa + b = 7 and ab = 9 , find the value of a2 + 172 .
+4. If x —y = 5 and xy = 6, find the value of (x +
+Example 9. Multiply 3p + 4 by 3p — 4 by an appropriate formula.
+Solution : (3p + 4)(3p — 4) = (3p)2— (4)2 [ (a+b)(a—b) = a2—b2]
+= 9p2 — 16
+Example 10. Multiply 5m + 8 by 5m + 9 by an appropriate formula.
+Solution : We know, (x + a)(x + b) = x2 + (a + b)x + ab
+(5m + + 9)
+= (5m)2+ (8 + 9) x 5m +8 x 9
+= 25m2+ 17 x 5m + 72
+= 251712 + 85m + 72
+Example 11. Simplify : (5a — 7b)2 + 2(5a
+Solution : Let, (5a — 7b) = x and 9b — 4a
+— 4a)2

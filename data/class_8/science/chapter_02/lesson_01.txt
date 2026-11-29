@@ -1,0 +1,67 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 2: Growth and Heredity of Living Organism
+Lesson 1: Types of Cell Division
+Source PDF pages: 19-21
+------------------------------------------------------------
+
+In living organisms three main types of cell divisions are found, such as,
+(l) Amitosis (2) Mitosis and (3) Meiosis.
+Amitosis: Amitosis cell division occurs in Bacteria, yeast, fungi and in amoeba.
+Unicellular prokaryotes procreate through amitosis cell division. The nucleus
+elongates and becomes dumb bell shaped and becomes slender in the middle and
+gets separated from each other to form two nuclei. At the same time the cytopalsm
+also elongates in the middle to form two cells. In this kind of cell division, the
+nucleus of mother cell and cytopalsm get directly separated to form two cells.
+Hence it is called direct cell division.
+cytoplasm
+Furrow
+Nucleus
+Nucleus
+Daughter cell
+nucleus
+Fig. 2.1: Amitosis (direct cell division).
+Growth and Heredity of Living Organism
+Mitosis: Somatic cells of higher plants and animals divide in mitosis cell
+division. The process of cell division by which nucleus and chromo-somes of a
+eukaryotic cell get divided only once is known as mitosis. In this process, the
+nucleus of the mother cell divides only once. It produces two daughter cells that
+have the same characteristics, size, quality, and number of chromosomes.
+Mitosis ensures increase of height and breadth of the body of animals and plants.
+The cells of the meri-stematic (apex of branch and roots) tissue of plant increase
+their number by mitotic division.
+Meiosis: Meiosis (meiotic cell division) occurs during the formation of
+reproductive cells from the reproductive mother cells. The characteristics of
+meiotic cell division are that the nucleus is divided twice and
+chromosomes divide once. As a result of cell division by meiosis the
+number of chromosomes of the daughter cells becomes half of the number
+of chromosomes of mother reproductive cells. In this process four new
+cells are produced which contain half of the chromosomes of the mother
+cell, hence called reduction division. Generally meiosis occurs in the
+reproductive mother cell during the formation of gametes.
+Mitosis
+Features of Mitosis
+1.
+2.
+3.
+4.
+5.
+Mitotic cell division is the division of somatic cell.
+In this process the nucleus of the mother cell is divided only once.
+Mother cell is divided into two cells of same quality.
+The number of chromosome of daughter nucleus and mother nucleus
+remain identical after mitotic cell division.
+In mitosis division, each chromosomes equally divided lengthwise
+along the centromere. As a result the number of chromosomes of the
+two new cells remain same as the number of chromosomes of the
+mother cell. So, mitosis is also known as equational division.
+Where mitosis occurs ?
+Mitosis takes place in the somatic cells of all eukaryotic organisms. The
+meristematic tissue of the growing part of the plant, viz, apex of stem and
+roots, growing leaves, buds etc. show this type of cell division. Mitosis
+occurs in somatic cells of the animal body, developing embryo and during
+asexual reproduction of lower animals and plants.
+Fig. 2.2: Cell division in root tip and shoot tip.
+In which cells mitosis does not occur?
+In case of animals the nerve cells (neuron) of the nervous tissue, matured red blood corpuscles (RBC) and
+platelets of mammals and the cells of permanent tissue of plants does not show mitosis cell division.

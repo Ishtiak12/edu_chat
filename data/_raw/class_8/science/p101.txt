@@ -1,0 +1,39 @@
+Science
+From Ohm's law, we can see that if the voltage between the two ends of a
+conductor is high, the current flowing through the conductor will be large and if
+the voltage is low, the current will be low (Fig. 9.4).
+x
+volt (V)
+Fig. 9.4: Graphical representation of Ohm's law.
+We can write Ohm's law as I oc V and I ¯
+where I is the current, V is the
+voltage and R is the resistance of the conductor.
+Thus in a particular conductor the current flowing through it is inversely
+proportional to the resistance of the conductor.
+The Unit of Resistance
+The unit of resistance in SI unit is the ohm. Ifthe voltage difference between the
+two ends of a conductor is one volt and the current flowing through it is I ampere,
+the resistance of the conductor will be I ohm.
+Lesson 6-8 : Electric Circuit
+Just as people need a path for walking, electricity also needs a specific path. This
+complete or closed path for current flow is called a circuit. When the two ends of
+a current source are connected to one or more resistors, electrical devices, or
+equipment, an electrical circuit is formed. The circuit can be closed or opened with
+the help of a key or switch. If the key is closed, the circuit will be complete and
+current will flow. Ifthe key is open, the circuit will not be complete and current
+will not flow.
+In ordinary circuits the electrical equipment can be connected in two different
+ways. They are
+a) series of circuit and b) parallel circuits.
+a) A Series of Circuit
+If in a circuit the resistance electric equipment or
+components are connected in such a way that one
+end of the first is joined to one end of the second and
+the other is joined to one end of third and so on and
+the successive connections made a complete circuit,
+then we get a series of circuit.
+Bulb
+Bulb
+Cell
+Switch
+Fig 9.5: Series Circuit

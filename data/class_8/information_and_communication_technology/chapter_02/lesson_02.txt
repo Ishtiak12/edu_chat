@@ -1,0 +1,82 @@
+Class: 8
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 2: Computer Network
+Lesson 2: Topology  (book: Lesson 9)
+Source PDF pages: 28-30
+------------------------------------------------------------
+
+You have already learnt that numerous computers are connected to a network so
+that one can communicate with others. Based on the location of the computers
+within the network, computer network can be divided in the following ways:
+PAN (Personal Area Network)
+LAN (Local Area Network)
+MAN (Metropolitan Area Network)
+WAN (Wide Area Network)
+PAN is a personal network, where Bluetooth is used. At schools, colleges or
+universities the LAN is generally used. Again, a MAN is a network that connects
+a whole city. But WAN is used to connect the whole country or the world. The
+computers under this Network are connected by different systems .These
+different systems are called topology. Let us discuss some types of topology here.
+Bus Topology: All the computers are connected to
+a main backbone or a main line in this topology. If
+a computer wants to contact another computer in
+bus topology system, the information is shared with
+all the computers connected to it, but only the
+desired computer receives the information, and the
+other computers ignore it. Remember that if the bus
+or backbone gets damaged, the whole network collapses.
+Bus Topology
+Ring Topology: Ring topology is circular in
+shape. From the image, you can understand
+that every computer is connected to two more
+computers. In this topology, information or
+data moves from one computer to another
+following a particular direction; but keep in
+mind that in ring topology, the computers
+need not to be connected in a circular way.
+They can stay scattered, but connection must
+Ring Topology
+always remain circular in ring topology.
+Remember that if any computer gets damaged,
+the whole network becomes inactive.
+Star Topology: If all the computers of a network are connected to a central
+hub/switch, it is called star topology. It is comparatively an easy topology. If
+anybody wants to create a network fast, he needs to use the star topology.
+If a computer gets damaged in this topology,
+the rest of the computers remain active, but if
+the central hub/switch is damaged, the total
+network will stop functioning. It is not
+necessary for the computers to be arranged in
+Tree Topology
+Star Topology
+Tree Topology: This topology looks like a tree. If
+you look at the image carefully, you will notice that
+it really resembles a tree. Just branches grow out
+from the trunk and multiply rapidly, each computer
+branches out. The interesting thing here is that
+numerous star topologies are integrated together to
+form a tree topology.
+Mesh Topology: In this system of topology,
+computers are connected to each other
+through a number of ways. The computers
+connected here can not only receive the
+information but also distribute it among
+other computers. If all the computers of a
+network are directly connected to all other
+computers, it is called a complete mesh. An
+image of a complete mesh of 6 computers
+Mesh Topology
+has been represented here.
+Hybrid Topology
+Group Activity
+Hybrid Topology: A hybrid topology is a
+network structure combining two or more
+topologies, such as a star, ring, bus, or mesh
+topology. It is designed to leverage the
+advantages of individual topologies (star, ring,
+bus, or mesh) and minimize their weaknesses to
+improve functionality.
+Design a poster on topology in groups
+Vocabulary: Bus topology, Ring topology, Star topology, Tree topology, Mesh topology,
+PAN, LAN, WAN.
+Computer Network

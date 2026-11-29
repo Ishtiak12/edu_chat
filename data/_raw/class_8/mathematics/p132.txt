@@ -1,0 +1,31 @@
+Set
+Disjoint Set
+Let, there are two villages side-by-side in Bangladesh.
+The farmers of one village grow paddy and jute and the
+farmers of the other village grow potato and vegetables
+in their fields. If we consider two sets of the cultivated
+crops, we get {paddy, jute} and {potato, vegetables}.
+127
+There is no common crop between the two sets. That means, the farmers of two
+villages do not grow the same crops. Here, the two sets are disjoint sets to each
+other.
+If there is no common element between the elements of two sets, the sets
+are called disjoint sets.
+Let, , A and B are two sets, A and B will be disjoint sets to each other if
+AnB=Ø.
+If the intersection of two sets is an empty set, they are disjoint sets.
+Example 11. A = {x : x is odd natural number and 1 < x < 7} and
+B = {x : x is factor of 8}, then show that the sets A and B are disjoint.
+Solution : Given that, A = {x : x is odd natural number and I < x < 7}
+and B = {x, x is factor of 8}
+An B 5} n {1, 2, 4,8}
+Hence, A and B are disjoint sets.
+Example 12. If C = {3, 4, 5} and D = {4, 5, 6} , find C uD and C n D .
+Solution : Given that, C = {3, 4, 5} and D = {4, 5, 6}
+and CAD = {3, 4, 5} n{4, 5, 6} = {4, 5}
+c
+3
+4
+5
+D
+6

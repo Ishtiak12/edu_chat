@@ -1,0 +1,32 @@
+Simple Simultaneous Equations
+113
+Example 4. If 7 is added to the sum of digits of a number of two digits, the
+summation will be thrice the digit of the tens place. But, if we subtract 18 from
+the number, the digits change their position. Find the number.
+Solution : Let x and y be the digits of ones and tens place of the two digit
+number respectively.
+The number is x + 10y.
+According to the 1st condition, x + y + 7 = 3y
+or, x+y—3y = —7
+or, x-2y = ...0)
+According to the 2nd condition, x + 1 Oy — 18 = y + 1 Ox
+or, x +10y—y—10x=18
+or, 9y—9x=18
+or,
+18
+-2
+or,
+9
+y x 2.........(2)
+Adding (l) and (2), we get, — y = —5
+Putting the value of y in equation (1), we get
+Required number is = 3+ 50 = 53
+Example 5. If 7 is added to the numerator of a fraction, the fraction will be
+2 and if we subtract 2 from the denominator, the fraction will be 1. Find the
+fraction.
+x
+Solution : Let the fraction be
+According to the 1st condition,
+x + 7 = 2y
+x -2y = -7...........(1)
+Forma-15- Mathematics, Class-8

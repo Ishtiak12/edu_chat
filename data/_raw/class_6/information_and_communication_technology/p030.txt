@@ -1,0 +1,29 @@
+Information and Communication Technology
+25
+Teacher will give input any number after the software is loaded in the memory.
+Input will give the number to memory. Memory will receive the number and
+then will inform the processor all the steps of the software. Memory will give the
+result to output after finishing the IO steps. Output will inform the teacher that
+number.
+The teacher will examine whether the result is correct. (right answer: 20)
+When the learners understand how things are done, they are to be encouraged to
+write some softwares and then use them in a way.
+Here the software is written in easy English. In real computers, it is written in
+computer language. This is called computer programming. When you will study
+in colleges or universities, you will be able to write many good programmes by
+yourselves.
+#include<stdio.h>
+#include<conio.h>
+int main() {
+int varl, var2, result;
+printf("Enter first number: ");
+scanf ("0/0d", &varl);
+printf ("Enter second number:
+scanf ("%d" &var2);
+result = varl+var2;
+printf ("result of %d and %d is %d" varl, var2, result);
+getch();
+return O;
+We cannot read and understand the above
+programme, but a computer can.
+Forma-4, ICT-6

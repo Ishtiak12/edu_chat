@@ -1,0 +1,26 @@
+130
+8.
+9.
+10.
+11.
+Math
+If A = {1, 2, 3}, B = {2, a} and C = {a, b} , find the following sets :
+(a) Au B (b) B nC
+(c) An(BuC) (d) (AuB)uC
+If U = A = B = and C
+justify the correctness of the following relations :
+If P and Q are the sets of all the factors of 21 and 35 respectively,
+find P u Q.
+3
+4
+5
+6
+7
+9
+8
+10
+c
+Figure
+A. Write Set A in Set Builder Method.
+B. Express A, B and C in Tabular method and find AOC and AuB.
+C. Prove that (AuB)' = A'nB.'

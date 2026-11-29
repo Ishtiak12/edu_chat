@@ -1,0 +1,268 @@
+Class: 7
+Book: Mathematics (NCTB 2026, English version)
+Chapter 4: Multiplication and Division of Algebraic
+Lesson 3: Monomial Multiplied by Monomial  (book: Section 4.3)
+Source PDF pages: 64-70
+------------------------------------------------------------
+
+In the case of the multiplication of two monomial expressions, their
+numerical coefficients are to be multiplied by the rule of multiplying the signed
+numbers. The product is to be written by multiplying the algebraic symbols
+which exist in both terms using the law of indices. Other symbols remain
+unchanged in the product of multiplication.
+Example 1. Multiply 5x2y4 by 3x2y3 . Example 2. Multiply12a2xy2 by — 6ax3b.
+Solution : 3x y
+= (5 x 3) x (x 2 x x 2) x (y 4 xy3)
+= 15x4y7 [by rules of indices]
+The required product is 15x y .
+Example 3. Multiply— 7a2b4c by
+4a2c3d •
+Solution : (— 7a2b4c) x 4a2c3d
+— (—7 x (a2 x (c xc3)xd
+— 28a4b4c4d
+The required product is — 28a4b4c4d.
+Activity : Multiply :
+Solution : 12a2xy2 x (—6ax3b)
+= 12 x (—6) x (a2 x a) x bx (xx x3)xy
+2
+— — 72a3bx4y2
+The required product is — 72a3bx y
+Example 4. Multiply— 5a3bc5 by — 4ab5c2
+Solution : (—5a3bc5) x (—4ab5c2)
+= (—5) x (—4) x (a3 x a) x (b x 175) x (c 5 xc2)
+— 20a4b6c7
+The required product is 20a4b6c7 .
+(a) 7a2b5 by 8a5b2
+(b) —10x3y4z by 3x2y5
+(c) 9ab2x3y by —5xy2 (d) —8a3x4by2 by —4abxy
+Polynomial Multiplied by Monomial
+Any algebraic expression having more than one term is called polynomial
+expression. Such as: (5x2 y + 7xy2) is a polynomial expression. If a polynomial
+is multiplied by a monomial, then every term of the multiplicand (the first
+expression) is to be multiplied by the multiplier (the second expression).
+Multiplication and Division of Algebraic Expressions
+Example 5. Multiply 5x y + 7 xy by 5x3y3 .
+Solution : (5x2y +7 xy ) x 5x3y3
+= (5x2y x 5x3y3) + (7 xy x Alternative Method :
+5x2y + 7 xy
+= (5 x 5) x (x 2 x y3)+ 7 x 5 x (x (Y2 xy3)
+x 5x y
+= 25x5y4 +35x4y5
+25x5y4 + 35x4y
+The required product is 25x y + 35x The required product is 25x y + 35x y
+Example 6. Multiply 2a — b 3 + 3abc by a 4b 2
+Solution : (2a3 —b3 + a4b2
+= (2a3 x a4b2) — (1)3 x a4b2) + (3abcx a4b2)
+= 2a7b2 — a4b5 +3a5b3c
+Alternative Method :
+2a3— 173 + 3abc
+x a4b2
+2a7b2 —a4b5 +3a5b3c
+The required product is 2a b —a b 5 +3a b3c .
+Example 7. Multiply —3x2zy3 + 4z3xy2 —5y4x3z2 by
+—6x2y2z .
+Solution : (—3x2zy3 + 4z3xy2 —5y4x3z2)x (—6x2y2z)
+= (—3x2zy3) (—6x2y2z) + (4z3xy2) (—6x2y2z) — (5y4x3z2) x (—6x2y2z)
+= {(—3) x (—6) x x 2 xx2 x y 3 x y 2 xzx z} + {4x xxx x2 x y 2 x Y2 xz3 x z}
+— {5 x x x 3 x x 2 xy x y 2 x z 2 x z}
+= 18x4y5z2 + (—24x3y4z4) — (—30x5y6z3)
+= 18x4y5z2 — 24x3y4z4 + 30x5y6z3
+The required product is 18x y z — 24x y z + 30x y z
+Activity : Multiply the first expression by the second expression:
+(a) 5a2 + 8102, 4ab
+(b) 3p2q + 6pq3 +10p3q5, 8p3q2
+(c) —2c2d + 3d3c 5cd2, — 7c3d5.
+Polynomial Multiplied by Polynomial
+61
+If a polynomial is to be multiplied by another polynomial, each term
+of the multiplicand is to be multiplied by each term of the multiplier
+separately. The similar terms are written one below another.
+Expressions with sign are added by the rule of addition.
+If there are dissimilar terms, they are written separately and are placed
+in the product.
+Example 8. Multiply 3x + 2 y by x + y .
+Solution : 3x + 2 y
+3x2 + 2xy
+Multiplier
+Multiplying by x
+3xy + 2 y Multiplying by y
+2
+Adding, 3X -F 5XY -F 2 y
+Product
+Explanation :
+2 2xy
+x 3x
+Y 3xy 2 y
+2
+(3x + 2 y) x (x + y)
+=3x2 +5xy+2y .
+2
+2
+The required product is 3x + 5xy + 2 y
+Rules of Multiplication
+At first, we multiply each item of the multiplicand by the first term
+of the multiplier.
+Then multiply each term of the multiplicand by the second term
+of the multiplier. This product should be so written so that the like terms
+of both the product appear one below the other.
+The algebraic sum of the obtained two products is the required product.
+Multiplication and Division of Algebraic Expressions
+Example 9. Multiply a — 2ab + b2 by a — b.
+Solution : a
+a
+Adding, a
+— 2ab +
+a—b
+— 2a2b + ab2
+— a2b + 2ab2 —b3
+— 3a2b + 3ab2
+Multiplicand
+Multiplier
+Multiplying by a
+Multiplying by — b
+Product
+The required product is a — 3a b + 3ab2 — 173
+2X2 +3X —4 by 3x2 —4X—5.
+Example 10. Multiply
+Solution : 2x + 3x —4
+3x2 — 4x —5
+6x4 + 9x3 —12x
+2
+— 8x3 —12x2 +16x
+Multiplicand
+Multiplier
+2
+Multiplying by 3x
+Multiplying by — 4x
+— 10x2 — 15x + 20 Multiplying by — 5
+Adding,
+The required product is 6X + X — 34X + X + 20
+Activity : Multiply the first expression by the second expression :
+(b) a2 — -k 1)2, 3a -k 4b
+2
+10.1 A=x2 —xy+Y2, B=x2 + xy+Y
+and C
+4
+(a)
+(b)
+(c)
+Find the value of A — B
+Find product of A and B
+Show that, (C + A)/B=I
+(x 2 —xy+ y2)— (x 2 +xy+ y2)
+¯ x 2 —xy+y —x —xy—y
+= — 2xy Ans.
+(b) product of A and B = Ax B
+= (x 2 +xy+y2)
+= (x2 + —xy)(x2 + y 2 + xy)
+- (xy)2
+= (X -F 2.X2.y2
+= x 4 +2x2y2 + y —x y
+= x + x Y' + Y' Ans.
+(c) (C+A)/B
+63
+4
+x
+2
+1
+2
+(x 2 + xy+ —xy+ y2)
+(x2 —xy+ Y2)
+—1
+x
+1
+2
+[got from ' b']
+Right-hand side = Left-hand side (shown)
+Exercise
+Multiply the first expression by the second expression (1 to 24) :
+1.
+3.
+5.
+3
+3ab, 4a
+5a2x2, 3ax5y
+—2abx2, 10b3xyz
+2.
+4.
+6.
+5xy, 6az
+8a2b,
+- 2b2
+— 3p2q3,
+— 6p5q4
+—12m ax,
+— 2ma x
+7.
+2x+ 3y, 5xy
+9.
+2a2 —3b2 -Fc2, a3b2
+II.
+2a-3b, 3a+2b
+13.
+15.
+17.
+19.
+21.
+23.
+25.
+26.
+27.
+28.
+am
+m—m
+am
+Multiplication and Division of Algebraic Expressions
+2
+2
+8.
+10.
+12.
+14.
+16.
+18.
+20.
+22.
+X
+7a3bx5y2
+5322
+—3x ya b
+5x2 —4xy, 9x2y2
+x —y +3xyz, xy
+a + b, a—b
+x +2xy+y , x + y
+2
+Y ¯ I -FY-FY
+3
+If A = x2 + xy + Y2 and B = x —y, prove that, AB = x —y
+If A = a2 — ab + b2 and B = a -F b , AB
+Show that, (a + l)(a — + 1) = a4 —1.
+Show that, (x + y)(x — + y 2) = x
+Division of Algebraic Expressions
+Division Rule of Exponents
+5
+axaxaxaxa
+5
+2
+a
+axa
+—ax ax a.
+5-2
+where m and
+— what?
+4
+[cancelling the common
+factors from the numerator
+a 0 and the denominator ]
+n are natural numbers
+In general, am + an = a
+m—n
+and m > n, a O.
+This process is called division rule of exponents.
+If a O,
+Observe :
+am • am = — = a
+Again, am + am
+am
+am
+Corollary: a = l, a 0.

@@ -1,0 +1,36 @@
+22
+Information and Communication Technology
+OUTPUT
+UMT
+You can see in the picture that it has five major parts: input, output, memory,
+processor and control unit. When you give information and data to a computer
+through input, they are stored in the memory of the computer. The processor
+processes information and data and stores the results in the memory. When the
+work is completed, the computer returns you the information and data through
+output. This is the process of work of all computers of the world.
+Those of you who have either seen or used the computer, may have understood
+that the keyboard or the mouse is the means of giving input. We send data to the
+computer by this. The computer shows the result on the monitor after finishing
+the work or gives us a print through the printer. Therefore, these are the media of
+sending output. We see neither the memory nor the processor of a computer from
+outside; these are installed inside the computer.
+We have talked about keyboard, mouse, monitor and printer as the input and the
+output devices of a computer. You must have understood that a computer may
+have many instruments other than these. We shall discuss those instruments in
+the next lessons.
+We have told you how a computer works. But we have not told you how the
+uhutitu
+To activate a computer,
+softwares are necessary
+along with hardwares.
+same computer can sometimes be used for drawing
+pictures, for listening to music, and again for doing
+complex accounting work. If you do not know how
+that happens, then your knowledge regarding
+computers will be incomplete.
+Input, output, memory and processor that we have
+just discussed are instruments of some sort. These
+parts of a computer's instruments are called
+hardwares. We need to keep specific data in the
+memory of a computer if we want computer to do
+something for us. This data goes to the processor

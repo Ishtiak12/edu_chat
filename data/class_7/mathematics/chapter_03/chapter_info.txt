@@ -1,0 +1,161 @@
+Class: 7
+Book: Mathematics (NCTB 2026, English version)
+Chapter 3: Measurement
+Lessons: 1
+------------------------------------------------------------
+
+In real life, we constantly use different types of objects. Measurement is the
+determination of the quantity of those objects. Generally we measure length,
+weight, area and volume etc, in the case of solid objects. However, since liquids
+do not have a specific shape, the amount of liquid is determined by keeping it in
+a container and determining the volume of the container. In this chapter we will
+discuss in detail the measurement of length, area, weight and volume of liquids.
+At the end of this chapter, the students will be able to
+Explain the interrelation of measuring length and solve the related problems;
+Explain how weight and volume of liquid are measured and solve the related
+problems;
+Determine the area of rectangle and square by measuring of length and width
+using a scale;
+Measure the weight of goods by using different measuring units of weight;
+Measure volume of liquids using different measuring units of volume;
+Estimate measurements of things in our everyday life approximately.
+Measurement of Length
+We buy clothes, electric wire, rope etc., from market. These are bought
+and sold by comparing with a standard length. Again,we need to know the distance
+of a school, bazar or station from our home. This distance is also found by
+comparing with the same standard length. This standard length is known as
+the unit of measurement of length. There are two systems of measuring length.
+l. British system 2. Metric system.
+9
+12
+11
+14
+15
+4
+In British system yard, foot and inch are in use as the units of measurement of
+length. However, at present most of the countries of the world use metric
+system. In metric system metre, centimetre, kilometre are in use as the units of
+measurement of length. One ten-millionth part of the length from the North
+Pole to the Equator along the latitude passing through Paris, is considered to be
+I metre.
+In the metric system metre is the unit of measuring length.
+Measurement
+1 metre = One ten-millionth part of the length from the North pole to the Equator.
+North Pole
+Equator
+Throughout the world the metal scale made of admixture of Platinum and
+Uranium is considered as the ideal or standard scale. It is kept in French Science
+museum. For the necessity of different countries local scale is made from the standard
+scale to measure exactly.
+Observe that, for measuring lengths weights and volume of liquids, Bangladesh
+has introduced International Standard or System of International Unit (SI)
+in1982.
+Units of measurement of length
+Metric s stem
+British s stem
+10 millimetres (mm)
+IO centimetres
+IO decimetres
+10 metres
+10 decametres
+IO hectometres
+I centlmefre (cm)
+I decimetre (dm)
+1 metre (m)
+I decametre (dam)
+1 hectometre (hm)
+I kilometre km)
+12 inches
+3 feet
+1760 yards
+1 foot
+1 yard
+I mile
+Relation between Metric and British system
+I inch
+I mile
+I metre
+1 kilometre
+2•54 centimetres (approx.)
+I •61 kilometres (approx.)
+39•37 inches (approx.)
+0•62 miles a rox.
+Activity:
+l. Give examples of a few things of daily use that we measure by length.
+2. Measure the length and width of a book and a table in inches and
+centimetres with a ruler. Find from it how much centimetres are equal to
+I inch.
+3. Measure the length and width of your classroom with a measuring tape.
+Measurement of Area
+The concept of measurement of area is very important in our life. Our
+dwelling houses, educational institutions, hospitals and various institutions etc.
+are important constructions for us. We need to know the area of the land on
+which these institutions are built .
+An enclosed space is a region and the measurement of the region is area.
+Every region usually has length and width. So for the measurement of area, a
+square with a side of 1 unit length is taken as the unit of area. The unit of area is
+square unit. The area of a square of side I metre is square I metre. Similarly,
+1 square foot, I square centimetre etc are also used as units of area.
+1 unit
+1 square
+unit
+In measuring the area of a region, one needs to find out how many units fit
+in the region. Let the length of a side of a square be 1 metre. Therefore, the
+area of the square is I sq. metre. Each of the sides of the square is divided into
+ten equal parts and the opposite points of division are joined together.
+I Metre
+1 Metre
+Fig : 1
+I decimetre
+e I decimetre
+Fig : 2
+1 cm
+1 cm
+Fig : 3
+Measurement
+In figure 1 the length of sides of each small square is 1 decimetre. From the
+figure 2, it is visible that there are 100 very small squares in 1 small square in
+figure 1. So,
+1 square metre = 100 square decimetres.
+Similarly, considering the square with side of I decimetre in length and
+dividing into IO equal parts as before, it can be shown that the area I square
+decimeter = IO centimetres x IO centimetres or 100 square centimetres. So,
+I square metre 100 x 100 square centimetres = 1 10000 square centimetres.
+Observe, the meaning of 4 metres square is not the same as 4 square metres.
+4 metre square means a square region with a side of 4 metres in length and
+whose area is or 16 square metres. But 4 square metres means the area
+of region is 4 square metres.
+Formulae for area of some regions:
+Rectangle
+Parallelogram
+Area of the rectangle region
+b (breadth)
+I (length)
+h(height)
+I (base)
+Triangle
+h (height)
+b(base)
+= length x breadth
+=lxb
+Area of the parallelogram region
+base x height
+Area of the triangle region
+1
+x base x height
+Relation between Metric and British system in measuring area
+British system
+I sq. inch = 6.45 sq.centimetres (approx.)
+1 sq. foot = 929 sq. centimetres (approx.)
+I sq. yard 0.84 sq. metres (approx.)
+Activity
+Local system
+I sq.centimetre = 0.155 sq.inches (approx.)
+I sq. metre
+I hectre
+10.76 sq. feet (approx.)
+2.47 acres (approx.)
+1. Measure the length and breadth of a book and a table in centimeters
+with a ruler and find their areas.
+2. In groups measure the length and breadth of benches, tables, doors,
+windows etc with a ruler and find their areas.

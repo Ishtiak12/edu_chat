@@ -1,0 +1,41 @@
+130
+Communication Satellite
+Science
+We often communicate with the outside world over the telephone. When we use
+the telephone, a radio wave is sent through a dish antenna from our country to an
+artificial satellite. The satellite transmits the radio signal to the antenna in the
+receiving country. From there it reaches the telephone of the person with whom
+we are talking to.
+We also watch different cultural events, and sports like the World Cup or
+Olympic Games held in various countries using artificial satellites. It works in
+the same way where the signal is first sent to a satellite from a dish antenna
+which then sends it to our dish antenna. Finally, the information is shown in our
+television. Here, the satellite acts as a relay station. This satellite carries
+television programs and telephone news from one end of the earth to other end.
+For this reason the name of it is communication satellite. The 'Bangladesh
+Satellite-I ' launched by Bangladesh is a Communication Satellite.
+Weather Satellites
+We listen to the weather forecast on television and the radio, and read
+newspapers. Where do these media sources get their weather news? The Weather
+Satellite helps forecast teams inform us about the weather for that day or the
+upcoming days, including where clouds are forming and moving, or when and
+where it might rain. To make forecasts, the satellite observes air flow, cyclone
+formation, cloud condensation, and potential storm areas. That is why this
+satellite is called a weather satellite.
+Earth Observation Satellite
+These satellites can provide us with clear images of Earth's surface. By
+observing and taking photographs, they can determine the locations of ships at
+sea, detect potential oil leaks that cause pollution, and identify polluted and dirty
+cities. They can also monitor agricultural fields and send photographs to assess
+where crops are thriving and where insect invasions are happening. Earth
+observation satellites also help locate forest fires and identify icebergs in ships'
+paths. The satellites can also detect soil, water, and air pollution.
+Military Satellite
+To assist in military intelligence, the satellite is called a military satellite. They
+are used to locate enemy positions, assess if there are preparations for invasion
+by the enemy, and determine if there are any secret attacks.
+Navigation Satellite
+We travel by cars, trains, ships, and planes. It detects what the vessels are doing
+at specific locations, where the airplane is staying, and what it is doing. It also
+helps us move from one country to another. Navigation satellites are used to
+determine the exact positions of vehicles, marine vessels, and airplanes.

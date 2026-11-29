@@ -1,0 +1,41 @@
+Heat and temperature
+c
+The equation is
+103
+F-32
+9
+Where, C = the temperature in Celsius Scale,
+F = the temperature in Fahrenheit Scale
+Now let us look at an example.
+Example: A player of the Bangladesh Cricket Team fell sick while playing in Australia.
+An Australian doctor measured his temperature and found it 380C. What was the body
+temperature of that player in Fahrenheit scale?
+Solution :
+We know, C
+5
+Here, C-38
+38
+Therefore,
+5
+or,
+F _ 32
+9
+F-32
+9
+or, F-32= 342/5
+or, F = 68.4+32
+F =100.4
+The body temperature of that player in Fahrenheit scale is 100.40F.
+Work: Take a Celsius Scale and aFahrenheit Scale which are used to measure fever.
+Measure the temperature of your five friends in your class using the Fahrenheit
+Scale. Using the formula transform the measured temperature into Celsius Scale
+and fill up the table given below.
+Name of
+learners
+1.
+2.
+Temperature in
+Fahrenheit Scale
+Temperature in
+Celsius Scale
+Remarks

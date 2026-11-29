@@ -1,0 +1,36 @@
+Mathematics
+95
+Example 37. Find the L.C.M. of 2x2y + 4xy2 , 4x3y — 16xy3 and
+5x2y2 (x2 + 4xy + 4y2)
+Solution : 1st expression = 2x y +4xy = 2xy(x + 2 y)
+2nd expression 4x3y —16xy3 = 4xy(x2 —4y2) = 4xy(x + 2y)(x — 2 y)
+22 2
+2
+3rd expression =5x y (x +4xy+4y )=5x y (x + 2 y)
+The L.C.M. of the numerical coefficients 2, 4 and 5 is 20.
+The highest powers of the included factors of the given expressions
+are x , y , (x + — 2 y) respectively.
+The required L.C.M. is 20x2y2 (x — 2y)(x + 2y)2
+Activity : Find the L.C.M. :
+l. 3x2y3, 9x3y2 and 12x2y2
+3. x2 + lox +21, x4 -49x2
+2. 3612 +9, a 4 —9 and a4 + 6a2 +9
+Example 38. x3 —3x2 —l Ox, x 3 + 6x2 +8x and x 4 —5x
+Algabraic expressions.
+(a) Determine square of (3a + 2b — c)
+(b) Determine H.C.F of 1st and 2nd expressions
+(c) Determine L.C.M of the three expressions.
+Solution:
+—14x2 are three
+(a)
+(b)
+Square of (3a + 2b — c)
+= (3a+2b-c)2
+= (3a+2b)2
+= (3a)2 +2.3a.2b + (2b)2 —6ca —4bc + c2
+= 9a2 +4172 -Fc2
+= x 3 —3x2 —IOx
+1st expression
+= x(x2 —3x—10)
+= x(x2 -5x+2x-10)
+= x(x+2)(x—5)

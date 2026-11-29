@@ -1,0 +1,36 @@
+Computer Oriented Devices
+Lesson 9: Input Devices
+Digital Camera: A very familiar device to us is
+the camera. Digital cameras are very popular
+at this time. Although the introduction of
+digital cameras started a long time ago, its use
+as an input device for computers started much
+later. Initially, digital cameras were used as an
+input device for computers, especially in
+research work, especially in space research.
+Nowadays, almost all types of digital cameras
+can be used as an input device for computers.
+The digital camera is connected to the
+computer through the USB port and digital
+images are entered into the computer.
+21
+Digital Camera
+Webcam
+Webcam: Webcam or web camera is a special form of
+digital camera. It is connected to the computer as
+hardware. Usually, a web camera is connected to a
+laptop computer. Still images or video images can be
+entered into the computer as input through a web
+camera. Using a web camera, computer users can
+exchange images or videos directly with each other
+over the network. Webcam is used for mutual
+communication on social websites. Webcam are
+most commonly used in video conferences or video phones. It is called a
+webcam because of its widespread use on the World Wide Web.
+Webcams are currently being used for various security-related purposes.
+Starting from important state installations to various government and private
+institutions, these cameras are used for security purposes in homes. There is a
+direct connection to the computer with this camera. As a result, this camera
+constantly sends video images to the computer and stores them on the
+computer. Later, it is possible to identify criminals by viewing those video
+images. This method is also being used in our country to suppress crime.

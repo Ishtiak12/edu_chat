@@ -1,0 +1,46 @@
+184
+Information and Data
+interval along x-axis has started from 40, the broken segments represent the
+previous units upto 40.
+21
+19
+16
+o
+404142434445464748495051 5859606162636465
+mode
+Figure
+From the histogram, it is evident that the mode of frequency is in the class
+50 — 55. Hence the mode lies in this class. To find the mode, two line segments
+from uppermost corner points of the rectangle are joined crosswise with the
+corner points of the top of the rectangles before and after. The perpendicular
+is drawn on the base through their point of intersection. The interval is fixed
+from the point where the perpendicular meets x-axis. The fixed interval is
+the mode. Hence, the required mode is 52 kg.
+Example 3. Following is the frequency distribution table of the marks obtained
+in mathematics by 125 students of class X studying in a school. Draw a
+histogram and find the mode (approximate by) from the histogram.
+Interval 20-30 30-40 40-50 50-60 60-70 70-80 80-90 90-100
+Frequency
+5
+12
+30
+40
+20
+13
+3
+2
+Solution : x-axis and y-axis have been drawn on the graph paper. The histogram
+has been drawn considering the frequency along y-axis and class interval along
+x-axis. Here one unit of graph paper along x-axis and y-axis has been taken to
+represent 5 units. The broken marks have been used to show 0 to 20 along x-axis.
+40
+35
+30
+25
+20
+15
+10
+05
+o
+20 253035404550 5560657075 808590 95100
+Figure

@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Learning Hub · Dashboard</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #18243a;
+      background: #f5f7fb;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      --ink: #18243a;
+      --muted: #748198;
+      --line: #e8edf4;
+      --brand: #4f46e5;
+      --brand-dark: #4338ca;
+      --surface: #fff;
+      --shadow: 0 12px 36px #26314a0b, 0 2px 6px #26314a08;
+    }
+    * { box-sizing: border-box; }
+    body { min-width: 320px; margin: 0; background: radial-gradient(ellipse at 50% -25%, #e8edff 0, transparent 55%), #f5f7fb; }
+    button, input, select, textarea { font: inherit; }
+    button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
+    :focus-visible { outline: 3px solid #818cf8; outline-offset: 2px; }
+    .topbar { position: sticky; top: 0; z-index: 10; height: 70px; display: flex; align-items: center; justify-content: space-between; padding: 0 max(28px, calc((100% - 1320px) / 2)); background: #ffffffed; border-bottom: 1px solid #e7ebf2; backdrop-filter: blur(14px); }
+    .brand { display: flex; align-items: center; gap: 11px; color: #17243b; text-decoration: none; font-size: 15px; font-weight: 760; letter-spacing: -.02em; }
+    .brand-mark { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 12px; background: linear-gradient(145deg, #655df6, #4338ca); color: white; box-shadow: 0 5px 12px #4f46e538; }
+    nav { display: flex; align-items: center; gap: 5px; }
+    nav a { padding: 9px 13px; border-radius: 9px; color: #68758a; text-decoration: none; font-size: 12px; font-weight: 680; transition: background .16s, color .16s; }
+    nav a.active, nav a:hover { color: var(--brand-dark); background: #efefff; }
+    main { max-width: 1320px; margin: 0 auto; padding: 34px 28px 60px; }
+    .heading { display: flex; justify-content: space-between; align-items: center; gap: 24px; margin-bottom: 25px; }
+    .eyebrow { color: var(--brand); font-size: 10px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    h1 { margin: 6px 0 7px; color: #17243b; font-size: clamp(24px, 2.4vw, 32px); font-weight: 760; letter-spacing: -.045em; }
+    .subheading { color: var(--muted); font-size: 13px; }
+    .heading-actions { display: flex; align-items: center; gap: 13px; }
+    .status-line { display: flex; gap: 8px; flex-wrap: wrap; }
+    .pill { display: inline-flex; gap: 8px; align-items: center; min-height: 34px; border: 1px solid var(--line); border-radius: 99px; padding: 0 11px; background: #fff; color: #59677d; font-size: 11px; box-shadow: 0 2px 4px #17203305; }
+    .pill b { color: #27364e; font-weight: 680; }
+    .dot { width: 7px; height: 7px; display: inline-block; border-radius: 50%; background: #15a675; box-shadow: 0 0 0 3px #15a67518; }
+    .dot.offline { background: #e7a12d; box-shadow: 0 0 0 3px #e7a12d1c; }
+    .button-link { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 38px; border-radius: 9px; padding: 0 13px; background: var(--brand); color: #fff; text-decoration: none; font-size: 12px; font-weight: 700; box-shadow: 0 4px 10px #4f46e526; }
+    .button-link:hover { background: var(--brand-dark); }
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 0 0 23px; }
+    .stat-card { position: relative; min-height: 132px; overflow: hidden; padding: 17px 18px; border: 1px solid #e9edf4; border-radius: 14px; background: var(--surface); box-shadow: var(--shadow); }
+    .stat-card::after { position: absolute; right: -25px; bottom: -40px; width: 100px; height: 100px; border-radius: 50%; background: #f0efff; content: ""; }
+    .stat-card:nth-child(2)::after { background: #e9f8f3; }
+    .stat-card:nth-child(3)::after { background: #fff4e7; }
+    .stat-card:nth-child(4)::after { background: #eaf3ff; }
+    .stat-top { position: relative; z-index: 1; display: flex; justify-content: space-between; align-items: center; color: #6f7c91; font-size: 11px; font-weight: 600; }
+    .stat-top span:last-child { display: grid; place-items: center; width: 27px; height: 27px; border-radius: 8px; background: #f1f0ff; color: var(--brand); font-size: 9px; font-weight: 800; }
+    .stat-card:nth-child(2) .stat-top span:last-child { background: #e9f8f3; color: #16835f; }
+    .stat-card:nth-child(3) .stat-top span:last-child { background: #fff4e7; color: #ba7318; }
+    .stat-card:nth-child(4) .stat-top span:last-child { background: #eaf3ff; color: #3474c5; }
+    .stat-value { position: relative; z-index: 1; margin-top: 11px; color: #19263d; font-size: 28px; font-weight: 770; letter-spacing: -.045em; }
+    .stat-caption { position: relative; z-index: 1; margin-top: 3px; color: #8792a4; font-size: 10px; }
+    .panel { border: 1px solid #e7ecf3; border-radius: 14px; background: #fff; box-shadow: var(--shadow); overflow: hidden; }
+    .panel-head { display: flex; justify-content: space-between; align-items: center; gap: 14px; padding: 18px 20px; border-bottom: 1px solid #edf0f5; }
+    h2 { margin: 0; color: #1c2940; font-size: 15px; font-weight: 730; letter-spacing: -.02em; }
+    .panel-note { margin-top: 4px; color: #8290a4; font-size: 11px; line-height: 1.5; }
+    .filters { display: grid; grid-template-columns: minmax(210px, 1fr) 140px 180px auto; gap: 9px; padding: 13px 20px; background: #fcfdff; border-bottom: 1px solid #edf0f5; }
+    input, select, textarea { color: #263248; border: 1px solid #dce3ed; border-radius: 8px; background: white; outline: none; transition: border-color .16s, box-shadow .16s; }
+    input, select { width: 100%; height: 38px; padding: 0 11px; font-size: 11px; }
+    input::placeholder { color: #9aa5b5; }
+    input:focus, select:focus, textarea:focus { border-color: #9893ff; box-shadow: 0 0 0 3px #625bef18; }
+    button { border: 0; border-radius: 8px; padding: 9px 13px; background: var(--brand); color: white; font-size: 11px; font-weight: 700; cursor: pointer; transition: background .16s, transform .16s, box-shadow .16s; }
+    button:hover { background: var(--brand-dark); box-shadow: 0 4px 10px #4f46e526; }
+    button:active { transform: translateY(1px); }
+    button:disabled { opacity: .55; cursor: wait; box-shadow: none; }
+    button.secondary { border: 1px solid #dce3ed; background: white; color: #49576d; box-shadow: none; }
+    button.secondary:hover { border-color: #c6ccff; background: #f8f8ff; color: var(--brand-dark); }
+    button.small { padding: 7px 10px; font-size: 10px; }
+    .table-wrap { max-height: 61vh; overflow: auto; }
+    table { width: 100%; min-width: 880px; border-collapse: separate; border-spacing: 0; text-align: left; }
+    th { position: sticky; top: 0; z-index: 1; padding: 10px 14px; border-bottom: 1px solid #edf0f5; background: #fafbfe; color: #8390a3; font-size: 9px; font-weight: 760; letter-spacing: .09em; text-transform: uppercase; }
+    td { padding: 12px 14px; border-bottom: 1px solid #f0f2f6; color: #4e5c72; font-size: 11px; vertical-align: middle; }
+    tbody tr:last-child td { border-bottom: 0; }
+    tbody tr:hover td { background: #fafaff; }
+    .filename { max-width: 390px; color: #26344c; font-weight: 650; overflow-wrap: anywhere; }
+    .muted { margin-top: 3px; color: #8b96a9; font-size: 10px; }
+    .tag { display: inline-block; border: 1px solid #e7e8ff; border-radius: 99px; padding: 4px 8px; background: #f3f2ff; color: #5148bb; font-size: 9px; font-weight: 720; white-space: nowrap; }
+    .tag.edited { border-color: #f7e4bf; background: #fff8e9; color: #a36305; }
+    .row-actions { display: flex; gap: 6px; white-space: nowrap; }
+    .pagination { display: flex; justify-content: space-between; align-items: center; padding: 11px 18px; border-top: 1px solid #edf0f5; color: #7a879a; font-size: 10px; }
+    .page-buttons { display: flex; gap: 6px; }
+    .empty, .error { padding: 28px 20px; text-align: center; color: #8290a4; font-size: 12px; }
+    .error { color: #b42318; }
+    .detail-backdrop { position: fixed; inset: 0; z-index: 30; display: flex; justify-content: flex-end; background: #15223a66; backdrop-filter: blur(3px); animation: fade-in .16s ease-out; }
+    .detail-backdrop[hidden] { display: none; }
+    #detail { display: block; width: min(760px, 100%); height: 100%; margin: 0; border: 0; border-radius: 18px 0 0 18px; box-shadow: -18px 0 50px #12203a22; overflow-y: auto; animation: slide-in .2s ease-out; }
+    .detail-header { position: sticky; top: 0; z-index: 2; display: flex; justify-content: space-between; gap: 15px; align-items: start; padding: 18px 20px; border-bottom: 1px solid #edf0f5; background: #ffffffed; backdrop-filter: blur(12px); }
+    .detail-header h2 { margin-top: 4px; overflow-wrap: anywhere; }
+    .detail-content { padding: 18px 20px 26px; }
+    .edit-label { display: flex; justify-content: space-between; gap: 12px; align-items: center; margin-bottom: 8px; color: #35435a; font-size: 11px; font-weight: 700; }
+    textarea { width: 100%; min-height: 260px; resize: vertical; padding: 12px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; line-height: 1.7; }
+    .detail-actions { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 9px; }
+    .detail-actions .right { display: flex; gap: 7px; }
+    .notice { margin: 9px 0 0; color: #79869a; font-size: 10px; line-height: 1.5; }
+    .chunks { display: grid; gap: 9px; margin-top: 18px; }
+    .chunk { border: 1px solid #e8ecf3; border-radius: 10px; overflow: hidden; }
+    .chunk-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; align-items: center; padding: 9px 11px; border-bottom: 1px solid #e9edf4; background: #fafbff; color: #5f6e85; font-size: 10px; }
+    .chunk-body { padding: 11px; color: #46546b; white-space: pre-wrap; font-size: 11px; line-height: 1.65; }
+    .vector-preview { margin-top: 8px; color: #78859a; font-family: ui-monospace, monospace; font-size: 9px; overflow-wrap: anywhere; }
+    .vector-full { max-height: 140px; overflow: auto; margin: 8px 0 0; padding: 9px; border-radius: 6px; background: #f5f6fa; color: #53627a; font-size: 9px; white-space: pre-wrap; overflow-wrap: anywhere; }
+    #toast { position: fixed; right: 22px; bottom: 22px; z-index: 50; display: none; max-width: min(420px, calc(100vw - 32px)); padding: 12px 15px; border: 1px solid #ffffff24; border-radius: 10px; color: white; background: #17243b; box-shadow: 0 12px 32px #17203330; font-size: 11px; }
+    @keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes slide-in { from { transform: translateX(24px); opacity: .7; } to { transform: translateX(0); opacity: 1; } }
+    @media (max-width: 850px) { .stats { grid-template-columns: repeat(2, 1fr); } .filters { grid-template-columns: 1fr 1fr; } .heading { align-items: start; flex-direction: column; } .heading-actions { width: 100%; justify-content: space-between; } }
+    @media (max-width: 540px) { .topbar { height: 62px; padding: 0 14px; } main { padding: 23px 13px 40px; } .brand span:last-child { display: none; } .stats { gap: 8px; } .stat-card { min-height: 112px; padding: 13px; } .stat-value { font-size: 23px; } .filters { grid-template-columns: 1fr; padding: 12px; } .panel-head { align-items: start; padding: 15px; } .detail-backdrop { align-items: end; } #detail { width: 100%; height: min(94vh, 900px); border-radius: 17px 17px 0 0; } .detail-content { padding: 14px; } .detail-actions { align-items: start; flex-direction: column; } .detail-actions .right { width: 100%; } .detail-actions .right button { flex: 1; } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/dashboard"><span class="brand-mark" aria-hidden="true">L</span><span>Learning Hub</span></a>
+    <nav aria-label="Primary navigation"><a class="active" href="/dashboard" aria-current="page">Dashboard</a><a href="/chat">Chat & history</a></nav>
+  </header>
+  <main>
+    <section class="heading">
+      <div>
+        <div class="eyebrow">Knowledge base</div>
+        <h1>Learning dashboard</h1>
+        <div class="subheading">Explore textbook documents, chunks, and embedding details.</div>
+      </div>
+      <div class="heading-actions">
+        <div class="status-line">
+          <span class="pill"><i class="dot" id="database-dot"></i>Database <b id="database-status">Checking</b></span>
+          <span class="pill"><i class="dot" id="embedding-dot"></i>Embedding <b id="embedding-status">Checking</b></span>
+        </div>
+        <a class="button-link" href="/chat">Open learning chat <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="stats">
+      <article class="stat-card"><div class="stat-top"><span>Indexed documents</span><span>DOCS</span></div><div class="stat-value" id="stat-documents">—</div><div class="stat-caption" id="stat-dataset">from the textbook dataset</div></article>
+      <article class="stat-card"><div class="stat-top"><span>Indexed chunks</span><span>CHUNKS</span></div><div class="stat-value" id="stat-chunks">—</div><div class="stat-caption">searchable lesson passages</div></article>
+      <article class="stat-card"><div class="stat-top"><span>Subjects / classes</span><span>COURSE</span></div><div class="stat-value"><span id="stat-subjects">—</span><span style="color:#aab3c1"> / </span><span id="stat-classes">—</span></div><div class="stat-caption">across indexed classes</div></article>
+      <article class="stat-card"><div class="stat-top"><span>Embedding model</span><span>VECTOR</span></div><div class="stat-value" style="font-size:19px" id="stat-model">—</div><div class="stat-caption"><span id="stat-dimensions">—</span>-dimensional vectors</div></article>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div><h2>Indexed documents</h2><div class="panel-note">Search the source documents and their indexed chunks. Select a document to inspect or edit.</div></div>
+        <span class="tag" id="results-count">0 documents</span>
+      </div>
+      <div class="filters">
+        <input id="search" type="search" placeholder="Search title, source path, or chunk content">
+        <select id="class-filter"><option value="">All classes</option></select>
+        <select id="subject-filter"><option value="">All subjects</option></select>
+        <button id="search-button">Search documents</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Document</th><th>Class / subject</th><th>Chapter / lesson</th><th>Type</th><th>Chunks</th><th>State</th><th>Actions</th></tr></thead>
+          <tbody id="documents-body"><tr><td colspan="7" class="empty">Loading indexed documents…</td></tr></tbody>
+        </table>
+      </div>
+      <div class="pagination">
+        <span id="page-label">Page 1</span>
+        <div class="page-buttons"><button class="secondary small" id="prev-page">Previous</button><button class="secondary small" id="next-page">Next</button></div>
+      </div>
+    </section>
+
+    <div class="detail-backdrop" id="detail-backdrop" hidden>
+    <section class="panel" id="detail" role="dialog" aria-modal="true" aria-labelledby="detail-title" tabindex="-1">
+      <div class="detail-header">
+        <div><div class="eyebrow">Document details</div><h2 id="detail-title"></h2><div class="panel-note" id="detail-meta"></div></div>
+        <button class="secondary small" id="close-detail" aria-label="Close document details">Close</button>
+      </div>
+      <div class="detail-content">
+        <div class="edit-label"><span>Source document text</span><span class="tag" id="edit-state">Original dataset</span></div>
+        <textarea id="document-content" spellcheck="false" aria-label="Document content"></textarea>
+        <div class="detail-actions">
+          <span class="muted">Editing here changes the indexed copy only. The original textbook file stays unchanged.</span>
+          <div class="right"><button class="secondary" id="cancel-edit">Reload</button><button id="save-document">Save & re-ingest chunks</button></div>
+        </div>
+        <div class="notice" id="save-notice">Saving confirms the edit, recreates chunks, and regenerates their embeddings.</div>
+        <div class="chunks" id="chunks"></div>
+      </div>
+    </section>
+    </div>
+  </main>
+  <div id="toast" role="status"></div>
+  <script>
+    const $ = (id) => document.getElementById(id);
+    const state = { page: 1, pages: 1, selected: null, documents: [] };
+    let toastTimer;
+    let detailReturnFocus = null;
+
+    function toast(message, error = false) {
+      const el = $("toast");
+      el.textContent = message;
+      el.style.background = error ? "#b42318" : "#172033";
+      el.style.display = "block";
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => { el.style.display = "none"; }, 4000);
+    }
+
+    async function fetchJson(url, options = {}) {
+      const response = await fetch(url, options);
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error || `Request failed (${response.status})`);
+      return data;
+    }
+
+    async function loadStatus() {
+      try {
+        const data = await fetchJson("/api/status");
+        $("database-status").textContent = data.indexed.status;
+        $("database-dot").classList.toggle("offline", data.indexed.status !== "online");
+        $("embedding-status").textContent = data.embedding.status;
+        $("embedding-dot").classList.toggle("offline", data.embedding.status !== "online");
+        $("stat-documents").textContent = Number(data.indexed.documents).toLocaleString();
+        $("stat-dataset").textContent = `${Number(data.dataset.documents).toLocaleString()} source documents available`;
+        $("stat-chunks").textContent = Number(data.indexed.chunks).toLocaleString();
+        $("stat-subjects").textContent = data.indexed.subjects;
+        $("stat-classes").textContent = data.indexed.classes;
+        $("stat-model").textContent = data.embedding.model;
+        $("stat-dimensions").textContent = data.embedding.dimensions;
+        const classFilter = $("class-filter");
+        const selectedClass = classFilter.value;
+        classFilter.innerHTML = '<option value="">All classes</option>';
+        (data.dataset.classes || []).forEach((level) => {
+          const option = new Option(`Class ${level}`, level);
+          classFilter.add(option);
+        });
+        classFilter.value = selectedClass;
+        updateSubjectOptions(data.dataset.subjects || {});
+      } catch (error) {
+        toast(error.message, true);
+      }
+    }
+
+    function updateSubjectOptions(subjectsByClass) {
+      const filter = $("subject-filter");
+      const selected = filter.value;
+      const level = $("class-filter").value;
+      const names = level ? (subjectsByClass[level] || []) : [...new Set(Object.values(subjectsByClass).flat())].sort();
+      filter.innerHTML = '<option value="">All subjects</option>';
+      names.forEach((name) => filter.add(new Option(name.replaceAll("_", " "), name)));
+      filter.value = names.includes(selected) ? selected : "";
+    }
+
+    async function loadDocuments() {
+      const body = $("documents-body");
+      body.innerHTML = '<tr><td colspan="7" class="empty">Searching indexed documents…</td></tr>';
+      const params = new URLSearchParams({
+        page: String(state.page),
+        page_size: "20",
+        q: $("search").value.trim(),
+        class_level: $("class-filter").value,
+        subject: $("subject-filter").value
+      });
+      try {
+        const data = await fetchJson(`/api/documents?${params}`);
+        state.documents = data.documents;
+        state.pages = Math.max(data.pages, 1);
+        $("results-count").textContent = `${data.total.toLocaleString()} document${data.total === 1 ? "" : "s"}`;
+        $("page-label").textContent = `Page ${data.page} of ${state.pages}`;
+        $("prev-page").disabled = data.page <= 1;
+        $("next-page").disabled = data.page >= state.pages;
+        if (!data.documents.length) {
+          body.innerHTML = '<tr><td colspan="7" class="empty">No indexed documents match these filters.</td></tr>';
+          return;
+        }
+        body.innerHTML = data.documents.map((doc) => `
+          <tr>
+            <td><div class="filename">${escapeHtml(doc.source_path)}</div><div class="muted">${escapeHtml(doc.chapter_title || doc.lesson_title || "")}</div></td>
+            <td>Class ${doc.class_level}<div class="muted">${escapeHtml(doc.subject.replaceAll("_", " "))}</div></td>
+            <td>${escapeHtml(doc.chapter_id)}<div class="muted">${escapeHtml(doc.lesson_id || "chapter overview")}</div></td>
+            <td><span class="tag">${escapeHtml(doc.document_type)}</span></td>
+            <td><b>${doc.chunk_count}</b></td>
+            <td><span class="tag ${doc.is_edited ? "edited" : ""}">${doc.is_edited ? "Edited" : "Indexed"}</span></td>
+            <td><div class="row-actions"><button class="secondary small" data-open="${doc.id}">Inspect</button><button class="small" data-edit="${doc.id}">Edit</button></div></td>
+          </tr>`).join("");
+        body.querySelectorAll("[data-open]").forEach((button) => button.addEventListener("click", () => openDocument(button.dataset.open)));
+        body.querySelectorAll("[data-edit]").forEach((button) => button.addEventListener("click", () => openDocument(button.dataset.edit)));
+      } catch (error) {
+        body.innerHTML = `<tr><td colspan="7" class="error">${escapeHtml(error.message)}</td></tr>`;
+      }
+    }
+
+    async function openDocument(id) {
+      try {
+        const doc = await fetchJson(`/api/documents/${id}`);
+        if ($("detail-backdrop").hidden) detailReturnFocus = document.activeElement;
+        state.selected = doc;
+        $("detail-backdrop").hidden = false;
+        document.body.style.overflow = "hidden";
+        $("detail-title").textContent = doc.source_path;
+        $("detail-meta").textContent =
+          `Class ${doc.class_level} · ${doc.subject.replaceAll("_", " ")} · ${doc.chapter_id} · ${doc.chunk_count} chunks · ${doc.content_hash}`;
+        $("document-content").value = doc.content;
+        $("edit-state").textContent = doc.is_edited ? "Edited index copy" : "Original dataset";
+        $("chunks").innerHTML = doc.chunks.length ? doc.chunks.map((chunk) => `
+          <article class="chunk">
+            <div class="chunk-head">
+              <span><b>Chunk ${chunk.chunk_index + 1}</b> · ${chunk.token_count} tokens · ${escapeHtml(chunk.model_name)} · ${chunk.embedding_dim}D</span>
+              <button class="secondary small" data-vector="${chunk.id}">Show full vector</button>
+            </div>
+            <div class="chunk-body">${escapeHtml(chunk.chunk_text)}
+              <div class="vector-preview">Embedding preview (first 8): [${chunk.embedding_preview.map((value) => Number(value).toFixed(5)).join(", ")}]</div>
+              <pre class="vector-full" id="vector-${chunk.id}" hidden></pre>
+            </div>
+          </article>`).join("") : '<div class="empty">No chunks are indexed for this document.</div>';
+        $("chunks").querySelectorAll("[data-vector]").forEach((button) => {
+          button.addEventListener("click", () => loadEmbedding(doc.id, button.dataset.vector, button));
+        });
+        $("close-detail").focus();
+      } catch (error) {
+        toast(error.message, true);
+      }
+    }
+
+    function closeDocumentDetail() {
+      if (state.selected && $("document-content").value !== state.selected.content &&
+          !confirm("Discard your unsaved document changes?")) return;
+      $("detail-backdrop").hidden = true;
+      document.body.style.overflow = "";
+      state.selected = null;
+      if (detailReturnFocus && detailReturnFocus.isConnected) detailReturnFocus.focus();
+    }
+
+    async function loadEmbedding(documentId, chunkId, button) {
+      const pre = $(`vector-${chunkId}`);
+      if (!pre.hidden) { pre.hidden = true; button.textContent = "Show full vector"; return; }
+      try {
+        const data = await fetchJson(`/api/documents/${documentId}/chunks/${chunkId}/embedding`);
+        pre.textContent = JSON.stringify(data.embedding);
+        pre.hidden = false;
+        button.textContent = "Hide vector";
+      } catch (error) {
+        toast(error.message, true);
+      }
+    }
+
+    async function saveDocument() {
+      const doc = state.selected;
+      if (!doc) return;
+      const content = $("document-content").value;
+      if (content === doc.content) { toast("No content changes to save."); return; }
+      if (!confirm("Save this edited document and re-create its chunks and embeddings? The original dataset file will not be changed.")) return;
+      const button = $("save-document");
+      button.disabled = true;
+      button.textContent = "Re-ingesting…";
+      try {
+        const result = await fetchJson(`/api/documents/${doc.id}`, {
+          method: "PUT",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ content, expected_content_hash: doc.content_hash })
+        });
+        toast(`Saved and re-ingested: ${result.chunks_created} chunks using ${result.embedding_model}.`);
+        await openDocument(doc.id);
+        await loadDocuments();
+        await loadStatus();
+      } catch (error) {
+        toast(error.message, true);
+      } finally {
+        button.disabled = false;
+        button.textContent = "Save & re-ingest chunks";
+      }
+    }
+
+    function escapeHtml(value) {
+      return String(value ?? "").replace(/[&<>"']/g, (char) =>
+        ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
+    }
+
+    $("search-button").addEventListener("click", () => { state.page = 1; loadDocuments(); });
+    $("search").addEventListener("keydown", (event) => {
+      if (event.key === "Enter") { state.page = 1; loadDocuments(); }
+    });
+    $("class-filter").addEventListener("change", async () => {
+      updateSubjectOptions((await fetchJson("/api/status")).dataset.subjects || {});
+      state.page = 1;
+      loadDocuments();
+    });
+    $("subject-filter").addEventListener("change", () => { state.page = 1; loadDocuments(); });
+    $("prev-page").addEventListener("click", () => { if (state.page > 1) { state.page--; loadDocuments(); } });
+    $("next-page").addEventListener("click", () => { if (state.page < state.pages) { state.page++; loadDocuments(); } });
+    $("save-document").addEventListener("click", saveDocument);
+    $("cancel-edit").addEventListener("click", () => {
+      if (state.selected && $("document-content").value !== state.selected.content &&
+          !confirm("Discard your unsaved changes and reload this document?")) return;
+      if (state.selected) openDocument(state.selected.id);
+    });
+    $("close-detail").addEventListener("click", closeDocumentDetail);
+    $("detail-backdrop").addEventListener("click", (event) => {
+      if (event.target === $("detail-backdrop")) closeDocumentDetail();
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && !$("detail-backdrop").hidden) closeDocumentDetail();
+    });
+
+    loadStatus().then(loadDocuments);
+    setInterval(loadStatus, 15000);
+  </script>
+</body>
+</html>

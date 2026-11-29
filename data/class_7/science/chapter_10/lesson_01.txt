@@ -1,0 +1,62 @@
+Class: 7
+Book: Science (NCTB 2026, English version)
+Chapter 10: Phenomena of Electricity and Magnet
+Lesson 1: 2
+Source PDF pages: 117-118
+------------------------------------------------------------
+
+Origination of Charge
+We know that elements are composed of many small
+particles. It is called atom. Atoms are composed of
+electron, proton and neutron. It has nucleus at the centre
+which is composed of proton and neutron. Electrons
+move round the nucleus. Proton is positively ( +) charged,
+electron is negatively (-) charged and neutron is neutral
+particle. The positive charge on the proton is equal and
+opposite to the negative charge on the electron.
+n
+Fig- 10.1
+But it is interesting that the atom itself behaves neutral. Atom is neither positive
+nor negative. There is no charge in atom. What is the reason? The reason is that
+an atom contains similar number of proton and electron. That is why atom is
+charge neutral. When two matters are rubbed, electrons from one substance can
+move into the other. Thus the number of electrons can be raised in a substance.
+Now let's give an example. A glass bottle has been rubbed with a piece of silk
+cloth. It will be seen that silk cloth will attract electron towards it. For that the
+bottle will be positively charged and the silk cloth will be negatively charged. So
+it is clear that no charge is created because of rubbing rather the existing change
+of the matter moves from one to another.
+Property of Charge
+Now we can definitely understand that how charge is produced. Now we will see
+what types of properties are shown by the charge (positive and negative). For
+that we will do the following works.
+Activity: Knowing the properties of charge.
+Necessary equipments: two combs, woolen cloth.
+Method: Hang a small comb by tying it with a ribbon
+on a dry stick. It should be hung in such a way that it
+cannot touch any other things. Now hang one more
+plastic comb on another dry stick so that it can move
+freely. Now rub both of the combs with wooden cloth
+for some time. Now bring the combs close to each
+other. What do you observe? The combs are repulsing
+each other. Now bring the woolen cloth close to the
+comb, it will attract the woolen cloth.
+Fig- 10.2: Knowing the
+properties of charge
+Phenomena of electricity and magnet
+Activity : Demonstrating properties of charge.
+Necessary equipment: two balloons, ribbon, woolen cloth or sweater, piece
+of paper.
+Fig- 10.3 : Demonstrating Properties of charge
+Method: Tie the two balloons with ribbon by blowing them up. Now rub the
+balloon with woolen cloth or sweater and bring it to the pieces of paper. It
+will be seen that the balloon will attract the pieces of paper. What is the
+reason? The reason is that rubbing creates charge in woolen cloth and
+balloon. What will happen when first balloon will bring to the second one?
+You will see that two balloons are going far from one another because the
+rubbing has created similar charge to both of the balloons.
+Could you take any decision from the above work? Yes, two decisions can be made
+from this:
+a. Charges of same nature repel each other (in terms of two balloons and two
+combs).
+b. Charges of opposite nature attract each other (Woolen cloth and balloon).

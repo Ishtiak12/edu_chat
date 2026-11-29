@@ -1,0 +1,209 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 11: Light
+Lesson 6: Human Eye  (book: Lesson 9-10)
+Source PDF pages: 124-128
+------------------------------------------------------------
+
+The eye is one of our five sense organs. We see things with our eyes. The
+functioning of the human eye is similar to that of a camera. The special parts of
+the human eyes are shown in the picture. Its main parts are described below.
+a) Eye-ball: In the cavity of the eye there is a spherical object which can be rotated
+within a certain limit. This is known as eye ball.
+b) Sclera: This is a white covering of the eye-ball which is hard, fibrous and opaque.
+It protects the eye from external harmful effects and preserves the shape of the eye.
+c) Cornea:Thefrontal part of the sclera is called cornea.
+This part of the sclera is transparent and bulges
+outwards more than other parts.
+d) Choroid: It is a black membrane that covers the inner
+body of sclera. Due to its blackness, the light entering
+the eye is not reflected.
+e) Irish: It is an opaque membrane that remains just
+behind the cornea. This membrane can be various
+colours such as blue, deep brown, black etc. for
+different persons.
+Iris
+Cornea
+Pupil
+Aqueous
+hummar
+Fig
+Retina
+Lens
+Vitreous
+ummou
+Sclera
+Choroid
+Optic
+Nerve
+. 11.9: Internal Structure
+of Human eye
+f) Pupil: It is a circular hole at the centre of the cornea which is connected to
+muscular cells. The size of the pupil's aperture can be altered by the expansion
+and contraction of the muscles attached to it.
+g) Crystalline convex lens: This is a convex lens made of soft jelly like material
+which is situated behind the cornea.
+h) Retina: It is a light sensitive rose coloured translucent membrane located
+behind the eye-ball. When light falls on retina it creates some excitements in
+those nerves and produce the sensation of sight in the brain.
+i) Aqueous humour and vitreous humour: The space between the lens
+and the cornea is filled with some kind of transparent watery substance. This is
+called aqueous humour. The space between the lens and the retina is filled with a
+jelly like substance. This is called vitreous humour.
+Photographic Camera
+This instrument is used to take photograps
+on photographic plates with the help of lenses.
+This is why it is called a Photographic Camera
+or in Short Camera. The different parts of
+the camera are: l) Camera Box, 2) Camera lens,
+3) Aperture, 4) Shutter, 5) Screen, 6) Photographic
+Plate, 7) Slide.
+Shu
+Lens
+s
+P
+q
+Film
+Image
+Fig I l. IO: Photographic Camera
+Function of a camera: Before taking the photograph of an object theground
+glass screen of the camera is directed toward the Object PQ and the shutter is
+opened. By adjusting distance between the lens and the screen the image Pq of
+the object is focused on the screen which is placed opposite to the object. The
+proper brightness of the image is obtained by adjusting the aperture. Next, the
+ground glass screen is removed, and the shutter is closed before the ground glass
+is replaced with the photographic plate. Then, the slide cover is removed,
+allowing the photographic plate to be exposed to a specific amount of light
+through the shutter and aperture. After that the aperture is again closed. This
+controlling of light is called the exposure. The incident light causes chemical
+reaction to the silver halide grains contained in the emulsion of the photographic
+plate.
+Light
+Now the slide is covered and the photographic plate is taken to the dark room.
+Then, the photographic plate is removed from the slide and immersed in a
+chemical solution called developer. The parts of the film are chemically reduced
+from silver halide to metallic silver, resulting in a reduction process. The areas
+of the object that emitted more light result in a greater quantity of silver being
+deposited in those parts of the plate, which proportionately darkens the
+corresponding areas of the film. The thickness of the silver coating depends on
+the brightness of the light and the duration of exposure. After washing the film,
+it is dipped in hypo (sodium thiosulfite). As a result, the areas of the film that
+were not exposed to light have their silver halide dissolved. The film is then
+washed in water. Thus, we obtain the negative image of the photograph of the
+object. To create a positive image from the negative film, it is placed over
+photographic paper coated with silver halide and exposed to light for a short
+time. Afterwards, the paper is washed in hypo as before, and the positive image
+is achieved after washing and drying.
+A comparison between an eye and a camera
+Camera
+1) It is a light proof closed box which is
+painted black inside. This black color
+prevents light from reflecting off its
+surface.
+2) Using the shutter, the camera lens can be
+kept exposed to light for any duration.
+3) The amount of light needed to form the
+picture can be controlled by adjusting
+the circular aperture of the camera.
+4) A camera has many lenses, and each lens has a
+specific focal length. The effective focal length
+of a lens can be changed by moving it backward
+and forward.
+5) The image of the object is formed by its
+convergent lens.
+6) A real inverted and reduced image of the
+object is formed on the photographic
+plate.
+l)
+2)
+3)
+4)
+5)
+6)
+Eye
+The eye acts as a light proof enclosure.
+Its walls are black so light falling on
+it is not reflected.
+With the help of the eyelid, the eye lens can
+be kept exposed to light, but the eyelid
+cannot remain exposed to light for any
+length of time.
+Depending on the intensity of light the
+aperture of the cornea is automatically
+adjusted to allow the necessary light to
+form the image.
+By adjusting the muscles connected to
+the eye lens, the focal length can be
+changed by altering its curvature.
+The comea, aqueous humor, and eye lens,
+along with the vitreous humor, work together
+to create a system similar to a convergent
+lens that fonns an image of an object.
+A real inverted and reduced image of
+the object is formed on the light
+sensitive retina.
+New words: Refraction of light, total internal reflection, critical angle
+What we have learnt at the end of this chapter-
+In a certain transparent medium, light travels in a straight line. However,
+when it enters a second medium with a different optical density, it bends by
+an amount that depends on the optical density of that second medium.
+When light falls perpendicularly and transparently on the surface separating
+the two media, its direction does not change.
+When light enters from a rarer medium into a denser medium, it bends towards
+the normal drawn at the point of incidence on the surface separating the
+media. When light enters from the denser medium into a rarer medium it
+bends away from the normal.
+For total internal reflection, the angle of the incidence in the denser medium
+must be greater than the critical angle that corresponds to the two media.
+There are many similarities between the working procedures of a human eye
+and those of a photography camera.
+Sample Questions
+Multiple Choice Questions
+l.
+2.
+What is the term used for the sclera in front of the eye?
+a. Lens
+c. Cornea
+Optical fiber is used for -
+i. fuel
+ii. examining stomach
+iii. telecommunication
+b. Retina
+d. Iris
+Which one of the following is correct?
+a. i & ii
+c. ii & iii
+b. i & iii
+d. i, ii & iii
+Answer questions no. 3 and 4 from the following figure
+s
+3.
+In which figures light is propagating from denser medium into rare medium?
+Light
+4. In which of the figures the angle of incidence is equal to the refracting angle?
+Creative Questions
+123
+1. One day Anis went to a pond to take a bath. He put his feet on the visible steps
+under the transparent water. But he fell, because it was deeper than he thought.
+Meanwhile, his younger brother was trying to catch fish with the fishing spear.
+But he failed because he aimed at the wrong spot.
+a. What is refraction of light?
+b. Why does light change direction when it passes from one medium to another
+with a different density? Explain.
+c. Explain why Anis fell into the pond.
+d. What strategy should Anis's brother have used to catch the fish? Analyze with
+reasons.
+2. Answer the following questions based on the stem below:
+a. What is total internal reflection?
+b. Why does a dry paper catch fire when sunlight passes through a magnifying
+glass? Explain.
+c. Draw and explain the path of the RO ray with diagram.
+d. Which ray in the figure creates critical angle? Explain.
+Short Answer Questions
+l. Why does light change its path when it passes through different media?
+Explain.
+2. Why does a coin in a glass filled with water appear closer when viewed from
+above? Explain.
+3. How is the critical angle formed? Explain.
+4. Why can fish and aquatic animals see the sunset from under the water in a
+pond? Explain.

@@ -1,0 +1,24 @@
+56
+Ribbon
+menu tab
+visual
+command
+uttons (icon)
+Information and Communication Technology
+group command
+tabs
+Different commands are arranged in clusters in Microsoft Excel. Together
+these are called 'Ribbon' These commands are arranged with icons under every
+menu.
+Bar or Formula Bar to Show the Positioning of Cells and the Items of Cell
+A1
+Its position is below the ribbon. The positioning of cell or the reference to cell
+is shown along with the items and contents here.
+Status Bar
+The position of status bar is below the worksheet. The current status of
+different works is projected on this bar. Options for viewing worksheet in
+different ways are give to the right of the status bar.
+Sheet Tab
+The sheet tab shows the number of worksheets in any given workbook.
+used to switch between different sheets.
+It is

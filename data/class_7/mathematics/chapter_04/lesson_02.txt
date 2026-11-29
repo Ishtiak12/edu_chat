@@ -1,0 +1,36 @@
+Class: 7
+Book: Mathematics (NCTB 2026, English version)
+Chapter 4: Multiplication and Division of Algebraic
+Lesson 2: Multiplication of expressions with signs  (book: Section 4.2)
+Source PDF pages: 63-63
+------------------------------------------------------------
+
+We know, if 2 is taken 4 times, it becomes 2 + 2 + 2 + 2 = 8 = 2 4 . Here
+it is said that, 2 is multiplied by 4.
+That is, 2 x 4 = 2 8
+For any algebraic expressions a and b ,
+Example: x 4 = + + +
+That is, (—2) x 4
+In general,
+b ..............(ii)
+Again, a x (—b) = (—b) x a, commutative law of multiplication.
+— (bx a)
+— (ax b)
+— ab
+That is,
+— (a x b) — —ab
+. .......(iii)
+Again, (—a) x (—b) = —{(—a) x b}
+—(—ab)
+the additive inverse of-x is x]
+. ... .........(iv)
+That is,
+Observe :
+ab
+(—a) x (—b) = ab
+• The product of two like signed expressions
+will be preceded by (+) sign.
+• The product of two unlike signed expressions
+will be preceded by (—) sign.
+1
+-1

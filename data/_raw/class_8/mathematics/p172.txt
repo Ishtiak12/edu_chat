@@ -1,0 +1,30 @@
+Circle
+Activity:
+167
+1. (a) Draw a circle of radius 5 cm on a graph paper. Count the small
+squares within the circle region and estimate its area.
+(b) Find the area of the same circle by using the formula. Then find the
+difference between the calculated and estimated area of the circle.
+Example 3. What is the area of a circular garden of diameter 9.8 m ?
+Solution: The diameter of the circular garden, d = m.
+9-8
+The radius of the circular garden r —
+2
+2
+The area of the circular garden =
+z 3•14 x 4•92 sq. m = 75.39 square metre.
+Example 4. The adjoining figure shows two circles
+with the same centre. The radius of the larger circle is 9
+cm and the radius of the smaller circle is 4 cm. What is
+the area of the shaded region between the two circles ?
+Solution :
+The radius of the larger circle 9 cm
+So, the area of the larger circle = IT R sq. cm
+z 3.14 sq. cm = 254.34 sq. cm
+The radius of the smaller circle r = 4 cm
+. The area of the smaller circle = nr2 sq. cm
+z 3.14 x 42 sq. cm = 50.24 sq. cm (approx.)
+9 cm
+8 cm
+The area of the shaded region = (254.34 — 50.24) sq. cm (approx.)
+= 204.10 sq. cm (approx.)

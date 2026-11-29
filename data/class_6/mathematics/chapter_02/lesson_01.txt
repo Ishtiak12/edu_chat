@@ -1,0 +1,543 @@
+Class: 6
+Book: Mathematics (NCTB 2026, English version)
+Chapter 2: Ratios and Percentages
+Lesson 1: Relation between Ratio and Percentage  (book: Section 2.3)
+Source PDF pages: 60-73
+------------------------------------------------------------
+
+a
+b
+1
+3:10
+c
+3
+and
+parts of c have
+10
+In the above figures,
+parts of a, — parts of b,
+4
+been gray coloured
+Here, we see that,
+in figure (a), the ratio of the gray coloured part and the whole part is
+1 25
+25
+1
+= 25%,
+4 4 x 25 100
+in figure (b), the ratio of the gray coloured part and the whole part is
+3
+20
+60
+= 60%,
+5
+5 20 100
+in figure (c), the ratio of the gray coloured part and the whole part is
+3
+10
+30
+3:10
+= 30%,
+10 10 x 10 100
+That is, 25%, 60%, 30% of the figures a, b, c are gray coloured respectively.
+It is seen that both percentage and ratio are fractions. But, in case of
+percentage, the denominator of the fraction is 100. In case of ratio numerator
+and the denominator may be of any natural number. If necessary, the percentage
+can be expressed into ratio and the ratio can be expressed into percentage.
+For example, the ratio of Tk. 7 and Tk. IO
+Tk.7
+70
+7
+TIC. IO
+10 100
+7
+7
+Here, Tk. 7 is
+part of Tk. 10 or — of Tk. IO, which is equal to 70%.
+10
+10
+3
+On the other hand, percentage of 3 or 3% is
+or3 : 100.
+100
+That is, a ratio can be expressed into percentage.
+Activity :
+l. Express the ratios 3 : 4 and 5 : 7 into percentage.
+2. Express 5% and 12% into ratio.
+Example 7. Express into ratios and decimals.
+56
+= 3:20
+= .25
+Solution : (a) 15%
+(c) 25 %
+15
+3
+100
+20
+8
+8
+25
+25
+= 8:25 = .32
+25
+1
+100
+4
+= .25
+= 8:25
+10
+= .15
+= .32
+IO
+IO
+11
+20
+= 11 : 20 =.55
+1
+81
+10 100
+81
+1000
+: 1000= 0.081
+Example 8. Express the following fractions into percentage.
+1
+4
+6
+3
+7
+4
+20
+15
+1
+Solution : (a)
+25
+25
+100
+15
+100
+140
+1
+100
+3
+16
+100
+300
+1
+13
+100
+13
+3
+20
+7
+15
+4
+25
+3
+13
+3x100
+7x100
+25x100
+3x100
+3
+300
+13
+= 46 ¯ 0/0
+3
+13
+Example 9. One quantity is 50% of another quantity. Determine the
+ratio of two quantities.
+50
+that is, if one quantity is 50, the other will be 100.
+Solution : 50%
+IOO
+Ratio of 50 and 100 is 50 : 100=1 : 2.
+Required ratio of two quantities =l : 2.
+Example 10. The sum of two quantities is 240. If their ratio is I : 3, find
+them. What is the percentage of the first quantity to the second ?
+Solution : The sum of two quantities = 240
+Their ratio = I : 3
+The sum of two quantities of the ratio
+1st quantity
+2nd quantity
+Of 240
+60
+1
+x
+Of 240
+60
+3
+x
+= 60
+180
+Again, ratio of two quantities is 1 : 3
+1st quantity — of 2nd quantity
+1st quantity is 33 — % of the second.
+100
+3
+3
+Example 11. Monira has obtained 80% marks in the annual examinations. Ifthe
+total marks in the examinations are 800, how many marks has Monira obtained ?
+80
+x 800= 640
+Solution : The marks obtained by Monira
+= of 800
+100
+. the marks obtained by Monira is 640
+Example 12. 180 Fazley mangoes were bought from a fruits shop. After two
+days 9 mangoes rotted. How many mangoes are quite good ?
+Solution : The total number of mangoes which were bought
+the number of rotted mangoes = 9.
+. the number of good mangoes —
+- 180-9=171.
+171
+The ratio of good mangoes and total mangoes is
+180
+. The percentage of good mangoes is
+20
+180.
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+Express as percentage :
+3
+(a)
+4
+7
+15
+Exercise
+4
+6
+(c)
+5
+25
+(0.65
+(g) 2.50
+(h) 3 : 10
+Express as fractions and decimals :
+(a) 45%
+(b) 12-0/0
+(i) 12 : 25
+(c) 37
+(e) 0.25
+(d) 11
+Calculate the followings :
+(a) fo 125 ?
+(b) 9% of 225 ?
+(c) 6% of 6 kg rice ?
+(d) of 200 cm ?
+(a) What is the percentage of Tk. 20 of Tk. 80 ?
+(b) What is the percentage of Tk. 75 of Tk. 120 ?
+In a school, there are 500 students. If the girls are 40%, determine
+the number of boys ?
+David has obtained 600 marks out of 900 in the terminal examinations.
+What is the percentage of marks he has obtained? Determine the ratio
+of the total and the obtained marks.
+Musanna bought a Bengali essay book from book stall at Tk. 84. But
+the cover pflce of the book was Tk. 120. How much commission in
+percentage has he got?
+The monthly school fees of Shoeb is Tk. 200. His mother gives
+him Tk. 20 as tiffin expenses. What is the percentage of expenditure for
+his daily tiffin to the monthly school fees ?
+In a class, 5% students were absent out of 200 students. How many
+students were present ?
+Zahed bought a book at 10% commission and gave tk. 180 to the
+shopkeeper. What is the actual price of the book?
+Due to 149% fall in the price, 10 more bananas are available at
+Tk. 420.
+(a) If 14—% of a number is IO, determine the number.
+(b) What is the price of per dozen of banana at present?
+(c) To make a profit of 33 what should be selling price of per
+dozen of banana ?
+24 Unitary Method
+Let the price of 10 ballpen is Tk. 50. Then, we can say easily that the price
+50
+of one ballpen is Tk.
+or Tk. 5. Now, the price of any number of
+10
+ballpens can be determined from that of one ballpen. Such as, the price of
+8 ballpen is Tk. (5 x 8) = Tk. 40.
+Therefore, in unitary method, we can determine the price, weight, quantity
+of the specific number of things from the price, weight, quantity of a single
+thing. Let us observe the following examples.
+Example 13. If the price of 7 dozens of pencils is Tk. 1442, then what is the
+price of a dozen of pencil ?
+The price of 7 dozens of pencil is Tk. 1442
+Solution :
+206
+1
+" Tk.
+or Tk. 206
+The price of one dozen of pencil is Tk. 206.
+We see that Tk. 1442 has been divided by 7 to find the price of I dozen
+of pencils.
+Example 14. IO persons can do a piece of work in 7 days. In how many days can
+5 persons do the same work ?
+Solution: IO persons can do the piece of work in 9 days
+1
+9 x IO days = 90 days.
+In this case, a person requires 10 times more time to do the work. That is,
+one person can do this work in 90 days. Now, if 5 persons do the work, the
+time needed is less than that of one person. That is, 5 persons can do the
+90
+days or 18 days.
+same work in
+5
+Here, the time of one person is divided by 5, then we get the time of 5
+persons.
+Example 15. In a hostel of 50 students there is food for 4 days. How many
+days will that quantity of food be sufficient for 20 students?
+Solution : For 50 students the food lasts 4 days
+1
+20
+(50 x 4) days or 200 days
+50 x 4
+days or 10 days
+20
+Here, we see that the food of 50 students is enough for 4 days. The same
+quantity of food is enough for 200 days for one student. Again, it is
+enough for 20 students for 10 days. Thus it is seen that a reduced number
+of persons need more days; again an increased number of persons need
+less days.
+Example 16. 20 workers can dig a pond in 15 days. How many workers
+can dig the pond in 20 days.
+Solution :
+In 15 days the pond is dug by 20 persons
+1
+20
+The number of required workers is 15.
+20x15 „
+20x15
+or 15 persons
+Example 17. Walking 10 hours daily, Shafique crosses 480 km in 12
+days. In how many days can he cross 360 km walking IO hours daily?
+Solution: Walking 10 hours daily
+Shafique crosses 480 km in 12 days
+12
+I km.
+480
+12
+360 km.
+, or 9 days
+480
+Required time 9 days.
+Example 18. A and B can do a piece of work in 12 days and 20 days
+respectively. In how many days A and B together can do that piece of
+work ?
+Solution: Ain 12 days can do a piece of work
+A „ I day
+1
+part of a piece work
+12
+Again ,
+B in 20 days can do a piece of work
+B „ I day
+1
+part of a piece work
+20
+1
+1
+A & B together in I day can do
+part of a piece
+12 20
+of work
+5+3
+part
+60
+8
+part
+60
+2
+part
+A and B together can do
+part ofa piece of work in I day
+15
+1 part(total) „
+Required time is 7— days.
+2
+15
+1+
+days
+or I x
+15
+2
+15
+days or 7 —days
+2
+Example 19. A 5-member family has provision for 20 days with 40 kgs of
+rice. How many days will the same family do with 70 kg of rice ?
+Solution : For a 5-member family
+40 kgs of rice is enough for 20 days
+I kg
+70 kgs of
+Required time is 35 days.
+20
+40
+35
+20 x 70
+days or 35 days
+Example 20 : A contractor made an agreement to complete a 100 km road
+in 20 days. Recruiting 250 labourers, he completed 62.5% construction
+work of the road in 10 days.
+(a) If the first quantity is 62.5% of the second quantity, what will
+be second quantity : first quantity=c::::::::::::::] ?
+(b) If 100 labourers were recruited, how many kilometres of road
+would be constructed in 15 days?
+(c) Show that the work will be finished 4 days ahead of schedule.
+Solution :
+62.50
+a. Here, 62.50% =
+100
+5
+625-0-
+It means, the ISt quantity is portion of the 2nd quantity.
+If the ISt quantity is 5, the 2nd quantity will be 8
+the 2nd quantity : the quantity = 8:5
+b. Here, 62.50% of 100 km
+100 x 62.50
+100
+¯ 62.50 km
+. 250 labourers in 10 days complete 62.50 km of road.
+62.50 km of road
+1 labourer in 10 days completes
+250
+62.50 km of road
+I labourer in 1 day completes
+200 x 10
+100 labourers in 15 days complete 62.50 X 100 X 15
+250 x 10
+93750 km
+2500
+= 37.50 km
+km of road
+If 100 labourers were recruited, 37.50 km of road would be
+con structed in 15 days.
+(c) From 'b' we get, 62.50% of 100 km = 62.50 km
+100 labourers in IO days construct 62.50 km of road
+Remains (100-62.50) km of road
+= 37.50 km of road
+Time remains (20-10) days or, 10 days
+250 labourers construct 62.50 km of road in 10 days.
+10
+250 labourers construct I km of road in
+days.
+62.50
+. 250 labourers construct 37.5 km of road in days.
+62 50
+375-06
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+The work will be finished (10-6) or 4 days ahead of schedule.
+(shown)
+Exercise
+What will be the price of 15 kg of rice if the price of 7 kg of rice is
+Tk.280 ?
+In a hostel there was a food stock for 50 students for 15 days. How
+many days will that quantity of food be sufficient for 25 students?
+A shopkeeper by investing Tk. 9000 makes a profit of Tk.450 daily.
+How much money he has to invest to make a profit of Tk. 600
+daily?
+IO persons can be served for 27 days with 120 kg of rice. How
+many kg of rice are needed to serve the same number of persons
+for 45 days ?
+There are 2 quintals of rice for 15 students for 30 days. How many
+days will that quantity of rice be sufficient for 20 students?
+There are 25 students living in a hostel. They need 625 gallons of
+water in a week. How many students will be able to fulfill their
+needs by 900 gallons of water in a week?
+9 workers can do a piece of work in 18 days. In how many days
+can 18 workers do that piece of work ?
+360 workers can construct an embankment in 25 days. How many
+extra workers are needed to finish the construction in 18 days ?
+By working 6 hours daily 25 persons can do a piece of work in 8
+days. In how many days can 10 persons finish the piece of work
+by working 6 hours daily ?
+10. A school student crosses IO km. in 2 hours by cycling from his
+house to school. How many kilometers does he run in 6 days and
+what is his speed ?
+II. Walking IO hours daily Rabin crosses 480 km in 12 days. In how
+many days can he cross 360 km walking 9 hours daily?
+12. Jalal crosses 9 km path in each 3 hours. How many hours does he
+need to cross 36 km?
+13. 6 workers can reap the crops of a field in 28 days. In how many
+days will 24 workers reap the crops of that fiéld ?
+14. 2 men can do the same amount of work as of 3 boys. 4 men and IO
+boys together can do a piece of work in 21 days. In how many
+days will 6 men and 15 boys do that work?
+Sample Question
+Multiple Choice Question
+l.
+2.
+Which of the following is the compound ratio of 3 : 4 and 4 : 5?
+a. 15 : 16
+b. 12 : 20
+d. 12 : 16
+Of 100 boys and girls, if 60% is girls
+(i) the number of girls = 60
+(ii) the number of boys = 40
+(iii) the ratio of boys and girls —
+Which is the correct answer?
+(a) i and ii
+(c) ii and iii
+(b) i and iii
+(d) i, ii and iii
+3.
+4.
+5.
+How many men's work can 9 boys do?
+(b) 6 persons
+(a) 4 persons
+(c) 8 persons
+(d) 12 persons
+What amount of money would each boy get if 3 boys would do
+the work?
+(a) 1350 taka
+(c) 450 taka
+(b) 900 taka
+(d) 300 taka
+Yousuf has obtained 70% of marks. What marks has Yousuf
+obtained if the total marks of examination is 700?
+a. 500
+c. 940
+Creative Question
+b. 490
+d. 904
+Alif can complete a piece of work in 20 days. Khalid can finish the
+same work in 30 days. Their daily wages are Tk. 500 and Tk. 400
+respectively. After working 3 days together, Khalid completed the rest
+of the work alone.
+(a) Find what percentage Khalid's daily wage is of Alif's daily wage.
+(b) In how many days was the work completed?
+(c) If they each of them individually finish portion of the
+work, find out the ratio of the wages they are entitled to.
+Short Answer Question
+l.
+2.
+3.
+4.
+5.
+The age ratio of Tonny and Bushra is 3: l. If Tonny is 9 years old,
+find Bushra's age.
+The sum of two numbers is 630. Their ratio is 10 : 11. Determine two
+numbers.
+The ratio of milk and sugar in frumenty is 7: 2. In the frumenty the
+quantity of sugar is 4 kg. What is the quantity of milk ?
+The monthly income of a service holder is Tk. 15,000/-. His monthly
+expenditure is Tk. 9000. What is the percentage of the expenditure to the
+income ?
+In a school, there are 800 students. At the beginning of the year, if 5%
+new students are enrolled, what is the number of students at present
+in that school ?

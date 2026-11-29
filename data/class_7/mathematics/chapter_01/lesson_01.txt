@@ -1,0 +1,217 @@
+Class: 7
+Book: Mathematics (NCTB 2026, English version)
+Chapter 1: Rational and Irrational Numbers
+Lesson 1: Perfect Square  (book: Section 1.2)
+Source PDF pages: 7-10
+------------------------------------------------------------
+
+Observe the following table :
+Length of the side
+Area of the
+= 25 = 52
+square (m2)
+of the square (m)
+1
+2
+3
+5
+7
+a
+= 49
+= 72
+2
+axa=a
+The characteristic of the numbers l, 4, 9, 25, 49 is that they can be expressed
+as square of any other integer. l, 4, 9, 25 and 49 are called perfect squares.
+The square root of a perfect square is a natural number. For example, the
+square of 21 is 212 or 441, which is a perfect square and square root of 441
+is 21 which is a natural number.
+Generally, if a natural number m can be expressed as the square (n2) of
+another natural number n , m is called a square number. This number m is
+known as a perfect square.
+Properties of Square Numbers
+The square of numbers from 1 to 20 have been given in the following rows,
+Fill up the vacant boxes :
+Number
+Sq. Number
+Sq. Number
+Sq. Number
+sq.
+3
+4
+5
+number
+9
+25
+8
+9
+number
+64
+81
+13
+14
+number
+169
+196
+18
+19
+number
+289
+324
+361
+Let us closely observe the unit digits of the square numbers listed in the table.
+We notice that the unit digit of these numbers is either 0, 1, 4, 5, 6, or 9. No
+square number ends with the digits 2, 3, 7, or 8.
+Rational and Irrational Numbers
+Activity
+l. Will it be a square number if any number has any of the digits 0,
+in its unit place?
+2. Which of the followings numbers are perfect square?
+2062, 1057, 23453, 33333, 1068, 3969, 14161.
+3. Write five numbers whose digits in the unit's place help draw the
+conclusion that they are not square numbers.
+Let us take square numbers having I in the unit place from the table :
+S uare number
+1
+81
+121
+361
+Similarly
+S uare number
+9
+49
+169
+and
+S uare number
+16
+36
+196
+256
+Number
+1
+9
+11
+19
+Number
+3
+7
+13
+Number
+4
+6
+14
+16
+Ifthe digit in units place is
+either I or 9, the digit in
+unit place of theæuare
+number will bel-?-J
+If the digit in units place
+is either 3 or 7, the digit
+in unit place of the
+square number will be
+Ifthe digit in units place
+is 4 or 6, the digit in unit
+place of the square
+number will be
+A number whose rightmost digit, that is, the digit at the units place, is 2,
+3, 7, or 8 is not a perfect square.
+If odd number of zeros are in the right of a number, it will not be a
+perfect square.
+A number may be a perfect square if the digit at its units place is 1, 4, 6,
+or 9. For example, 81, 64, 25, 36, 49 etc. are perfect squares.
+• Again, if even number of zeros are at the right of a number, the number
+may be a perfect square. For example, 100, 4900 etc. are perfect squares.
+Activity :
+l. From the table construct a rule for square numbers whose digit in the
+units place is 4.
+2. What is the digit in the units place of the following numbers:
+1273, 1426, 13645, 9876474, 99580?
+A table of a few perfect squares along with their square roots are given below :
+Sq. number Sq. root Sq. number
+Sq. root
+Sq. number Sq. root
+1
+4
+9
+16
+25
+36
+49
+1
+2
+3
+4
+5
+6
+7
+64
+81
+100
+121
+169
+196
+8
+9
+10
+11
+12
+13
+14
+225
+256
+289
+324
+361
+400
+441
+15
+16
+17
+18
+19
+20
+21
+Symbol of Square Root
+symbol is used. The square root of 25 is
+To express a square root,
+written as 25 .
+We know, 5x 5 25, so the square root of 25 is 5.
+Activit : Make a list of erfect s uares from a few natural numbers.
+Finding the square root by prime factorization
+By resolving 16 into prime factors we get:
+Taking one factor out of every pair of factors, we get 2 x 2
+Square root of 16
+16 = 4
+Again, by resolving 36 into prime factors, we get:
+2 16
+Rational and Irrational Numbers
+Taking one factor from each pair of factors,
+we get 2 x 3 6
+Square root of 36
+36 = 6.
+5
+2 36
+2 18
+39
+3
+Observe : To determine the square root of a perfect square with the help of
+prime factors—
+• At first, the given number is to be resolved into its prime factors.
+• Each pair of the same factors must be written together, side by side.
+• One factor is to be written from each pair of factors of same type.
+• The successive multiplication of the obtained factors will be the
+required square root.
+Example 1. Find the square root of 3136.
+Solution :
+Here, 3136
+2 3136
+2 1568
+2 784
+2 392
+2 196
+2 98
+7 49
+7
+3136
+Square root of 3136
+Activity : Determine the square root of 1024 & 1849 with the help of prime factors.

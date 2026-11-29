@@ -1,0 +1,23 @@
+Computer Oriented Devices
+27
+Gigabyte, Terabyte, Aluminium alloy, Ceramic, Polycarbonate,
+New Learning:
+Laser beam.
+Lesson 12 &13: Motherboard and Power Supply
+Motherboard is a very familiar word to you. You have already seen the picture
+of the motherboard. However, you need to know more about the
+motherboard. If you open any electronic device, a board will catch everyone's
+attention. This board is actually a printed circuit board. Almost all the necessary
+components are connected to this board. This board maintains the flow of
+electricity in addition to interconnecting the components. Before such boards
+were invented, it was necessary to connect the components with wires. It was
+a sight to behold!
+Motherboard
+This motherboard is known as mainboard, system board or logic board for Apple
+computer. Whatever it is called, it is the board that connects the computer's processor
+to all other input, memory', output, or storage devices, including all other devices.
+At one time, in addition to the processor or CPU socket, there were slots or sockets for
+installing video cards, sound cards, RAM, etc. on the motherboard. However, recently,
+other cards (built-in) other than RAM are permanently attached to the motherboard. This
+has reduced the cost of manufacturing a computer. Moreover, due to the increase in
+processor power, the processor itself performs the work of many devices.

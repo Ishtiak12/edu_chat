@@ -1,0 +1,28 @@
+Mathematics
+Step 3 Place a ruler along the edge
+opposite to the right angle of the set-square.
+Step 4 Hold the ruler firmly and slide the
+set-square along the ruler till the point P
+touches the other arm of the set-square.
+Step 5 Join PM along the edge through P,
+meeting AB at M. Now PM -L AB.
+Activity
+151
+l. By folding a sheet of paper, draw a perpendicular to a line
+through a point not on the line.
+Method 2
+(Method using ruler and compass)
+A perpendicular from an external point can also be drawn through the
+'ruler compass' construction, which is more convenient and accurate.
+The steps are:
+Step 1 Given a line AB and a point P
+is out side the line AB.
+Step 2 With P as the centre, draw an arc
+with suitable radius, which intersects
+line AB at two points X and Y.
+Step 3 Using the same radius and with
+X and Y as the centre, construct two
+arcs that intersect at a point, say Q, on
+the other side of P.
+x
+x

@@ -1,0 +1,33 @@
+Mathematics
+73
+the left side are extended boundlessly. Generally, the right side is
+considered as the positive direction and the left side as the negative direction.
+Taking a definite length as unit, equal segments are marked on both
+sides starting from the point 0. The marks on the right side are
+denoted by +1, + 2, +3, +4....
+respectively and that on the
+left side are —l, — 2, —3, —4....
+. respectively. This line marked with
+numbers is known as number line.
+Now, in order to mark +2 on the number line, we move 2 units to the
+right of zero and arrive at the point marked with 2 and differentiate
+it with a small black circle from the others. Then this point represents
+the integer 2 (figure-4).
+figure — 4
+In order to mark — 6 on this line, we move 6 units to the left of zero and
+arrive at the point marked with — 6. Then this pointrepresents the integer
+—6.
+figure-5
+Ordering of Integers
+8
+Rama and Rani live in a village where there is a pond with 10 steps
+down to the bottom of the pond. One day they went to the pond and
+counted 5 steps down to water level. They decided to see how much
+water would come in the pond during the rains. They marked zero
+at the existing level of water and marked 1, 2, 3, 4, 5 above that level
+for each step. After the rains they noted that the water level rose upto
+the third step. After a few months of the rainy season, they noticed
+that the water level had fallen three steps below the zero mark. Now,
+they started thinking about marking the steps to note the fall of water
+level.
+Forma-10, Mathematics, Class-6

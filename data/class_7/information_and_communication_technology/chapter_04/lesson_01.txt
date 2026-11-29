@@ -1,0 +1,257 @@
+Class: 7
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 4: Word Processing
+Lesson 1: Word Processing and the Use of Bengali Keyboard  (book: Lesson 27-54)
+Source PDF pages: 60-66
+------------------------------------------------------------
+
+You have already know that we can do a lot of work including word processing
+and drawing images on the computer. You have learnt how to type documents
+in English. Now we will learn to create Bangla document by using word
+processor.
+Layout of Munir Unicode keyboard
+Bangla keyboard:
+We need a keyboard to write something with word
+processor. Keyboard is the main input device of word processor. We should
+have an idea of Bengali keyboard to write in Bengali in word processing.
+Martyr intellectual Professor Munir Chowdhury of the University of Dhaka at
+first invented a layout of a scientific keyboard for Bangla typewriter in 1965.
+Later, this keyboard layout was developed for the computer, and it required a
+software which would help to write in Bangla in the computer. The 'Shaheed
+Lipit software with some fonts were introduced in 1985, but it could not
+acclaim popularity. More software such as Bijoy, Proshika Shobdo, Probortana,
+Lekhoni came to the market since the mid-eighties to the late nineties. The
+Bijoy software became popular for being rightly upgraded and compatible
+with other software.
+Space
+Caps
+Lock
+Shift Z
+Ctrl
+v
+Ait
+Space Bar
+The Bijoy Keyboard Layout
+Ait
+Return
+Shift
+Ctrl
+Press Ctrl +Alt+ B together to activate the Bijoy keyboard in word processor on
+your computer. Press 'g' after the first letter to write conjunct-letter in the Bijoy
+keyboard and then press the second letter.
+Some conjunct-letters:
+letter key
+jgN
+letter key
+NgB
+letter key
+qgo
+letter
+key
+ugl
+Though Bangladesh Computer Council has approved a keyboard layout called
+'National Keyboard', it is yet to be introduced on the computer. Like other
+languages of the world, Bangla can be written by using Unicode and voice dictation.
+Phonetic Keys
+Word Processing
+Escape Key
+Tab
+Caps
+Lock
+Backspace
+Funtion key
+57
+Number
+Pad
+Control
+Key
+Space bar
+Alter Key
+Shift
+Key
+Enter Key Arrow Key
+The special Keys of the Keyboard
+The importance of a specific keyboard has diminished due to the adoption of
+international standards. Meanwhile, after 2000, the number of internet users
+began to increase, leading to a demand for creating web pages in Bangla. The
+popularity of the internet necessitated software that would facilitate Bangla
+typing across various online platforms. In 2007, Mehedi Hasan Khan introduced
+Avro, a free unicode software. Its phonetic-based Bangla typing system
+made it quite popular among the youth. For his invention, he received the
+Ekushe Padak in Science and Technology in 2025.
+In the phonetic-based Bangla typing system, if you type 'ami
+banglay gan gait, it will be written as As a
+result, those who were hesitant to type in Bangla on
+computers or smartphones can now easily do so. Nowadays,
+smartphones, laptops, and computers with microphones
+have introduced the convenience of converting spoken words
+and sentences into text. Therefore, writing in Bangla, or any other
+Mehdi Hasan Khan
+language, is now much easier.
+Do you remember how to launch a word processing programme?
+After opening a word processing programme, you have to press Ctrl+Alt+B
+together for the Bijoy software and Fl 2 for Avro software to write in Bangla.
+The next step is selecting font. You have to select SutonnyMJ for Bijoy and NikoshBAN
+or any other unicode font for the Avro. After making all these commands,
+prepare the word processor for writing in Bangla. Press the keys to locate the
+letters. You can take the help of the picture of keyboard layout to know the
+locations of the letters. Now start writing, and you will gradually be familiar
+with the keys. After finishing a document, you will save it by giving it a name.
+Group Activity
+After having some idea of the keys, let us type the first line of the National
+Anthem.
+Editing Documents:
+I think all of you are writing in Bangla. Making mistakes? It's not very unusual.
+How can you make the writings error free?
+The process that is followed to erase errors on a document is called 'editing'.
+It is described in brief below:
+Select: While editing a document, you need to select a letter, or a word, or a
+sentence, or a part. To select something, you have to take the cursor just
+before it and at first press the shift key, then the right arrow (Shift
+Cut: Sometimes you need to move words or pictures from one place to
+another in a computer document. To perform the action, at first
+select the words or the picture, then press Ctrl and x keys
+together (Ctrl + x).
+Copy: If you want to copy something on a computer screen, you
+have to move it from one area to another. Press Ctrl and c
+together (Ctrl + c) after selecting what you want to move.
+Paste: After copy or cut function, the next step is paste. To move a
+piece of text to a particular place in a computer document, take
+the cursor to that place and press Ctrl and v together (Ctrl + v).
+Delete: To erase a piece of text, press del or backspace key after selecting it.
+You should follow the commands given below to move the cursor to a particular
+place in a document by using the keyboard:
+Functions
+Taking the cursor before a line
+Taking the cursor after a line
+At the starting point of a document
+At the end of a document
+Command keys
+Home
+End
+Ctrl + Home
+Ctrl + End
+Word Processing
+After creating and editing a document, you need to arrange it in such a way
+that it will look good. This is called formatting. We can arrange it in a different
+way, but we will keep our discussion limited on some elementary items. You
+will know more while working.
+Increasing or reducing the font size: To increase or reduce the font size either
+of the partial or of the whole document, select it and then change the
+numerical figure by the side of font name on the toolbar or ribbon. Select the
+figure on the basis of what you want to make it, bigger or smaller in size. You
+can do it by giving commands through keyboard.
+Functions
+To make font size 1 point bigger
+To make font size I point smaller
+Commandin ke s
+Ctrl + ]
+Ctrl + [
+Making writing bold, italic and underlining: At first Select which part you want
+to change, then taking the pointer on B, l, U on the toolbar, and clicking the
+right button of the mouse get the desired effect. You can do it by commanding
+through keyboard:
+Functions
+Bold
+Italic
+Underline
+Commandin ke s
+Ctrl + b
+Ctrl + i
+Ctrl + u
+Alignment of a document: The margin alignment of the paragraphs of a
+document is determined by this command. Usually the paragraph is aligned
+with left, but the alignments are of four kinds, left, right, centre and justified
+alignment. To change the alignment of a document, at first select it, then
+clicking the icons get the desired alignment.
+Keyboard Shortcut:
+Functions
+Left Alignment
+Right Alignment
+Centre Alignment
+Justified Alignment
+Commandin ke s
+Ctrl + 1
+Ctrl + r
+Ctrl + e
+Ctrl +
+Besides, formatting has so many works such as determining line space, making
+table, bullet symbols and numbers, and changing colour of fonts etc. You will
+master all the techniques by working in word processing software.
+Printing:
+Now we can write document in Bangla by using Bangla word
+processor. Let's learn how to print the document.
+To print a document, we need—
+•a printer connected rightly to the computer;
+•software to install the printer;
+.papers of perfect size .
+After making everything ready and taking the permission of your teacher click
+the button of the mouse on the icon
+of the printer. You can get the job
+done by pressing Ctrl + p together. Then press enter key, and the printing work
+will be started instantly.
+Document Management:
+It's very easy to make a Bangla document in
+word processor. What is next? The next step is to save the document so that
+you can find it easily again when necessary. It is called document
+management.
+Usually every document is saved in My Document folder, but your document
+will stay with a lot of documents. So you should follow the steps given below
+to find out the document easily:
+a. Open another folder in My Document folder;
+b. Initially the name of the folder will be New Folder. You may give it a new
+name as per your choice (after your name or according to dates);
+c. To save your document, press Ctrl and s together (Ctrl+s) , or click the left
+button of the mouse on the 'save' icon on the toolbar. A dialogue box will
+appear, write the name in the file name box and save it;
+d. Name the file according to the nature of the document so that you can find
+it quickly when required;
+Group Activity
+Make a statement about the necessity of the document management and
+represent in the classroom.
+Keyboard layout, Document formatting, Cut, Copy, Paste,
+New Learning:
+Keyboard shortcut, Printing
+Word Processing
+Sample Questions:
+1. Which one is the writing software in the computer?
+61
+a. Graphics Software
+b. System Software
+c. Word processing Software d. Spreadsheet Software
+2. Which one is Bangla Phonetic Software?
+a. Science
+b. Probortan c. Lekhoni
+d. Avro
+3. Why is 'Enter' key used?
+a. To delete a selected part
+b. To move the cursor down a line
+c. To delete the letter before the cursor d. To cancel menu or dialogue box
+4. Where of the following should be clicked to copy something?
+a.
+b.
+d.
+c.
+Read the chapter below, and answer the question nos. 5 & 6:
+Ranu was born in America. She can talk, but not write anything in Bangla. She
+has decided to design an Eid greeting card, and to send it to her grandpa
+wishing in Bangla.
+5. Which software will Ranu use to design the card?
+a. Bijoy
+b. Lekhoni
+c. Proshika
+d. Avro
+6. To design the card, Ranu beautifully and easily can—
+i. copy some words
+ii. insert picture
+iii. correct the spelling through editing
+Which one is correct?
+d. i, ii & iii
+b. i & iii c. ii & iii
+a.i&ii
+Short Answer Questions
+1. Why is the keyboard called the main input device of a word processor?
+2. What is unicode software? What is the reason for unicode's popularity
+among young people?
+3. When is it necessary to copy in a word processor? Mention the process of
+copying.

@@ -1,0 +1,33 @@
+Quadrilateral
+. Area of the entire faces of the given solid.
+= 2 (7.5 6+6 x 4 + 7.5 x 4) sq. cm
+2(45 + 24 + 30) sq. cm
+—2 x 99 sq. cm
+= 198 sq. cm
+Exercise 8.1
+l. Which one of the following is true for a parallelogram?
+141
+(a) opposite sides are not parallel (b) if one angle is right angle, it is a rectangle
+(c) opposite sides are unequal (d) the diagonals are equal
+2. Which one of the following is a property of a rhombus?
+(a) the diagonals are equal
+(b) all angles are right angles
+(c) opposite angles are urequal (d) all sides are equal
+3. i. The sum of four angles ofa quadrilateral is four right angles.
+ij If the adjacent sides of a rectangle are equal, it is a square.
+iii All rhombuses are parallelograms.
+In view of the above information, which one of the following is correct?
+(a) i and ii
+(b) i and iii
+(c) ii and iii
+In the quadrilateral PAQC, PA = CQ
+and PA II CQ. Ifthe bisectors of ZA
+and ZC are AB and CD respectively,
+what is the name of the region ABCD?
+(d) i, ii, and iii
+4.
+c
+(a) parallelogram (b) rhombus
+(c) rectangle
+B
+(d) square

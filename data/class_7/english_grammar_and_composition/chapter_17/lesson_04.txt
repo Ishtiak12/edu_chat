@@ -1,0 +1,34 @@
+Class: 7
+Book: English Grammar and Composition (NCTB 2026, English version)
+Chapter 17: Voice
+Lesson 4: Imperative Sentences
+Source PDF pages: 163-164
+------------------------------------------------------------
+
+A. An imperative sentence expresses an order, a request, a piece of advice or
+a suggestion.
+The imperative sentence in the passive voice has the following structure:
+Let + object + be + past participle
+When the active voice begins with do not, the passive voice has the following
+structure:
+Let not + object + be + past participle
+In some sentences it is possible to put not after the object or be.
+Examples are given below:
+Active: Bring it home.
+Passive: Let it be brought home.
+Active: Do it at once.
+Passive: Let it be done at once.
+Active: Do not beat the dog.
+Passive: Let the dog not be beaten.
+Active: Let me do it.
+Passive: Let it be done by me.
+159
+B. Now,write a passive sentence for each of the following active sentences :
+Active Voice
+Do the sum.
+Sing a song.
+Open the door.
+Don't eat this fruit.
+Do it.
+Paint the wall.
+Passive Voice

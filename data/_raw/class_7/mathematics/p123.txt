@@ -1,0 +1,53 @@
+118
+2z
+Example 3. Solve : —
+3
+2z z
+3
+Solution :
+4
+3
+z
+6
+Simple Equations
+3
+4
+or,
+or,
+or,
+or,
+or,
+or,
+or,
+or,
+6
+[In left hand side, L.C.M. of denominators 3 and 6 is 6]
+4
+3z
+6
+z
+2
+3
+4
+3
+4
+4 x z = 2 x (—3) [by cross-multiplication]
+2z =
+2z
+2
+z
+—3 [by cancelling the common factor tor 2 from both sides]
+3
+[dividing both sides by 2]
+2
+3
+2
+3
+. Solution : z
+2
+(4) Law of symmetry
+Equation : 2x + I = 5x — 8
+or, +1
+All terms of L.H.S. can be transposed to R.H.S. and all terms of R.H.S. can
+be transposed to L.H.S. simultaneously without changing the sign of any term
+of any side. This is called the law of symmety.

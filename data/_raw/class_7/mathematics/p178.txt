@@ -1,0 +1,40 @@
+Mathematics
+4 (a ) Construct ARTY with RT
+= 900 and TY = 6 cm
+(b) Construct ABFG with BF
+900 and 4.5 cm.
+4 cm,
+3cm,
+R
+6 cm
+4 cm
+T
+173
+4.5 cm
+F 3 cm B
+(c) Calculate these ratios of matching sides
+of ARTY and ABFG. Are they equal?
+(d) Are the two triangles ARTY and ABFG
+similar?
+10•5 Conditions of similarity of triangles
+From the above discussion we can set some conditions for the similarity
+of triangles. The conditions are:
+Condition 1. Side, Side, Side (SSS)
+If the three sides of one triangle are proportional to the three sides of
+another triangle, the two triangles are similar.
+2
+5
+4
+4
+10
+8
+Condition 2. Side, Angle, Side (SAS)
+If two sides ofa triangle are proportional to two sides of another triangle and
+the included angles are equal, the two triangles are similar.
+5
+B
+3
+50
+E
+30
+D

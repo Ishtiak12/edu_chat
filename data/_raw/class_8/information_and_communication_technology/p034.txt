@@ -1,0 +1,37 @@
+Computer Network
+Lesson 12: Network Related Devices
+29
+Hub:
+Hub is used to connect a number
+of wired ICT machines like,
+computers, printers to a cable
+network. Hub offers the facility
+to connect one device with others.
+All the computers connected by
+the hub to the same network can
+contact one an other. Hub
+means either the Internet hub or
+networking hub, but nowadays,
+there is a USB hub too.
+When either data or information
+is transferred from one computer
+to another, the hub can not read
+it. While transferring a piece of
+Hub and USB hub
+information, the hub sends it to all the computers connected to it, even to the
+computer from which it is sent. This means that the hub can not send it to any
+particular destination. Currently, the use of hub is gradually decreasing as it is
+not fast and it can not provide many advantages.
+Switch
+This is a tiny ICT device like the hub.
+Now switch is frequently used to create
+a network. The main difference
+between a hub and a switch is that a
+switch connected to a wire can identify
+every node separately, but the hub can
+not. So, any node of a network created
+by switch can directly contact the
+other. The node connected to the
+switch can send data or information to
+the desired destination.
+Switch

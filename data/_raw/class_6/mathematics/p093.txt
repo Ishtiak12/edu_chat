@@ -1,0 +1,27 @@
+Chapter Four
+Algebraic Expressions
+In Arithmetic, knowing about numbers and their characteristics
+we have solved different kinds of arithmetical problems. We have
+also learnt about shapes and sizes of objects in Geometry. Now
+we shall learn about Algebra, one of the most important branches of
+Mathematics. The important characteristics of this branch of
+Mathematics is the symbolic applications of alphabet. We can use
+symbolic alphabet for any number instead of a particular number.
+Secondly, since the alphabet is used for any unknown quantity and
+number, we can construct algebraic expression following mathematical
+operations. Algebraic symbols, variables, coefficients, indices,
+algebraic expressions, addition and subtraction of algebraic
+expressions have been presented in this chapter.
+At the end of this chapter, the students will be able to —
+solve Mathematical problems using algebraic symbol,
+variables, coefficient, index.
+identify the similar and dissimilar terms of algebraic expression.
+describe algebraic expression of one or more than one terms.
+do addition and subtraction of algebraic expressions.
+Algebraic Symbols, Variables, Coefficients and
+Indices
+The numerals or digits in arithmetic are l, 2, 3, 4, 5, 6, 7, 8, 9,
+0. The numerals or digits used in algebra are 1, 2, 3, 4, 5, 6, 7,
+8, 9, 0. These numerals are used in writing any number. But the
+numerals as well as the alphabetical symbols are used in algebra.
+These are the fundamental characteristics of Algebra. The

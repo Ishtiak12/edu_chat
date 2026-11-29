@@ -1,0 +1,41 @@
+22
+Media: The thing used to connect
+the computers is called media.
+Electric cable, coaxial cable optical
+fibre, etc. are examples of media.
+Computers can also be connected
+to network without any cable or
+any media, as in the case of WiFi.
+Network Interface card: A computer
+cannot be directly connected to the
+network. A network interface card
+(NIC) needs to be attached with the
+computer to do so. The card can
+collect information from the media
+and transfer these to computers for
+use, and alternately receive data
+the network.
+Resource: The
+advantages
+offered to the clients for use are
+called resources. If a printer and
+a fax machine are connected to a
+computer,they become resources.
+Information and Communication Technology
+A Server
+If anybody uses a piece of software kept on the server, it is called a resource. A
+computer user who uses network not only receives resources but also offers the
+same when a piece of important information or amusing images preserved in
+his computer are used by others, and thus his computer will turn into a resource.
+User: The client who uses resources from a server is called the user.
+Protocol: It is mandatory to follow some rules and regulations to exchange
+information from one computer to another after connecting them together. The
+people who create network determine these rules including in which language
+and by following which rules and regulations they will ensure the
+inter-communication of the computers. These are called protocols. For example,
+the protocol for browsing web pages on the Internet is the hypertext transfer
+protocol (http).
+Group Activity
+What are the resources necessary for getting the computers of your school on
+to network? Make a list.
+Vocabulary: Server, Client, Media, Network Interface card, Resource, User, Protocol, http.

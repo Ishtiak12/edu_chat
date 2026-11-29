@@ -1,0 +1,37 @@
+Mathematics
+37
+travels along with the current or against the current is determined as the effective
+speed of boat.
+So, effective speed of a boat along with the current (downstream) Actual
+speed of the boat + Speed of the stream.
+Effective speed of a boat against the current (upstream) = Actual speed of the
+boat — Speed of the stream.
+Example 20. A boat can travel 6 km per hour in still water. Against the
+current, the boat needs thrice that time to travel 6 km. How long does the boat
+need to travel 50 km. along with the current ?
+Solution : The boat can travel 6 km in I hour in still water.
+Actual speed ofboad is 6 km per hour.
+Against the current, the boat can travel 6 km. in (l x3) hours or 3 hours
+According to the question, in 3 hours the boat travels 6 km.
+1
+6
+or 2 km
+3
+Effective speed of the boat against current is 2 km per hour.
+We know,
+Effective speed of the boat against the current (opposite direction)= Actual speed
+of boat — speed of stream
+Speed of stream = Actual speed of boat —Effective speed of boat.
+(6 — 2) km or 4 km per hour
+Effective speed of the boat along with the current (same direction)
+speed of boat +Speed of stream.
+(6 + 4) IO km per hour
+Along with the current, the boat travels IO km in 1 hour
+Actual
+5 Okm
+The time for travelling 50 km is 5 hours.
+1
+10
+5
+20
+or 5 hours

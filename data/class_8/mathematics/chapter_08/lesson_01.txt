@@ -1,0 +1,24 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 8: Quadrilateral
+Lesson 1: Quadrilateral  (book: Section 8.1)
+Source PDF pages: 138-138
+------------------------------------------------------------
+
+A quadrilateral is a closed figure bounded by four line
+segments. The closed region is also known as
+quadrilateral. The quadrilateral has four sides. The four
+line segments by which the region is bounded, are the B
+sides of the quadrilateral.
+c
+In the figure any three points of A, B, C, D are not collinear. The quadrilateral
+ABCD is constructed by the four line segments AB, BC, CD and DA. The points
+A, B, C and D are the vertices of the quadrilateral. ZABC, ZBCD, ZCDA and
+ZDAB are the four angles of the quadrilateral. The vertices A and B are the opposite
+vertices of C and D respectively. AB and CD are opposite to each other and
+AD and BC are opposite to each other. The two sides that meet at a vertex are the
+adjacent sides. For example, the sides, AB and BC are the adjacent sides. The line
+segments AC and BD are the diagonals of ABCD. The sum of the lengths of sides is
+the perimeter of the quadrilateral. The perimeter of the quadrilateral ABCD is equal
+to the length of (AB+ BC+CD+DA). We often denote quadrilaterals by the
+symbol ' ü'

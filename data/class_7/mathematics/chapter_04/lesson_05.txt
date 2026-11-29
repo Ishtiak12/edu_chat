@@ -1,0 +1,47 @@
+Class: 7
+Book: Mathematics (NCTB 2026, English version)
+Chapter 4: Multiplication and Division of Algebraic
+Lesson 5: Division of a Polynomial by a Monomial  (book: Section 4.9)
+Source PDF pages: 71-73
+------------------------------------------------------------
+
+We know, a + b + c is a polynomial expression.
+Now, (a + b + c) + d
+Again, (a + I) c) d
+67
+[distributive law of multiplication]
+Example 14. Divide10x5y3 — 12x3y8 + 6x y by 2x y .
+10x5y3 — 12x3y8 + 6x4y7
+Solution :
+10x5y3
+2x2y2
+2x2y2
+12x3y8
+2x2y2
+6x4y7
+2x y
+5-2 3-2
+3-2 8-2
+7—2
+—6x y +3x y
+= 5x3y —6xy6 +3x2y5
+The required quotient is 5x y — 6xy + 3x y
+Example 15. Divide 35a5b4c + 20a6b8c3 — 40a5b6c4 by 5a2b3c
+35a5b4c + 20a6b8c3 — 40a5b6c4
+Solution :
+5a2b3c
+35a5b4c 20a6b8c3
+5a2b3c
+5a2b3c
+40a5b6c4
+5a2b3c
+5
+5-2 4-3 1-1
+6-2 8-3 3 1
+=7a b c +4a b c- —8a
+= 7a3b + 4a4b5c2 —8a3b3c3
+The required quotient is 7a3b + 4a4b5c2 — 8a3b3c3
+Activity :
+Multiplication and Division of Algebraic Expressions
+l. Divide 9x4y5 + 12x8y5 + 21x9y6 by 3x3y2
+2. Divide 28a5b6 — 16a6b8 — 20a7b5 by 4a4b3

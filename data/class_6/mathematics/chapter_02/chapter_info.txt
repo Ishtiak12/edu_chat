@@ -1,0 +1,378 @@
+Class: 6
+Book: Mathematics (NCTB 2026, English version)
+Chapter 2: Ratios and Percentages
+Lessons: 1
+------------------------------------------------------------
+
+In our day to day activities we make comparisons in some way or other
+between many things. For example, we compare two friends regarding is
+taller or when dividing a cake we calculate how much of the whole cake or
+how many times one got more than the other. Both ratios and percentages
+are used to make comparisons between multiple objects easier. So it is very
+important to have a good understanding of ratio and percentage. There is
+also a relationship between percentages and fractions. This chapter will
+discuss these issues.
+At the end of the chapter, the students will be able to —
+explain what ratio is.
+solve the problems related to simple ratio.
+express percentage to fraction and fraction to percentage .
+express ratio to percentage and percentage to ratio.
+describe unitary method and the method of percentage accounting ; and
+solve the arithmetic problems about time and work, time and
+food, time and distance with the help of unitary method and the
+method of percentage accounting.
+2-1 Ratio
+In our everyday life we often compare two things of the same kind.
+For example, if the height of Nabil is 150 cm and that of his sister is
+140 cm, we can say that the height of Nabil is (150—140) cm or 10 cm
+more than that of his sister. Thus we can make comparison by finding
+out the difference.
+Again, if we want to compare the areas of two squares, comparing by
+differences of area is not justified. Rather, we can make justified
+comparison of the areas of two squares by finding out how many times a
+square is greater or smaller than the other. We can make this comparison
+by dividing the area of a square by that of the other. This comparison
+with division is called ratio.
+2 cm.
+2 cm.
+is the mathematical symbol of ratio.
+3 cm.
+3 cm.
+In the above figures, we see that there are two squares of areas 4 sq. cm and
+4
+9
+9 sq. cm. The ratio of areas of the squares is —
+— 4 : 9 or —
+9
+4
+depending on which comes first. We see that ratio is a fraction.
+Let us observe the following examples :
+(a)
+(b)
+The rectangular region is divided into 7 equal parts, 2 parts are white
+and the remaining 5 parts are black. The ratio of white and black
+parts is 2 : 5 and here 2 and 5 are called antecedent and consequent
+respectively.
+Showkat's weight is 30 kg and that of his father is 60 kg. How many
+times is the weight of Showkats father greater than that of his?
+Ratio of the weights of father and Showkat is
+2
+60 kg
+[Dividing the numerator & denominator by 30]
+30 kg
+1
+Here, the weight of father is twice the weight of Showkat.
+(c) In a class, there are 50 boys and 40 girls
+Here, the ratio of the number of boys and girls is
+[dividing the numerator & denominator by 10]
+40 ¯ 4
+Is it possible to compare the age of a child to the weight of a child ? It can
+never be done. To compare, two objects should be of the same kind.
+Further, let us suppose that the age of a baby is 6 years and that of another
+baby is 9 years 6 months. Though the ages are of the same kind, they can
+not be compared directly. The two objects of comparison should be of the
+same unit. In this case, the age of two babies should be expressed either in
+years or in months.
+Here, 6 years = (6 x 12) months = 72 months (
+I year = 12 months)
+9 years 6 months = (9 x 12 + 6) months = 114 months.
+So, the ratio of age of two babies is 72 : 114 or 12 : 19.
+Let us consider that the age of brother is 3 years and that of sister is 6 months.
+We shall have to find the ratio of their ages.
+Brother's age = 3 years
+= 3 x 12 months
+1 year = 12 months)
+= 36 months
+Sister's age = 6 months
+Ratio of their ages
+36 months
+36
+or— [Dividing numerator and denominator by 6]
+or
+6 months
+6
+=6:1
+Observe: It is to be noted that the different units can not be compared with
+each other. To compare, the units are to be of the same kind. Such as, the
+year has been converted into months in the above example.
+Of two quantities of the same kind one is how many times or parts compared
+to the other can be expressed by fraction. This fraction is called ratio of two
+quantities. Since the two quantities are of the same kind, the ratio has no unit.
+Activity :
+l. Determine the ratio of numbers of your khatas and books.
+2. Determine the ratio of breadth and lengthof your math book.
+3. Determine the ratio of length and breadth of the table of your class.
+Different Ratios
+Equivalent Ratios
+The value of a ratio remains unchanged when its antecedent and consequent
+are multiplied or divided by any number except 0. Such ratios are called
+equivalent ratio.
+4
+For example, 2 : 5 —
+= 4:10
+5 x 2 10
+5
+2 : 5 and 4 : 10 are equivalent ratios.
+There are an infinite number of equivalent ratios of any ratio.
+Such as , 2 : 3, 4 : 6, 6 : 9 and 8 : 12 are all equivalent ratios.
+Again, in 1 : 2 5 if we put 10 in the blanks, the ratio will be
+an equivalent rat10.
+Observe :
+The ratio can be simplified if the terms of the ratio are divided by
+H.C.F. (Highest Common Factor).
+Each part of the ratio can be found if they are divided by the sum
+of the antecedent and consequent of the ratio.
+Example 1: The present age ratio of Jesmin and Abida is 3:2. The present
+age ratio of Abida and Anika is 5:1. The present age of Anika is 3 years 6
+months.
+(a) Express the first ratio in the stem into percentage.
+(b) What will be Abida's age after 5 years?
+(c) What is the percentage of Jesmin's present age to Anika's present age?
+Solution:
+(a) The first ratio of the stem = 3.2
+3
+2
+3 x 100
+2 x 100
+3 x 100
+-(
+= 150%
+(b) Present age of Abida : present age of Anika =5:1. It means Abida's
+present age is 5 times more than Anika's.
+Anika's present age = 3 years 6 months
+= (3x12+6) months; [ I year = 12 months]
+= (36+6) months
+= 42 months
+So, Abida's present age = (42x5) months
+— 210 months
+210
+years [ 12 months = 1 year]
+12
+35
+years
+2
+35
+= — years,
+2
+1
+= 17—
+years.
+2
+. after 5 years Abida's age will be
+1
+= (17
++5) years
+= 22
+TY ears
+(c) The ratio of ages of Jesmin and Abida is 3:2
+3
+It means Jesmin's present age is times more than Abida's present age.
+From 'b' Abida's present age = 17— years
+Jesmin's present age
+- 105
+= 26 — years
+Anika's present age = 3 years 6 months
+= 3B years [ 1 year —
+— 12 months]
+—3 1 year
+= year
+. Anika's present age is Jesmin's age's
+= (72
++ 26— portion
+portion
+15
+2
+portion
+20
+So, Anika's present age is 133 % of Jesmin's present age.
+Example 2. Divide Tk. 500 between two labours in the ratio 2 : 3.
+Solution : The antecedent of the ratio is 2 and the consequent of that is
+3. The sum of two quantities is 2 + 3 = 5.
+2
+= Tk. 200
+1st labour will get times of Tk. 500 = Tk. 500 x
+5
+3
+2nd labour will get times of Tk. 500 = Tk. 500 x
+5
+Activity :
+= Tk. 300
+l. If the age of Mamun is 4 years and that of his sister is 6 months,
+determine the ratio of their age.
+2. The height of Sajal and Sujan are 1m 75 cm and 1m 50 cm respectively.
+Determine the ratio of their height.
+Simple Ratio
+The ratio of two quantities is called simple ratio.
+The first quantity of simple ratio is called antecedent and the second
+quantity is called consequent.
+Such as, 3 : 5 is a simple ratio. Here, 3 is antecedent and 5 is consequent.
+Ratio of less inequality
+If the antecedent is smaller than the consequent of a simple ratio, the
+ratio is called the ratio of less inequality. For example 3 : 5 and 4 : 7 both
+are the ratios of less inequality.
+In a school, the average age of the students of class III is 8 years and that
+of the students of class V is IO.
+Here, the ratio of the average ages of the students of class III and class V is
+The antecedent being smaller than the consequent, it is called the ratio of
+less inequality.
+Ratio of greater inequality
+If the antecedent is greater than the consequent of a simple ratio, it is called
+the ratio of greater inequality. Such as 5 : 3, 7 : 4 and 6 : 5 all are the
+ratios of greater inequality.
+Sadia bought a packet of biscuit for Tk. 32 and a cone ice-cream for Tk. 25.
+Here, the ratio of prices of biscuit and ice-cream is 32 : 25. The antecedent
+32 of this ratio being greater than the consequent 25, it is the ratio of
+greater inequality.
+Unit Ratio
+The ratio in which the antecedent and the consequent are equal is called
+unit ratio.
+For example, Arif bought a ballpen for Tk. 15 and a notebook for Tk. 15.
+Here, the prices of ballpen and notebook are the same and the ratio of prices
+is 15 : 15 or 1 : I. So, it is unit ratio.
+Inverse Ratio
+The ratio formed by interchanging the antecedent and consequent of a simple
+ratio is called inverse ratio.
+For example, 5 : 13 is the inverse ratio ofa simple ratio 13 : 5.
+Mixed or Compound Ratio
+The ratio formed by whose antecedent and consequent are formed
+by the products of antecedents and consequent of more than one simple
+ratio is called mixed or compound ratio.
+Such as, the mixed ratio of simple ratios 2 : 3 and 5 : 7 is
+= 10:21.
+Example 3. Determine the compound ratio of the given simple ratios 5 : 7, 4 : 9,
+Solution : The product of the antecedents of the given three ratios is
+and the product of the subsequents is 7 x 9 x 2 = 126
+Required compound ratio is 60 : 126 or IO : 21.
+Activity :
+(1)
+(2)
+(3)
+(4)
+(5)
+Express as the inverse ratio of the simple ratio 4 : 9
+Determine the antecedents and consequents of the following ratios
+(c) 19 : 21.
+Which one of the following is unit ratio ?
+(c) 11 :
+11
+Divide the followings into the ratio of less inequality and the ratio of
+greater inequality :
+(a) 13 : 19 (b) 7 : 12
+(c) 25 : 13
+(d) 27 : 7
+Determine the mixed ratio of the following ratios 2 : 3 and 3 : 4.
+Example 4. The sum of two numbers is 360. If the ratio of the numbers is
+4 : 5, find the two numbers.
+Solution : The ratio of numbers is 4 : 5.
+The sum of antecedent and subsequent is 4 + 5 = 9.
+The first number =
+The second number
+4
+of 360.
+9
+40
+4
+Mx — = 160.
+5
+5
+of 360.
+9
+40
+5
+= 200.
+Required two numbers are 160 and 200.
+Example 5. In a mixture of 40 kg, the ratio of sand and cement is 4 : l.
+Determine the quantity of sand and cement in the mixture.
+Solution : The quantity of mixture is 40 kg. The ratio of sand and
+cement is 4 : l. Here, the sum of antecedent and consequent = 4 + 1 = 5.
+The quantity of sand
+The quantity of cement
+4
+of 40 kg
+S
+8
+x — kg = 32 kg
+1
+— of 40 kg
+5
+8
+1
+40kg x
+— kg = 8 kg
+Example 6. The ratio of numbers of boys and girls of a school is 5 : 7.
+Ifthe number of girls is 350, what is the number of boys ?
+Solution : Number of boys : Number of girls = 5 : 7
+5
+i.e. the number of boys is
+times of number of girls.
+7
+Given that the number of girls is 350
+50
+5
+Number of boys = 3SO x
+= 250
+Required number of boys is 250.
+Exercise 2-1
+Express the following pairs of number as the ratio of the first and
+2.
+second quantltles :
+2
+(a) 25 and 35
+(b) 7 — and 9
+5
+(d) 7 kg and 2 kg 300 gram
+Simplify the following ratios.
+(a) 9 : 12
+(b) 15 : 21
+(c) 1 year 2 months and 7 months
+(d) Tk. 2 and 40 paisa
+(c) 45 : 36
+(d) 65 : 26
+3. Fill in the gaps of the following equivalent ratios :
+(c) 7 42
+(a) 2 : 3 = 8 : Ü (b) 5 : 6 : 36
+The ratio of length and breadth of a hall room is 2 : 5. Putting the
+possible values of length and breadth in the gaps, complete the
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+II.
+12.
+13.
+following table.
+Breadth of hall room (m.) IO
+Len th of hall room m. 25
+50
+Identify the equivalent ratios of the followings :
+40
+160
+200
+12: 8
+Express the following simple ratios into the mixed ratio :
+(a) and 7: 9
+(b) and9:7
+Express the ratio 9 : 16 as inverse ratio.
+Which one of the following ratios are unit ratios :
+(b) 13 : 17
+(c) 21 : 21
+(a) 16 : 13
+Divide Tk. 550 in the ratios of 5 : 6 and 4 : 7.
+The ratio of the age of father and son is 14 : 3. If the age of father
+is 56 years, what is the age of son ?
+The price ratio of two books is 5 : 7. If the price of the second
+book is 84, what is the price of the first book ?
+In the golden ornament of 20 grams of 18 carate the ratio of gold and
+alloy is 3 : l. Determine the quantity of gold and alloy in that
+ornament.
+The time ratio of going to and coming from school from house of two
+friends is 2: 3. If the distance of school from the house of the first
+friend is 5 km., what is the distance of school from the house of the
+second friend?
+14. The price ratio of two computers is 5: 6. If the price of the first
+computer is Tk. 25,000/-, what is the price of the second computer ?
+Due to price hike if the price of the first computer is increased by Tk.
+5,000/-, what type of ratio of their prices will be?

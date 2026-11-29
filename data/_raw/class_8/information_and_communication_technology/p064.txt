@@ -1,0 +1,22 @@
+Use of Spreadsheet
+Arithmatical Functions in Spreadsheet Programme
+59
+Different kinds of Mathematical calculations can successfully be done by using
+spreadsheet. We will learn how to do addition and subtraction by using
+Excel programme.
+Addition
+In Excel addition is done in two ways: automatically and manually. For both the
+calculations, taking the cursor to the cell of result, click E For manual
+summation, write —
+sign and the formula in the result cell. This has been
+shown in the image below:
+Besides, we can get summation by applying formula. By indicating cell range,
+which cells will be included for summation is shown: =Sum(Al:Dl) means that
+the summation of data in A 1, B l, C l, and D I will be made.
+Subtraction
+The subtraction process in Excel worksheet is similar to the summation
+process, but there is no way of auto-subtraction. So by inserting formula in the
+result cell, subtraction can be done. In the picture below the system of
+subtraction has been shown:
+To subtract the Data in Bl from that A1, the formula will be —
+- Sum(A1- Bl)

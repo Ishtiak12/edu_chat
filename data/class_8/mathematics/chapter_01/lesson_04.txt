@@ -1,0 +1,19 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 1: Patterns
+Lesson 4: Playing with numbers  (book: Section 1.5)
+Source PDF pages: 12-12
+------------------------------------------------------------
+
+7
+1.
+2.
+3.
+Take any two-digit number. Interchange the digits of the number and add to
+the original number. Now divide the sum by 11. The remainder is 0.
+Interchange the digits of any two-digit number. Of the two numbers, subtract
+the smaller one from the larger one and divide the result by 9. The remainder
+is 0.
+Take any three-digit number. Write down the digits in reverse order. Now
+subtract the smaller number from the larger one and divide the result by 99.
+The remainder is again 0.

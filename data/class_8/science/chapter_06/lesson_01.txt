@@ -1,0 +1,48 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 6: The Structure of Atoms
+Lesson 1: The Evolution of the Idea of Atoms and Their Structure  (book: Lesson 1-3)
+Source PDF pages: 63-64
+------------------------------------------------------------
+
+By now you know that all materials are made up of tiny particles. These
+particles can exist in two forms: one is an atom, which is the smallest
+particle, and the other is a molecule, where two or more atoms form a stable
+structure. Over time, different scientists and philosophers have shared
+various ideas about these tiny particles. The Greek philosopher Democritus
+first suggested, around 400 BC, that all matter is made of tiny particles.
+According to him, these particles are indivisible and cannot be divided further.
+He called it atom. The word atom was chosen from the Greek word atomos
+which means indivisible. Two of his contemporary philosophers Plato and Aristotle
+The Structure of Atoms
+expressed different opinions. According to Aristotle, matter is continuous and
+can be divided into smaller and smaller parts without limit. Based on
+experimental evidence, in 1803 the English scientist John Dalton said that the
+smallest particle of an element is an atom, which cannot be divided any further.
+Dalton's idea was accepted and Aristotle's idea was rejected. In fact, atoms are
+not indivisible and are not the smallest particles of matter. They can be divided.
+Atoms are made up of smaller particles: electrons, protons, and neutrons.
+To remove the limitations of the atomic concepts of Dalton, later others
+proposed alternate models of atom. Out of these models the most accepted
+atomic model is the model proposed by Rutherford and Bohr.
+Rutherford and his co-workers carried out an important experiment to discover
+the true structure of the atom. From the results of the experiment, Rutherford
+arrived at the conclusion that the whole of the positive charge and mass is
+confined to a small area at the center of the atom. This is now called the nucleus.
+He also explained that most of the space in an atom is empty and the negative
+charge is carried by the electrons, which have negligible mass and revolves
+around the central positive charge. Rutherford's model is similar to the solar
+system model, but he did not explain the exact paths of the electrons. In 1913,
+Niels Bohr suggested that the negatively charged particles revolve in specific
+allowed orbits.
+From the above discussion, we can say that atoms are not indivisible. They are
+made up of electrons, protons, and neutrons. At the centre of the atom is the
+nucleus. In the nucleus there are protons with positive charges and neutrons
+which are without charge. Most of the mass of the atom is concentrated at the
+nucleus. The space between the electrons and the nucleus is empty. In fact most
+of the space in the atom is void.
+Nucleus
+(8)
+Electron orbit
+Fig. 61
+. : Electron, Proton and Neutron in Helium Atom

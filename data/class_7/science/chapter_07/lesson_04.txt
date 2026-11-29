@@ -1,0 +1,24 @@
+Class: 7
+Book: Science (NCTB 2026, English version)
+Chapter 7: The Use of Energy
+Lesson 4: Energy Conservation  (book: Lesson 6)
+Source PDF pages: 84-84
+------------------------------------------------------------
+
+Suppose, you thrown a tennis ball upward standing on the school ground. What
+are you seeing? The tennis ball is moving down after going up to a fixed
+height. When the tennis ball is going up, its kinetic energy decreases and static
+energy increases. When the kinetic energy will be 0, the ball will be moving
+down because of its static energy into it. We have found that the more the
+object goes down, the more its static energy turns into kinetic energy. When the
+ball touches the ground and remains steady, all static energy and kinetic
+energy of it turns into sound, thermal, optical etc. energy. We could not get any
+proof of heat or light. But when the ball touches the ground, we hear the sound.
+But sometimes if we throw stone instead of tennis ball, it may feel hot.
+All of you were informed of how energy transforms one state to another. One
+question may arise in your mind that, does any energy waste during this
+transformation? It is amazingly true that total amount of energy is equal before
+the transformation or after. In fact, we are not capable of creating new energy,
+even though we cannot destroy energy. This means total amount of energy is
+equal in the universe. The universe holds the equal amount of energy at
+present that it held during its creation. This is called conservation of energy.

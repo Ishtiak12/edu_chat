@@ -1,0 +1,44 @@
+Algebraic Formulae and Applications
+53
+Activity : l. Find the product of (5x+ 7y) and (5x- 7y) by an appropriate formula.
+2. Find the product of (x+ IO) and (x- 14) by an appropriate formula.
+3. Express (4x- 3y) (6x+ 5y) as the difference of two squares.
+Geometric explanation of (a + b +
+The area of the whole square
+a
+c
+= a2 + ab + ac + ab + b2+ bc + ca + bc + c
+2
+= a2 + 2011) + 2CIC + 21)C + C2
+(a + b -F = a2 -F -k c2 + 2ab -F 2bC -F 2ca
+Again, the sum of the area of the parts of the square
+= a2 + ab + ac + ab + b2+ bc + ac + bc + c
+2
+= a2 + 2011) + + 21)c + c2
+= a2 + 172 -k C2 -k 2ab + 2bC -k 2ca
+2
+a
+ab
+ac
+a
+b
+ab
+1.2
+bc
+b
+ac a
+bc b
+2
+c
+Observe that, the area of the whole square = the sum of the areas of the
+parts of a square.
+(a + b -F = a2 + b2 -F c2 -k 211b -k 2bC + 2ca
+Example 14. Find the square of2x + 3y + 5z .
+Solution : Let, 2x = a, 3y = b and 5z = c
+Given square of expression = (a + b +
+= a2 -k 172 + C2 -F 2ab + 2bC -F 2ac
+[putting the
+= (2x)2+ (3y)2+ (5z)2+ 2 x 2x x 3y+2x3yx5z + 2 x 2x x 5z
+value of a, b and c]
+= 4x2+ 9y2+ 25? + 12xy + 30yz + 20xz
+3)" 5z)2 = 4x2 + 25z2 12XY' + 30YZ + 20xz

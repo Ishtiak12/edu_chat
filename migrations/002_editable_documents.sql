@@ -1,0 +1,8 @@
+ALTER TABLE ai_documents
+    ADD COLUMN IF NOT EXISTS source_text TEXT;
+
+ALTER TABLE ai_documents
+    ADD COLUMN IF NOT EXISTS is_edited BOOLEAN NOT NULL DEFAULT FALSE;
+
+ALTER TABLE ai_content_vectors
+    ADD COLUMN IF NOT EXISTS embedding_dim INTEGER NOT NULL DEFAULT 1024;

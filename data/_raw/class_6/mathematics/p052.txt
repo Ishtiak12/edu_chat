@@ -1,0 +1,42 @@
+Mathematics
+50
+5
+[dividing the numerator & denominator by 10]
+40 ¯ 4
+47
+Is it possible to compare the age of a child to the weight of a child ? It can
+never be done. To compare, two objects should be of the same kind.
+Further, let us suppose that the age of a baby is 6 years and that of another
+baby is 9 years 6 months. Though the ages are of the same kind, they can
+not be compared directly. The two objects of comparison should be of the
+same unit. In this case, the age of two babies should be expressed either in
+years or in months.
+Here, 6 years = (6 x 12) months = 72 months (
+I year = 12 months)
+9 years 6 months = (9 x 12 + 6) months = 114 months.
+So, the ratio of age of two babies is 72 : 114 or 12 : 19.
+Let us consider that the age of brother is 3 years and that of sister is 6 months.
+We shall have to find the ratio of their ages.
+Brother's age = 3 years
+= 3 x 12 months
+1 year = 12 months)
+= 36 months
+Sister's age = 6 months
+Ratio of their ages
+36 months
+36
+or— [Dividing numerator and denominator by 6]
+or
+6 months
+6
+=6:1
+Observe: It is to be noted that the different units can not be compared with
+each other. To compare, the units are to be of the same kind. Such as, the
+year has been converted into months in the above example.
+Of two quantities of the same kind one is how many times or parts compared
+to the other can be expressed by fraction. This fraction is called ratio of two
+quantities. Since the two quantities are of the same kind, the ratio has no unit.
+Activity :
+l. Determine the ratio of numbers of your khatas and books.
+2. Determine the ratio of breadth and lengthof your math book.
+3. Determine the ratio of length and breadth of the table of your class.

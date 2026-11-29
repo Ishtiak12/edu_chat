@@ -1,0 +1,100 @@
+Class: 6
+Book: Science (NCTB 2026, English version)
+Chapter 9: Phenomenon of Light
+Lessons: 3
+------------------------------------------------------------
+
+We cannot see without light. Without light plants would not grow and animals
+would not get food. And all the animals and plants that provide us with food and
+clothes, would not grow. Even they don't exist if there were no lights. That is
+why, it is difficult to think of our life without light. Light is one kind of energy.
+Light has the capacity to work. That means light is energy. The ability to do
+vwork is called energy. Light travels very fast, with a speed of about 3 lac
+kilometres per second. Had you been able to travel with this speed, you could
+have travelled round the earth more than seven times in a second. Scientists
+believe that, nothing can travel faster than light. Whatever might be the source
+of light, the sun is the ultimate source of all lights.
+At the end of this chapter, we will be able to:
+explain propagation of light.
+explain why an object becomes visible .
+explain reflection and absorption of light.
+explain the reflection of light from smooth and rough surfaces.
+explain the formation of image on a mirror.
+explain the reflection of light in terms of various incidents around us.
+Lessons 1-2: How Light Propagates
+We know that light travels very fast, with a speed of about 3 lac kilometres per
+second. But how does this light travel? Does it travel in a straight direction or
+takes a curvilinear way? Let us engage in a task now. Form this task, you will
+understand how light travels.
+Task: Take three notebook covers of the same size. Place one cover after another
+in way that all the edges of the covers meet together on the same line. Now prick
+all the three covers with a thick needle or nail. Now set the three boards
+perpendicularly on the table in a way that the three holes remain horizontally in
+the same line (you can stand the boards vertically using gum or clay or put the
+covers between two books. Now lit a candle and place it behind the boards at one
+end of the table in such a way that the flame reaches the height of the holes
+(fig:9. l). Arrange the three boards so that the flame of the candle and the three
+holes of the board stay horizontally in a straight line. Now look at the candle
+from the other end of the table and you will be able to see the flame of the candle
+through the holes. Then, slightly displace one board so that the three holes no
+more remain in a straight line. Can you see the flame of the candle now? No, you
+can not see the flame. Light could not enter your eye through the curvy way.
+What decision will you make from this? Light does not travel in a zigzag way. It
+always travels in a straight direction. The straight line traversed by light is
+known as the ray of light.
+O
+Fig. 9.1: Light travels in straight way
+Lessons 3: How do we see?
+a
+Why can't we see anything at night in a dark room? How can we see the things?
+When light reflects or returns from an object to our eyes, only then we can see
+that object. Look at the figure below (fig: 9.2). Here, there are a light bulb and a
+cricket ball. We can see the bulb as light coming from the bulb that falls on our
+eyes. Our eyes see a light source or an object in the direction from which the
+light rays directly enter our eyes or are reflected from an object. This is true even
+if the light rays bend or change direction before entering our eyes. That means,
+in such cases, our eyes will see the light source or the object in a different
+location and direction rather than where it is located. We will explain this further
+with a few examples later. Objects like the sun, the stars, the firefly, candle,
+electric bulb, etc. have their own light and they can emit light. These are called
+luminous objects.
+Phenomenon of Light
+Some objects do not have their own lights but they
+reflect the lights of other sources. They are called
+non-luminous objects. Again some objects do not reflect
+the light falling on them. They rather absorb all the light.
+Such objects look black. Do you know what it is?
+We see an object not because of the fact that light from
+our eyes fall on that object. but because light is
+Fig 9.2: The way we see
+reflected from that object and falls on our eyes.
+things
+Task: To know how we see with the help of light.
+Required instrument: One shoe box, stone chip and
+some pieces of black paper
+Procedure: Take a shoe box with the cover. Wrap the
+inner side of the box with black paper. Make a small
+hole on the cover of the box and a big hole on its wall
+of one side of the box. Keep the stone chip just below
+the hole of the cover. Place the cover. Close the big
+hole of the side wall by a thick black paper or tape.
+Try to see the stone chip through the small hole of the
+cover. Can you see the stone chip? No, it is not
+visible. Remove the black paper or tape from the hole
+on the other wall of the box. Light enters inside the
+87
+0
+box through this hole. Try to see the stone through the Fig. 9.3 : How do we see by
+hole on the cover. Is the stone visible now? Yes, it is.
+light
+What decision will we make from this? We can decide that, nothing can be seen
+without light. When light falls on an object and if it is reflected back to our eyes,
+then we can see the object. Why can't the blind people see? When light come
+from an object and falls on normal eyes, only then the object is visible. The eyes
+of the blind are not normal. So they can not receive the light coming from the
+object. As a result, they can not see.
+How can we see the letters printed on this page? Any black object or any black
+colour absorbs light coming from any source. However our eyes receive the light
+reflected from the white paper. As a result, we can see the printed black lettters
+from the white paper. Bright colours absorb more light than the light colour. The
+object that absorbs all the light looks black.

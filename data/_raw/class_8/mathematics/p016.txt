@@ -1,0 +1,52 @@
+Patterns
+According to the stimuli answer to the question no. 4 & 5 :
+11
+12
+17
+16
+19
+11
+14
+13
+18
+4.
+5.
+In the magic square, what is the magic number?
+A. 15
+B. 34
+c. 35
+A magic square
+D. 45
+What would be the right number in the square marked 'A'?
+A. 45
+B. 20
+Creative Question:
+6.
+7.
+c. 15
+3rd fig.
+.. .... K-th figure.
+2nd fig.
+1Stfig.
+A figure made with sticks of equal length has 88 sticks in the 15th figure.
+(a) Draw the next figure in the pattern and determine the number of sticks
+in it.
+(b) Form a formula to determine the number of sticks in the K-th figure, and
+find the 21st term.
+(c) Determine how many sticks are needed to construct the last 12 figures
+among the first 15 figures.
+Number pattern: 3, 6, 9, 12, 15, .
+The k-th term of this number pattern is 3k.
+(a) Show that 69 and the number obtained by interchanging its digits add up
+to a multiple of 11.
+(b) Find the sum of the first 20 terms of the number pattern.
+(c) From the sum of every two consecutive terms of the number pattern, a
+new pattern is formed. Find the (k — 2)-th term of this new pattern.
+Short Answer Questions:
+(a) Determine the number pattern of the algebraic expression (4k — l).
+(b) Express 130 as the sum of two squares in two different ways.
+(c) From the pattern 14, 17, 20, .
+determine the next two terms.
+(d) Find the algebraic expression for the number pattern 5, 7, 9, II, .
+(e) Find the 55th term of the number pattern of the algebraic expression
+(3k + 2).

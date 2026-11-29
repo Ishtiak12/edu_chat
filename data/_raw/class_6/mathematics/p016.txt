@@ -1,0 +1,32 @@
+Mathematics
+Divisible by 6
+Any number divisible by 2 and 3 will also be divisible by 6.
+Divisible by 9
+Let us consider a number 378.
+378
+place value of 8 = 8
+11
+place value of 7 = 70 = 63 + 7 = (7 x 9) + 7
+place value of 3 = 300 = 297 +3 = (33 x 9) +3
+Here, each of the numbers 7 x 9 and 33 x 9 is divisible by 9 and
+the summation of digits in ones, tens and hundreds place is 3 + 7+8 = 18
+which is divisible by 9. So, 378 is divisible by 9.
+If the sum of the digits of any number is divisible by 9, the given
+number will also be divisible by 9.
+Activity :
+Write numbers consisting of 3 or 4 or 5 digits which are divisible by 3
+and 9.
+Example 1: When Zarif asked Jawad to write six numbers consisting
+of one digit, he wrote 2, O, 3, 8, 7 and 4. Writing 2, Zarif told
+Jawad there are some digits which, if put in the blank place, make
+numbers which are divisible by 3 each time.
+a) Separate prime numbers from the numbers written by Jawad and
+explain why they are prime numbers.
+b) Show that the subtraction of the greatest and the smallest number
+formed by the numbers written by Jawad is divisible by 9.
+c) Determine which number will be put in the blank D.
+Solution:
+(a) The digits written by Jawad are : 2, 0, 3, 8, 7 and 4. Of these digits
+the prime numbers are 2, 3, 7
+Because, x 2, x 7
+Therefore, the factor of 2, 3, 7 is I and the number itself.

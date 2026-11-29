@@ -1,0 +1,161 @@
+Class: 6
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 1: and Communication Technology
+Lesson 3: Concept of Information and Communication  (book: Lesson 2)
+Source PDF pages: 9-13
+------------------------------------------------------------
+
+Technology
+There was a time when a letter written in one country took one to two weeks to
+reach another person in another country. These letters were written on papers
+and the addresses were written on the envelopes. Then these letters were sent
+from one country to another either by ship, plane or train. Then these letters were
+sorted and later manually delivered to the concerned house or persons on the
+basis of the address written on the envelopes.
+Such letters are still written. People eagerly wait to get a letter from the near and
+dear ones. But many techniques have now been invented to transfer information
+regarding work. People can now send letters from one country to another in
+seconds by using these techniques. Not only letters, but voice, picture and video
+can also be sent with letters. You can say that the entire world has now come to
+our palm.
+In a small village, neighbours can talk to each other whenever they want. Today,
+the whole world is just like that! Because we can communicate with everyone
+easily, the world is often called a Global Village. Even though we are far apart
+in real life, technology keeps us 'virtually' together.
+Everything to this effect has been possible due to information technology.
+The technology that has greatly helped information technology to come into
+reality is digital electronics. That's why, we sometimes call this age a "digital
+age". Not only this, we also say that we shall make our country digitised. It
+means that by using modern technology, we shall make our lives much more
+comfortable and lives will be full of joy without any sorrow and misery.
+By now you must have understood what
+we mean by technology. The different
+instruments, made on the basis of
+scientific data and information that make
+human life easy and comfortable are
+together called technology.
+In this context, you are to remember one
+point; many technologies make human
+lives complicated in the process of
+making them comfortable. Many techno-
+logies, have also brought danger by damag-
+ing the environment. Again there are many
+Modern technologies are made through
+technologies that we do not need at all, but
+digital electronics
+we want to have those and thus bring
+problems for us.
+Activity
+Divide yourselves into two groups. One group should discuss useful good
+technologies and the other group should talk about technologies that are
+dangerous, unnecessary and harmful to environment.
+There was a time when technology was used only by rich countries and
+organisations. Because all countries and organisations did not have the required
+number of computers and the ability to use and maintain them. At that time, an
+entire building was needed to install a computer and the capacity of that
+computer was very little. Today, those big computers have become smaller,
+and their capacities have also increased a lot. You will be astonished to
+know that on that time one would need lakhs of money to purchase a computer.
+But now a computer with greater capacity can be found inside a mobile phone.
+A big house was required to keep the first
+computer of the world named ENIAC
+Children are using computers
+So, you can easily understand that computers are now reaching every home. The
+information technology that was once used only by a few big organisations and
+important persons is now being used by common people. Along with computers,
+new equipments are being manufactured, and new softwares are being made for
+operating these computers and equipments. Also, optical fibre and satellites are
+being used to facilitate communication and internet is being used for transferring
+information. Information super high way has been invented to transfer
+information. In fine, information transfer from one corner to the other corner
+of the world has now become very easy. Ahy Information can be equally
+shared by both the most influential person and a very ordinary person.
+So, it can be said that a revolution has started to change the world by using
+information and communication technology. None can tell where this revolution
+will lead us.
+By now, all of you must have got an idea about what we mean by information
+and communication technology. Information and communication technology
+means to transfer, preserve and analyse the information and then properly utilise
+it in our day-to-day life.
+Activity
+1. Make a group of four or five students and prepare a list of technology and
+instruments used in the implementation of information and communication technology.
+2 Try to write the uses of instruments described in this lesson.
+New Learning: Global Village, Virtual, Digital, Electronics, Digital
+Age, Technology, Computer, Software, Optical Fibre, Satellite,
+If you are given the numbers 98, 100, 100, 96, 50 and 95, you will be surprised
+and you will wonder why these numbers are given to you. However you may try,
+(WISDOM)
+(KNOWLEDGE)
+(DATA)
+Knowledge Pyramid
+you will not understand what these numbers mean. But if you are told that these
+number are the marks of Bangla, English, Maths, Science, Bangladesh and
+Global Studies, and Islamic Studies obtained by a student of class VI named Rimi,
+then the meaning of these numbers will be clear to you.
+Here 98, 100, 100, 96, 50 and 95 are data. Data without any background
+give us no meaning. When you are informed that these are the marks
+obtained by a student named Rimi, then you will get a meaning of these
+numbers. Data and context together make information. If we analyse
+information we can gather some knowledge.
+Activity
+After analysing Rimi's information can we gain any knowledge?
+Help: What is her favourite subject? Which subject is she weak in?
+Let's try to get better understanding of data and information by the help of
+some other examples.
+If we say
+Yes, Yes, No, No, Yes, No, Yes, Yes, No, Yes
+89,
+20143090422183049
+05.11.2014
+You can find no meaning in this. But these figures will be meaningful when
+some event or background is added with. Before this, you have already seen
+that some meaningless figure became meaningful when background was
+given. If you are told that these data have been taken from a list and the list is
+like this:
+Event or Background
+Ten students of your
+Ali
+class were asked whether
+they brush teeth before
+Yes
+going to bed
+Rimi's birth registration
+Data
+Munna Renu Kona Prity
+Yes No No Yes
+Joba
+No
+Ovi
+Yes
+Sumi
+Yes
+number
+Monto's date of birth
+20143090422183049
+Day
+05
+Month
+11
+Rafi Eti
+No Yes
+Year
+2014
+Now the meaning of the above data must have become clear to you. So we have
+understood that data becomes meaningful only when it is related to any event or
+background. Then we can use this meaning and this is called information.
+science, the result of processing data for a
+specific purpose is called information. For
+example, a student's marks in various
+subjects are data, while the progress report
+calculated from these marks is information.
+Information is derived from data through
+processing. Information is obtained by processing data. To make useful,
+information should be clear, concise, relevant, and necessary. A computer or
+other processing system can be used to process data and generate information.
+Activity
+1. Write some data and give it to your friend. Tell him to guess the meaning of the
+data. If he fails to understand the meaning, he can ask you ten questions. The
+questions should be such that they may be answered by saying only "Yes" or "No'.'
+2. Prepare a list of all data about yourself.
+New Learning: Information, Data, Knowledge

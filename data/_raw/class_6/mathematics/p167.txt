@@ -1,0 +1,41 @@
+162
+Mathematics
+increases on some days and decreases on some other days. That is
+why, we want to know the average attendance of the students. In answer
+we say, on average 80 students remain present.
+Mean : Mean is obtained from the sum of the collected data
+divided by the number of data i.e.
+The sum of the data
+Mean —
+The number of data
+Example 3. Out of 25, the marks secured by 10 contestants in a
+competitive examination in Mathematics are 20, 16, 24, 16, 16, 20, 15,
+12, 16, 15. Find the mean of the numbers secured by the contestants.
+Solution : Mean of secured marks
+20+16 + 24 +16+16 + +16+15
+10
+Required mean of secured marks is 17.
+170
+or 17
+10
+We use the mean of different statistics in many ways. For example, Risha,
+in 5 conseciltlve days, reads 3 hours, 4 hours, 5 hours, 2 hours and 6 hours.
+If she is asked by Shetu how long she reads in a day, in reply which
+time of what day will she say ? That is why, it will be justified to
+3+4+5+2 +6
+say that on an average she reads
+hours or 4 hours in
+5
+each of the 5 days. The average which we use, is arithmetic mean. That is
+why, the arithmetic mean of Risha's reading time is
+5
+20
+hours = 4 hours. Hence, arithmetic mean of reading time is 4 hours.
+hours =
+5
+Activity :
+15 books have been purchased at Tk. 1500 for your class from the
+1.
+book fair of 21 st Feb. What is the average price of each book ?
+2. Measure the height (in cm.) of IO students of your class and
+find the average height.

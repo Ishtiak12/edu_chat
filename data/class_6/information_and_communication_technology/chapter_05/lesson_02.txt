@@ -1,0 +1,141 @@
+Class: 6
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 5: Introducing Internet
+Lesson 2: Websites  (book: Lesson 4)
+Source PDF pages: 74-79
+------------------------------------------------------------
+
+We have seen that Internet is the network of networks. In this way a lot of
+computers can connect with one another. When computers are connected with
+one another then all people want to get the benefits in many ways. The easiest
+opportunity is the presentation of individual information in front of others. The
+processes which is adopted for this purpose is called a 'Website'. If anyone wants
+to collect lhformatlön from others, he has to visit their website. All information
+are presented in an organised manner in the website.
+For example, the universities publish the names of all departments,
+admission requirements, list of the teachers and their research areas in their
+websites.
+Those who design websites try to arrange all necessary information properly.
+You can collect information easily from there. If you want, you can read the
+newspaper from their websites, enjoy music from music websites and enjoy
+movies from the movie websites.
+Those who are involved in business, give information of their products on their
+websites. Institutions inform their institutional news. Nowadays, you
+can buy and sell products from the websites. Every website has a simple name;
+you will be able to search the website by that name. Necessary steps have been
+taken so that websites can be found easily. Special application softwares can do
+that for you. Its name is "Search Engine". We will learn more about search
+engines in the next chapter.
+i, b.mgiadPih.gov.bd
+PRIDE
+ØR5
+National Web Portal of Bangladesh
+BBC (ww.bbc.com)
+bdjobs (www.bdjobs.com)
+muktopaath.gov.bd
+www.teacher.gov.bd
+Activity
+CHAM IONS
+BCB (www.tigercricket.com.bd)
+gull-Streami
+NASA (www.nasa.gov)
+Suppose you want to make your school's website. What types of information do you
+want to preserve there?
+Form groups consisting of four or five students in each, make the list and present it to
+the class.
+New Learning: URL, Website
+Lessons 5-20 : Web Browser and Search Engine
+Web Browser: For finding websites in the internet two things are needed: (l)
+Internet connection with your computer, (2) A special application software which
+can search the web and bring information from that.
+You can think of, the internet as an imaginary world. Websites are the
+information stores of that imaginary world. If someone sees the websites, it may
+seem to him like visiting the imaginary world. It is called browsing . Browser
+is the name of the special application software used for browsing websites.
+At this moment, the largely used browsers are - Google Chrome, Mozilla
+Firefox, Microsoft Edge, Opera, Safari etc.
+otoce
+Microsoft Ed e
+O era
+Safari
+Mozilla Firefox
+Chrome
+Popular browser icons
+For moving around the websites or browsing the web, using a browser is very
+simple. To open, you need to just click the browser icon twice. If there is already
+any web address on the address bar, it will open automatically. Now you need to
+type the name of the website you want to visit at a particular place. For writing
+the website's address, each browser has a distinct place on the top (this is known
+as address bar). You need to just press the enter key after completing your
+typing. Nothing else! How quickly the website opens, depends on your Internet
+connection speed.
+When you use a browser for the first time, you will not be able to visit anywhere,
+because you do not know the address of any website. That's why some website
+addresses are given below. You can type these addresses:
+National Web Portal of Bangladesh:
+www.bangladesh.gov.bd
+To visit the interesting places of Bangladesh: www.parjatan.gov.bd
+To see the NASA's web site:
+www.nasa.gov
+To have the view of an area from a satellite: maps. google.com
+Remember that, after typing a website address , you will visit the website. But
+information is classified in different layers of websites. You will need to find
+them out!
+Activity
+Find out the name of ten interesting places of Bangladesh from website. Find out the pictures of
+seven planets from NASA's website. Find out the map of your upazila / thana.
+The internet contains many websites. Some websites will become your
+favourite. Often you would like to visit those websites. You can teach your
+browser to remember these websites so that you do not need to type them again
+and again. Your browsers will remember these addresses and when you want to
+visit those, it will take you there.
+Search Engine: Now you might have understood that, Internet is a vast place
+where there are millions of computers and thousands of websites. All websites
+are not good. Some websites have been invented with negligence, some have
+been invented for illegal purposes. Since there is no owner of the internet, it is
+running by itself. If you want to find out information from the internet by
+yourself, you will be tired within a few minutes. It may seem to you that you are
+caught in a puzzle. That's why for collecting information you can take help of a
+special application software. The name of that software is search engine. It can
+bring the desired softwares to you. At this moment the most popular search
+engines in the world are:
+Google: www.google.com
+Yahoo:
+www.yahoo.com
+Bing:
+www.bing.com
+These are very easy to use. First you need to open the browser, and type the
+address of the search engine you want to use in the browser's address bar. Then
+press 'enter' , instantly the search engine will come. Every search engine has a
+specific place to write what you want to search. You will have to write the name
+of the desired topic at that place. Those websites which contain your desired
+information will be visible in a huge list of information after pressing the Enter
+key. Now you can visit the websites one after the other from the list to check
+whether your desired information is. If it is not available, search another
+website.
+Google
+Homepage of Google search engine
+Acivity
+Homepage of Yahoo search engine
+Homepage of the bing search engine
+Internet is very useful for research. Student of the class need to be divided in threes. Each
+group will select any one of the following topics:
+• Planets
+• Spiders
+• Football
+• Liberation war of the Bangladesh
+• Snakes
+Black Hole
+• T-Rex
+• Cricket
+• Tiger
+Use any one search engine to find out a list of different websites to get your necessary informa-
+tion. Write a report on the basis of this information.
+The report should contain the following items:
+Title of report
+Research result (you can attach pictures)
+Your Name, class, roll, school Conclusion
+Introduction
+Website list from where you have collected the information.
+New Learning: Browser, Internet Explorer, Mozila Firefox, Google
+Chrome, Opera, Safari, Search engine, Google, Yahoo, Bing.

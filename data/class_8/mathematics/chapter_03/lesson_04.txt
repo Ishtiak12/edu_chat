@@ -1,0 +1,32 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 3: Measurement
+Lesson 4: Relation between British and Metric System  (book: Section 3.4)
+Source PDF pages: 36-37
+------------------------------------------------------------
+
+1 inch
+I yard
+1 mile
+2.54 cm (approximate)
+1 metre
+0.9144 cm (approximate) I km
+I .61 km (approximate)
+= 39.37 inches (approximate)
+0.62 miles
+The relation between the British and the Metric System can not be determined
+exactly. That is why, this relation is expressed approximately up to a few decimal
+places. The ruler is used to measure short lengths and tapes are used for
+measuring larger lengths. Usually the length of a tape is about 30 metres or 100
+feet.
+Activity :
+l. Measure the length of your bench in inches and centimetres by a ruler.
+Determine from this, how many inches equal to I metre .
+2. Determine from above relation, how many kilometres are equal to a mile.
+Math
+Example 1. A runner ran 24 rounds in a circular track of a length of 400 metres.
+How much distance did he run?
+Solution : 1 round is 400 metres.
+The distance of 24 rounds will be (400x24) metres or 9600 metres or 9 kilometres
+600 metres.
+Therefore, the runner ran 9 kilometres 600 metres.

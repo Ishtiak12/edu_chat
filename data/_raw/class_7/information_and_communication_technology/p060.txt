@@ -1,0 +1,21 @@
+Word Processing
+55
+Lesson 27-54: Word Processing and the Use of Bengali Keyboard
+You have already know that we can do a lot of work including word processing
+and drawing images on the computer. You have learnt how to type documents
+in English. Now we will learn to create Bangla document by using word
+processor.
+Layout of Munir Unicode keyboard
+Bangla keyboard:
+We need a keyboard to write something with word
+processor. Keyboard is the main input device of word processor. We should
+have an idea of Bengali keyboard to write in Bengali in word processing.
+Martyr intellectual Professor Munir Chowdhury of the University of Dhaka at
+first invented a layout of a scientific keyboard for Bangla typewriter in 1965.
+Later, this keyboard layout was developed for the computer, and it required a
+software which would help to write in Bangla in the computer. The 'Shaheed
+Lipit software with some fonts were introduced in 1985, but it could not
+acclaim popularity. More software such as Bijoy, Proshika Shobdo, Probortana,
+Lekhoni came to the market since the mid-eighties to the late nineties. The
+Bijoy software became popular for being rightly upgraded and compatible
+with other software.

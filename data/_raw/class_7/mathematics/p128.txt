@@ -1,0 +1,50 @@
+Mathematics
+Solution : Suppose, distance between Gabtoli and Aricha is d km.
+. The time to ply from Gabtoli to Aricha is
+hours.
+25
+Again, the time to ply from Aricha to Gabtoli is
+hours.
+30
+The total time taken by the bus for its plying between
+the
+123
+two
+places
+hours.
+25 30
+According to the question,
+25 30
+6d+5d 11
+or,
+150
+2
+75 11
+or, lid =
+2
+or, d=75
+1
+2
+The distance between Gabtoli and Aricha is 75 km.
+Example IO . The difference between two positive integers is 4() and their ratio is I : 3 .
+(a) Form two equations considering the numbers x, y.
+(b) Determine the two numbers.
+(c) Assuming the two numbers as unit metre of length and breadth
+of rectangle, find perimeter and area of that rectangle.
+Solution :
+(a) Let, the two number be x and y, x > y
+As per question, x —y = 40
+And y:x = 1:3
+or,
+or,
+(b)
+1
+x
+Equations are, x-y
+x = 3y
+and x = 3y
+Getting from 'a '
+x = 40
+x = 3y
+(ii)
+= 40

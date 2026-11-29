@@ -1,0 +1,691 @@
+Class: 7
+Book: Mathematics (NCTB 2026, English version)
+Chapter 9: Triangles
+Lesson 1: Triangles
+Source PDF pages: 147-165
+------------------------------------------------------------
+
+We have already known that the figure bounded by three line segments is a
+triangle and the line segments are known as the sides of the triangle. The point
+common to any two sides is known as vertex. The angle formed at the vertex
+is an angle of the triangle. Thus, the triangle has three sides and three angles.
+Depending on the lengths of the sides, the triangles are of three types:
+equilateral, isosceles and scalene. Again, on the basis of the angles, the triangles
+are also of three types: acute angled, obtuse angled and right angled. The sum
+of the lengths of the sides is called perimeter of the triangle. In this chapter
+the basic theorems and constructions related to triangle are discussed.
+At the end of this chapter, the students will be able to
+Discribe the interior and exterior angles ofa triangle;
+Prove the fundamental theorems related to triangles;
+Construct triangles from given conditions;
+Solve real life problems using the relations of the sides and the angles;
+Measure the area by measuring the base and height of the region of the
+triangles.
+Medians of a triangle
+In the figure beside ABC is a triangle with
+vertices A,B,C and angles Z A, Z B, ZC . AB,
+BC CA are the three sides of the triangle.
+Consider any one of its sides, say, BC and
+locate the mid-point D of BC . Join AD.
+The line segment AD, joining the mid-point
+of BC to its opposite vertex A is a median of
+the triangle.
+A median connects a vertex ofa trian le to the mid oint of the o
+c
+osite side.
+Altitudes of a triangle
+In the adjointed figure, ABC is a triangle. The
+height is the distance from vertex A to the base
+BC. The height is given by the line segment that
+starts from A, goes straight down to BC, and is
+perpendicular to BC. This line segment AM is an
+altitude of the triangle. Thus an altitude can be
+determined through each vertex of the triangle, this
+way.
+Exterior and interior angles of a triangle
+interior opposite angles A
+If any side of a triangle is extended, the angle
+formed is an exterior angle. The two angles other
+than the adjacent interior angle are known as the
+interior opposite angles.
+interior adjacent angle
+143
+c
+cxtcrior angle
+D
+In the adjoint figure, the side BC of AABC is produced to D. Observe the
+angle Z ACD formed at the point C. This angle lies in the exterior of Z ABC. We
+call it an exterior angle of the Z ABC formed at vertex C. Clearly Z ACB is an
+adjacent angle to ZACD. The remaining two angles of the triangle namely Z ABC
+and ZBAC are called the two interior opposite angles or the two remote interior
+angles of ZACD.
+Activity :
+I. How many medians does a triangle have? How many altitudes?
+2. Do a median and an altitude lie entirely in the interior of the triangle?
+3. Draw a triangle whose altitude and median are on the same line segment.
+Sum of three angles of a triangle
+There is a remarkable property connecting the three angles of a triangle. We are
+going to see this through the three following activities.
+Activity :
+l. Draw a triangle. Cut on the three angles. Rearrange them as shown in Fig
+(ii). The three angles now constitute one angle. This angle is a straight angle and
+measures 1800. Thus, the sum of the measures of the three angles ofa triangle
+is 1800.
+3
+2
+3
+(ii)
+Triangles
+2. Draw a triangle and make two copies if it. Arrange the three copies as sho
+in the figure. What do you observe about three angles seen together? D
+they make a straight angle?
+2
+3
+2
+3
+2
+2
+3
+c
+3
+2
+3. Draw any three triangles in your notebook according to your choice. Use
+your protractor and measure each of the angles of these triangles. Tabulate
+your results one is done for you.
+Triangle
+In AABC
+650
+600
+Measures of Angles
+ZA - ZB = 650
+zc 550
+Sum of the three
+angles
+550
+c
+Do you find that the sum of the three angles always gives around 1800.
+Theorem 1
+The sum of the three angles of a triangle is equal to two right angles.
+1
+2
+2
+3
+c
+1
+2
+3
+c
+Particular Enunciation: Let ABC be a triangle. It is required
+ZBAC + ZABC + ZACB = 2 right angles.
+Construction: Extend BC to D and draw CE parallel to BA.
+to prove
+that
+Proof:
+Steps
+(1) ZBAC=ZACE
+(2) ZABC =ZECD
+(3) ZBAC + ZABC = ZACE + ZECD
+= ZACD
+(4)
+145
+Justification
+[BA and CE are parallel and AC is
+a transversal]
+[ the alternate angles are equal]
+[BA and CE are parallel and BD is
+a transversal]
+[ the corresponding angles are
+equal]
+[Adding ZACB to both sides]
+ZBAC + ZABC + ZACB = ZACD + ZACB
+(5) ZACD+ ZACB = 2 right angles
+ZBAC+ZABC+ZACB= 2 right
+angles [Proved]
+Corollary 1: If a side of a triangle is extended, an exterior angle is
+formed equal to the sum of the two opposite interior angles.
+Corollary 2: If a side of a triangle is extended, the exterior angle is
+formed which is greater than each of the two interior opposite angles.
+Corollary 3: The acute angles of a right angled triangle are complementary to
+each other.
+Corollary 4: In an equilateral triangle each angle measures 600.
+Exercise
+l. Determine the value of Z ABD, ZCBD and ZBCD.
+A 480
+D
+c
+2. The vertical angle of an isosceles triangle is 500. Find value of the other two
+angles.
+Triangles
+3. Prove that the sum of the angles of a quadrilateral is equal to 4 right angles.
+4. The two line segments PQ and RS intersect at O and L, M, E, F are four points
+on them such that LM L RS, EF L PQ. Prove that Z MLO ZFEO.
+5. In the triangle AABC, ACL BC; E is a point on AC produced. EDLAB is
+drawn to meet BC at O. Prove that ZCEO = ZDBO.
+Angle and side relations of a triangle
+In the figure beside, ABC is a triangle. Three sides
+of the triangle are AB, BC, CA : and three angles
+of the triangle areZABC (ZB in brief), ZBCA (ZC
+c
+in brief) and ZCAB (ZA in brief). Generally,
+the sides opposite to LA, ZB and ZC are expressed
+as a, b and c respectively.
+BC a, CA b and = C
+a
+b
+c
+There is a relation between the angles and sides of a triangle. Do the following
+acctivity to understand the matter.
+Activity:
+l. Draw an angle. Take two points on both the sides at equal distance from
+the vertex. Join the two points and obtain an isosceles triangle. Now
+measure the base angles with a protractor. Are the two angles equal?
+If two sides of a triangle are equal, their opposite angles are
+also equal. This remarkable property will be proved
+logically in the next chapter.
+Thus, ifAB=BC in the triangle ABC, then ZABC=ZACB.
+This property of isosceles triangle is applied in proof of
+many theorems.
+x
+x
+c
+Activity :
+l. Draw any three triangles. Measure the lengths of the sides of each triangl
+with a ruler and also the angles with a protractor and complete the table.
+3
+Triangle
+In AABC
+6
+750
+450
+4
+c
+Measure
+of sides
+AB = 3cm
+BC = 4cm
+CA = 6cm
+Measure of
+angles
+A - 600
+B = 750
+C = 450
+Comparison
+of sides
+or
+Comparison of
+angles
+In each case, compare any two sides and their opposite angles. What
+conclusion can you draw?
+Theorem 2
+If one side of a triangle is greater than another, the angle opposite
+to the greater side is greater than the angle opposite to the smaller side.
+Particular Enunciation: Let AABC be a triangle whose
+AC >AB. It is required to prove that Z ABC > ZACB.
+Construction: From AC we cut off AD equal to AB.
+The points B and D are joined.
+Proof:
+Steps
+(1) In triangle AABD, AB=AD
+ZADB=ZABD
+(2) In triangle ABDC, external
+ZADB > ZBCD
+. ZABD > ZBCD
+or UBD > ZACB
+(3) ZABC > ZABD
+c
+Justification
+[Base angles of an isosceles angle
+are equal]
+[An external angle is greater than
+each of the two opposite internal
+angles]
+[The angle Z ABD is a part of
+ZABC]
+Therefore,
+(Proved)
+ZABC > ZACB
+Triangles
+Theorem 3
+If one angle of any triangle is greater than another, then the side opposite
+the greater angle is greater than the side opposite the smaller angle.
+Particular Enunciation : Let AABC be a
+triangle in which ZABC > ZACB. It is
+required to prove that A C>AB.
+Proof:
+Steps
+(i) If AC is not greater than AB, it must be
+either equal or less than AB i.e.
+AC=AB or (ii) AC < AB.
+(ii) Now if AC = AB then ZABC =ZACB.
+But by hypothesis, LABC > LACB , So this
+is not true.
+(iii) Again, ifAC<AB, then Z ABC <ZACB.
+But, by hypothesis this is also not true.
+.. AC and ACCZAB
+AC > AB
+[Proved]
+Sum of two sides of a triangle
+c
+Justification
+[Base angles of an isosceles
+triangle are equal]
+[The angle opposite to smaller
+side is smaller]
+There is a relation between the sum of the lengths of any two sides with the
+length of the third side. To understand the relationship,do the following group
+activity.
+Activity :
+1. Collect 15 sticks of different lengths. Try to construct a triangle with any
+three of them. Are you successful in all of your attempts? If not, explain.
+2. Draw any three triangles AABC , APQR and AXYZ .
+Q
+x
+(ii)
+z
+(iii)
+Measure the lengths of the sides of the triangles by a ruler and complete the
+following table:
+Triangle
+AABC
+APQR
+AXYZ
+Length of
+three sides
+CA-
+QR
+YZ-
+Is it true?
+BC- CA < AB
+CA -AB < BC
+XY-YZ<ZX
+YZ-ZX<XY
+ZX-XY< YZ
+Yes/N0
+Observe that the sum of the measures of any two sides of a triangle
+is greater than the third side. Further, note that the difference between the
+measure of any two sides is less than the third side.
+Activity : In which of the following cases it is possible to draw a triangle-explain.
+l. lcm, 2cm and 3cm 2. lcm, 2cm and 4cm 3. 4cm, 3cm and 4cm
+Theorem 4
+The sum of the lengths of any two sides of a triangle is greater than the
+length of the third side.
+Particular Enunciation: Let BC to be the
+greatest side in the triangle AABC. It is
+required to prove that BC.
+Construction: BA is produced to D so that
+AD = AC. we join C and D.
+Proof:
+Steps
+(l) In the triangle AADC, AD
+Therefore, ZACD = ZADC.
+ZACD = ZBDC.
+(2) ZBCD > ZACD.
+ZBCD>ZBDC.
+= AC
+(3) In the triangle BCD, ZBCD > ZBDC
+. BD > BC
+(4) But, AB + AD AB + AC
+(AB + AC) > BC (Proved)
+Triangles
+c
+Justification
+[Base angles of an isosceles
+triangle are equal]
+[ Because ZACD is a part of
+ZBCD ]
+[Side opposite to greater angle
+is greater]
+[ Since AC=AD]
+Exercise
+Answer the questions 1-3 on the basis of the following information:
+60
+c
+In the figure,CE is the bisector of ZACD. AB II CEand ZECD = 600.
+l. Which one of the following is the value of ZBAC?
+(a) 300
+(b) 450
+(c) 600
+(d) 1200
+2. Which one of the following is the value of ZACD?
+(a) 600
+(b) 900
+(c) 1200
+3. What type of triangle is ABC?
+(a) obtuse-angled (b) Isosceles
+(d) 1800
+(c) Equilateral
+(d)R ight-angled
+4. The lengths of two sides of a triangle are 5 cm. and 4 cm respectively
+Which one of the following is the possible measurement of the other side
+of the triangle?
+(a) I cm.
+(b) 4 cm.
+(c) 9 cm.
+(d) IO cm.
+5. If one of the two acute angles of a right angled triangle is 400,
+of the following is the value of the other acute angle?
+which
+400
+(b) 450
+(c) 600
+(d) 1400
+6. Ifthe sum of two angles is equal to the third angle ofa triangle, what type of
+triangle is it?
+(a) Equilateral
+(b) Acute-angled (c) Right-angled (d) Obtuse-angled
+In the AABC, AB > AC and the bisectors of the ZB and ZC intersect
+7.
+at the point P. Prove that PB > PC.
+ABC is an isosceles triangle and AB AC. The side BC is extended up to D.
+8.
+Prove that AD > AB.
+In the quadrilateral ABCD, AB = AD, BC = CD and CD > AD.
+9.
+Prove that ZDAB > ZBCD.
+10. In the AABC, UBC >ZACB. D is the mid point on BC.
+11. In the AABC, AB AC and D is a point on AC. Prove that AB>AD .
+12. In the ABC, AB -LAC and D is a point on AC. Prove that, BC>BD.
+13. Prove that the hypotenuse of a right angled triangle is the greatest side.
+(a) Draw the figure on the basis of the information.
+(b) Show that, AC>AB.
+(c) Prove that, AB+AC> 2AD.
+Triangles
+14. Prove that to the angle opposite to the greatest side of a triangle is also the
+greatest angle of that triangle.
+15. In the figure,
+If, ZQPM= ZRPMand ZQPR =900, PQ
+a) Find the value of ZQPM.
+b) What are the values of ZPQM and ZPRM ?
+c) Find the value of PR .
+Construction of Triangles
+= 6 cm.
+A triangle has six parts: three sides and three angles. Two triangles are
+congruent if some combination of these six parts is equal to corresponding
+parts of the other. So, if these combinations are given, the triangle is uniquely
+defined and the triangle can be constructed. A unique triangle can be
+constructed easily if the following combinations are known.
+(1) Three sides
+(2) Two sides and their included angle
+(3) One side and its two attached angles
+(4) Two angles and a side opposite to one of the two angles
+(5) Two sides and an angle opposite to one of the two sides
+(6) The hypotenuse and a side of a right angled triangle.
+Construction 1
+A triangle is to be constructed when its three sides are known.
+Let a, b, c be the given three sides of a
+triangle. We are to construct the triangle.
+Steps of construction
+(l) We cut off BC equal to a from any ray
+BD.
+a
+b
+a
+(2) With centre at B and C and radii equal to c
+and b respectively, we draw two arcs on the
+same side of BC. The two arcs intersect each
+other at A.
+(3) We join A with B and A with C. Then,
+ABC is the required triangle.
+Proof: By construction, in the AABC, BC a,
+b and AB = c.
+ABC is the required triangle with the given
+sides.
+Activity :
+a
+c
+b
+C
+153
+D
+D
+1. Construct a triangle with side length of 8 cm, 5 cm. and 6 cm.
+2. Try to construct a triangle with side lenght of 12 cm, 5 cm, and 3 cm. Are
+you successful in drawing the triangle?
+Remark : The sum of any two sides of a triangle is always greater than the
+third side'. So the given sides should be such that the sum of the lengths of any
+two sides is greater than the length of the third side. Only then it is possible
+to construct the triangle.
+Construction 2
+Triangles
+A triangle is to be constructed when the two sides and the angle included
+between them are given.
+Let a and b be the two given sides and Z X
+be the given angle included between them. We
+are to draw the triangle.
+Construction:
+(l) We cut off BC equal to a from any ray BD.
+(2) We draw ZBCE equal to Z x at the point C
+of the line segmeut BC.
+(3) We cut off CA equal to b from the line
+segment CE. We join A and B. Then ABC is
+the required triangle.
+Proof: By construction, in the AABC, BC
+—a,
+b and ZACB= ZX. Therefore, AABC
+the required triangle.
+Construction 3
+a
+x
+B
+a
+a
+b
+a
+x
+c
+D
+A triangle is to be constructed when one of its sides and two of its adjoining
+angles are given.
+Let a side a of a triangle and its two adjoining
+angles ZB and ZC be given. We are to construct
+the triangle.
+Construction:
+(l) We cut off BC equal to a, from any ray BD.
+a
+(2) we construct ZCBE = ZB at B and ZBCF= F
+ZC at C on the line segment BC. BE and CF
+intersect each other at A.
+B
+Then, AABC is the required triangle.
+Proof: By construction, in the AABC, BC= a,
+ZABC=ZB and ZACB ZC. Therefore AABC
+is the required triangle.
+155
+a
+Remarks : The sum of the three angles of a triangle is equal to two right
+angles; so the two given angles should be such that their sum is less than
+two right angles. Otherwise, no triangle can be drawn.
+Activity:
+1. Construct a triangle with a side of length 7 cm and adjoining angles 500 and 600.
+2. Try to construct a triangle with a side of length 6 cm and adjoining angles
+1400 and 700. Can you draw the triangle? Explain why.
+Construction 4
+A triangle is to be constructed when the two of its angles and the side
+opposite to one of them are given.
+Let two angles ZA and LB, and the length a of the
+side opposite to the angles ZA of a triangle be given.
+We are to construct the triangle.
+Construction:
+(l) We cut off BC equal to a from any ray BD.
+(2) We construct ZCBF and ZDCE equal to ZB
+B and C of the line segment BC.
+a
+at
+a
+C
+c
+D
+(3) Again construct ZECG equeal to ZA at C of
+of line CE. CG and BF intersect each other at A. G
+The triangle ABC is the required triangle.
+B
+Proof: By construction, ZABC ZECD ,
+Since these are corresponding angles or BF II CE
+BA II CE . Now BA II CE and AC is their
+transversal.
+ZBAC= alternate LACE = Z A.
+Again, in triangle AABC, ZBAC =ZA. ZABC
+ZB and BC = a Therefore, ABC is the required
+triangle.
+Construction 5
+Triangles
+a
+A triangle is to be constructed when the two of its sides and an angle
+opposite to one of them are given.
+Let b and c be the two given sides and ZB the given
+angle opposite the side b. We are to construct the
+triangle.
+Construction:
+(l) Draw any ray BD.
+(2) We draw ZDBE equal to ZB at B on BD.
+We cut off BA equal to the side c from
+BE.
+(3) Now with centre at A and radius equal to the
+side b, we draw an arc which cuts line segment BD
+at C and C' . We join A with C and C' . Then both
+the AABC and AABC' are the required triangles.
+Proof : According to construction, in the AABC, BA
+157
+c, b and ZABC
+ZB and in the AABC' , BA=c AC'= b and ZABC'=ZB.
+Therefore, both AABC and AABC' are the required triangles.
+Construction 6
+A right angled triangle is to be constructed when the hypotenuse and one
+side are given.
+Let a be the given hypotenuse of a right angled b
+triangle and be the given side. We are to
+a
+construct the triangle.
+Construction:
+(l) We cut Off BC equal to b from any ray BD.
+(2) We draw a perpendicular BE to BC at B.
+3) With centre at C and radius equal to a, we
+draw an arc which cuts BE at A. We join A and
+C. Then AABC is the required triangle.
+Proof : By construction, the hypotenuse AC=
+a, BC b and ZABC= 1 right angle. Therefore
+AABC is the required triangle.
+B
+b
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+Triangles
+Exercise
+If two sides of a triangle and one angle opposite to one of the sides are
+given, then how many triangles can be drawn?
+When is it possible to draw a triangle when the lengths of the sides are
+respectively —
+(a) 1 cm, 2 cm, 3 cm
+(c) 2 cm, 4 cm, 6 cm.
+(b) 3 cm. 4 cm, 5 cm.
+(d) 3 cm, 4 cm, 7 cm.
+What is the sum of length of the three sides of triangle called?
+(a) Area
+(c) Length
+(b) Volume
+(d) Perimeter
+How many internal angles are there of triangle?
+If one angle of aright angled triangle is 600 , how much degre in the other
+angle?
+(a) 300
+(b) 600
+(c) 900
+(d) 1800
+The lengths of three sides of a triangle are given. Construct the triangle.
+(a) 3 cm, 4 cm and 6 cm (b) 3.5 cm, 4.7 cm and 5.6 cm
+The lengths of two sides and the angle included between these sides are given.
+Construct the triangle.
+(a) 3 cm, 4 cm and 600
+(b) 3.8 cm, 4.7 cm and 450
+The length of a side and two of its adjoining angles are given. Construct the
+triangle.
+(a) 5 cm, 300 and 450
+(b) 4.5 cm, 450 and 600
+Two angles and a side opposite to the first angle are given.
+Construct the triangle.
+(a) 1200, 300 and 5 cm (b) 600, 300 and 4 cm
+IO. Two sides and an angle opposite to the first side are given.
+Construct the triangle.
+(a) 5 cm, 6 cm and 600
+(b) 4 cm, 5 cm and 300
+II. The lengths of the hypotenuse and other one side of a right-angled triangle
+are given. Construct the triangle.
+(a) 7 cm and 4 cm
+(b) 4 cm and 3 cm
+12. Aside ofa right-angled triangle is 5 cm and one of the acute angles is 450.
+Construct the triangle.
+13. There are three points A, B and C which are not collinear.
+(a) Draw a triangle through the three points.
+(b) Draw perpendicular from the vertex to the base of the drawn triangle.
+(c) If the base of the drawn triangle is the hypotenuse of right angled
+isosceles triangle, then draw the triangle.
+14. Two sides a 3 cm, b 4 cm and an angle ZB=300 ofa triangle are given.
+(a) Draw an angle equal to LB.
+(b) Draw a triangle whose two sides are equal to a and b and the included
+angle is equal to LB.
+(c) Draw a triangle whose one side is b and the opposite side of ZB is 2a.
+15.
+(a) What is the hypotenuse in the figure?
+(b) Find the measure the hypotenuse in centimetres and draw an angle equal
+to the angle ZACB.
+(c) Draw a right-angled triangle whose hypotenuse is 2 cm larger than that
+of the drawn triangle and an angle equal to ZACB.
+16. Two parallel straight lines AB and CD and the line PQ intersects
+AB and CD at E and F respectively.
+(a) Draw the figure based on information.
+(b) Show that, UEP = ZCFE
+(c) Prove that, + ZCFE 2 right angles
+Triangles
+Sample Questions
+Multiple Choice Questions:
+l.
+2.
+How much degree is each of the angles of equilateral triangles?
+(a) 300
+(b) 450
+(c) 600
+(d) 900
+A triangle can be constructed if
+i. The lengths of its three sides are given
+ii. Its three angles are given
+iii. Two sides and the included angle are given
+Which of the following is correct?
+(a) i & ii
+(b) i & iii
+Based on the adjacent figure,
+answer questions 3 and 4.
+(c) ii & iii
+(d) i, ii & iii
+D
+c
+3. To draw a line parallel to BA at the point C, equal to which angle is to be constructed?
+(a) ZABC
+(b) ZACB
+(c) ZBAC
+(b) ZCAD
+4. Which one of the following is equal to Z CAD?
+(a) ZBAC+ZACB
+(c) ZABC + ZACB +ZBAC
+Creative Question:
+(b) ZABC+ ZACB
+(d) ZABC+ZBAC
+5. The lengths ofthe three sides ofa triangle are: a = 4 cm, b = 5 cm, and c = 6 cm
+(a) Draw an equilateral triangle taking b as one of its sides.
+(b) With appropriate markings and descriptions, draw a triangle taking a, b and
+c as the three sides.
+(c) Taking a and b as the two sides adjacent to the right angle, draw a
+right-angled triangle with proper markings and description.
+Short Answer Questions:
+6. (a) In an equilateral triangle AABC, if side BC is extended to a point D, find
+the measure of ZABD.
+(b) In triangle AABC, if AB > BC > AC, arrange the angles in ascending order
+of their measures.
+(c) Using a ruler and compass, draw a triangle with side lengths 3 cm, 4 cm,
+and 5 cm.

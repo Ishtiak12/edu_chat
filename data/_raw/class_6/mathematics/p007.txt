@@ -1,0 +1,36 @@
+2
+Mathematics
+decimal system or the system of multiples often. In this system, the
+digit on the extreme right side expresses its intrinsic value. The second
+digit from the right expresses ten times of its intrinsic value.
+It is to be noted that the value of any digit used in a number depends
+on its place in the number. The digit, used in a number, expressing
+the number due to its place is called the place value of that number.
+For example, in the number 333, the place value of the digit 3 on the
+extreme right is 3; the place value of 3 in the second and the third
+places from the right are 30 and 300 respectively. Hence, the place
+value of the same digit differs from place to place, but its intrinsic
+or proper välue remarns the same.
+i.e., 333
+Local system of enumerations :
+In the previous class, we have learnt how to count in local system. In
+this system, from the right side of a number, the first, the second and
+the third places express ones, tens and hundreds respectively. The
+fourth, fifth, sixth, seventh, eighth places are called thousands, Ajut,
+Lac, Nijut and Crore respectively.
+Lacs
+Crore
+Thousands
+Hundreds Tens Ones
+Ni•ut Lac Ajut Thousands
+Ei hth Seventh Sixth Fifth
+Fourth Third Second First
+The digits in the ones' place are written or read as one, two, three,
+four etc. But the numbers of two digits (from 10-99) have some special
+names. Such as, 25, 38 and 71 are read as twenty five, thirty eight
+and seventy one respectively. The digits l, 2, 3 etc. in the hundreds'
+place in a number are read respectively as one hundred, two hundred
+and three hundred etc. The digits in the thousands place are read as
+read in hundreds place . Such as, five thousand, seven thousand etc.
+The number in ajut is not read as ajut. The digits in thousands, and
+ajuts places are taken together and read as thousands. Such as, 7 in

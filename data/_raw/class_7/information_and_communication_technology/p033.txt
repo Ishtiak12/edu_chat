@@ -1,0 +1,38 @@
+28
+Information and Communication Technology
+An essential part ofthe motherboard is the chipset, which coordinates the activities ofthe
+CPU and other devices. The working capabilities and features of the motherboard depend
+on this chipset. That is, the type of processor that the motherboard is suitable for is
+determined based on this chipset.
+A modern motherboard, along with other components, typically includes:
+1. Microprocessor or CPU socket;
+2. RAM slot;
+3. Chipset;
+4. ROM;
+5. Clock generator;
+6. Extension slot; and
+7. Power connection slot.
+Additionally, USB ports, networking cards, and ports are currently connected to the
+motherboard.
+Power supply: You know that a computer is an
+electronic device, so it needs to be supplied with
+electricity to make the computer work. The part
+from which different levels of electricity are
+supplied to make the motherboard, hard disk and
+other parts of the computer work is called a power
+supply unit. This power supply unit of the
+computer converts the AC electricity of the power
+line into DC electricity. Different parts of the
+desktop computer require different levels of direct
+current or DC electricity from +3 volts to +12 volts.
+Power Supply
+That is why different types of connectors are used to provide different levels of electricity
+in the power supply unit. Different types of power supply units are available in the market
+for desktop computers ranging from 200 watts to 800 watts. If the quality of the power
+supply unit is not good, the computer components may be damaged.
+Group Activity
+Open up an old broken computer, look at the motherboard, and draw and label its
+various parts.
+*At least one class activity must be allocated for this task.
+New Learning: Printed Circuit Board, Built-in, Chipset, RAM Slot, Clock
+Generator, Expansion Slot, Networking Card, Power Supply

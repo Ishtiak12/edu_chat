@@ -1,0 +1,43 @@
+Measurement
+47
+3. A water tank is filled with water. Its length is 3m, breadth is 2m and height
+is 1m.
+i. The volume of the water tank is 6 cubic meters.
+ii. The weight of the water in the tank is 6 kg.
+iii. The volume of the tank full of water is 6000 litre.
+Which one of the following is correct?
+A. i and ii
+B. i and iii
+C. ii and iii
+D. i, ii and iii
+Answer to the questions 4 & 5 in accordance with the following statement:
+Area of a rectangular garden is 400 sq.m and its breadth is 16 m.
+6. What is the perimeter of the rectangle in metre?
+A. 16
+B. 25
+c. 41
+7. What is the diagonal of the garden in metre?
+D. 82
+D. 41
+A. 29.68
+Creative Question:
+B. 29.86
+c. 32.68
+6. The length of a rectangular plot of land is 80 m. Its breadth is 60 m. In the
+middle of the land a tank with 3 m depth is dug-keeping 4 m wide bank.
+0.1 cubic meter water is emptied by a machine.
+A. Express the depth of the tank in inches.
+B. Find out the area of the bank of the tank.
+C. How much time is required to empty the tank?
+7. The area ofa rectangular school campus is 10 acres. Is length is four times the
+breadth. The size of the inner side of auditorium is 40m x 35m x 10m and the
+thickness of the wall is 15 cm.
+A. What is the area of the campus in hectre?
+B. Find out the length of the boundary wall in metre.
+C. Find out the volume of the 4 walls of the auditorium.
+Short Answer Questions:
+8. (a) Ifthe side of a square is 600 cm, calculate its area in square meters.
+(b) A rectangular room is 4 meters longer than its width and has a perimeter
+of 32 meters. Find the length of the room.
+(c) The water tank at Kabita's house holds 8000 liters of water. Calculate the
+volume of the tank in cubic

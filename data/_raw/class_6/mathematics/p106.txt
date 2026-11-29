@@ -1,0 +1,37 @@
+Mathematics
+(iii) Which one is the value of 5x2 x 4x4 ?
+(b) 20x6
+(c) 20x8
+(iv) Which one is the index of x in x 5 x x 4 ?
+(a) x20
+(v) Which one is the index of a in 5a x as ?
+(c) 15
+Similar and dissimilar terms
+101
+(d) 9x6
+(d) 20
+7a2bx, 8a2bx are two algebraic expressions. The difference between
+two the terms of expressions is only in their numerical coefficients.
+These two terms are similar terms.
+Two terms are called similar, if they differ only in their numerical
+coefficients. Otherwise, the terms are called dissimilar. For Example,
+the numerical coefficient of two expressions 9axand 9ay is the same,
+but two terms are different, so they are dissimilar.
+Similar and dissimilar terms can be observed in the following examples :
+(i) 5a, 6a (ii) 3a2, 5a
+2
+Similar terms :
+(iii) 5abx, 8xab
+(iv) 2x2ab, —x2ab
+(v) 3x2yz, 5yx2z, 7yzx2
+Dissimilar terms: (i) 3xy2, 3x2y (ii) 5abx, 5aby
+(iii) ax2y2, bx2y2z, cxy2 (iv) ax3yz, bxy2z, cxyz
+Observe: Even if the algebraic symbols in more than one term are the
+same and their numerical coefficients are equal, they may be dissimi-
+lar. Such as, 3ax2 and 3x2a are similar terms, but 5ab2 and 5a2b are dis-
+similar terms. 2
+Addition of the algebraic expressions
+For addition of two or more algebraic expressions, the coefficients
+of the similar terms are to be added by the rule of addition of signed
+numbers, then the symbols are to be placed next to the coefficient
+obtained. Dissimilar terms with their signs are to be placed in the total.

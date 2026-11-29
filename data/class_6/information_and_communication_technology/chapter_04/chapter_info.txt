@@ -1,0 +1,14 @@
+Class: 6
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 4: Word Processing
+Lessons: 2
+------------------------------------------------------------
+
+After completing this chapter, we will be able to—
+•
+•
+describe word processing ;
+describe the relation between ICT and word processor ;
+describe the importance of word processing in ICT;
+create a file for saving something written;
+write simple English using word processor.

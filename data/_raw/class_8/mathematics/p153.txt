@@ -1,0 +1,49 @@
+148
+Proof: Join A, c. In AABC and AADC
+AD=BC=a and AC is the common side.
+A ABC AADC.
+Therefore, ZBAC=ZDCA. But, these are alternate
+angles. :. AB II CD.
+Similarly, it can be proved that, BC II AD . Hence,
+ABCD is a parallelogram.
+Again, according to the construction ZABC=Zx.
+Therefore, ABCD is the required parallelogram.
+b
+b
+x
+a
+F
+c
+a
+Math
+E
+D
+b
+Observe : A square can be constructed when the length of only one side is
+given. The sides of a square are equal and the angles are all right angles. So
+the necessary five conditions to construct a square can easily be satisfied.
+Construction 7
+One side is given, construct a square.
+Let a be the length of a side of a square. The
+square is to be constructed.
+Construction:
+From any ray BE, take BC=a. Construct
+BF -L BC at B cut BA=a from BF.
+With A and C as centre, draw two arcs of radius
+a within the angle Z ABC. The arcs intersect
+each other at D. Join A and D, C and D. Then,
+ABCD is the required square.
+Proof : In the quadrilateral AB = BC = CD
+DA = a and ZABC= I right angle.
+So, it is a square.
+Therefore, ABCD is the required square.
+a
+a
+B
+a
+a
+a
+a
+c
+a
+c

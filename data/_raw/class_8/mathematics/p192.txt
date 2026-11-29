@@ -1,0 +1,49 @@
+Information and Data
+187
+The frequency distribution table of the marks obtained in Mathematics
+by 40 students of your class is as follows :
+Class interval
+Frequency
+41 —55
+6
+56 -70
+10
+71 -85
+20
+In the context of the table, answer the questions 4 & 5 :
+4.
+5.
+Which one is the class interval ?
+(b) 10
+(c) 12
+Which one is mid-value of the 2nd class ?
+(a) 48
+(b) 63
+Creative Questions:
+6. A table is given below :
+Class Interval 20-29
+Fre uenc
+10
+30-39
+6
+(c) 78
+40-49
+18
+50-59
+12
+86 - 100
+4
+(d) 15
+(d) 93
+60-69
+8
+A. Find the median of the data : 7, 5, 4, 9, 3, 8.
+B. Find out the Arithmetic mean from the data (table)
+C. Draw the Histogram on the data.
+Short Answer Questions:
+7. (a) Out of 120 students, find the angle representing 20 students in a pie chart.
+(b) Find the average (mean) of the numbers: 16, 14, 4, 3, 6, 5, 9, 13, 2, 8.
+(c) Find the median of: 11, 17, 12, 3, 4, 9, 6, 16.
+(d) Find the mode of: 4, 3, 3, 11, 12, 13, 11, 15, 17.
+(e) Ifthe minimum value ofa data set is 25, the maximum is 74, and the class
+width is 5, determine the number of classes.

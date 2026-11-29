@@ -1,0 +1,45 @@
+40
+1•24 H.C.F. and L.C.M. of decimal fractions
+Determination of H.C.F. and L.C.M. of 2, and 0•08
+Given fractions are exactly equal to 2•00, I •20 and 0•08
+Now, H.C.F. of 200, 120 and 8 is 8 and L.C.M. = 600
+The required H.C.F. = 0-08 and the L.C.M. = 6-00
+Observe :
+Mathematics
+In some cases, zeroes are put as required in the given decimal
+fractions in order to make the number of digits equal after the decimal
+point. Then the H.C.F. and the L.C.M. of the fractions are determined
+considering them a whole number. After that, decimal points are to be
+put in the formed H.C.F. and L.C.M. after as many digits from its
+right as there are in each of the changed decimal fractions after their
+decimal points. Then we will get our required H.C.F. and L.C.M.
+Alternative method
+Expressing the given numbers in their lowest common fractions, we get,
+2
+12 6
+8
+2
+and •08—
+2-- 1-2-
+1
+10 5
+100 25
+H.C.F. of numerator 2, 6 and 2 of the fraction = 2 and L.C.M. = 6 and
+L.C.M. of denominator 1, 5 and 25 of the fractions = 25 and H.C.F. = 1
+2
+6
+H.C.F. of the fractions —
+= .08 and L.C.M
+=6.oo
+25
+1
+Example 5. Mr. Azim sold 50 quintals of rice at Tk. 30•75 per kg., 5
+quintals of onion at Tk. 2025 per kg. and 17 quintals of wheat at Tk.
+17•50 per kg. He deposited an amount of Tk. to a bank
+account from the fund obtained. How much will be left with him ?
+Solution : I quintals
+= 100 kg.
+. Cost of 50 quintals of rice = Tk. (30-75 x 100 x 50) = Tk. 153,750-00
+Cost of 5 quintals of onion = Tk. (2025 x 100 x 5) = Tk.
+Cost of 17 quintals ofwheat = Tk. (17-50 x 100 x 17) = Tk. 29,750-00
+Mr. Azim got the amount in total

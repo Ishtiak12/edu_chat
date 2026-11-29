@@ -1,0 +1,14 @@
+Class: 7
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 1: Technology in Daily Life
+Lessons: 6
+------------------------------------------------------------
+
+After completing this chapter, we will be able to---—
+1. explain the use of information and communication technology in personal life;
+2. identify the fields of using information and communication technology in
+workplace;
+3. analyse the importance of information and communication technology at
+workplace;
+4. evaluate the impact of information and communication technology in
+social life.

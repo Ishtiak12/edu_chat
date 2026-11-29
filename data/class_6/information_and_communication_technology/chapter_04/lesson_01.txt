@@ -1,0 +1,62 @@
+Class: 6
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 4: Word Processing
+Lesson 1: What is Word a Processor?
+Source PDF pages: 60-61
+------------------------------------------------------------
+
+You need to write a lot for study. You write down on the papers of notebooks or
+on plain papers with pens or pencils. Students with good handwritings can write
+clearly, possess clean notebooks. And some students struggle with poor
+handwritings, has a lot of over-writing and lack organization in writing. As a
+result their handwritings become messy.
+Sometimes you need good handwriting; what will you do if you want to publish
+a school magazine or write an address of honour or submit an essay for a
+national competition? Actually, we had nothing to do in the past in such
+situations, other than getting it typed in a typewriter. Now we can get it
+beautifully printed after composing it in a computer application. The software
+made for writing is called a word processor. To write something, words need to
+be written, and arranged in a system, which is called processing. These two
+make word processing and the software that processes is called a word
+processor.
+You can easily find out in the next lesson what you can do using a word
+processor. When you will write something using word processor in a computer,
+you will learn in details, which is not easy to learn by just reading books.
+However, a few words about word processor must be added here. Firstly, the
+main difference between normal writing or typewriter and word processor is that
+in word processor editing or changing is possible. After writing on typewriter if
+we make mistakes, we can do nothing except cursing ourselves. We have to
+write it again from the beginning in order to correct or modify the mistakes. On
+the other hand in word processor making corrections or editing are the simplest.
+Not only corrections any type of editing can be done, old part can be deleted, a
+new part can be added.
+The second main difference between normal writing and word processor is
+document saving. It is not so easy to preserve something hand written. We often
+forget where we have kept it. It may not be found when required. Even if we can
+find it, it may be damaged by insects.
+Word processors have no such problems. All writings can be saved as files in a
+hard drive. If required it can be copied in pen drive or CD. It can also be saved
+in others' computer if someone wants to be cautious.
+As word processor is very useful and a popular software, all renowned software
+companies have made good word processors. Microsoft Word (MS Word) by
+Microsoft Company is such an application software. If anybody wants to have a
+word processor free of cost, there is a software for him called Open Office
+Writer. If anyone wants to have online copy, he has the option e.g google doc.
+So you can easily understand that the invention of paper was obviously a
+milestone for human civilization. Thousand years later, now it is possible to
+write without papers which has added a new dimension to human civilization.
+ONLINE
+Gocg'e Occs
+PAID
+Microsoft Word
+Offite365
+LibeOffice
+Type of word processors
+Activity
+Function of word procesor
+at a glance
+Make two groups with the students of the class. One group will argue the benefit of using
+word processor by stopping the use of papers totally. The other group will argue why we
+should continue the use of papers. Observe and identity whose arguments are better.
+New Learning: Word Processing, Word Processor, Microsoft Word,
+Open Office Write, File.

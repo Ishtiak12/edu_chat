@@ -1,0 +1,78 @@
+Class: 7
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 3: Safe and Ethical Use
+Lesson 3: Copyright  (book: Lesson 23)
+Source PDF pages: 51-52
+------------------------------------------------------------
+
+Human beings need two kinds of property to live on. We can easily recognise
+the property that includes money, living house, transport, food and other
+material things. But people can not be satisfied only with these material
+belongings. They should foster their human faculties. They listen to music,
+recite poetry, conduct research, and develop new products and services to
+improve people's lives. We can make asset through these creative activities
+that we call intellectual assets. We can protect and save all the assets we have.
+No one can take away our material assets easily as our right is protected by the
+law. But you can compose a song that can be sung by many singers. Even
+someone can deceive people introducing him as the composer of the song.
+Similar thing may happen in the case of a writer. You may write something, but
+someone may publish it somewhere without your consent. If it happens, it's
+not good from either social or ethical point of view. The composer or the writer
+may not get the recognition, and they lose financially too. A writer spends his
+time, thought and intelligence in writing a book. The publisher invests capital to
+publish it, and fixes a price keeping a profit margin. The writer gets a
+percentage of it which is called royalty. If any body pirates the book and sells it,
+the writer is deprived of his right. In different countries of the world, laws were
+enacted to prevent the illegal reproduction, copying and use of creative things.
+As this law protects the right of the writer, it is called copyright law, in brief
+copyright.
+Reproduction or copying books has been easier after the invention of printing
+machine. In 1662, the Licensing of the Press Act was passed in parliament
+of the United Kingdom. Those who wanted to stop piracy of their book took a
+license after the registration under the Act. The procedure was started with
+the books, but later included all the creative things such as scientific
+inventions, business labels, merit ownership etc. After the invention of
+computer, reproduction of books, photographs, labels etc. have become
+easier, and now the Internet can spread it throughout the world. So the
+reproduction through the computer has come under the purview of this law,
+and as the computer programming is a creative work, the programmer can
+also protect his right too. Now the copyright continues after the death of the
+owner. In some countries, it remains in effect until 100 years, but usually until
+Safe and Ethical Use
+50-70 years after the death of the writer, artist or playwright. In Bangladesh,
+under the clauses of the copyright Act of 2000, its duration is 60 years. When
+a creative work is reproduced breaking the copyright act, it is called piracy. As
+the computer software and programmes can be copied easily, the rules are
+frequently broken. We should be careful while using the computer. When we
+will give anything from our computer to anybody, we should not break the
+copyright act. We preserve many literary pieces of works along with the
+computer games and programmes. We should keep in mind that we do not
+have the right to transfer the copies of those pieces to anywhere, but there
+are some liberties in using the creative works. The academic or study
+materials are almost free, and copying of any such materials does not violate
+the act. It is called 'fair use'.
+A different stream of thought is also active against this conservative outlook.
+They think that the writers, artists, programmers can free their creative pieces
+on some terms and conditions. It is called 'Open Philosophy' or 'Open Source
+Philosophy'. Those who are the followers of this philosophy allow people to
+use their creative products under some licensing regulations. The opposite of
+copyright is 'copyleft'. It means that the producers allow everyone to copy and
+use their products, and those who are 'creative commons' stay in between the
+copyright and copyleft. Some rights of the job-creators are protected in some
+categories of the creative commons licensing act which permits anyone to
+publish or copy any writing or any creation without the permission of the
+writers or the creators. But that must be published in the writers' names, and
+he will not make any profit by it. The computer software being operated under
+the regulations of open source philosophy are called 'Open source software'.
+Anyone can copy and give the software to anybody. As the software are
+permitted to be copied and modified, those become gradually upgraded. A
+remarkable contribution of this philosophy is wikipedia, an open storehouse
+of knowledge (www.wikipedia.org). People of the farthest corners of the
+world contribute together to enrich this website of knowledge under free
+licensing act.
+Group Activity
+Arrange a debate making two groups, one in favour of and another against
+the open source philosophy.
+Copyright, Copyleft, Creative Commons, Open Source
+New Learning:
+Software, Piracy, Fair use, Open Philosophy.

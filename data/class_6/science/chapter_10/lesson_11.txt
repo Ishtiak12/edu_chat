@@ -1,0 +1,109 @@
+Class: 6
+Book: Science (NCTB 2026, English version)
+Chapter 10: Motion
+Lesson 11: Excessive Motion (Hight Speed) and of Life  (book: Lesson 12)
+Source PDF pages: 110-113
+------------------------------------------------------------
+
+Task: Make several groups by taking 5/6 friends. Discuss in each group about
+the causes of road accidents. After discussion write the causes in your
+note-book. Present it by one of you from each group. After presentation from
+all groups summarise or make a gist of the discussion.
+In our country' many road accidents occur daily. One of the causes of road
+accidents is highspeed. When drivers drive vehicles with high speed, they don't
+have any control over their vehicles. Hence, Bus, truck or car drivers who drive
+at highspeed, fall victims of road accidents. As a result, many people lose their
+lives, many are injured and some of them remain crippled for the rest of their
+lives. So it is better not to drive bus, truck, lorry and car at high speed. If any one
+drives fast, they would to be restricted from doing so. The road accident occurs
+more in narrow roads, at the turning points and on the bridges. If the vehicles
+move fast in these spots, accidents are more likely to occur. There would be
+specified speed limits in many parts of roads. Vehicles should be driven
+following the speedlimit shown on the road signs. When you growup, will not
+drive vehicles with high speed and discourage others to do so.
+rest, motion, translational motion. rotational motion,
+New words:
+transla-rotatory motion, periodic motion, oscillatory motion, displacement,
+velocity and acceleration.
+Things we have learnt from this chapter are:
+• If an object does not change its position relative to the observer, the object is
+said to be at rest, and this state of the object is called rest.
+• All the states of motion and rest are relative.
+• Motion may be classified into different kinds. These are
+a) Translational motion b) Rotational motion c) Complex or transla-rotatory motion
+d) Periodic motion and e) Vibratory or oscillatory motion
+• When an object moves in such a way that all the particles or points of the object traverse the
+same distance in the same direction with the same time, it is called translational motion.
+• If all points of an object do not follow the same path, but every point of the
+object revolves round the centre in a circular path in the same angle with
+different radiuses, this motion is called rotational motion.
+• The motion which has both translational and rotational motion is called
+transla- rotatory motion.
+• If an object passes certain point of its path from the same direction after
+certain intervals of time repeatedly, then the motion is called a periodic
+motion.
+• Vibratory or oscillatory motion is that motion, when an object is in to
+and fro periodic motion in a position.
+• Distance is the total length covered by an object in any direction
+and displacement is the linear minimum distance between initial and
+final position of an object in a particular direction.
+Motion
+The distance cavered by an object in unit time is called speed.
+Speed in a particular direction is called velocity.
+107
+Acceleration is the rate of increase in velocity with time or increase in
+velocity per second.
+Retardation is negative acceleration.
+One of the main causes of road accident is the high speed.
+Sample Questions
+Multiple Choice Questions
+l. The rate of change of displacement with time is called
+(a) Speed
+(c) Distance
+(b) Velocity
+(d) Acceleration
+2. What type of motion is shown by the second hand of a clock?
+(a) Translational motion
+(c) Oscillatory motion
+(b) Rotational motion
+(d) Periodic motion
+Answer questions 3 and 4 based on the stimulus below:
+Rimi walked 8 meters straight in one direction from a certain point. Then she
+returned 6 meters in the opposite direction along the same path.
+3. What distance did Rimi cover?
+(a) 2 meters
+(c) 14 meters
+4. What was Rimi's displacement?
+(a) 2 meters
+(c) 8 meters
+(b) IO meters
+(d) 48 meters
+(b) 6 meters
+(d) 14 meters
+Creative Questions
+l. Khushbu, Hridita, and Sadichha started for school from their homes. It took
+Khushbu 15 minutes, Hridita 20 minutes, and Sadichha 30 minutes to reach
+school. The distance of the school from Khushbu's homes is 1500 meters, of
+Hridita is 1800 meters, and of Sadiccha is 2100 meters.
+(a) What is periodic motion?
+(b) What type of motion does a wall clock's pendulum have? Explain.
+(c) Determine Khushbu's speed.
+(d) If Hridita returns home and Sadichha returns halfway, compare their
+velocities.
+2. Answer the following questions based on the stimulus below:
+8 meter
+A 3 second
+4 meter
+B I second C
+A particle is moving from point A to point C.
+(a) What is rest?
+(b) What is meant by reference frame? Explain.
+(c) Calculate the average velocity of the particle from point A to point C.
+(d) Determine the difference in velocity between segments AB and BC
+Short Answer Questions
+l.
+2.
+3.
+What type of motion is the motion of ceiling fan? Explain.
+"The motion of a bicycle wheel is a complex motion." Explain.
+Write two differences between speed and velocity.

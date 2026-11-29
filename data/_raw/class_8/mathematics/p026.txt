@@ -1,0 +1,22 @@
+Profits
+21
+In this way, the principal of the depositor at the end of each year will go on to be
+increased. This increased principal is called the compound principal and the
+profit which is given on the increased principal, is called the compound profit.
+Terms for giving profit may be for three months or six months or may be less
+than those periods.
+Formation of the formulae for compound principal and compound profit :
+Let the initial principal be P and the percentage of compound profit be r per
+annum. Then, at the end of I st year, compound principal = principal + profit
+—p-f-p xr
+Again, at the end of 2nd year, Compound principal = compound principal of the
+I st year + profit
+At the end of 3rd year, Compound principal = compound principal of the 2nd
+year + profit
+We observe : In the compound principal
+at the end of 1st year, index of (1+ r) is I
+at the end of 2nd year, index of (1+ r) is 2
+at the end of 3rd year, index of (1+ r) is 3
+at the end of nth year, index of (1+ r) will be n .
+if C be the compound principal at the end of n years, then P (1+ r!
+Again, compound profit = Compound principal - Initial principal= P (1+

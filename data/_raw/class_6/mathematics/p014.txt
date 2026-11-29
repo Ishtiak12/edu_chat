@@ -1,0 +1,32 @@
+Mathematics
+Activity :
+I. Write ten prime numbers of 2 digits
+2. Determine the prime numbers from 101 to 150.
+3. Determine co-prime numbers of the following pairs :
+(a) 16, 28 (b) 27, 38 (c) 31, 43 (d) 210, 143
+Divisibility
+Divisible by 2
+Writing some multiples of 2 we get
+= 10, = 12, = 14, = 16, = 18 etc.
+9
+Let us observe the process of the product. Any number when multiplied
+by 2, the ones place of the product will be 0, 2, 4, 6 or 8. Therefore,
+the numbers having 0, 2, 4, 6 or 8 in ones place will be divisible by
+2. Such numbers are called Even Number.
+Ifthe digit of the ones place ofa number iso (zero) or an Even
+Number, the number is divisible by 2.
+Divisible by 4
+If the number 3512 is written in terms of place value, we get,
+3512 = 3000 + 500 + 10 +2
+Here, IO is not divisible by 4 but the digits on the left of tens place is
+divisible by 4.
+Again, 3512 = 3000 + 500 + 12
+Here, 12 is divisible by 4. Therefore, 3512 is divisible by 4, i.e since
+the number formed by the digits of ones and tens is divisible by 4, the
+given number will be divisible by 4.
+If any number formed by the digits of ones and tens place
+of a number is divisible by 4, the given number will be divisible
+by 4.
+Again, if the number of both tens and ones place is 0, the number
+will also be divisible by 4.
+Forma-2, Mathematics, Class-6

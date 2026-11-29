@@ -1,0 +1,25 @@
+124
+Mathematics
+The side of the solid represents a surface. The faces of a brick, the top of
+a table or page are examples of surfaces. Each of the six faces of a brick
+represents a plane. When a face meets another face, an edge is formed.
+This edge is the segment of a line. Again, three edges of the brick meet
+at a corner. The corner occupies no space.
+It gives the idea of a point which has
+only existence but no dimensions.
+A dot made with the tip ofa sharp
+pencil on a piece of paper may be
+taken as representation of a point.
+Points are denoted by letters like
+A, B, P, Q etc.
+6.2 Line, line segment and ray
+Consider two points A and B on a paper. Place the side of a ruler on
+the points and join these two points by a pencil. Then AB represents
+the part ofa straight line or AB is a line segment. If we extend the line
+segment endlessly in both directions, we get the representation of a
+straight line. A straight line has no end points and it has no definite
+length. But a line segment has both definite end points and definite
+length.
+AB is a straight line. A straight line has no width.
+In the diagram, the endless part of the line from A to B is a ray. AB is a ray.
+A ray has no definite length; it has only one end point.

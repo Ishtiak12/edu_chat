@@ -1,0 +1,53 @@
+146
+Construction:
+(1) From any ray BE, take BD=e. With B and D
+as centre, draw two arcs of radius a and b
+respectively on the same side of BD. The arcs
+intersect at A.
+(2) Again, with D and A as centre, draw two
+arcs of radius c and d respectively on the side
+of BD opposite to A. The arcs intersect at C.
+(3) Join A and B, A and D, B and C, C and D,
+Then, ABCD is the required
+quadrilateral.
+Proof: According to construction,
+AB = a, AD = b, CD= c and the diagonals
+BD = e and AC = d. Therefore, ABCD is the
+required quadrilateral.
+Construction 4
+Three sides and two included angles are
+quadrilateral.
+Let the lengths of three sides of a
+quadrilateral be a,b,c and two included
+angles of the sides a, b and a, c be Zx and
+Zy respectively. The quadrilateral is to be
+constructed.
+Construction:
+D
+D
+Math
+E
+E
+a
+b
+e
+given, construct a
+a
+x
+F
+From any ray BE, take BC=a. Construct two angles
+ZCBF= zx and ZBCG= zy at B and C
+respectively. Cut BA b and CD c from BF and
+CG respectively.
+Join A and D. Then ABCD is the required
+quadrilateral.
+Proof: According to construction,
+AB b, BC a, c and ZABC=Zx, ZBCD=Zy.
+Therefore, ABCD is the required quadrilateral.
+x
+b
+x
+a
+a
+c
+c

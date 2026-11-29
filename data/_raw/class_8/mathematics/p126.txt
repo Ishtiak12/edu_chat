@@ -1,0 +1,33 @@
+Chapter Seven
+Set
+The word "Set" is familiar to us. For example: tea set, sofa set, dinner set, set of
+books etc. German mathematician George Cantor (1845-1918) explained the
+idea about set. His explanation of set is known as Set Theory in mathematics.
+Starting from the elementary concepts of set through symbols and figures we
+need to acquire knowledge about set. In this chapter, different types, operations
+and properties of sets have been discussed.
+At the end of the chapter, the students will be able to—
+explain and form sets;
+explain finite set, universal set, complementary set, empty set, disjoint set
+and express the formation of these sets by symbols;
+explain the formation of union and intersections of sets;
+verify and prove simple properties of set operations by Venn diagram and examples;
+solve problems by applying the properties of set.
+7-1 Set
+A well-defined collection of objects of real or imaginative world is called set.
+Examples of sets of well-defined objects are: the first five English alphabets, the
+countries of Asia, natural numbers etc. It is to be determined particularly which
+object is included in the set under consideration and which is not. There is no
+repetition and order of the objects in set.
+Each object ofa set is called an element of the set. Set is generally denoted by
+capital letters of English alphabet as A, B, C,... X, Y, Z and the elements are
+expressed in small letters as a, b, c,... x, y, z.
+The set is expressed by the symbol { } which includes the elements of the set.
+For example : the set of a, b, c is { a, b, c}. The set of the Tista, the Meghna, the
+Jamuna and the Brahmaputra rivers is {Tista, Megna, Jamuna, Brahmaputra}.
+The set of the first two even natural numbers is { 2, 4} ; the set of the factors of
+6 is {l, 2, 3, 6} etc.
+Let x be an element of set A. Mathematically, it is expressed by x e A.
+x e A is read x is an the element of the set A, (x belongs to A). For example, if
+B = {m, n} , then me B and n e B .
+Forma-16- Mathematics, Class-8

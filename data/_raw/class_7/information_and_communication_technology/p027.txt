@@ -1,0 +1,29 @@
+22
+Information and Communication Technology
+Scanner: Once we would make copies of documents by
+photocopiers, but we had to use the machine as many
+times as we needed to copy. The information was not
+preserved. The machine that solved the problem is called
+the scanner. The scanner is the name of the machine
+which makes digital images of photographs, printed or
+written documents. These digital images can be stored on
+a computer.
+Scanner
+OMR (Optical Mark Reader):
+OMR is the abbreviation for Optical Mark
+Reader which is also an input device. It can understand information by
+analysing the reflection of light. The nature of its working is like that of a
+scanner.
+Optical Mark Reader
+It is now familiar to almost everyone as it is mostly used in evaluating answer
+sheets of objective questions in competitive examinations. The positions of
+circles of the correct answers are previously stored in the memory of the
+computer. If the candidates fill up the circles of correct right answers, they will
+get the credit. Incorrect filling up of circles, even with the correct ones will not
+give any credit. This system has provided the facility of assessing thousands of
+answer scripts in a very short time. There is no possibility of anomaly or
+partiality in the evaluation. That is why it is very popular.
+Group Activity
+Represent after writing the names of the devices that have cameras
+though not mentioned here.
+New Learning: Webcam, Digital camera, Scanner, OMR

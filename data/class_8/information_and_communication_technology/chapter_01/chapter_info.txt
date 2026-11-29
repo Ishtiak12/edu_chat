@@ -1,0 +1,20 @@
+Class: 8
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 1: The Importance of Information & Communication
+Lessons: 7
+------------------------------------------------------------
+
+Technology
+At the end of this chapter, we will be able to —
+l. deseribe the job opportunities in the field of information and
+communication technology;
+2. explain the role of information and communication technology in
+communication;
+3. explain the scope of information and communication technology in
+trade and business;
+4. explain the importance of information and communication technology in
+government activities;
+5. explain the contribution of information and communication technology in
+medical science;
+6. explain the role of information and communication technology in the field
+of research.

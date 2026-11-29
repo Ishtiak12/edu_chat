@@ -1,0 +1,357 @@
+Class: 7
+Book: Mathematics (NCTB 2026, English version)
+Chapter 3: Measurement
+Lesson 1: Measurement of weights  (book: Section 3.3)
+Source PDF pages: 52-60
+------------------------------------------------------------
+
+Every object has its own weight. To measure the weight different units are
+used in different countries. In metric system gram is an unit of measurement
+of weight.
+The wei ht of I cc. of urified water at 40 Celsius is e ual tol am
+There are two more units for measurement of weights. These units are used
+for measurement of large quantities of goods. The units are quintal and metric
+ton.
+Units of measurement of weight
+IO milligrams (mm)
+IO centigrams
+10 decigrams
+IO grams
+10 decagrams
+IO hectograms or (kgs)
+I kilogram (kg)
+100 kilograms
+1000 kilo rams or IO uintals
+1 centigram(cm)
+I decigram (dg)
+I gram (gm)
+I decagram (dag)
+I hectogram (119
+I kilogram (kg)
+1000 grams
+I quintal
+I metric ton
+Measurement
+In cities and villages, scales and weights are used for measuring weight of
+goods. The weights are of 5 gm, IO gm, 50 gm, 100 gm, 200 gm, 500 gm, 1 kg,
+2kg, 5 kg, IO kg etc.
+Now a days in cities weights are measured using graduated balances.
+These balances look like the lower part of a truncketed pyramid. Goods to be
+weighed are kept on top of the balance and one of the lateral sides is graduated
+like a clock. The pointer of the balance moves clockwise like the minutes'
+hand of a clock. When something is placed on the balance, the digit at the tip
+of the pointer represents its weight. Here each kg is divided into IO parts and
+identified this part with lines.
+11 12
+1
+9
+2
+4
+8
+5
+Graduated balances
+uu
+Digital balances
+Presently, digital balances are replacing the graduated balances. The digital
+balance looks like a small box with a digital display on one side. The weight
+is measured in grams. Some of them are capable of calculating the price of
+goods to be measured just like a calculator. For this reason, the use of these
+balances is more convenient. However, for measurement of large amount of
+goods, classical balances are still in use.
+Activity :
+Use a normal or digital balance to measure the weight of your ruler, books,
+tiffin box etc. in groups and write them in metric units.
+34 Measuring Volume of Liquids
+The space occupied by liquid is the volume of the liquid. A solid has
+length, width and height. But liquid has no definite shape. It takes the shape
+of its container. So liquids are measured by a measuring pot of definite volume.
+Usually we use a I litre measuring container. These measuring containers
+are conical or cylindrical shaped aluminium mugs of
+etc litres. Again, vertical container made of transparent glass marked
+pots are used while measuring milk and oil.
+I Litre Mug
+I Liter Graduated Mug
+Now-a-days for the convenience of consumers edible oil is sold in bottles. The
+bottles of l, 2, 5 and 8 liter are used widely . A variety of soft drinks are sold
+in 250, 500, 1000, 2000 millilitre or other volume of bottles.
+5 Litres Bottle
+I Litre Bottle
+In English I cubic centimetre is abbreviated as cc.
+I cubic centimetre (cc)= I millilitre I cubic inch = 16.39 millilitres (approx.)
+Metric units of measurement of volume
+1000 cubic centimetres (cc)
+1000 cubic decimetres
+1000 cubic centimetres
+I litre of water (weight)
+Activity
+1 cubic decimetre
+I cubic metre
+I litre
+I kilogram
+l. Measure the capacity ofa water container in c.c.
+2. Assume the volume of a container of unknown volume. Then measure
+the volume of the container and determine the extent of error in your
+assumption.
+Measurement
+Example 1. If 420 metric tons of potatoes are produced in 16 acres of land,
+then how much potatoes are produced in 1 acre of land?
+Solution: 16 acres of land produce 420 metric tons of potatoes
+420
+16
+— 26— metric tons or 26 metric tons 250 kg.
+The production of potato per acre is 26 metric tons 250 kg.
+Example 2. Raihan produces 400 kg paddy from one acre of land. If he gets
+700 gm of rice out of 1 kg of paddy, What quantity of rice does he get ?
+Solution: 1 kg of paddy gives 700 gm of rice
+400 "
+700 x 400 "
+= 280000 gm
+= 280 kg
+The obtianed amount of rice is 280 kg.
+Example 3. A car burns IO litres of diesel to run 80 km. How much diesel
+does it require to run I kilomtre?
+Solution: The car runs 80 kilimetres by burning 10 litre of diesel
+IO
+1000
+1
+80
+millilitres or 125
+8
+millilitres of diesel
+:. The required volume of diesel is 120 millilitres.
+Example 4. The base and height of a triangular field are 6 metres and 4
+metres respectively. What is the area of the triangular region?
+1
+x (base x height)
+Solution: The area of the triangular region —
+2
+1
+— x (6 ><4) sq. metres
+2
+= 12 sq. metres
+The required area of the triangular region is 12 square metres.
+Example 5. The area of a triangular field is 216 sq. meter and its base is 18
+meters. What is the height of the triangle?
+Solution: We know that
+1
+x base x height = Area of the triangle
+2
+1
+x 18 metres x height 216 sq. metres
+or,
+2
+or, 9 metres x height = 216 sq. metres
+216
+or, height —
+metres or 24
+9
+The required height is 24 metres.
+Example 6. A pond with banks is 80 metres long and 50 metres wide. If the
+width of the bank on all sides is 4 metres, what is the area of the banks?
+Solution:
+The length of the pond excluding banks
+{80 — (4 x 2)} metres = 72 metres
+50
+The width of the pond excluding banks
+— {50 — (4 x 2)} metres 42 metres
+The area of the pond including banks = (80 x 50) sq.
+metres = 4000 sq. metres
+The area of the pond excluding banks = (72 x 42) sq.
+metres = 3024 sq. metres
+:. The area of the banks (4000 — 3024) sq. metres
+976 sq. metres
+The area ofthe banks is 976 sq. metres.
+80 m
+4m
+Example 7. The perimetre of a rectangular house is equal to the perimeter of a
+square house. The length of the rectangular house is 3 times its breadth. The cost
+to cover the floor with a carpet is Tk. 11025 at the rate of Tk. 75 per sqmetre.
+(a) It the breadth is 'A', find the area of the rectangular house is terms of 'A'.
+(b) Determine the length and breadth of the rectangular house.
+(c) How many tiles each having an area of
+needed to cover the floor of the square house?
+40 sq. cm will be
+Measurement
+Solution : (A) Let the breadth of the reetangular house be 'A' metre.
+Length 3A metres
+Therefore, Area Length x Breadth = (3A x A) sq. metres
+— 3A2 sq. metres
+(b) Tk 75 is spent to cover lsq.m of floor of the house
+11025
+1
+75
+75
+= 147 sq.m floor of the house
+Therefore, the area of the floor is 147 sq. metres
+As per question, 3A2= 147 [got from 'A']
+147
+or, A2 —
+or, A2 49
+3
+or, A = 49 = 7 metres
+Therefore , the breadth of the house is 7 metres
+Therefore, the length of the house 3A m (3 x 7) 21 metres
+Ans. Length 21 metres, breadth 7 metres.
+(c) From part (b), the length of the rectangalar house is 21 metres
+and breadth is 7 metres.
+The perimeter of the rectangular house 2 (21+7) metre
+— 56 metres
+The perimeter of the square house 56 metres
+56
+The length of side of square house
+metres = 14 metres
+4
+The area of floor of square =(14 x 14) sq.metres= 196 sq.metres
+Area of a square tile 40 cm x 40 cm
+0.4m x 0.4 m = 0.16 sq. metres
+196
+Therefore, the number of tiles needed to cover the floor is
+0.16
+1225
+1.
+Exercise 3
+If the length of one edge of a cube is 3 metres, which one of the following
+is total surface area of the cube?
+(a) 54 sq. metres
+(c) 9 sq. metres
+(b) 18 sq. metres
+(d) 9 sq. metres
+Answer Question no. 2 & 3 based on the following information:
+The length of a rectangular garden is three times of the breadth. One full walk
+around the garden is equal to 400 metres.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+12.
+What is the length of the garden in metres?
+(a) 50
+(c) 150
+(b) 100
+(d) 200
+How much sq. metres is the area of the garden?
+400
+(c) 5000
+(b) 2500
+(d) 7500
+What is the meaning of deci in Latin?
+(a) One fifth
+(c) One thousandth
+Express in kilometres:
+(a) 40390 cm
+(b) One tenth
+(d) One hundreth
+(b) 75 metres 250 mm
+Express 5.37 decametres in metres and decimetres.
+Determine the area of each triangle with the following bases and heights:
+(a) base 10m and height 6m (b) base 25 cm and height 14 cm
+The length of a rectangular plot is 3 times of its breadth. A walk around
+the plot measures 1 km. Determine the length and breadth of the plot.
+What is the cost of fencing around a 100-metre long and 50-metre wide
+rectangular park at a rate of Tk. 100 per metre ?
+IO. The base and height of a parallelogram are 40 metres and 50 metres
+respectively. Determine the area of the parallelogram.
+I l. The length of one edge of a cube is 4 metres . Determine the total surface area
+of the cube.
+Abul produces 500 kg 700 gm of potatoes in a piece of land. How much
+potatoes will be produced in 1 1 pieces of land of an equal area ?
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+21.
+22.
+22.
+Measurement
+28 metric ton of paddy were produced in Mofiz's 16 acres of land. What
+was the production of paddy per acre ?
+In a steel mill 200000 metric tons of rod are produced in a month. What
+is the average daily production of the mill?
+A merchant sells 20 kg 400 gm of lentil per day. On an average how much
+lentil does he sell each month ?
+20 kg 850 gm of of mustard is produced in a piece of land. What amount is
+produced if the land is divided into 7 equal parts?
+The volume of a mug is 1500 cu. cm. How many mugs of water are needed
+to hold 270 litres of water?
+A merchant sells 18 kg 300 gm of rice and 5 kg 750 gm of salt each day
+on an average. How much rice and salt does he sell per month?
+A family requires 1.25 litres of milk daily. If the price of a litre of milk
+is Tk. 52.00 per litre, how much does the family spend for milk in 30 days?
+The length and breadth of a rectangular garden is 60 metres and 40metres
+respectively. There is a 2 metres wide walkway around the inside of the
+garden. Determine the area of the walkway.
+The length of a house is three times of its breadth. The cost to cover the floor
+with a carpet is Tk. 1102.50 at the rate of Tk.7.50 per sq. metre. Determine
+the length and breadth of the house.
+The base and hight of a parallelogram are 40 m and 30 m respectively.
+(a ) Define parallelogram along with drawing.
+(b) Determine the area of the parallelogram.
+(c ) Ifthe area of the parallelogram is equal to the area of a square, find
+the perimeter of the square.
+c
+In the figure, the perimeter of the
+parallelogram ABCD is 30 metres.
+x
+4 Metre
+x
+(a) Find out the length of the smallest side of the parallelogram.
+(b) Determine the area of the traingle ADF.
+(c) How many square centimeter is the area of the BCDF.
+Sample Questions
+Multiple Choice Questions:
+1.
+2.
+1 sq.foot = how much sq. cm?
+(a) 729 square cm
+(c) 929 square cm
+Ifthe side length ofa square is 5 cm
+(b) 829 square cm
+(d) 992 square cm
+(i) The length of its side is 50 millimeters
+(ii) Its perimeter is 20 cm
+(iii) Its area is 25 square cm
+Which of the following is correct?
+(a) i & ii
+(b) i & iii
+(c) ii & iii
+(d) i, ii & iii
+Answer to question no. 3 & 4 based on the following information:
+The length and breadth of a piece of land are 20 and 15 metres respectivly.
+3.
+4.
+What is the perimeter of that piece of land in metre?
+(a) 35
+(b) 70
+(d) 300
+2 metres wide walkway is made around inside the piece of land.
+How much metres is the area of the piece of land excluding the walkway?
+(a) 70
+(b) 124
+(c) 176
+(d) 300
+Creative Question:
+The area of a rectangular garden is 2020 square meters. Around the inside of
+5.
+the garden, there is a 2-meter wide path along all four sides. Excluding the
+path, the length and width of the garden are 46 meters 50 cm and 36 meters
+respectively. Planting grass on the path costs 20 taka per square meter.
+(a) A container has a volume of 100 cubic centimeters. How many milliliters
+of water can it hold?
+(b) Calculate the total cost of planting grass on the path.
+(c) Determine the perimeter of the garden in feet.
+Short Answer Questions:
+(a) If the volume of a mug is 500 cubic centimeters, how many liters of water
+can it hold?
+(b) Ifa triangular plot of land has a base of 12 meters and a height of 8 meters,
+what is its area?
+(c) If your study table is 70 cm long and 60 cm wide, what is its area in square
+meters?
+(d) If your friend's height is 152.4 cm, what is their height in feet?

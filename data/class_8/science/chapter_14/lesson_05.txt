@@ -1,0 +1,35 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 14: Environment and Ecosystem
+Lesson 5: Energy Flow in the Ecosystem  (book: Lesson 8-9)
+Source PDF pages: 162-163
+------------------------------------------------------------
+
+You have learned that all organisms living on earth depend on solar energy (sunlight).
+Therefore, the sun is the main source of energy for the living world. Green plants
+capture only 2% of the total energy reached on earth and produce carbohydrate food
+through photosynthesis. Green plants through photosynthesis process naturally
+convert solar energy into chemical energy. During this process, green plants use
+natural compounds like-water, nitrogen, carbon dioxide, iron, sulphur, etc. This
+process, establishes a bridge between the living and non-living worlds.
+Solar
+Energy
+Fig.
+Producer
+Energy used in respiration
+(Heat energy)
+Decomposers
+Energy used in respiration
+(heat)
+Carnivores
+14.3 :
+Linear flow of energy and cyclic movement of matters in the ecosystem.
+The green plants receive the solar energy and convert it into chemical energy and
+initiates food chain. The flow of energy in the ecosystem takes place in this food
+chain. The energy content at successive trophic levels, from producers to tertiary
+consumers, gradually decreases. So, it is evident that energy flows from
+producers to herbivores; herbivores to secondary consumers and from secondary
+consumers to tertiary consumers. This is how the energy flows. When
+decomposers act on dead bodies or on garbage, different non-living nutritive
+substances of ecosystem are produced. The green plants reabsorbes them. It is
+understood that nutritive substances circulate, while the flow of energy is linear.

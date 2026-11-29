@@ -1,0 +1,33 @@
+122
+Example 1. Ifthe set of the first five odd numbers is A, A
+Activity :
+l. Write a set of SAARC countries.
+2. Write a set of prime numbers from 1 to 20.
+Math
+3• Write a set of any four numbers between 300 and 400 which are divisible by 3.
+Methods of expressing set
+Set can be expressed mainly in two methods : (1) Tabular Method
+(2) Set Builder Method.
+(1) Tabular Method : In this method, all the elements of a set are mentioned
+particularly by enclosing them in second brackets { } and if there is more than
+one element, the elements are separated by using comma(,). For example :
+A= {1, 2, 3}, B {x, y, z}, C {100}, D {Rose, Tube-rose}, E {Rahim,
+Sumon, Suvro, Changpai} etc.
+(2) Set Builder Method : In this method, conditions are given to determine
+the elements of sets without mentioning them particularly. For example, if the
+set of natural even numbers which are smaller than IO is A, A= {x: x natural
+even number, x < 10}. Here":" means "such that" or in brief "such". In set
+builder method, one unknown quantity or variable is placed before
+sign
+inside { } and then required conditions are applied to the variable. For example,
+let us express the set {3, 6, 9, 12} in set builder method. Observe that 3, 6, 9, 12
+are natural numbers which are divisible by 3 and are not greater than 12.
+In this case, if the element of the set is considered to be the variable y. the
+conditions that will be applied are : y is a natural number, multiple of 3 and not
+more than 12 (y 12).
+Therefore, in set builder method, it will be { y : y is a natural number, multiple
+of 3 and y s 12 } .
+Example 2. Express the set P {4, 8, 12, 16, 20} in set builder method.
+Solution : The elements of the set P are 4, 8, 12, 16, 20.
+Here, each element is an even number, multiple of 4 and not greater than 20.
+P = {x : x is x even number, multiple of 4 and x 20 }

@@ -1,0 +1,37 @@
+Computer Oriented Devices
+Lesson 14 : Processor
+29
+If you are asked which is the most important part of the body - almost everyone
+will say the brain. Because other organs work under the instructions of our
+brain. Similarly, the most important part of computers, smartphones or such
+ICT devices is the processor. It is also called Central Processing Unit (CPU).
+Nowadays, all kinds of high-tech equipment including cars, cameras,
+smartphones, game consoles, televisions are controlled by processors.
+The most modern technology in the world today is the processor. Since its
+discovery, its development has been very rapid. It can be said at an
+unimaginable speed. The interesting thing is that the processor itself is used to
+develop the processor. So, it can be said that the processor itself is constantly
+improving and developing itself. Processors are made up of numerous
+integrated circuits (ICs). ICs are made up of transistors.
+All of these are contained in a small chip. Although the number of ICs in a
+processor has increased significantly compared to the past, the size of the chip
+is gradually getting smaller. Although its size is small, its working capacity is
+increasing. The overall processing work of the computer is done by the CPU. Its
+job is to understand the instructions of the software and process the
+information accordingly. That is, the CPU or processor controls the exchange of
+information through input and output devices. In short, the processor
+coordinates the work of all computer-related equipment and software
+instructions. The processor is made up of three parts.
+1. Arithmetic and Logic Unit: This section organises mathematical and logical
+decision-making tasks.
+2. Control Unit: All tasks are controlled through this part. It is determined which
+instruction will be followed after which instruction.
+3. Register Memory: This is a small, very fast temporary memory. Information
+is retrieved from this memory and processed quickly.
+Intel invented the first microprocessor in 1971. It was named the 4004. Its
+inventors were Ted Hoff, Stan Major, Federico Faggin of the United States, and
+Masatoshi Shima of Japan.
+You already know that the power of processors has been increasing gradually
+since birth. An example will make this clear to you. The number of transistors in
+the 4004 microprocessor was 2300, and the number of transistors in the
+current Core i7 processor is Imagine the future!

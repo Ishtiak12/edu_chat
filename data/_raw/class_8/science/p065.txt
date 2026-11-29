@@ -1,0 +1,36 @@
+60
+Science
+Lesson 4-6 : Atomic Number, Mass Number and Isotopes
+Different elements have different types of atoms. For example, a hydrogen atom
+is different from an oxygen atom. The atom of one element differs from that of
+another in terms of atomic size, atomic mass, and properties. Why is there this
+difference? The difference in the behavior of atoms comes from the difference in
+the number of protons and electrons. We know that in a normal atom the net
+charge is zero. Therefore, the number of electrons is equal to the number of
+protons. To explain the behaviour of an atom, the number of protons is usually
+used. The number of protons in the nucleus of an atom is its atomic number.
+There is only one proton in the hydrogen atom, therefore the atomic number is
+l. There are 8 protons in an oxygen atom and its atomic number is 8. What
+information can you get from the atomic number?
+Carbon has atomic number 6. Since the atomic number indicates the number of
+protons in the atom of a particular element and the number of protons is equal to
+the number of electrons in each atom, we can understand that Carbon atom must
+have 6 electrons.
+Is it possible to know how many neutrons are there in an atom from its atomic
+number? No, it is not possible to know the number of neutrons in an atom from
+its atomic number. To know the number of neutrons in an atom one has to know
+the atomic number and the mass number of the atom.
+The mass of the electrons in an atom is negligible. Most of the mass of an atom
+is due to the mass of the nucleus. Again the mass of a proton is nearly equal to
+the mass of a neutron. The mass number of an atom of an element is expressed
+as the total number of protons and neutrons in the atom. Thus the mass number
+of an element is equal to the number of protons in an atom of the element plus
+the number of neutrons in the atom.
+For example, there are 8 protons and 8 neutrons in the nucleus of an oxygen
+atom; therefore, the mass number of oxygen is 16. In the case of sodium, there
+are eleven protons and twelve neutrons. So the mass number of sodium is II +
+12 = 23. As discussed earlier, if the atomic number and mass number are known,
+the number of neutrons in the atom can be found. You will see it clearly from the
+following example.
+Example: For an element A the atomic number is 17 and the mass number is 35.
+Find the number of protons and neutrons in an atom of this element?

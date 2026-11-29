@@ -1,0 +1,95 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 10: Acid, Base and Salt
+Lesson 3: Some Important Properties of Acid and Alkali  (book: Lesson 7-10)
+Source PDF pages: 113-114
+------------------------------------------------------------
+
+Activity: Observing the reaction of hydrochloric acid with limestone
+Necessary Components: Limestone, spoon, dilute hydrochloric acid, dropper, apron
+Methodology: Put on the apron. Grind the limestone. Take the clay powder in
+the spoon. Now, use a glass dropper to add the diluted hydrochloric acid to the
+spoon. Do you find any change? Are bubbles being created? Yes, there are
+bubbles creating foam. This happens because, when dilute hydrochloric acid is
+added to clay stone (CaC03) there is a chemical reaction between calcium
+carbonate and hydrochloric acid. This produces calcium chloride and carbon
+dioxide gas, which form bubbles. When the produced carbon dioxide is gone,
+we see a transparent solution of calcium chloride in water.
+Instruction: The activity will be completed with the help and guidance of the teacher.
+Almost all acids, like hydrochloric acid, react with carbonates to produce carbon dioxide gas.
+2HCl
+cac03
+caC12
+c02 t
+H20 +
+You might be surprised to learn that this property of acids is often used to produce
+carbon dioxide to extinguish fire.
+Can you say what reaction will take place between baking powder (NaHC03) and
+hydrochloric acid? The reaction between baking powder and hydrochloric acid
+produce sodium chloride, water and carbon dioxide gas.
+NaHC03 +
+HCl
+H20 + c02 t
+You have learned in your previous class, about the reaction that occurs when lemon
+juice or vinegar is added to baking powder. Do you remember it? Write down the
+reaction that takes place in this case.
+Activity: To observe what happens when acid is added to metals.
+Necessary components: Zn as metal, dilute hydrochloric acid, spirit lamp, test tube, apron
+Methodology: Put on the apron. Fill half of the test tube with dilute hydrochloric
+acid. Add a little amount of zinc to the test tube. Do you find bubbles coming out?
+If that's not the case, light a spirit lamp and apply gentle heat to the bottom of the
+test tube. Do you now find bubbles of gas?
+Instruction: The activity will be completed with the help and guidance of the teacher.
+This is bubble of hydrogen gas which is produced by the reaction between zinc and
+hydrochloric acid. You can test whether the gas is hydrogen by an experiment. Take a
+lighted match stick near the open end of the test tube. What do you see? It is burning
+with a sound. If it was any gas other then hydrogen, it would not produce any sound.
+Zn
+2HCl
+znC12
+Almost all acids, like hydrochloric acid, react with metals to produce hydrogen gas.
+Acid, Base and Salt
+Activity: To observe the reaction between acid and lime water.
+Necessary components: Lime,water, sulphuric acid, beaker, red litmus paper, stirrer,
+forceps, dropper
+Methodology: Prepare lime water. Take 10 millimeter of lime water in a small beaker.
+Now dip red litmus paper in the lime water with the help of the forceps. The litmus
+paper turns blue from red. This proves that lime water is alkaline. Now add dilute
+sulphuric acid to it slowly using the dropper and go on stirring. By dipping litmus paper
+in the solution of the beaker ,find out what type of change in colour occurs. In this way,
+go on adding H2 S04 gradually and continue the test with litmus paper. At one state you
+will find that no change of colour occurs.
+Instruction: The activity will be completed with the help and guidance of the teacher.
+Why the colour of litmus paper is not changing?
+The reason is that the calcium hydroxide [ Ca(OH)2] present in lime water by
+reacting with the added sulphuric acid H S04, produce calcium sulphate and
+water. As a result the amount of Ca(OH)2 decreases gradually. When the
+amount of Ca(OH)2 completes its reaction with H S04, the litmus paper no
+longer changes its colour.
+Base
+Acid
+CaS04
+Salt
++ 21-120
+water
+Here the produced calcium sulphate is a salt. Thus we can say that base and acid
+reacts to produce mainly salt.
+Let's see some salts formed by the reaction of alkalis and acids.
+Base
+NaOH
+KOH
+Acid
+Salt
+HN03 KN03
+Water
++ H20
++ H20
+However, salt is not the only product of the reaction between an alkali and an
+acid. Other reactions may also produce salt. For example, reactions between
+metals and acids may produce salts.
+2HCl MgC12
+2HC1 NaCl
+Again acid reacting with carbonate, which is a salt, can produce salt.
+Na2C03
+2HCl 2NaCl + H20 +
+c02 t

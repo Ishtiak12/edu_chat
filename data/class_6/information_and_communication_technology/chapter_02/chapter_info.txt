@@ -1,0 +1,11 @@
+Class: 6
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 2: and Communication Technology
+Lessons: 9
+------------------------------------------------------------
+
+After completing this chapter, we will be able to—
+describe how a computer works;
+describe the instruments used in ICT;
+explain the functions performed by different instruments used in ICT;
+explain hardware and software.

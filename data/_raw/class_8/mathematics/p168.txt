@@ -1,0 +1,38 @@
+Circle
+hypotenuse OA = hypotenuse OC and AE = CF.
+AOAE AOCF
+OE = OF.
+(4) But OE and OF are the distances from O to the
+chords AB and CD respectively.
+Therefore, the chords AB and CD are equidistant from
+the centre of the circle. (Proved)
+Theorem 3
+Chords equidistant from the centre of a circle are equal.
+Proposition: Let AB and CD be two chords of a circle
+with centre O. OE and OF are the perpendiculars from O to c
+the chords AB and CD respectively. Then OE and OF
+represent the distances from centre to the chords AB and CD
+respectively.
+If OE = OF , it is to be proved that AB = CD.
+Construction : Join O,A and O, C.
+163
+Proof:
+Steps
+(1) Since OE and OF 1 CD.
+Therefore, ZOEA = ZOFC = I right
+angle
+(2) Now, between the right-angled
+AOAE and AOCF
+hypotenuse OA= hypotenuse OC and
+OE=OF
+AOAE AOCF
+(3) AE=-AB and CF=-CD
+(4) Therefore, — AB = — CD
+i.e., AB=CD
+Justification
+[ right angles ]
+[radius of same circle]
+[supposition]
+[ RHS theorem]
+[Perpendicular from the centre
+bisects the chord]

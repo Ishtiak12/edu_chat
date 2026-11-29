@@ -1,0 +1,37 @@
+Motion
+103
+Can you say the reason? Because, distance is the total length covered by an object from a
+fixed point. Here, the distant is 14 meter.
+Again, displacement is the direct minimum distance between initial and final position
+of an object in a particular direction. Which is (10-4) meter = 6 meter.
+Hence, the distance is the total length covered by an object in any direction and
+displacement is the linear distance covered in a particular direction. Displacement is
+the linear distance and direction from initial position towards the final position.
+Example
+Mrs. Rashida walked 7 kilometers forward. Then turns
+back and walked 5 kilometer backward. How many How
+many kilometers did he travel, and how many kilometers
+is his displacement?
+The distance traversed by Mrs. Rashida is: Total distance
+traversed = 7km + 5km = 12km
+7
+Fig. 10.12 : Displacement
+and distance
+Displacement of Mrs. Rashida= linear distance in a particular direction
+from initial to final position = 7 kilometer-5 kilometer = 2 kilometer.
+Solve the problem
+Mr. Rashed travelled 4 kilometers toward north on a bicycle in the
+morning. After coming back, he travelled 7 kilometers towards south. What
+distance did he travel and how many kilometers was his displacement?
+Lesson 10: Speed and Velocity
+Suppose, Anila and Nowshin went to the Novo-theatre after school. Both started at 5'o
+clock in the afternoon. Anila reached the Novo-theatre at 5:30 pm and Nowshin
+reached at 5:10 pm. Who went with more speed? Certainly Nowshin, because
+Nowshin traversed the same distance 20 minutes faster than Anila.
+Robin and Sahin Started for school from their houses. Robin reached the school in 20
+minutes, Sahin reached in 40 minutes. The distance of the school from Robin's house
+is 1600 meters and the distance of the school from Sahin's house is 2000 meters. Who
+went with more speed? Here, Robin travelled a shorter distance and Sahin travelled a
+longer distance. To find out who went. faster, we need to find out how much distance
+each of them covered in a specific amount of time. Let us
+suppose, this fixed time interval is I minute.

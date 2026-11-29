@@ -1,0 +1,54 @@
+8
+Information and Communication Technology
+You can find no meaning in this. But these figures will be meaningful when
+some event or background is added with. Before this, you have already seen
+that some meaningless figure became meaningful when background was
+given. If you are told that these data have been taken from a list and the list is
+like this:
+Event or Background
+Ten students of your
+Ali
+class were asked whether
+they brush teeth before
+Yes
+going to bed
+Rimi's birth registration
+Data
+Munna Renu Kona Prity
+Yes No No Yes
+Joba
+No
+Ovi
+Yes
+Sumi
+Yes
+number
+Monto's date of birth
+20143090422183049
+Day
+05
+Month
+11
+Rafi Eti
+No Yes
+Year
+2014
+Now the meaning of the above data must have become clear to you. So we have
+understood that data becomes meaningful only when it is related to any event or
+background. Then we can use this meaning and this is called information.
+According to computer and information
+science, the result of processing data for a
+specific purpose is called information. For
+example, a student's marks in various
+subjects are data, while the progress report
+calculated from these marks is information.
+Information is derived from data through
+processing. Information is obtained by processing data. To make useful,
+information should be clear, concise, relevant, and necessary. A computer or
+other processing system can be used to process data and generate information.
+Activity
+1. Write some data and give it to your friend. Tell him to guess the meaning of the
+data. If he fails to understand the meaning, he can ask you ten questions. The
+questions should be such that they may be answered by saying only "Yes" or "No'.'
+2. Prepare a list of all data about yourself.
+New Learning: Information, Data, Knowledge

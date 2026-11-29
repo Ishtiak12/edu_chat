@@ -1,0 +1,53 @@
+starting from 46. At first the classes for marks will be written in the left column.
+Then the obtained marks will be considered one by one and then a tally mark
+'l' is placed in a column on the right of the first mark in the class. If the
+number of tally marks are more than 4, then the fifth one are put diagonally
+covering the tally marks. After finishing the classification, the tally marks are
+counted to find the frequency or frequency distribution. The number of
+students in a class will be frequency of that class. The table involving frequency
+is the frequency distribution table. Following is the table of frequency for
+organizing the unorganized data discussed above :
+182
+46 - 50
+51 -55
+56 — 60
+61 -65
+66 - 70
+71 -75
+76 - 80
+81 -85
+86 _ 90
+96 - 100
+Information and Data
+Classes of marks
+(class interval = 5)
+91
+— 95
+Tally marks
+Total
+Frequency distribution
+No. of students)
+1
+1
+4
+4
+3
+4
+2
+5
+4
+4
+3
+35
+Example 1. The temperatures (in degree Celsius) of a city of 31 days of January
+are given below. Prepare frequency distribution table (the temperatures are in
+integers) : 20, 18, 14, 21, 11, 14, 12, 10, 15, 18, 12, 14, 16, 15, 12, 14, 18, 20,
+22, 9, 11, 10, 14, 12, 18, 20, 22, 14, 25, 20, 10.
+Solution : The numerical value of lowest temperature is 9 and that of highest
+is 25. Hence, the range of the given data (25 — 9) + 1
+17. Hence, the
+17
+= 3-4.
+number of classes for class range 5 is
+5
+The number of classes is 4.

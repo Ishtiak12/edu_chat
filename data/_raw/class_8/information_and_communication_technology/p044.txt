@@ -1,0 +1,37 @@
+Safe and Ethical Use of Information and Communication Technology
+Lesson 16: Malicious Software
+39
+Any work in computer is done through programming. Usually computer has two
+types of programmes or cluster of programmes. One of the programmes is the
+operating system software and the other is application software. Main function
+of system software is to keep the computer hardware in a usable condition so that
+the application software can function properly. Any kind of job is done with the
+application software and we are very much familiar with these softwares. Office
+management software (Microsoft Office or Open Office or Libra Office), data-
+base software (Oracle or Mysql), website browser (Mozilla Firefox or Google
+Chrome), etc. are softwares of this kind. When a piece of software works, some
+parts of it are stored in the primary memory of the computer and the rest of it
+perform other function in collaboration with the operating system.
+But it is possible to write programming codes that can interrupt the smooth
+function of the software, destroy the software interface of hardware, or damage
+the computer. As these programming codes or programmes are harmful for
+computers, they are called 'Malicious software', or 'malware'. They disrupt the usual
+functions of both the operating system software and the application software.
+Some malware not only impede the functions but also steal or erase information
+from the hard drive of the computer. Sometimes, it enters the system secretly
+without the knowledge of the computer user. It can take the form of programming
+code, script, active file, software, etc. The common names of all harmful
+software that enter the computer and damage it is malware.
+Computer virus, Worm, Trojan horses, Rootkits, Killgar, Dialer, Spyware,
+Adware, etc. are all examples of malware. In our experience, the percentage of
+Trojan horses and worms are higher than those of computer viruses. Though the
+upgrade and release of malware is strictly prohibited under the cyber act in
+different countries, its creation has not been stopped. Computer users try to
+protect their computers by using anti-virus. At the very beginning, malware was
+created on a whim. The first internet-worm called 'Morris worm' was also
+created whimsically, but many unscrupulous programmers create malware with
+ill intentions.
+How does Malware Work?
+There is a possibility of attack by malware in the computers where the security
+system of software is faulty. It is possible to create malware and make the
+software malfunction if there is fault in the design of the software too. Of

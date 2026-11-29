@@ -1,0 +1,35 @@
+170
+IO.
+Mathematics
+Find the mode of the data of the numerical values 3, 4, 6, 7, 8, 9, 10, 11.
+Followings are the weekly savings (in taka) of 38 labours :
+155, 165, 173, 143, 168, 146, 156, 162, 158, 148, 159, 147, 150,
+136, 132, 156, 140, 155, 145, 135, 151, 141, 169, 140, 125, 122,
+140, 137, 145, 150, 164, 142, 156, 152, 146, 148, 157 and167.
+(a) Arrange the data in order, put them in tabular form and
+find the mean.
+(b) Find the median and mode.
+Sample Question
+Multiple Choice Question
+l.
+2.
+Which one of the numbers 8, 9, IO, 12, 14, 16 is the median?
+(b) 11
+(c) 16
+(d) 14
+Which one of the numbers 8, 12, 11, 12, 14, 18 is the mode?
+(b) 11
+(c) 12
+(d) 18
+Answer questions 3-4 using the following information.
+The obtained results of 6 students out of 20 marks: 8, 16,20.
+3.
+4.
+What is the median?
+(c) 16
+(b) 15
+(d) 30
+What is the mean?
+(a) 13.6
+(c) 16
+(d) 16.8

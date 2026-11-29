@@ -1,0 +1,38 @@
+154
+Construction 2
+Triangles
+A triangle is to be constructed when the two sides and the angle included
+between them are given.
+Let a and b be the two given sides and Z X
+be the given angle included between them. We
+are to draw the triangle.
+Construction:
+(l) We cut off BC equal to a from any ray BD.
+(2) We draw ZBCE equal to Z x at the point C
+of the line segmeut BC.
+(3) We cut off CA equal to b from the line
+segment CE. We join A and B. Then ABC is
+the required triangle.
+Proof: By construction, in the AABC, BC
+—a,
+b and ZACB= ZX. Therefore, AABC
+the required triangle.
+Construction 3
+a
+x
+B
+a
+a
+b
+a
+x
+c
+D
+A triangle is to be constructed when one of its sides and two of its adjoining
+angles are given.
+Let a side a of a triangle and its two adjoining
+angles ZB and ZC be given. We are to construct
+the triangle.
+Construction:
+(l) We cut off BC equal to a, from any ray BD.
+a

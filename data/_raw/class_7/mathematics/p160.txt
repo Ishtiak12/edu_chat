@@ -1,0 +1,34 @@
+Mathematics
+(2) we construct ZCBE = ZB at B and ZBCF= F
+ZC at C on the line segment BC. BE and CF
+intersect each other at A.
+B
+Then, AABC is the required triangle.
+Proof: By construction, in the AABC, BC= a,
+ZABC=ZB and ZACB ZC. Therefore AABC
+is the required triangle.
+155
+a
+Remarks : The sum of the three angles of a triangle is equal to two right
+angles; so the two given angles should be such that their sum is less than
+two right angles. Otherwise, no triangle can be drawn.
+Activity:
+1. Construct a triangle with a side of length 7 cm and adjoining angles 500 and 600.
+2. Try to construct a triangle with a side of length 6 cm and adjoining angles
+1400 and 700. Can you draw the triangle? Explain why.
+Construction 4
+A triangle is to be constructed when the two of its angles and the side
+opposite to one of them are given.
+Let two angles ZA and LB, and the length a of the
+side opposite to the angles ZA of a triangle be given.
+We are to construct the triangle.
+Construction:
+(l) We cut off BC equal to a from any ray BD.
+(2) We construct ZCBF and ZDCE equal to ZB
+B and C of the line segment BC.
+a
+at
+a
+C
+c
+D

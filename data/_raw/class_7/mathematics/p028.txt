@@ -1,0 +1,31 @@
+Mathematics
+23
+In this way, if the three quantities are known, fourth quantity can be
+determined. The method of finding the fourth quantity is called rule of three.
+Observe,
+• first and fourth quantities of proportion are called marginal quantities.
+• second and third quantities of proportion are called mid-quantities.
+Example 2. Determine the fourth proportional of 3, 6, 7.
+Solution : Here, the first quantity is 3, the second quantity is 6 and the third quantity
+is 7
+We know that,
+first quantity x fourth quantity second quantity x third quantity
+3 x fourth quantity = 6 x 7
+2
+or fourth quantity
+or, 14
+1
+The required fourth proportional number is 14
+Example 3. Determine the third quantity of 8, 7 and 14.
+Solution : Here, the first quantity is 8, the second quantity is 7 and the fourth quantity
+is 14.
+We know that, first quantity x fourth quantity second quantity x third quantity
+8 x 14 = 7 x third quantity
+or,
+2
+third quantity
+= 16
+1
+The required third quantity is 16
+Activity : Fill in the gaps of the following :
+(b) 9: 18 25

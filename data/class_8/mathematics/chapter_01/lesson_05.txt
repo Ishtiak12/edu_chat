@@ -1,0 +1,233 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 1: Patterns
+Lesson 5: Geometric pattern  (book: Section 1.6)
+Source PDF pages: 12-16
+------------------------------------------------------------
+
+The numbers of the following figures are made of equal line segments. We
+see some figures of this type of numbers are:
+4
+6
+7
+7
+11
+12
+10
+13
+16
+21
+17
+22
+311+1
+511+1
+511+2
+We look at the pattern of the number of line segments required to construct the
+pictures. The number of line segments required to construct the n such numbers
+are shown at the end of each pattern by an algebraic expression.
+We complete the table of patterns with the help of algebraic expressions:
+Math
+Serial Expression
+no.
+1
+2
+3
+4.
+2nd 3rd
+211+1
+3n+l
+411+3
+1st
+3
+4
+0
+7
+5
+7
+3
+11
+7
+10
+8
+15
+Figure
+4th
+9
+13
+15
+19
+Term
+5th
+11
+16
+23
+10th
+21
+31
+99
+43
+100th
+201
+301
+9999
+403
+The above geometric figures are formed with sticks of equal length.
+A. Form the 4th pattern and find out the number of sticks.
+B. Which algebraic expression is followed by the pattern? Present it with
+logic.
+C. Find, how many sticks will be required to form the first 50 pictures of
+the pattern.
+Solution:
+A.
+B.
+According to the stimulus, the pattern is as follow:
+Figure
+In the pattern no. of equal sticks 21
+In the figure l, number of sticks
+In the figure 2, number of sticks
+In the figure 3, number of sticks
+= 5+1
+= 11
+= 10+1
+= 16
+= 15+1
+Patterns
+In the figure 4, number of sticks
+= 20+1
+In the same way in the figure, A number of sticks 5xA+l
+= 5A+l
+The patterns can be expressed in Algebraic Expression : 5A+l
+C. From B, we get
+Algebraic expression of the pattern
+In the 50 pattern, number of sticks
+5A+l
+= 5>60+1
+= 250+1
+= 251
+6+11+16+21+.....
+9
+....+251
+Now, the summation of the sticks in the patterns =
+Here, the ISt term = 6
+the last term = 251
+number of terms 50
+I term+last term
+6+251
+Summation
+¯ [Sum =
+2
+257
+2
+= 257>05
+= 6425.
+x number of terms]
+2
+To form first 50 patterns the number of sticks required is 6425.
+Exercise 1
+Which one of the following terms will be divisible by 9?
+l.
+2.
+A. 52+25 B. 527+725 C. 412+234
+D. 75-57
+What is the sum of 'A' numbered series of natural odd numbers?
+B. 2A-1
+D. 2A+l
+3.
+4.
+5.
+6.
+The sum of the three odd integers is-
+i. square number
+ii. odd number
+iii. Prime number
+Which one of the following is correct?
+A. i and ii B. i and iii
+C. ii and iii
+Math
+D. i, ii and iii
+Find the difference between two consecutive numbers and also find the
+next two numbers in each of the following numerical patterns
+a) 7, 12, 17, 22, 27,...
+b) 6, 17, 28, 39, 50,...
+Is there any similarity in the following numerical patterns? Find the next
+number in each of the following numerical patterns.
+b) 4, 4, 5, 6, 8, 11,...
+a) 1, 1, 2, 3, 5, 8, 13,...
+5, 13, 21, 29,
+A. Express 29 and 37 as the sum of squares of two natural numbers.
+B. Find the next four number in the list.
+C. Find the sum of the first 50 numbers in the list.
+Sample Questions
+Multiple Choice Questions:
+1.
+2.
+3.
+In which algebraic expressions 9999 is the 100th term?
+A. 99A+1 B. 99A-1
+C. A2+l
+D. A2-1
+How many integers from 1 to 100 can be expressed as the sum of squares
+of two natural numbers.
+A. 10
+B. 20
+c. 35
+D. 50
+In the formation of magic square of order 3 using first nine natural numbers—
+i. The magic number will be 15
+ii. At the centre, the number in the small square will be 5
+iii. In the small squares the integers 1—15 are set. Which one of the following
+is correct?
+A. i and ii B. i and iii
+C. ii and iii
+D. i, ii and iii
+Patterns
+According to the stimuli answer to the question no. 4 & 5 :
+12
+17
+16
+19
+11
+14
+13
+18
+4.
+5.
+In the magic square, what is the magic number?
+A. 15
+B. 34
+c. 35
+A magic square
+D. 45
+What would be the right number in the square marked 'A'?
+A. 45
+B. 20
+Creative Question:
+6.
+7.
+c. 15
+3rd fig.
+.. .... K-th figure.
+2nd fig.
+1Stfig.
+A figure made with sticks of equal length has 88 sticks in the 15th figure.
+(a) Draw the next figure in the pattern and determine the number of sticks
+in it.
+(b) Form a formula to determine the number of sticks in the K-th figure, and
+find the 21st term.
+(c) Determine how many sticks are needed to construct the last 12 figures
+among the first 15 figures.
+Number pattern: 3, 6, 9, 12, 15, .
+The k-th term of this number pattern is 3k.
+(a) Show that 69 and the number obtained by interchanging its digits add up
+to a multiple of 11.
+(b) Find the sum of the first 20 terms of the number pattern.
+(c) From the sum of every two consecutive terms of the number pattern, a
+new pattern is formed. Find the (k — 2)-th term of this new pattern.
+Short Answer Questions:
+(a) Determine the number pattern of the algebraic expression (4k — l).
+(b) Express 130 as the sum of two squares in two different ways.
+(c) From the pattern 14, 17, 20, .
+determine the next two terms.
+(d) Find the algebraic expression for the number pattern 5, 7, 9, II, .
+(e) Find the 55th term of the number pattern of the algebraic expression
+(3k + 2).

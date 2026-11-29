@@ -1,0 +1,55 @@
+Class: 7
+Book: Mathematics (NCTB 2026, English version)
+Chapter 4: Multiplication and Division of Algebraic
+Lesson 1: Multiplication of Algebraic Expressions  (book: Section 4.1)
+Source PDF pages: 61-63
+------------------------------------------------------------
+
+Commutative law of Multiplication:
+We know, 2 x 3 = 6 . Again, 3 x 2 = 6
+2 x 3 = 3 x 2, which is the commutative law of multiplication.
+In the same way, if a, b are any two algebraic expressions, then ax b = a
+that is, product is not changed when multiplicand and multiplier are
+interchan ed.
+Associative law of Multiplication
+(2 x 3) x 4 = x 4 = 24 . Again, 2 x x = x = 24
+(2 x 3) x 4 = 2 x (3 x 4), which is the associative law of multiplication.
+In the same way, for any three algebraic expressions a, b, c ,
+(a x b) xc = ax (b x c) which is the associative law of multiplication.
+Exponential laws of Multiplication:
+We know, axa=a , axaxa=a
+. a xa =(axa)x(axaxaxa)
+4
+axaxaxa=a
+axaxaxaxaxa
+a
+a
+In general,
+am X an = anl+n
+where m, n are any natural numbers.
+This process is called the exponential law of multiplication.
+(a3)2 xa3 = a
+Again,
+In general,
+(amy = amn
+Distributive law of Multiplication
+We know, + b) = (a + b) + (a b)
+6
+D
+2
+Again we get from the figure,
+Area of the rectangle ABEF
+length x breadth = BE x AB = ax 2
+Again, area of the rectangle ECDF
+Area of the rectangle ABCD
+2
+= 2 x a = 2a
+= length x breadth
+a
+Area of the rectangle ABEF + Area of the rectangle ECDF
+Again, area of the rectangle ABCD
+length x breadth
+= AB x (BE + EC)
+) = ma + mb + mc +
+This rule is called the Distributive law of Multiplication.
+Multiplication and Division of Algebraic Expressions

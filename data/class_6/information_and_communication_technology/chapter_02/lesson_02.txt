@@ -1,0 +1,58 @@
+Class: 6
+Book: Information and Communication Technology (NCTB 2026, English version)
+Chapter 2: and Communication Technology
+Lesson 2: Let's Play Computer
+Source PDF pages: 29-30
+------------------------------------------------------------
+
+In this lesson, learners will act as computers. First, write the following
+software on a piece of paper.
+Boys and girls are playing computer
+1.
+2.
+3.
+4.
+5.
+6.
+Receive the first number from input to memory .
+Memory will give this number to processor for adding IO to it.
+Processor will send the result to memory.
+Memory will send the result to processor for multiplying by 2.
+Receive the multiplication result to memory from the processor.
+Give the multiplication-result to processor from memory for deducting the
+first number from it.
+7. Receive the deduction - result in the memory from the processor.
+8. Give the deduction-result to processor from the memory for deducting the
+first number from it.
+9. Receive the deduction - result in the memory from the processor.
+10. Give the deduction-result to the output from the memory.
+One student will act as input, one as output, one as memory and another as
+processor. All learners of the class will be divided into many groups of four.
+At first, the teacher will give the software to input. Input will give this
+software to memory.
+Teacher will give input any number after the software is loaded in the memory.
+Input will give the number to memory. Memory will receive the number and
+then will inform the processor all the steps of the software. Memory will give the
+result to output after finishing the IO steps. Output will inform the teacher that
+number.
+The teacher will examine whether the result is correct. (right answer: 20)
+When the learners understand how things are done, they are to be encouraged to
+write some softwares and then use them in a way.
+Here the software is written in easy English. In real computers, it is written in
+computer language. This is called computer programming. When you will study
+in colleges or universities, you will be able to write many good programmes by
+yourselves.
+#include<stdio.h>
+#include<conio.h>
+int main() {
+int varl, var2, result;
+printf("Enter first number: ");
+scanf ("0/0d", &varl);
+printf ("Enter second number:
+scanf ("%d" &var2);
+result = varl+var2;
+printf ("result of %d and %d is %d" varl, var2, result);
+getch();
+return O;
+We cannot read and understand the above
+programme, but a computer can.

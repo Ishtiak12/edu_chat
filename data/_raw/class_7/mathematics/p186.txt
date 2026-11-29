@@ -1,0 +1,40 @@
+Mathematics
+181
+2. Secondary data : Suppose we need the temperature of a day of some
+cities of the world. It is not possible to collect the information of temperature
+in the same way as we have collected the obtained marks of mathematics. In
+such cases, we can use the data collected by some other organization. Here the
+source is indirect. The data collected from the indirect source is secondary
+data. Since the researcher cannot collect the data directly as per his need, the
+data collected indirectly are less reliable.
+11•3 Unorganized and organized data
+Unorganized data : The marks obtained in mathematics stated earlier
+are unorganized data. Here the numbers are put in a disordered way. The
+numbers are not arranged in any order of their values.
+Organized data : If the numbers stated above are arranged in ascending order,
+we have, 50, 55, 60, 60, 60, 60, 65, 65, 65, 65, 70, 70, 70, 75, 75, 75, 75, 80,
+80, 85, 85, 85, 85, 85, 90, 90, 90, 90, 95, 95, 95, 95, 98, 98, 100.
+The data arranged in this way are called organized data.
+The easiest method to put the unorganized data in organized form
+Now, for convenience, number 50 or less than 50 can be considered. Here,
+classification has been formed starting from 46 at on interval of 5. Here class
+interval is 5. The process of dividing data into different classes at convenient
+intervals based on number of data is determined as classification. The lowest
+and highest marks obtained as stated above are 50 and 100. Here range of
+numbers are 100-50 or 50.
+Class interval (generally minimum 5 and maximum 15) can be determined
+based on number of data. In fixation, following formula is used to determine
+number of classes i.e. class number.
+Range (Highest number — Lowest number) + I
+(Highest number — Lowest number) + I
+Number of classes of the data
+(100-50)+1
+51
+5
+=10-2 - 11.
+or,
+5
+If the
+number
+number of classes is fraction, subsequent integer is considered
+of classes. Here, the number of classes will be II at an interval for 5

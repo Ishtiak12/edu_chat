@@ -1,0 +1,38 @@
+Sports for Life
+55
+3. Rook: The rook moves straight on all sides if not obstructed by another
+chessman. It can overtake the obstructed chessman while moving. The degree
+of power of the rook is 6.
+4. Bishop: The bishop moves diagonally at any vacant square. The white and
+black bishop move on the white and black square respectively. Its degree of
+power is 3.
+5. Knight: The movement of the knight on the chess board is not like others. It
+jumps over the own or the opponent chessmen by crossing two and a half
+square at any side provided the square remains free. The degree of power of the
+knight is 3.
+6. Pawn: The pawns are termed as the guards of the king. Pawn moves
+straight on only one square in front. It can not go behind. At the start of the
+play, the pawn can be moved on the second square if the contestant so wishes.
+It can overtake the opponent on a diagonal position. Its degree of power is l.
+Position of the chessmen on the chessboard: At the two corners of the board,
+two rooks will be placed, then two bishops, two Knights, king and queen are to
+be set sequentially. It should be kept in mind that the white king will be placed
+on the white square for the contestant playing with the white chessmen. At the
+same time, the black king will be placed on the black square for the opposing
+contestant. The pawns will be set in front of each of these chessmen filling the
+baseline of the board.
+Castling: The game of chess ends when the king is unprotected and can not
+survive. The contestants foresee the possible danger of the king and in order to
+save the king, the positions between the king and the rook are exchanged. This
+is called castling in the terminology of the game of chess.
+Rules of the game: The rules are a little bit complicated for the beginners. The
+simple rule is to know by the movement of the chess men. The white pawn is
+to move first and it may be moved by one or two squares at a time. The pawn
+moves forward. But it can go diagonally by overtaking the opponent's
+chessman. Besides the pawn, a knight can also be put forward at the start of the
+game. The contestants think deeply and plan to move. Because it is a game of
+intelligence. During the game, if it so happens that a pawn reaches the
+opponent's baseline then the pawn assumes the power of queen. Checkmate is a
+term in the game when the king is surrounded by the opponent and can not
+move at any direction for his safety. Then the game ends and the checkmated
+king is defeated.

@@ -1,0 +1,92 @@
+Class: 6
+Book: Science (NCTB 2026, English version)
+Chapter 1: Scientific Proccess and Measurment
+Lesson 2: Experiment  (book: Lesson 2-3)
+Source PDF pages: 8-10
+------------------------------------------------------------
+
+Experiment is an important method of finding new knowledge in science. In this
+method, a scientist, at first, takes a probable decision (hypothesis) in the light of
+known or existing information in order to answer a certain question. Then, he
+verifies the validity of the hypothetical decision through experiments. If the
+hypothesis is not supported by the data, he may decide to take a new probable
+decision. After that he again verifies the new decision through further
+exprements. The main characteristic of experimental method is to only one
+variable change keeping all the other constant. The various steps of most of the
+experimental methods are described below.
+Experiment: The experiment on whether water is necessary for a plant to
+survive.
+Things required for the experiment: Two small pots, two flower plants, water,
+dry soil
+1. Problem selection: In the first step of the experimental method, you have to
+select the problem. In this case the problem is, "Why does the flower plant die
+after being planted?"
+2. Known/existing information: Try to gather relevant information from books
+or by asking questions to your teachers and parents on why plants die. You have
+come to know that plants may die in absence of water.
+3. Taking probable decision (potential outcome): From the known
+information that you have explored so far, take a probable decision (hypothesis).
+Here the hypothesis is without water plants die.
+4. Planning the experiment: Now draft a plan for conducting the experiment.
+Remember that, in order to conduct your experiment, you will need two separate
+pots for the two plants. You may differentiate the two pots in terms of only one
+condition, while rest of the conditions will be the same for both the pots.
+Otherwise, you will not be able to attest what you are looking for.
+5. Experiment: Jake two similar smali pors. it is bener to take clay pots of
+small plastic tubs. Make small holes beneath the pots and fill them in with dry
+soil. Now, plant two similar flower plants, one in each pot. Pour water to one pot
+and leave the other pot dry. Keep both the plants away from sunlight. Observe
+the plants next day. One of the plants is about to die, isn't it? The other plant
+looks lively and fresh.
+6. Data analysis and taking decision: Both the pots were filled with the same
+kind of soil. Both the plants were kept in the same place. The only difference
+between the two was supply ofwater. One of the plants was watered, whereas the
+other one was not. What decision may we come to from this? We come to the
+decision that one of the plants is about to die due to lack of water.
+7. Publication of result: You can publish your result of the experiment on the
+bulletin board of your school.
+These are the steps an experimental method may involve. These are also the
+steps of scientific process.
+Lessones 4-5: Necessity of Measurement
+We usually depend on our assumptions while measuring things in various
+common situations in life. For example, the length of your reading table or the
+time you start for school, etc. In such cases you are most likely to answers the
+questions on the basis of your assumption.
+We feel the necessity of valid measurement in some sphere of our life. Take the
+examples of purchasing rice or dal from the grocers, making clothes, or starting
+and finishing classes in time. In each of these cases, it is essential to measure
+accurately. Without proper measurement, it is difficult to decide how many pairs
+of table-bench will be accommodated in a classroom, how many rooms can be
+built within the certain area of a house or which room will be of what size.
+Moreover, while cooking, it is essential to add exact amount of spices to the
+curry. Life saving medicine is also manufactured by following specific
+measurements and patients have to take medicines in exact artmounts as
+prescribed by the physician In fact, proper measurement is necessary in every
+sphere of our life.
+Task: Make a list of ten events of your daily life where an accurate measurement is essential.
+Scientific Process and Measurement
+Unito of Measurement
+Task: Each of you will measure the length of a piece of rope (about 20 ft.) using
+your hand as the scale. What results have you got? How long is the rope as each
+of you have measured it? As the size of each of your hand is different, yo
+will have different results every time a member of your group measures the rope.
+As a result, one student might say that the rope is 16 hands long while another
+student finding it 17 hands long.
+What decision can we reach from the above exercise? How this difference in
+measurement can be eliminated? Basically, a standard amount is considered in
+measurement in order to eliminate this type of difference. A suitable quantity (or a
+minimal fraction) of measuring something is considered as a standard. This
+known small fractional quantity of the standard is the unit of measurement.
+Generally, while measuring something, a certain fraction of the measurable
+article is considered as standard. In case of measuring the length a convenient
+length, in case of measuring the mass a convenient mass and in case of measuring
+the time a convenient time is considered to be the standard. The length, mass,
+time and temperature of various things are measured in terms of the respective
+standard quantity.
+In each case of measurement, the result is expressed by a unit. For example, suppose
+you are measuring the length of a room. You have found that the room is IO meters
+in length. But if you say the room-length is only IO, it will not mean anything. Hence,
+in order to express measurement of any quantity, there must be one magnitude (number)
+and one unit.
+Task: At least 10 of you measure the length of your classroom each by your own feet and
+write the results in a table.

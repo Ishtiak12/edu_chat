@@ -1,0 +1,39 @@
+Safe and Ethical Use of Information and Communication Technology
+Lesson 19: Cyber Crime
+45
+A very harrowing incident occurred in Bangladesh on 30 September 2012. In the
+dead of night, a large number of Buddhist temples were set on fire. At least
+3 people were killed and 15 others injured when a bomb exploded in Boston
+Marathon on 15 April 2013.
+A powerful bomb exploded after the
+Boston Marathon
+An alarming news was published
+on 9 June 2011 in The New York
+Times in which it was reported
+that the credit card numbers
+and the secret information of
+thousands of citi Bank clients had
+been leaked and the security of
+their deposit was under threat. In
+February 2016, a theft occurred
+at the Bangladesh Bank, known
+as the Bangladesh Bank Cyber Heist. Bangladesh Bank's reserve dollars were
+deposited in an account at the Federal Reserve Bank of New York in the United
+States. Through the SWIFT (Society for Worldwide Interbank Financial
+Telecommunication) network, hackers sent thirty-five fraudulent instructions to
+illegally transfer approximately 1 billion USD from the Federal Reserve Bank
+of New York account. Five of these thirty-five fraudulent instructions
+successfully transferred 101 million USD, with 20 million transferred to Sri
+Lanka and 81 million to the Philippines. The Federal Reserve Bank of New
+York grew suspicious due to a misspelled instruction and blocked the remaining
+thirty transactions, amounting to 850 million USD. However, all funds
+transferred to Sri Lanka were recovered, but as of 2018, only 18 million USD
+out of the 81 million transferred to the Philippines had been recovered. Most of
+the funds transferred to the Philippines went to four private accounts held by an
+individual associated with Rizal Commercial Banking Corporation (RCBC).
+So, this money did not get to any company or corporation. It is worth noting that
+a movie based on this incident, titled Million Dollar Heist and directed by Daniel
+Gordon, was produced in Hollywood in 2023.
+These incidents seem to be totally separate but all three were interconnected by
+cyber crime. A corrosive picture was sent through the Internet to provoke the
+communal sentiment among people to destroy the Buddhist temple. The

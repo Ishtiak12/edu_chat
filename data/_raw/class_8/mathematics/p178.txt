@@ -1,0 +1,58 @@
+Information and Data
+Class interval
+20—24
+25-29
+30-34
+35-39
+40-44
+45-49
+50-54
+total
+Tall
+marks
+Ill/
+Ill/
+20
+Fre
+173
+uenc
+2
+2
+4
+2
+4
+5
+1
+20
+Activity : Form groups of 20 from your class and put the heights of the
+members in a frequency table.
+11•3 Diagram
+The presentation of information and data by diagram is a widely used method. If
+the data used in any statistics are presented through diagram, they become easy
+to comprehend and convenient to draw conclusion. Moreover, the data presented
+through diagram also become attractive. That is why frequency distribution of
+data is presented in diagram for easy comprehension and for drawing
+conclusion. Though there are different types of diagrams in presenting the
+frequency diagrams, here only Histogram and Pie-chart will be discussed.
+Histogram : One of the diagrams of frequency distribution is histogram. For
+drawing histogram x-axis and y-axis are drawn in a graph paper. The class
+interval and the frequency are placed along x-axis and y-axis respectively and
+the histogram is drawn. The base of rectangle is the class interval and height is
+the frequency.
+Example 1. The frequency distribution table of the heights of 50 students is as
+follows. Draw a histogram.
+Class interval of
+114-124 124-134 134-144 144-154 154-164 164-174
+heights (in cm)
+Frequency
+(number of students)
+3
+5
+10
+20
+8
+4
+Considering one unit of graph paper to represent 2 of the class interval along the
+x-axis and one unit of graph paper to denote I of the frequency along the y-axis,
+the histogram of frequency distribution has been drawn. The broken segments
+from the origin of x-axis to 114 indicate that the previous intervals are omitted.

@@ -1,0 +1,43 @@
+Profits
+2.3 Problems related to profit
+15
+If any three of the four data namely principal, rate of profit, time and profit
+are known, the remaining one can be found. It is discussed as follows :
+(a) Determination of profit :
+Example 3. Mr. Ramiz deposited Tk. 5,000 in a bank and decided not to
+withdraw any amount from the bank till next 6 years. The annual profit given by
+the bank is 10%. How much profit will he get after 6 years ? What will be the
+profit-principal ?
+Solution : The profit of Tk. 100 in I year is Tk. 10
+Tk. 1
+10
+1
+Tk.
+Tk. 5,000 „ 1
+Tk. 5,000 „ 6
+. Profit-principal = principal + profit
+= Tk. (5,000 + 3,000)
+= Tk. 8,000.
+100
+Tk.
+100
+50
+Tk.
+= Tk. 3,000
+1
+. Profit is Tk. 3,000 and Profit-principal is Tk. 8,000.
+We observe : Profit of Tk. 5,000 in 6 years at the percentage
+10
+of Tk. 10 per annum = Tk. 5,000 x
+100
+Formula : Profit = Principal x Rate of Profit x time, 1=Pr n
+Profit-Principal = Principal + Profit, +rn)
+Alternative solution to example 3 :
+We know, 1=Prn, i.e., Profit = Principal x rate of profit x time
+10
+.. Profit -Tk.
+100
+Tk. 3,000
+Profit-Principal = Principal + Profit
+= Tk. (5,000 + 3,000) or Tk. 8,000
+. Profit is Tk. 3,000 and Profit-Principal is Tk. 8,000.

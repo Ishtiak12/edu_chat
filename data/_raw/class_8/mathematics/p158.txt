@@ -1,0 +1,51 @@
+Pythagoras Theorem
+Proposition: Let in the triangle ABC, ZB
+900, the hypotenuse AC= b, AB = c and BC= a.
+2
+It is required to prove that AC = AB + BC
+2
+i.e. b = c + a .
+Construction : Produce BC up to D in such
+a way that CD = AB = c. Also, draw perpendicular
+. ZBAC = ZECD
+c
+b
+b
+153
+a
+DE at D on BC produced, so that DE = BC
+Join c, E and A, E.
+Proof :
+Steps
+(1) In MBC and ACDE , AB = CD = c, BC
+and included ZABC = included ZCDE
+Hence, AABC ACDE.
+AC = CE = b and ZBAC = ZECD .
+(2) Again, since AB LBD and ED -L BD,
+AB II ED.
+Therefore, ABDE is a trapezium.
+=a.
+= DE
+(3) Moreover, ZACB + ZBAC = ZACB + ZECD
+right angle
+:. Z ACE = I right angle and A ACE is a right-
+angled triangle
+Now the area of the trapezium ABDE = the area of
+(A region ABC + A region CDE + A region ACE)
+or,
+or, + DE)
+or, (a + c)(a + c) = 2ac + 172 [multiplying by 2]
+2
+= 2ac + 172
+172 = a2 +c2 (Proved)
+Forma-20- Mathematics, Class-8
+Justification
+[each right angle]
+[SAS theorem]
+[Area of trapezium
+1
+— sum of parallel
+2
+sides x distance
+between parallel
+sides]

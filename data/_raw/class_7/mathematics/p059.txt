@@ -1,0 +1,47 @@
+54
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+21.
+22.
+22.
+Measurement
+28 metric ton of paddy were produced in Mofiz's 16 acres of land. What
+was the production of paddy per acre ?
+In a steel mill 200000 metric tons of rod are produced in a month. What
+is the average daily production of the mill?
+A merchant sells 20 kg 400 gm of lentil per day. On an average how much
+lentil does he sell each month ?
+20 kg 850 gm of of mustard is produced in a piece of land. What amount is
+produced if the land is divided into 7 equal parts?
+The volume of a mug is 1500 cu. cm. How many mugs of water are needed
+to hold 270 litres of water?
+A merchant sells 18 kg 300 gm of rice and 5 kg 750 gm of salt each day
+on an average. How much rice and salt does he sell per month?
+A family requires 1.25 litres of milk daily. If the price of a litre of milk
+is Tk. 52.00 per litre, how much does the family spend for milk in 30 days?
+The length and breadth of a rectangular garden is 60 metres and 40metres
+respectively. There is a 2 metres wide walkway around the inside of the
+garden. Determine the area of the walkway.
+The length of a house is three times of its breadth. The cost to cover the floor
+with a carpet is Tk. 1102.50 at the rate of Tk.7.50 per sq. metre. Determine
+the length and breadth of the house.
+The base and hight of a parallelogram are 40 m and 30 m respectively.
+(a ) Define parallelogram along with drawing.
+(b) Determine the area of the parallelogram.
+(c ) Ifthe area of the parallelogram is equal to the area of a square, find
+the perimeter of the square.
+c
+In the figure, the perimeter of the
+parallelogram ABCD is 30 metres.
+x
+4 Metre
+x
+(a) Find out the length of the smallest side of the parallelogram.
+(b) Determine the area of the traingle ADF.
+(c) How many square centimeter is the area of the BCDF.

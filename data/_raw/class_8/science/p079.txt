@@ -1,0 +1,40 @@
+74
+Science
+value of 'g'. As one goes more and more above the surface of the earth, the
+weight of an object becomes less and less. The reasons why the acceleration due
+to gravity changes are also the reasons why an object's weight changes. The
+weight of an object is not a fundamental property. For example, an object may
+have weight at one place but may have no weight at another. At the centre of the
+earth, the value of acceleration due to gravity is zero and therefore, the weight of
+an object there must also be zero. In distant space, where there is no gravitational
+force, the weight of an object must be zero.
+1
+The value of the gravitational acceleration of the moon is about
+of the
+gravitational acceleration on the earth. So, the weight of a I kg object will be
+about 928
+newton (N) = 1.63 N.
+The weight of an object at a location depends on its distance from the centre of
+the earth. If the distance is increased, the force of gravity due to earth at that
+point decreases. As a result, the weight of an object there decreases. At the
+surface of the earth the weight of mass I kilogram is 9.8 newton. But at a distant
+point from the earth, its weight decreases with the increase of distance.
+The weight of an object vary slightly also at different positions on the surface of
+the earth. One reason for this is that, the earth is not a perfect sphere and the
+acceleration due to gravity is not same at all the points on the earth's surface.
+However, this difference is so small that it can only be detected by a very
+sensitive balance. We ignore this variation in most calculations. An object will
+weigh maximum at the two poles. At these places one kilogram will weigh 9.83
+newton. At the equator, this weight will be least with a value of 9.78 newton. At
+the equator, the weight is 9.79 newton.
+The weight of a body increases in proportion to its mass. Therefore, the
+instruments used to measure weight can also be used to measure the mass of the
+object. Often spring balance is calibrated in units of kilogram. Balances and
+weighing instruments are calibrated in such a way that we sometimes use the kg
+unit for measuring both mass and weight. It is of course a wrong practice.
+Weight is a form of force and for scientific calculation it should be expressed in
+units of newton. When we buy a packet of rice or milk on which one kg is
+marked, we understand that each of these packets has one kilogram mass. But
+their weights are not I kg. On the surface of the earth they will weigh 9.8
+newton. These packets will have different weights on different planets or on the
+moon, although their masses remain unchanged.

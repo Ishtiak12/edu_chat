@@ -1,0 +1,50 @@
+Class: 8
+Book: Mathematics (NCTB 2026, English version)
+Chapter 2: Profits
+Lesson 2: Profit :  (book: Section 2.2)
+Source PDF pages: 19-20
+------------------------------------------------------------
+
+Selling price (Tk.)
+660
+552
+583
+Profit/Loss
+Profit Tk. 60
+Loss Tk. 48
+Profit Tk. 33
+Loss Tk. 107
+Profit Tk. 64
+Math
+Percentage of Profit/Loss
+Profit
+Loss 8%
+Profit 8%
+Farida Begum decided to deposit her savings in a bank. She deposited Tk. 10,000
+in a bank. After one year she went to the bank to take a bank statement. She
+noticed that her deposited amount of money had been increased by Tk. 700 and
+her balance became Tk. 10,700. How was the amount of money of Farida Begum
+increased by Tk. 700?
+When money is deposited in a bank, the bank invests that money as loans in
+different sectors, such as business, house-building etc. and gets profit from those
+sectors. From that profit, the bank gives some money to the depositor. This
+money is the profit of the depositor. The money which was first deposited in the
+bank was her principal amount. To deposit or give money as a loan and to take
+money from anyone as a loan is accomplished by a process. This process relates
+to the principal, the rate of profit and time and profit.
+We observe :
+Rate of Profit : A profit of Tk. 100 in I year is called the rate of profit or percentage
+of profit per annum.
+Period of time : The time for which a profit is calculated, is called the period of time.
+Simple profit : The profit which is accounted each year only on the primary or
+initial principal, is called the simple profit. Usually, profit means the simple
+profit. In this chapter we shall use the following algebraic symbols :
+Principal = P
+Rate of profit = r (rate of interest)
+Time = n
+Profit = I
+Profit-principal = A (total amount)
+Profit-Principal = Principal + Profit
+i.e.; A=P+I
+which gives
+Profits

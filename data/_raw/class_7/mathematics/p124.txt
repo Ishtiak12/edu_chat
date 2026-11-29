@@ -1,0 +1,65 @@
+Mathematics
+2x = 6
+119
+Applying the above mentioned axioms and laws, an equation can be
+transformed into an easy form and finally it takes the form x = a ; that is,
+the value of the variable x, is a determined.
+Example 4. Solve : 2(5 + x) = 16.
+Solution :
+or,
+or,
+or,
+or,
+or,
+or,
++ x) = 16
+= 16
+[by distributive law]
+= 16 —10 [by transposing]
+2x
+2
+6
+2
+[dividing both sides by 2]
+Solution x = 3
+3x+ 7 5x—4
+1
+Example 5. Solve :
+4
+7
+3x+ 7 5x—4
+1
+Solution :
+or,
+or,
+or,
+or,
+or,
+4
+7
+4
+7
+2
+7
+2
+2
+[by transposing ]
+7(3x + 7) — 4(5x — 4) — 28x
+28
+2 IX -k 49 + 20X —16 — 28X
+7 [In left hand side, L.C.M. of the
+denominators 4 and 7 is 28]
+2
+7
+[by distributive law]
+2
+28
+13x+33 7
+2
+28
+13x+33
+7
+28 X
+28
+[ multiplying both sides by 28]
+2

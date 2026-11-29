@@ -1,0 +1,38 @@
+Mathematics
+115
+In this chapter we shall discuss only about the simple equations having one
+variable. The value of the variable which is obtained by solving an equation is
+called the root of the equation. The equation is satisfied by its root ; that is,
+if the value of the variable is inserted in the equation, two sides of the equation
+will be equal.
+We know that there are four axioms for the solution of equations. These
+are as follows :
+(1)
+(2)
+(3)
+(4)
+If same quantity is added to each of equal quantities, their sum will
+also be equal to one another.
+If same quantity is subtracted from each of equal quantities, their
+difference will also be equal to one another.
+If each of equal quantities is multiplied by the same quantity, their
+product will also be equal to one another.
+If each of equal quantities is divided by the same non-zero quantity,
+their quotient will also be equal to one another.
+Activity :
+What is the degree of the equation 2X — 1 = 0 ? Write its operational sign.
+What is the root of the e uation?
+Laws of equations
+(1) Transposition law
+Next step
+Equation-I x — 5 = 3
+Next step
+[¯axiom
+(a) 4x — 3x = 3x + 7 — 3x [¯axiom (2)]
+Equation-2 4x = 3x + 7
+(b) 4x — 3x = 7
+In (b) in equation-I, 5 is transposed from left hand side to right hand side by
+changing its sign. In (b) in equation-2, 3x is transposed from one side to another
+side by changing its sign.
+If any term of any equation is transposed directly from one side to another side
+by changing its sign, this transpositon is called the transposition law.

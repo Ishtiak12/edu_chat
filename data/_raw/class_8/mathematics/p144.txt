@@ -1,0 +1,36 @@
+Quadrilateral
+(a) The Area of Trapezium
+139
+ABCD is a trapezium , where AB II CD, AB = a, CD = b and perpendicular
+distance = h. Construct DA II CE at C.
+AECD is a parallelogram. From the figure,
+area of trapezium = area of parallelogram AECD + area of triangle CEB
+D
+b
+= bxh+—(a—b)xh
+1
+2
+a
+Area of trapezium = average of the sum of two parallel sides x height
+Activity :
+I. Find the area of trapezium region by an alternative method.
+(b) The Area of Rhombus
+The diagonals of a rhombus bisect each other at right angles. If we know
+the lengths of two diagonals, we can find the area of rhombus.
+Let the diagonals AC and BD of a rhombus ABCD intersect each other
+at O. Denote the lengths of two diagonals by a and b respectively.
+Area of rhombus = area of triangle DAC + area of triangle BAC .
+1
+•ax—b+—ax—b
+2
+2
+1
+—ax b
+2
+Area of rhombus = half of the roduct of two dia onals.
+8.5 Solid
+Book, Box, Brick, Football etc. are solid bodies. Solid bodies
+may be rectangular, square, spherical and also of any other
+form. A solid body has its length, breadth and height.
+O
+Figure- 1

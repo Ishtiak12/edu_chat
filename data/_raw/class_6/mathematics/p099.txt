@@ -1,0 +1,30 @@
+94
+Mathematics
+Example 7 : Plabon bought 6 pens and 3 notebooks and Srabon
+bought 4 pens and 5 notebooks. The price of a pen is x taka and the
+price of a notebook is y taka.
+a. Express the total cost of Plabon in algebraic terms.
+b. Determine the total cost of the two persons.
+c. If x = 15 and y = 25, determine the ratio of the cost of two persons.
+Solution :
+a. The price of I pen is x taka
+So, the price of 6 pens is 6x taka
+Again, the price of 1 notebook is y taka
+So, the price of 3 notebooks is 3y taka
+So, the algebraic expression of Plabon's total cost is 6x+3y
+b. From 'a' we get the algebraic expression of the total cost of Plabon
+6x+3y. The price of I pen is x taka
+So, the price of 4 pens is 4x taka.
+Again, the cost of I notebook is y taka
+So, the cost of 5 notebooks is 5y taka
+So, the algebraic expression of the total cost of Srabon is 4x+5y
+Placing similar terms one below another,
+We get,
+(+) 4x + 5y
+I Ox+8y
+The total cost of the two persons is (10x+8y) taka
+c. x = 15 taka and y = 25 taka
+The total cost of Plabon is 6x+3y
+(6.15+3.25) taka
+= (90+75) taka
+= 165 taka

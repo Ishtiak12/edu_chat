@@ -1,0 +1,34 @@
+Mathematics
+169
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+Exercise 8
+What are data and information? Present with examples.
+The weight of Kalam is 50 kg. The average weight of students of
+class VI is 50 kg. Which one of these two information is statistics ?
+Explain.
+The secured marks in Mathematics of 20 students of your class
+are : 30, 40, 35, 50, 60, 70, 65, 75, 60, 70, 60, 30, 40, 80, 75, 90, 100,
+95, 90, 85.
+(a) Are these organized data ?
+(b) If the data are unorganized, organize it.
+(c) Arrange the data in ascending and descending orders.
+(d) Find the arithmetic mean.
+Measure and present the weights of 15 students of your class
+and find the mean.
+Find the median of the following data
+9, 12, 10, 6, 15, 8, 7, 14, 13.
+Find the median of the following data :
+1400, 2500, 1500, 700, 600, 900, 1050, 1100, 800, 1200.
+Find the median of the data 9, 16, 14, 22, 17, 20, 11, 7, 19, 12, 21.
+Find the median of the numbers 5, 7, 12, 10, 9, 19, 13, 15, 16,
+24, 21, 23, 25, 11, 14, 20.
+The numerical values of some data are 4 5 6 7 8 9 1 1, 12. Find their mode.
+Forma-22, Mathematics, Class-6

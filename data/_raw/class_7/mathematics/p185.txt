@@ -1,0 +1,33 @@
+Chapter Eleven
+Information and Data
+As we have learned in the previous class, statistics is a branch of science,
+which gives a complete numerical explanation of a phenomenon in a short
+time by arranging numerically representable information and data in an
+orderly manner, comparing the data and establishing relationships between
+similar data. In statistics, various types of graphs and tables are used to
+understand quickly the details of the data at a glance.
+At the end of the chapter, students will be able to
+Explain frequency distribution table ;
+Express the unorganized data in the form of organized data through
+class intervals ;
+Draw histograms;
+Find the mode from the drawn histogram ;
+Explain the data from the drawn histogram.
+11•1 Information and data
+We have learnt about information and data in class VI. Any numerical
+information or event is a statistics and the numerals used to indicate information
+or event are data of the statistics. Suppose, the marks obtained by 35
+students in an examination studying in class VI ofa school are as follows :
+80, 60, 65, 75, 80, 60, 60, 90, 95, 70, 100, 95, 85, 60, 85, 85, 90, 98, 85, 55,
+50, 95, 90, 90, 98, 65, 70, 70, 75, 85, 95, 75, 65, 75, 65.
+Here, this chart of numbers is statistics. Any information expressed by numbers
+is data of the statistics.
+11•2 Statistical data
+There are two types of statistical data. They are
+l. Primary or direct data, and
+2. Secondary or indirect data.
+1. Primary data : The marks obtained in an examination in mathematics
+stated before are primary data. The researcher as per his need can directly
+collect data directly from the source. The data collected directly from the source
+are primary data. The primary data are more dependable as these data are
+collected directly from the source

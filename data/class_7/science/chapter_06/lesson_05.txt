@@ -1,0 +1,98 @@
+Class: 7
+Book: Science (NCTB 2026, English version)
+Chapter 6: Structure of Matter
+Lesson 5: Molecule and Formula  (book: Lesson 7- 8)
+Source PDF pages: 71-72
+------------------------------------------------------------
+
+We have learned that molecules are made of combining two or more atoms.
+From the formulae it can be learnt which atoms a molecule contains.
+A formula is, in fact, a short expression of a molecule. A formula is written
+with the symbols of the atoms that form the molecule. Now we will know
+about the rules of writing formulae and what a formula tells us. Note that the
+term 'formulae' is the plural form of formula.
+Formulae for elements: Generally, numerous atoms in solid and liquid elements
+stay together; they do not form any molecules. Therefore, there are no formulae
+for such elements, such as sodium, copper and iron. For most of the gaseous
+elements, two elements combine together to form a molecule. Therefore, the
+formulae of such elements are written by writing their symbols with 2 as
+subscript. For example, the formula of oxygen is 02 and the formula of nitrogen
+is N2. Two atoms form molecules in some liquid and solid elements as well. Their
+formulae are also written by writing their symbols with 2 as subscript. For
+example, the formula of bromine (liquid) is Br2 Formulae of some elements
+are given in the following table:
+Structure of matter
+Element
+H dro en
+Nitro en
+Ox en
+Fluorine
+Chlorine
+Bromine
+Iodine
+Formulae of Compounds
+Symbol
+O
+1
+67
+Molecular Formulae
+02
+C12
+Br2
+12
+From a formula of a compound we know which elements or group of atoms and
+their ratio the compound is made of from. For example, H20 tells us that a
+molecule of water is formed from two hydrogen atoms and one oxygen atom.
+From the following table, we will see how formulae of compounds tell us about
+the atoms and group of atoms that form molecules of the compounds.
+Characteristics of
+Compounds' name
+Compounds' name ends
+with -ide when it is formed
+from a metal (sometimes a
+nonmetal) and a nonmetal.
+Sometimes a nonmetal and
+a number of oxygen atoms
+form a group of atoms
+which acts like a single
+atom. When such group of
+atoms forms a compound
+with a metal, the
+compound's name ends
+with-ite or-ate.
+Formulae
+NaCl
+Cao
+S02
+C02
+CaS04
+caS03
+KN03
+KN02
+Na2(C03)
+AIP04
+Name
+Sodium chloride
+Calcium oxide
+Potassium iodide
+Sulfur dioxide
+Carbon dioxide
+Calcium Sulfate
+Calcium Sulfite
+Potassium Nitrate
+Potassium Nitrite
+Sodium Carbonate
+Atoms and group of atoms
+that form the molecule
+Sodium and Chlorine
+Calcium and Oxygen
+Potassium and Iodine
+Sulfur and Oxygen
+Carbon and Oxygen
+Calcium and Sulfate
+Calcium and Sulfite
+Potassium and Nitrate
+Potassium and Nitrite
+Sodium and Carbonate
+Aluminium Phosphate Aluminium and Phosphate
+you will learn the rules how to write the formulae of compounds in the next class.

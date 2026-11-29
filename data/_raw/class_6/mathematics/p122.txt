@@ -1,0 +1,31 @@
+Mathematics
+or, 2+x=15
+117
+or, 2 + X — 2 = 15 — 2 [subtracting 2 from both sides]
+or, x 13
+13 is to be added with the antecedent.
+Example 9. Mina had 12 marbles. Out of them she gave some marbles
+to her friend Kanak Chakma. Then she was left with 7 marbels. How
+many marbles did Mira give Kanak?
+Solution : Let Mira gave x marbles to her friend Kanak. Then
+(12 — x) marbles were left with her. according to the question, 7
+marbles were left with her.
+12-x=7
+or, 12 — x — 12 = 7 —12 [subtracting 12 from both sides]
+or, — x — —5
+or, x (—x) = (—1) x (—5) [multiplying both sides by ( - 1)]
+or, x —5
+Mira gave Kanak Chakma 5 marbles.
+Activity :
+1. Make a problem similar to example 9 and solve it.
+Example 10. Sihab bought 6 pens from a shop and gave a note of
+50 taka to the shopkeeper. The shopkeeper returned 20 taka. Sihab
+bought 3 exercise books each costing y taka from another shop. Then,
+a. Form an equation by supposing each pen costing x taka.
+b. Find the cost of each pen.
+c. Ifthe cost of 3 exercise books be equal to the cost of 6 pens,
+what does each exercise book cost ?
+Solution :
+a. If the cost of each pen is x taka, the cost of 6 pens will be
+6 x x taka = 6x taka. But according to the question, the total cost
+of 6 pens = ( 50 — 20) taka = 30 taka.

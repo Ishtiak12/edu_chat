@@ -1,0 +1,36 @@
+18
+L.C.M. of 16, 24 and 32 x 2
+Required least number will be (96 — 5) or 91.
+Mathematics
+= 96
+Example 10 :
+159 mangoes
+basket 1
+227 black
+berriers
+basket 2
+401 litchis
+basket 3
+a) Determine the factors of 159 and then separate the prime factors.
+b) If 9 mangoes, 7 black berries and 1 litchi rotted, find out the
+L.C.M. of the remaining fruits by Euclid's method.
+c) What is the highest number of boys among whom the fruits can be
+equally distributed with 3 mangoes, 6 black berries and 11 litchis left?
+Solution
+(a) 159=1 x 159
+= 3 x 53
+the factors of 159 are 1, 3, 53 and 159. Of them 3 and 53 are prime
+factors.
+(b) The number of good mangoes in basket 1 is 159-9 = 150
+The number of good black berries in baskets 2 is 227-7 = 220.
+The number of good litchis in basket 3 is 401-1 = 400.
+Now,
+2 150, 220, 400
+275 110 200
+5 75 55 100
+5 15, 11,20
+3, 11, 4
+. The L.C.M. of 150, 220 and 400 is 2 x 2 x 5 x 5 x 3 11 = 13200
+(c) Here, 159-3 = 156
+227-6 221
+401-11 = 390

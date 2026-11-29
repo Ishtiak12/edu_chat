@@ -1,0 +1,30 @@
+The Structure of Atoms
+61
+Solution: The atomic number of element A is 17. Since the atomic number is
+equal to the number of protons the number of protons in the atom of the element
+is 17. Also the number of electrons in an atom equals the number of protons.
+So, the number of electrons is 17.
+In an atom, number of protons + numbers of neutrons = mass number of an atom.
+Therefore, the number of neutrons in an atom of element 'A' = Mass number of
+the element 'A' the number of protons in the atom of element 'A'
+Thus, the number of neutron of an atom of element 'A' 35-17=18
+Isotope: You have learned that an atom of an element has a definite number of
+protons and electrons, but an element may have different mass numbers. This is
+because the atoms of the same element can have different numbers of neutrons.
+(a) Protium
+(b) Deuterium
+Electron
++ Proton
+O
+Neutron
+(c) Tritium
+Figure 6.2: Hydrogen isotope
+For example, every hydrogen atom has one electron and one proton. Most of
+hydrogen atoms (protium) have no neutrons. But some hydrogen atoms have one
+neutron; these have a mass number of 2. Others have two neutrons, giving them
+a mass number of 3. These isotopes are shown in Fig. 6.2. In the same way,
+different atoms of an element that have the same number of protons and
+electrons but different mass numbers are called isotopes of that element. Most
+of the carbon atoms have 6 protons and 6 neutrons in their nuclei. But some
+atoms have 7 or 8 neutrons in their nuclei. Thus, carbon mainly has three
+isotopes.

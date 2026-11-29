@@ -1,0 +1,50 @@
+172
+Congruence and Similarity
+The similar figures are of same shape but not necessarily of same size. If the
+sizes of two similar figures are equal, the figures are congruent. Therefore,
+congruence is a special case of similarity.
+104. Similar triangles
+The matching angles of the similar triangles are equal and the matching sides
+are proportioned. We will now look for minimum information necessary to
+show that the two triangles are similar.
+Activity :
+Work in groups of 3 or 4 to complete this activity.
+z
+1. (a) Draw ALMNwith 2 cm, 3
+cm and LN= cm.
+(b) Draw AXYZ with 6 cm, 9 cm
+and 7-5 cm.
+(c) Are the matching sides of the triangles
+ALMN and AX YZ in the same ratio?
+(d) Is ALWIN similar to AXYZ?
+2.5cm
+3cm
+2cm
+M
+2 . (a) Draw AABC with ZA 480 and ZB —750
+(b) Now draw ALMN with ZL 480 and ZM=75.0
+7.5cm
+x
+6cm
+480
+8 cm
+9cm
+750
+(c) Is AABC similar to ALMN'? Why?
+(d) Compare your triangles with those of
+others. Are they all similar?
+3 . (a) Draw ADEF with DE =3 cm, DF=4 cm
+and included angle ZD =500.
+(b) Draw AKLMwith KL = 6 cm, KM=8 cm
+and included angle ZK 500.
+(c) Are the two matching pairs of sides of
+the triangles proportioned?
+(d) Are the triangles ADEF and AKLM
+similar? Explain.
+750
+480
+4 cm
+500
+3 cm
+501)
+6 cm

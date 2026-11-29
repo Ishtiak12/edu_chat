@@ -1,0 +1,149 @@
+Class: 6
+Book: Science (NCTB 2026, English version)
+Chapter 8: Mixture
+Lessons: 1
+------------------------------------------------------------
+
+We use various things in our daily life. Some of them are pure and
+some are mixture. Again among the mixtures some are solutions, some are
+suspensions and some of them are colloids.
+By the end of this chapter, we will be able to:
+explain mixtures and solutions.
+make differences among different solutions.
+make different solutions of water and solid.
+explain the influence of temperature on the solutions.
+exhibit the use of water as an universal solvent.
+make homogeneous and heterogeneous solutions and separate their
+components.
+make the crystals of salt and pure water from saline water.
+differentiate solutions, colloids and suspensions.
+explain the role of solutions, colloids and suspensions in our daily life.
+realize the use of solutions and suspensions in our life.
+use the instruments and accessories in experimental works properly.
+Mixture
+Lessons 1-2: Mixture and Solution
+All of us are more or less familiar with sarbet (mixed water) and hot puffed
+rice mixed. We can prepare sarbet by adding some sugar to some water in a
+glass or jug and stirring the water with a spoon. Again, to make a hot puffed rice
+mixture, we can mix the puffed rice with chick-pea, chopped onion, green
+chilli, tomato, etc. in a bowl. In making sugar juice and hot puffed rice mixture,
+more than one items are mixed together. So, whatever we prepare by mixing
+more than one different elements or items are called a mixture. Although these
+elements are mixed, their particles exist separately on small scale.
+Task: To know about the solution and homogeneous
+mixture
+Required accessories: I glass (made of glass), I spoon,
+some sugar and water
+Procedure: Wash the glass clean. Take drinking water
+in three-fourth portion of the glass and add one spoon
+of sugar to it and stir the water with the spoon.
+Fig. 8.1 Making a solutio
+Now pour the solution into a number of pots. Take one spoon from each
+pot and taste Can you see the sugar seperately?
+No, you do not see any sugar because the sugar has been dissolved in the
+water. Is the sweetness of the mixture tasted from each cup the same?
+Yes, the mixture in each of the cups has the same sweetness because the
+particles of sugar are equally and uniformly distributed everywhere in the
+mixture.
+The mixtures whose components are distributed evenly and whose
+components cannot be easily separated from one another are called solutions
+or homogeneous mixtures. That is, solutions are a special type of mixtures.
+Now, mix salt, glucose, fruit juice with water and see whether the
+obtained mixtures are homogeneous mixtures or solutions.
+Task: To know about the heterogeneous mixture
+Required accessories: 1 bowl, cereal (puffed rice), chick-pea (a salty
+and spicy crisp snack comprising fried chick-pea, nuts and other things),
+chopped onion, green chilli, tomato, etc.
+Procedure: Pepare hot puffed rice mixture by mixing all the elements
+mentioned above together.
+Can you separate the ingredients of this mixture easily? Yes, it is possible to separate
+one element of mixture from the
+other quite easily. Are all elements present equally in each portion ? No,
+they are not. Perhaps in one portion, there are more onions, and in another
+portion, there are more puffed rice and may be, in another portion, there are
+more or less amount of chanachur comparing to other portions of the
+mixture. That is, the ingredients are not distributed uniformly. Like Jhalmuri
+the mixtures whose components are not distributed uniformly in the mixture
+and the components can be easily separated from one another, are
+hetero geneous mixtures.
+Now, add powdered-milk, soil, flour, dust of chalk, talcum powder with
+water and see whether the obtained mixture is heterogeneous mixture or not.
+Lessons 3-4: Solute and Solvent
+Tell us, which of sugar and water is available in a larger quantity in a
+mixture of sugar and water. Undoubtedly, the amount of water is more and
+the quantity of sugar is less. Here, water dissolves the sugar and the sugar
+is dissolved by water. In a solution, usually, the component that remains
+more in quantity is the component which dissolves the other
+component. The component that dissolves the other components is called
+solvent and the components that are dissolved by the solvent are called
+solute. Hence we can say-
+solution = solute + solvent
+In the case of the sugar juice, the solvent is water and the solute is sugar.
+Aqueous solution
+Like the sugar juice described above, the solutions in which water is used
+as a solvent are called aqueous solutlöns.ln case of all solutions, the solvent
+may not necessarily be water. Besides water, some chemical substances like
+acetone, spirit, ether, can also be used as solvents.
+Concentration of solution: Dilute and concentrated solution
+Solution of different concentrations can be produced by mixing more
+or less solute and solvent in the solution. The solution is called dilute or
+concentrated depending upon the concentration level of the solution.
+Now, let us make solutions of different concentrations.
+Mixture
+Task: To make concentrated and dilute solutions and differentiate them
+Required accessories: Two glass beakers, a stirrer, measuring flask, spoon,
+73
+sugar and water
+Procedure: Clean the two beakers by washing
+tham. Take 100 milliliters of drinking water in
+each beaker using a measuring flask. Pour 1
+spoon of sugar in one beaker and 3 spoons of
+sugar in the other one and stir them gently. Now,
+test the sweetness of the solutions of sugar juice
+by taking I spoon from each beaker. (NB: The
+majority of chemical substances are injurious to
+human body. So, it is not wise to test by drinking
+or eating any solutions or chemical substances
+without thoroughly knowing about them.)
+Fig. 8.2 : Making dilute
+and concentrate solutions
+The beaker in which 3 spoons of sugar were added contains the mixture that
+taster sweeter. Like sugar juice, out of the two solutions of same volume, the
+solution which has comparatively more amount of solute is called a
+concentrated solution and the other solution which has comparatively less
+amount of solute is called a dilute solution.
+Again, if the amount of sugar (say, I spoon) remains the same in both the
+beakers but the amount of water is increased, the solution in the beaker with less
+water will taste sweeter. In this case too, the solution with less amount of water
+is a concentrated solution. And the beaker in which the amount of water is more
+will be less sweet and we may call this a dilute solution.
+It is not possible to say whether a colourless aqueous solution is dilute or
+concentrated by taking a look at it. But in case of coloured solutions of different
+concentration levels, it is possible to say which one is dilute and which one is
+concentrated by looking at them, just like the way we can differentiate
+concentration and dilute dal (note that, dal is not a solution but a heterogeneous
+solution). Now we will see how we can differentiate between concentrated and
+diluted coloured solutions.
+Task: To make coloured watery solutions of
+different concentrations and to differentiate
+between concentrated and dilute solutions
+Required accessories: Three test tubes, test tube
+holder, measuring flask, spoon, copper sulphate
+and water
+Procedure: Take three clean test tubes. Now
+Fig. 8.3 : Making coloured
+place the test tubes in a test tube holder one
+solution
+after another. Take 5 millilit&s of water in éach tube using å measuring flåsk.
+Now, add 1 spoon of copper sulphate to the first test tube, 2 spoons to the
+second test tube, and 3 spoons to the third. Then shake the test tubes well till
+the grains of copper sulphate are completely dissolved. Place the test tubes
+back in their designated spots on the test tube holder.
+Do all the solutions look the same blue? No, they do not. The solution looks less
+blue in which you added less copper sulphate. That means it is a less dilute
+solution. In this way, as you increase the amount of copper sulphate, the colours
+of the solutions gradually become deeper. That means the solution haves
+become more concentrated from being diluted dueto the increase in the amount
+of copper sulphate. You can now differentiate between dilute and concentrated
+solutions by preparing a solution of potassium permanganate and potassium
+dichromate in the same method.

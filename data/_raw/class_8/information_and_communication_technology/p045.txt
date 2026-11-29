@@ -1,0 +1,34 @@
+40
+Information and Communication Technology
+all the operating systems running currently in the world, the malware of
+windows operating system is larger in number than that of the other operating
+system. One of the reasons is that most of the computer users use windows
+operating system, but no one is aware of its danger. If any fault is detected in
+operation, malware can be created by exoloiting the fault. Malware was not as
+widespread before the explosive progress of the Internet. When it was made
+possible to spread malware through the Internet, the number of malware started
+increasing at an alarming rate.
+Types of Malware
+The following are the most common of the identified malware:
+a. Computer virus
+b. Computer worm
+c. Trojan horse
+Emphasis is given not on the difference in nature but on the difference of
+contagious factors when it comes to computer virus and worm. Computer virus is
+such a kind of malware that attaches itself with an executable file, and when the
+computer user runs that file, the virus attacks other executable files automatically.
+When it is spread out on the Internet, it is transmitted to other computers-that is, it
+can not be spread out without the interference of the users. For example, if a pen
+drive contains any virus-infected file, it can not be activated and spread out as long
+as it is not connected to other computers. On the other hand, worm, being active,
+automatically spreads out from network to network and attacks the computers.
+The target of the malware becomes successful when it is not identified as
+malware. That is why a malware hides its identity under the guise of useful
+software. The users use it confidently and damage their computers. This is now
+the Trojan horse works. When the disguised software becomes active, the Trojan
+corrupts the files and imports new Trojans.
+Group Activity
+Discuss in group why malware should not be created.
+Vocabulary: Programming code, Malware, Worm, Trojan horses,
+Killgar, Dialer, Spyware, Adware, Morrisworm, Executable File.
+Rootkit,

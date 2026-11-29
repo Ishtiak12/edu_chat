@@ -1,0 +1,21 @@
+Class: 7
+Book: Mathematics (NCTB 2026, English version)
+Chapter 4: Multiplication and Division of Algebraic
+Lessons: 6
+------------------------------------------------------------
+
+Expressions
+The four fundamental operations in mathematics are addition, subtraction,
+multiplication and division. Subtraction is the inverse operation of Addition
+and Division is the inverse operation of Multiplication. Only the numbers with
+positive sign are used in Arithmetic. But in Algebra, the numbers with both
+positive and negative signs and numerical symbols are used. In class VI, we
+have learnt to add or subtract expressions with signs and have developed our
+concept regarding addition and subtraction of Algebraic expressions. In this
+chapter, multiplication and division of the expressions with signs and of
+Algebraic expressions have been discussed.
+At the end of this chapter, students will be able to —
+Multiply and divide the algebraic expressions
+Solve the problems of our daily life involving addition, subtraction,
+multiplication and division of algebraic expressions through proper
+use of brackets.

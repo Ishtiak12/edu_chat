@@ -1,0 +1,50 @@
+That is, 25%, 60%, 30% of the figures a, b, c are gray coloured respectively.
+It is seen that both percentage and ratio are fractions. But, in case of
+percentage, the denominator of the fraction is 100. In case of ratio numerator
+and the denominator may be of any natural number. If necessary, the percentage
+can be expressed into ratio and the ratio can be expressed into percentage.
+For example, the ratio of Tk. 7 and Tk. IO
+Tk.7
+70
+7
+TIC. IO
+10 100
+7
+7
+Here, Tk. 7 is
+part of Tk. 10 or — of Tk. IO, which is equal to 70%.
+10
+10
+3
+On the other hand, percentage of 3 or 3% is
+or3 : 100.
+100
+That is, a ratio can be expressed into percentage.
+Activity :
+l. Express the ratios 3 : 4 and 5 : 7 into percentage.
+2. Express 5% and 12% into ratio.
+Example 7. Express into ratios and decimals.
+56
+= 3:20
+= .25
+Mathematics
+Solution : (a) 15%
+(c) 25 %
+15
+3
+100
+20
+8
+8
+25
+25
+= 8:25 = .32
+25
+1
+100
+4
+= .25
+= 8:25
+10
+= .15
+= .32

@@ -1,0 +1,43 @@
+Profits
+25
+Example 4. The present population of a city is 80 lac.What will be the population
+of the city after 3 years if the growth rate of population of that city is 30 per
+thousand ?
+Solution : present population of the city is P = 80,00,000
+30
+growth rate of population, r =
+x 100% =
+1 ooo
+time n = 3 years.
+Here, in the case of growth of population, formula for compound principal is
+applicable.
+103
+103
+x
+100
+100
+103 x 103 x 103
+= 87,41, 816
+103
+x
+100
+. After 3 years, population of the city will be 87,41,816.
+Example 5. To meet an urgent family need, Monowara Begum takes a loan
+of taka 'x' at the rate of 6% interest and taka 'y' at 4% interest. She takes
+in total taka 56,000 as a loan and pays Tk. 2,840 as interest.
+A. What will be annual interest if 5% interest is imposed on total loan?
+B. Find out the value of x and y.
+C. How much interest will be paid by Monowara Begum if 5% compound
+interest is imposed for 2 years ?
+Solution :
+A. Total amount of loan P = Tk 56,000
+Rate of interest, r = 5%
+Time, n = I year
+. Interest I
+= Pnr
+5
+= Tk.
+IOO
+Tk. 2800
+Forma- 4 - Mathematics,
+Class-8

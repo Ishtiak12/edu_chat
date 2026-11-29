@@ -1,0 +1,78 @@
+Information and Data
+175
+If the above stated data is presented as a parts of 3600, we get the pie-chart
+of the data.
+For 240 runs, the angle is 3600
+1
+66
+3600
+240
+33
+6613660
+= 990
+1
+50
+2 Run
+3 Run
+1 Run
+Extra Run
+6 Run
+Similarly for 50 runs, the angle will be
+36
+48
+30
+10
+240
+36
+x 3600
+240
+48
+240
+30
+x 3600
+240
+10
+—x 3600=150
+240
+4 Run
+750
+= 540
+x 3600=720
+= 450
+Here, the angles obtained are drawn as parts of 3600, which is the pie-chart
+of the data.
+Example 2. The table of death due to accidents in a year is given below. Draw a pie-chart :
+Accident
+bus
+truck
+350
+car
+250
+45
+vessel
+150
+3
+total
+1200
+Number of deaths 450
+Solution :
+The angle for death of 450 due to bus accident =
+= 1350
+IMO
+350
+x 3600 = 1050
+The angle for death of 350 due to truck accident =
+1200
+250
+The angle for death of 250 due to car accident —
+x 3600 = 750
+1200
+150
+x 3600 = 450
+The angle for death of 150 due to vessel accident =
+1200
+Bus
+Truck
+Vessel
+Car
+Here, the angles are drawn as parts of 3600 to form the required pie-chart.

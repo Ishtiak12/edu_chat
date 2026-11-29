@@ -1,0 +1,26 @@
+Algebraic Fractions
+Example 3. Add the following three fractions :
+x —y x 2 +xy+y2 x —y
+Here, the 1st fraction =
+The 2nd fraction =
+The 3rd fraction =
+x 3 — y 3 (x — + xy + y2)
+The L.C.M of denominators = (x — + xy+ y2)
+81
+Therefore, the sum of
+is
+x —y x + xy+Y
+and
+(x — + xy + y
+(x — y)(x
+2(x2 + y
+Required summation
+x
+— xy
+— xy + y
+2(x2 + y 2)
+Example 4. Find the sum
+a +3a—
+Solution : The given expression is
+Forma-l I- Mathematics, Class-8
+4

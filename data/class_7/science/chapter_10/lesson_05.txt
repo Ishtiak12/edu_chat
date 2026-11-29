@@ -1,0 +1,15 @@
+Class: 7
+Book: Science (NCTB 2026, English version)
+Chapter 10: Phenomena of Electricity and Magnet
+Lesson 5: Simple Circuit and Its Use  (book: Lesson 6)
+Source PDF pages: 119-120
+------------------------------------------------------------
+
+The flow of electricity needs a path like man needs a path to move on. This path
+of the flow of electricity is known as an electric circuit. Generally the complete
+path of flowing electricity from the positively charged end of the source from
+negative is called electric circuit. Generally bulb and battery are connected with
+wire in this circuit. When they are connected, the circuit completes. The simple
+circuit is shown in the following figure.
+Phenomena of electricity and magnet
+: Simple circuit

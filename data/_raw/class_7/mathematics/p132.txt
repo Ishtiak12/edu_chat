@@ -1,0 +1,39 @@
+Mathematics
+Mainly the length of the side of the smallest square in
+graph paper is considered as a unit. Generally, the co-
+ordinates of any point is written as (x, y). x is called
+ar t
+the x abscissa of the point and y is called the ordinate
+of the point. Obviously the co-ordinates of the origin O
+127
+are (0, 0).
+x
+X'
+From the origin, right side of x -axis is the positive side
+and its left side is negative side. Again, from the origin,
+upper side of y -axis is positive side and the lower side
+of it is negative side. As a result, the graph is divided
+into four parts (quadrants). In anticlockwise direction,
+these four parts are known as first, second, third and
+fourth quadrants respectively. In first quadrant, both x and y co-ordinates
+of any point are positive. In second quadrant, x of any point is negative and y
+is positive. In third quadrant both x and y of any point are negative. In fourth
+quadrant, x co- ordinate of any point is positive and y is negative.
+In the previous section, to find the position (3, 2) of Liza, first move 3
+units of distance from origin towards the right side (positive Gide) along x
+axis. Then from that point, move 2 units of distance towards the upper side
+vertically. Then the co- ordinates of L (position of Liza) will be (3, 2). Similarly
+in the graphs, co-ordinates of the point P are (—4, 2).
+Example 1. Plot the following first four points on a
+graph paper following the given direction.
+(3, 2) (6, 2) (6, 4) (3, 4). What will be the
+geometric shape of the figure ?
+Solution : Let the four points be A, B, C, D ;
+x
+respectively that is, A(3, 2), B(6, 2), C(6, 4) andD(3, 4) .
+In the graph paper we take the length of the side of the
+smallest square as unit. To plot the point A, we take 3
+units of length equal to sum of the lengths of three
+consecutive sides of the squares from the origin O
+along the right side of x -axis. Then from there we move vertically upwards
+by 2 units of length equal to the sum of two consecutive sides of the squares.

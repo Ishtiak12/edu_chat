@@ -1,0 +1,176 @@
+Class: 8
+Book: Science (NCTB 2026, English version)
+Chapter 8: Chemical Reaction
+Lesson 1: Symbol, Formula and Valency  (book: Lesson 1-2)
+Source PDF pages: 84-88
+------------------------------------------------------------
+
+In class seven, you have got some ideas about symbol and formula. According
+to structure, chemists have divided all the substances of the world as elements
+and compounds. Till now, 118 elements have been found out. Generally,
+symbols are expressed by the first one or two letters of he English or Latin name
+of the elements. The short expression of the element is called symbol. For
+example :
+H for Hydrogen, O for Oxygen, Ca for Calcium etc.
+Again, the short expression of molecule of compound is called formula. For
+example : formula of hydrogen molecule H2 , Oxygen molecule 02, Hydrogen
+chloride molecule HCl etc.
+To write the formula of compound, we need to know the valency of the element.
+According to the number of valency of the element, elements form compounds
+by chemical bondage. We can compare the valency of elements with our hand.
+The elements having valency one, means it has one hand. Hydrogen and chlorine
+both are one handed elements. So, their valency is one. Therefore, the formula
+of hydrogen chloride is HCl . The valency of oxygen is two. It means, the one
+atom of oxygen has two hands. Through these two hands, oxygen can be
+attached with two atoms of one handed hydrogen. For this reason, the formula of
+water is H20.
+The valency of nitrogen and carbon are 3 and 4 respectively. So, the formula of
+ammonia is NH3 and methane is CH4. The formula of hydrogen chloride, water,
+ammonia and methane can be shown in the following :
+Hydrogen chloride
+Water
+Ammonia
+-H
+Methane
+It may be mentioned here that some elements have more valencies : the valency
+of sulphur is 2 and 4, Iron is 2 and 3 etc.
+Therefore, the valency of the element means the number of hydrogen atom
+attached to that element. At the time of formation of a compound, it is to be
+considered that all the hands or valency of an element are satisfied.
+Table : The valency of some elements and radicals
+Element
+Valency-I
+Non-metal Hydeogen (H)
+(Element) Fluorine (F)
+Chlorine (Cl)
+Bromine (Br)
+Iodine (I)
+Metal
+Sodium (Na)
+(Element) Potassium (K)
+Valency-2
+Oxygen (O)
+Sulphur (S)
+Carbon (C)
+Calcium (Ca)
+Magnesium (Mg)
+Zinc (Zn)
+Iron (Fe) (ous)
+Copper (Cu) (ic)
+Tin (Sn) (ous)
+Lead (Pb) (ous)
+Carbonate (C032- )
+Sulphate (S042- )
+Sulphite (S032 )
+Valency-3
+Nitrogen (N)
+Phosphorus (P)
+Aluminium (Al)
+Iron (Fe) (ic)
+Gold (Au) (ic)
+Phosphate (P043- )
+Valency-4
+Carbon (C)
+Sulphur (S)
+Tin (Sn) (ic)
+Lead (Pb) (ic)
+Radicals
+Copper (Cu) (ous)
+Silver (Ag)
+Gold (Au) (ous)
+Ammonium (NH4+ )
+Hydroxyl (OH )
+Nitrite (NC)2- )
+Nitrate (N03- )
+Bicarbonate (HC03- )
+Chemical Reaction
+In the above table S042-, C032-, N03-, NH 4 etc. group of atoms do not stay
+independently. They participate in compound formation like elemental atom. This
+group of atoms is called radical.
+To write the molecular formula, the following rules are to be mantioned.
+l.
+2.
+3.
+If the valency of the element or radical is same, it is not necessary to write valency
+in the formula. Only element and radical are to be written together. For example:
+Cao (calcium oxide), NH4Cl (ammonium chloride), NH4N03 (ammolilum nitrate) etc.
+If the valency of one element is multiple of valency of another element, the valency
+of both elements is divided by that multiple. Then the divided result is exchanged and is
+written as suffix. For example: carbon dioxide C204 -9 COY Here the valency of
+carbon and oxygen is respectively 4 and 2.
+Ifthe valency of both elements is different and not multiple like valency of A is x and
+the valency of B is y then the formula of compound formed- with A and B is Ay Bx. The
+valency of element A is written at the suffix on B and the valency
+of element B is written at the suffix of A. For example alluminium oxide ( Al O ).
+Lession 3-4 : Chemical Equation
+To describe the chemical reaction we need to know about chemical equation. A
+chemical reaction can be divided into two parts.
+One part contains the reactants and in the other part, the prodcuts or the newly
+formed substances. For example
+s
+Sulphur
+02
+Oxygen
+S02
+Sulphur dioxide
+Reactants represent the prior state of the reaction and products the resultant state
+of the chemical reaction. In any chemical reaction, atoms cannot be created or
+destroyed; but they are rearranged only. The total number of atoms present in the
+reactants before the reaction always equals the total number of atoms of the
+product after the reaction. So the reactants and their product have the same
+number of atoms of a specific element. In the light of the above discussion,
+chemical equation may be defined as follows:
+A chemical equation is a shortened expression of a chemical reaction. It uses
+some symbols, formulas and some mathematical signs to denote the reactants
+and the products. For example •
+Zn
+Zinc
+H2S04 ZnS04
+Sulphuric acid
+Zinc sulphate
+Hydrogen
+The Rules of Writing Chemical Equations are as Follows
+I.
+2.
+3.
+4.
+5.
+In a chemical equation the formula or symbols of the reacting substances or
+reactants are written on the left of the sign of euqality ( =) and the symbols or
+formulas of the products are written on the right of it.
+Ifthe reactants or products are more than one, a plus ( +) sign is put between
+the formula and the symbols.
+If the number of molecule is more than one then the number is used before
+the formula.
+An arrow sign ( is used to indicate that the reaction moves towards the
+products from the reactants. Instead of an arrow sign, an equals sign ( =)
+may also be used. However, the equation has to be balanced on both sides.
+The number of atoms of different elements present in the reactants before
+chemical reaction must be equal to the number of atoms of different elements
+in the prodcuts formed after the reaction. So, to make balance the symbol or
+formula must be multiplied by the required number.
+To Balance the Chemical Equation
+The reaction of hydrogen and oxygen produces water. So the formula of hydrogen and
+oxygen is to be written on the left of the equals Slén (=) and the formula of the product
+will be written on the right. The reaction may be expressed as follows :
+02
+H20
+The number of H and O atoms before the reaction and their numbers after the
+reaction should be same. To make the number equal it will have to multiplied on
+the right side by 2. The equation now stand as •
+2H2
+02
+From the above equation the total number of oxygen
+before and after of the reaction can be calculated :
+2H2
+or, 4
+or, 6
+102
+2
+2H20
+and hydrogen atoms
+2H201
+2 x (2+1)
+6
+Therefore, the number of atoms before and after the reaction is equal.
+Chemical Reaction

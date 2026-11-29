@@ -1,0 +1,60 @@
+Mathematics
+x
+2
+5
+6
+3x-6
+0
+9
+12
+(x,3x — 6)
+6, 12
+129
+x
+Let, two mutually perpendicular lines XOX and YOY' be x -axis and y-axis
+respectively and O be the origin.
+On graph paper, taking the length of one side of the smallest square on both
+axes as a unit, we plot the points (2,0), (5, 9), (6, 12). Then we join the points
+successively ; we get a straight line in the graph. The straight line intersects
+the x-axis at the point (2,0) whose abscissa is 2. Therefore, the solution of
+the given equation is x = 2 .
+Example 3. Solve by graphs : 3x — 4 = —x + 4 .
+Solution : Given equation is 3x — 4 = —x + 4 .
+Taking some different values of x , we find the
+corresponding values of 3x —4 and make the
+adjoining table l.
+:. Take three points (0, — 4), (2, 2), (4, 8) on the
+graph of 3x — 4.
+Again, taking some different values of x , we find
+the corresponding values of — x +4 and make
+the table -2 beside :
+:. Take three points (0, 4), (2, 2), (4, 0). on the
+graph of — x + 4
+Let two mutually perpendicular lines XOX' and
+x
+0
+2
+4
+x
+0
+2
+4
+3x — 4
+—4
+2
+8
+(x, 3x — 4)
+2,2
+Table-I
+4
+2
+0
+Table-2
+YOY be respectively x -axis and y axis and O be the origin.
+Now we plot the points (0, — 4), (2, 2), (4, 8) obtained in table-I
+them successively. We get a straight line in the graph.
+Again, we plot the points (0, 4), (2, 2), (4, 0) obtained in table-2
+them successively. We get a straight line in this case also.
+Class-7, Mathematics, Forma-17
+and join
+and join

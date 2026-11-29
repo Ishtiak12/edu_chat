@@ -1,0 +1,33 @@
+Simple Simultaneous Equations
+Now, multiplying equation (l) by 3 and equation (1) by 4,
+3x -k 12 Y = 42.................(3)
+28x -12y =
+3 lx = 62 (Adding)
+62
+or, x = —
+31
+Now, putting the value of x in equation (l), we get
+2+4 y = 14
+or, = 14 — 2
+or, 4 y = 12
+12
+or, Y ¯
+4
+Required solution is (x, y) = (2, 3)
+Example 7. Solve the following equations :
+5x —3y = 9
+3x—5y = —1
+Solution : Given equations
+5x — 3y = 9.................(1)
+3x — 5y = —l ...............(2)
+107
+we get
+Multiplying equation (l) by 5 and equation (2) by 3 we get
+25x — 15y = 45.................(3)
+9x-15y = (4)
+16x=48
+[by subtracting]
+48
+or, x =
+16
+.x=3
